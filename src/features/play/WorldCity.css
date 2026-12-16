@@ -1,0 +1,126 @@
+/* the gaming world (WorldCity): reuses the live-room look (LiveRoom.css) */
+.wc-money { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 99px;
+  background: #fff; border: 2px solid #4a1233; box-shadow: 0 2px 0 #4a1233; font-weight: 800; color: #4a1233; }
+.wc-money small { font-weight: 700; opacity: .75; }
+.wc-tag { font-size: clamp(0.7rem, 2.8vw, 1rem); padding: 3px 12px; }
+
+/* zooming out (step 3): the city shrinks away, the Africa map comes in; tap it to teleport */
+.wc-stage .lr-world { transition: transform .38s ease, opacity .38s ease; }
+.wc-stage.is-out .lr-world, .wc-stage.is-map .lr-world { transform: scale(.25); opacity: 0; }
+.wc-map { position: absolute; inset: 0; z-index: 6000; display: flex; flex-direction: column; gap: 6px; padding: 8px;
+  background: #fbd3ea; animation: wcIn .38s ease; overflow: auto; }
+.wc-stage.is-in .wc-map { animation: wcOut .38s ease forwards; }
+@keyframes wcIn { from { transform: scale(2.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes wcOut { from { transform: scale(1); opacity: 1; } to { transform: scale(2.4); opacity: 0; } }
+.wc-map-top { margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; color: #4a1233; font-size: .9rem; }
+.wc-plaza, .wc-back { min-height: 44px; padding: 6px 12px; border-radius: 12px; border: 2px solid #4a1233; background: #fff; color: #4a1233;
+  font-weight: 800; box-shadow: 0 3px 0 #4a1233; cursor: pointer; }
+.wc-plaza.is-me { background: #e0218a; color: #fff; }
+.wc-map-pic { position: relative; width: 100%; max-width: 640px; margin: 0 auto; border-radius: 12px; overflow: hidden; border: 3px solid #4a1233; cursor: crosshair; flex: none; }
+.wc-map-pic img { display: block; width: 100%; height: auto; }
+.wc-region { position: absolute; transform: translate(-50%, -50%); padding: 3px 10px; border-radius: 99px; background: rgba(255,255,255,.9);
+  border: 2px solid #4a1233; color: #4a1233; font-weight: 900; font-size: clamp(.62rem, 2.6vw, .9rem); white-space: nowrap; pointer-events: none; }
+.wc-region.is-home { border-color: #2e8b57; }
+.wc-region.is-me { background: #e0218a; color: #fff; z-index: 2; }
+.wc-region i { display: block; font-style: normal; font-size: .75em; text-align: center; }
+.wc-back { align-self: center; }
+/* phones: the three world buttons share one row; the map fits the stage so "Back" stays visible */
+.wc .lr-bar { flex-wrap: nowrap; }
+.wc .lr-bar button { flex: 1 1 0; min-width: 0; padding: 4px 6px; }
+.wc .lr-bar button b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.wc-map-pic { flex: 0 1 auto; min-height: 0; aspect-ratio: 4000 / 3412; max-height: calc(100% - 120px); width: auto; max-width: 100%; }
+.wc-map-pic img { height: 100%; object-fit: contain; }
+
+/* residents (step 4): name tags, speech, profile + people cards */
+.wc-person { pointer-events: auto; padding: 0; border: 0; background: none; cursor: pointer; }
+.wc-name, .wc-say { position: absolute; transform: translate(-50%, -115%); z-index: 4800; pointer-events: none; white-space: nowrap;
+  padding: 1px 8px; border-radius: 99px; background: rgba(255, 255, 255, .88); border: 2px solid #4a1233; color: #4a1233;
+  font-size: clamp(.58rem, 2.2vw, .78rem); font-weight: 800; }
+.wc-name i { font-style: normal; }
+.wc-name.is-shared { border-color: #2e8b57; box-shadow: 0 0 0 3px rgba(53, 183, 41, .45), 0 0 10px rgba(53, 183, 41, .6); }
+.wc-name.is-friend { background: #fff4c4; }
+.wc-say { transform: translate(-50%, -175%); z-index: 4900; padding: 5px 10px; border-radius: 12px; display: flex; flex-direction: column;
+  align-items: center; font-size: clamp(.7rem, 2.6vw, .95rem); animation: lrPop .25s ease-out; }
+.wc-say small { font-weight: 600; color: #8a4466; font-size: .78em; }
+.wc-say.is-shared { border-color: #2e8b57; }
+.wc-say.is-me { background: #e0218a; color: #fff; transform: translate(-50%, -125%); }
+.wc-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 5600; width: min(440px, calc(100% - 16px));
+  max-height: calc(100% - 16px); box-sizing: border-box; animation: none; }
+.wc-prof { display: flex; gap: 12px; align-items: center; text-align: left; width: 100%; }
+.wc-prof-av { position: relative; width: 96px; aspect-ratio: 133 / 160; flex: none; border-radius: 14px; background: #fde4f1; border: 2px solid #4a1233; overflow: hidden; }
+.wc-prof-av img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.wc-prof p.is-shared { color: #1f7a3a; }
+.wc-bio { font-style: italic; }
+.wc-row { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; width: 100%; }
+.lr-go { min-height: 44px; padding: 6px 14px; border-radius: 12px; border: 2px solid #4a1233; background: #e0218a; color: #fff; font-weight: 800;
+  box-shadow: 0 3px 0 #4a1233; cursor: pointer; }
+.lr-go.is-ghost { background: #fff; color: #4a1233; }
+.wc-people { align-items: stretch; }
+.wc-people h3 { display: flex; justify-content: space-between; align-items: baseline; }
+.wc-people h3 small { font-size: .8rem; color: #8a4466; }
+.wc-people ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; }
+.wc-people li { display: flex; gap: 6px; border: 2px solid #f3c1dc; border-radius: 12px; padding: 4px; }
+.wc-people li.is-shared { border-color: #35b729; }
+.wc-who { flex: 1; min-height: 44px; display: flex; flex-direction: column; align-items: flex-start; border: 0; background: none; color: #4a1233; cursor: pointer; text-align: left; }
+.wc-who span { font-size: .78rem; color: #8a4466; }
+.wc-tp { width: 44px; min-height: 44px; border-radius: 10px; border: 2px solid #4a1233; background: #fff; color: #4a1233; font-weight: 900; cursor: pointer; }
+@media (max-width: 460px) {
+  .wc .lr-bar { gap: 5px; }
+  .wc .lr-bar button { padding: 4px 3px; }
+  .wc .lr-bar button b { font-size: .8rem; }
+  .wc .lr-bar button span { font-size: .66rem; }
+}
+.wc .lr-bar button b i { font-style: normal; }
+@media (max-width: 460px) {
+  .wc .lr-bar button b i { display: block; font-size: 1.1rem; line-height: 1.1; }
+}
+
+/* servers (step 5) */
+.wc-server { margin-top: 1px; padding: 0; border: 0; background: none; color: #8a4466; font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer;
+  min-height: 24px; text-decoration: underline dotted; text-align: left; }
+.wc-servers { gap: 8px; }
+.wc-servers h3 { flex-direction: column; align-items: flex-start; }
+.wc-tabs { display: flex; gap: 4px; overflow-x: auto; }
+.wc-tabs button { flex: 1 0 auto; min-height: 40px; padding: 4px 10px; border-radius: 99px; border: 2px solid #4a1233; background: #fff; color: #4a1233; font-weight: 800; cursor: pointer; }
+.wc-tabs button.is-on { background: #4a1233; color: #fff; }
+.wc-servers li { align-items: center; }
+.wc-servers li.is-here { border-color: #e0218a; background: #fff0f7; }
+.wc-servers li.is-full { opacity: .6; }
+.wc-count { position: relative; flex: none; width: 54px; height: 20px; border-radius: 99px; background: #f6dbe9; font-size: .7rem; font-weight: 800;
+  color: #4a1233; display: grid; place-items: center; overflow: hidden; }
+.wc-count i { position: absolute; left: 0; top: 0; bottom: 0; background: #f7a8cf; z-index: 0; }
+.wc-count { isolation: isolate; }
+.wc-count i { z-index: -1; }
+.wc-join { flex: none; min-width: 64px; min-height: 44px; padding: 4px 8px; border-radius: 10px; border: 2px solid #4a1233; background: #e0218a; color: #fff; font-weight: 800; cursor: pointer; }
+.wc-join:disabled { background: #fff; color: #8a4466; cursor: default; }
+.wc-empty { padding: 10px !important; color: #8a4466; }
+.wc-private { flex-direction: column; align-items: stretch !important; gap: 6px; padding: 8px !important; }
+.wc-private form { display: flex; gap: 6px; }
+.wc-private input { flex: 1; min-width: 0; min-height: 44px; border-radius: 10px; border: 2px solid #4a1233; padding: 0 10px; font: inherit; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.wc-err { color: #c0392b; }
+.wc-toast { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); z-index: 5500; margin: 0; width: max-content; max-width: calc(100% - 20px);
+  padding: 8px 14px; border-radius: 14px; background: #4a1233; color: #fff; font-weight: 700; font-size: .85rem; text-align: center; animation: lrPop .25s ease-out; }
+.wc-toast.is-soft { top: auto; bottom: 10px; background: rgba(255, 255, 255, .94); color: #4a1233; border: 2px solid #4a1233; }
+.wc-joining { position: fixed; inset: 0; z-index: 9500; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  background: #fbd3ea; color: #4a1233; animation: lrPop .2s ease-out; }
+.wc-joining b { font-size: 1.4rem; }
+.wc-joining i { width: 160px; height: 8px; border-radius: 99px; background: #f6dbe9; overflow: hidden; position: relative; }
+.wc-joining i::after { content: ''; position: absolute; inset: 0; width: 40%; background: #e0218a; border-radius: 99px; animation: wcLoad .75s ease-in-out infinite; }
+@keyframes wcLoad { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+/* the server card: everything fixed size, only the list scrolls */
+.wc-servers { height: calc(100% - 16px); padding: 12px 10px; }
+.wc-servers > * { flex: none; }
+.wc-servers > ul { flex: 1 1 auto; min-height: 0; }
+.wc-servers h3 small { font-size: .72rem; }
+.wc-tabs { padding-bottom: 2px; }
+.wc-tabs button { flex: none; font-size: .8rem; line-height: 1; }
+.wc-servers li { padding: 4px 6px; }
+.wc-servers .wc-who b { font-size: .92rem; }
+/* full screen on every device, so the list has room (phones showed only 1-2 rows inside the stage) */
+.wc-card.wc-servers { position: fixed; inset: 12px; left: 50%; right: auto; top: 12px; bottom: 12px; transform: translateX(-50%);
+  width: min(480px, calc(100% - 24px)); height: auto; max-height: none; z-index: 9000; }
+
+/* ── jobs (12/11): a small tag over each workplace ── */
+.wc-job { font-size: 0.62rem; padding: 2px 7px; background: #fff7e8; color: #4a1233; border-color: #4a1233; cursor: pointer; z-index: 9000; }
+.wc-job.is-locked { opacity: 0.55; }
+.wc-job.is-work, .wc-job.is-test { background: #ffd65a; }

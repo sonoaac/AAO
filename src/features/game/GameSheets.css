@@ -1,0 +1,35 @@
+.gs-sheet { padding-top: 16px; }
+.gs-title { margin: 0 40px 4px 0; font-size: 1.25rem; }
+.gs-sub { margin: 0 0 12px; color: #8a4466; font-size: 0.88rem; }
+.gs-quests { display: flex; flex-direction: column; gap: 10px; }
+.gs-quest {
+  display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: #fff;
+  border: 2px solid #4a1233; box-shadow: 0 3px 0 #4a1233;
+}
+.gs-quest.is-done { background: #fff6d6; }
+.gs-quest.is-claimed { opacity: 0.6; }
+.gs-quest-main { flex: 1; min-width: 0; }
+.gs-quest-main b { display: block; font-size: 0.98rem; }
+.gs-quest-main small { color: #8a4466; }
+.gs-bar { height: 12px; border-radius: 999px; background: #f3e1ea; border: 2px solid #4a1233; overflow: hidden; margin: 6px 0 2px; }
+.gs-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffb703, #e0218a); transition: width 0.4s; }
+.gs-bar--big { height: 16px; margin-bottom: 14px; }
+.gs-chest {
+  display: flex; flex-direction: column; align-items: center; border: 0; background: none; cursor: pointer; padding: 0; color: #4a1233; font-weight: 700;
+}
+.gs-chest img { width: 52px; height: 52px; }
+.gs-chest:disabled { filter: grayscale(0.9); opacity: 0.55; cursor: default; }
+.gs-chest:not(:disabled) img { animation: vsBang 0.9s ease-in-out infinite; }
+.gs-claimed { font-size: 1.6rem; color: #2bb673; width: 52px; text-align: center; }
+.gs-empty { text-align: center; color: #8a4466; }
+.gs-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.gs-card {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; border-radius: 12px; cursor: pointer;
+  border: 2px solid #4a1233; background: #fff; color: #4a1233; box-shadow: 0 3px 0 #4a1233; min-height: 86px; text-align: center;
+}
+.gs-card b { font-size: 1.05rem; }
+.gs-card small { font-size: 0.72rem; color: #8a4466; line-height: 1.25; }
+.gs-stars { color: #f2a516; font-size: 0.8rem; letter-spacing: 1px; }
+.gs-card--2 { background: #fff6df; }
+.gs-card--3 { background: linear-gradient(160deg, #fff3b0, #ffd65c); }
+.gs-card--locked { background: repeating-linear-gradient(45deg, #f3e1ea 0 8px, #fbeef4 8px 16px); cursor: default; justify-content: center; opacity: 0.7; }

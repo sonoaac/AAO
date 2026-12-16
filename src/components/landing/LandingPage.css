@@ -1,0 +1,72 @@
+/* Landing page: a pink header over the drag-around Africa map (12/07). */
+.lp {
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: #fbd3ea;
+  overflow: hidden;
+}
+
+.lp-header {
+  flex: none;
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #fde4f1;
+  box-shadow: 0 3px 0 #e0218a;
+}
+.lp-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.lp-logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.lp-brand {
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: #ffffff;
+  -webkit-text-stroke: 2.5px #000000;
+  paint-order: stroke fill;
+  text-shadow: 1px 1px 0 #000, 2px 2px 0 #111, 3px 3px 0 #222;
+}
+.lp-brand em {
+  font-style: normal;
+  margin-left: 2px;
+  color: #b00020;
+}
+.lp-btn-header-cta {
+  min-height: 44px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 999px;
+  background: #e0218a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #9c105c;
+}
+.lp-btn-header-cta:hover { background: #c81a7a; }
+.lp-btn-header-cta:active { transform: translateY(2px); box-shadow: 0 1px 0 #9c105c; }
+
+@media (max-width: 480px) {
+  .lp-header { padding: 10px 12px; }
+  .lp-logo { width: 40px; height: 40px; }
+  .lp-brand { font-size: 1.5rem; -webkit-text-stroke-width: 2px; }
+  .lp-btn-header-cta { padding: 8px 14px; font-size: 0.85rem; }
+}
+
+.lp-header-right { display: flex; align-items: center; gap: 8px; }

@@ -1,0 +1,413 @@
+{
+ "tones": [
+  "#2a1d18",
+  "#33221a",
+  "#3e2a1f",
+  "#4a3021",
+  "#5a3524",
+  "#6b4329",
+  "#7d4f31",
+  "#95633d",
+  "#a97a4c",
+  "#b9895a",
+  "#c99f74",
+  "#dbb48c"
+ ],
+ "hairCols": {
+  "black": "#120a06",
+  "brown": "#3a2214",
+  "burgundy": "#5c1a26",
+  "honey": "#a36a33",
+  "grey": "#bdb6ab"
+ },
+ "builds": [
+  "a",
+  "b"
+ ],
+ "items": {
+  "waves": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "hightop": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "twa": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "afro_m": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "afro_l": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "puffs": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "bantu": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "cornrows": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "braids": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "fulani": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "locs_s": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "locs_l": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "isiowu": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "bun": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "bob": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "press": {
+   "slot": "hair",
+   "perBuild": false,
+   "cols": [
+    "black",
+    "brown",
+    "burgundy",
+    "honey",
+    "grey"
+   ]
+  },
+  "sandals": {
+   "slot": "feet",
+   "perBuild": false
+  },
+  "sneakers": {
+   "slot": "feet",
+   "perBuild": false
+  },
+  "canvas": {
+   "slot": "feet",
+   "perBuild": false
+  },
+  "beaded": {
+   "slot": "feet",
+   "perBuild": false
+  },
+  "fdf_wrapper": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "trousers": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "jeans": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "shorts": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "sokoto": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "skirt_ankara": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "george": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "akwete": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "adire": {
+   "slot": "bottom",
+   "perBuild": true
+  },
+  "fdf_smock": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "koko": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "jersey_bf": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "tee_white": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "tee_red": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "tee_green": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "polo": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "ankara_green": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "ankara_blue": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "isiagu": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "buba": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "kaftan": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "agbada": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "jersey": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "hoodie": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "dashiki": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "puff": {
+   "slot": "top",
+   "perBuild": true
+  },
+  "beads_ng": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "beads_bf": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "coral": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "cowrie": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "oku": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "choker": {
+   "slot": "neck",
+   "perBuild": false
+  },
+  "glasses": {
+   "slot": "face",
+   "perBuild": false
+  },
+  "shades": {
+   "slot": "face",
+   "perBuild": false
+  },
+  "uli": {
+   "slot": "face",
+   "perBuild": false
+  },
+  "okpu_agu": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "sapone": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "fila": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "okpu": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "ichafu": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "gele_gold": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "gele_purple": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "straw": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "feather": {
+   "slot": "head",
+   "perBuild": false
+  },
+  "fan": {
+   "slot": "held",
+   "perBuild": true
+  },
+  "book": {
+   "slot": "held",
+   "perBuild": true
+  },
+  "football": {
+   "slot": "held",
+   "perBuild": true
+  },
+  "stick": {
+   "slot": "held",
+   "perBuild": true
+  }
+ }
+}

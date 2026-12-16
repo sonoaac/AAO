@@ -1,0 +1,66 @@
+{
+  "name": "54ling",
+  "version": "1.0.0",
+  "description": "54ling - Learn African languages with gamified lessons",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "phone": "vite --host",
+    "phone:usb": "adb reverse tcp:5173 tcp:5173 && vite --host 127.0.0.1",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "logo:transparent": "node scripts/make-logo-transparent.mjs",
+    "validate:lessons": "tsx scripts/validate-lessons.ts",
+    "check:language": "tsx scripts/check-language.ts",
+    "build:android": "npm run build && npx cap sync android && npx cap open android",
+    "build:ios": "npm run build && npx cap sync ios && npx cap open ios",
+    "cap:sync": "npm run build && npx cap sync",
+    "record:igbo": "tsx scripts/record-igbo.ts"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "^8.2.0",
+    "@capacitor/core": "^8.2.0",
+    "@capacitor/ios": "^8.2.0",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.14.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.3",
+    "pngjs": "^7.0.0",
+    "postcss": "^8.4.27",
+    "tailwindcss": "^3.3.3",
+    "tailwindcss-animate": "^1.0.7",
+    "tsx": "^4.20.5",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "keywords": [
+    "african-languages",
+    "language-learning",
+    "swahili",
+    "hausa",
+    "yoruba",
+    "zulu",
+    "education",
+    "gamification"
+  ],
+  "author": "Ahamefuna Team",
+  "license": "MIT"
+}

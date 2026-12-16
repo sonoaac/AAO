@@ -1,0 +1,62 @@
+/* Lesson backdrop: fixed behind the lesson, bottom of the screen, faded into the page at the top. */
+.lbd {
+  position: fixed; left: 0; right: 0; bottom: 0;
+  height: clamp(260px, 52vh, 560px);
+  z-index: 0; pointer-events: none; overflow: hidden;
+}
+.lbd-box {
+  position: absolute; bottom: 0; left: 50%;
+  height: 100%; aspect-ratio: 1600 / 700;
+  min-width: 100%; max-height: none;
+  transform: translateX(-50%);
+}
+.lbd-far, .lbd-stage { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.lbd-far { animation: lbdPan 60s ease-in-out infinite alternate; transform-origin: 50% 70%; }
+@keyframes lbdPan { from { transform: scale(1.04) translateX(-1.2%); } to { transform: scale(1.04) translateX(1.2%); } }
+.lbd-stage { animation: lbdStageIn 0.9s ease-out both; }
+@keyframes lbdStageIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* clouds drifting across the sky band */
+.lbd-cloud {
+  position: absolute; top: 4%; left: -20%; width: 16%; height: 7%;
+  border-radius: 50%; background: rgba(255, 255, 255, 0.75); filter: blur(6px);
+  animation: lbdCloud 70s linear infinite;
+}
+.lbd-cloud--2 { top: 11%; width: 11%; height: 5%; animation-duration: 95s; animation-delay: -40s; opacity: 0.8; }
+.lbd-cloud--3 { top: 2%; width: 20%; height: 6%; animation-duration: 120s; animation-delay: -75s; opacity: 0.6; }
+@keyframes lbdCloud { to { transform: translateX(780%); } }
+
+/* people: bottom-anchored sprites, x = centre */
+.lbd-person { position: absolute; bottom: 20%; aspect-ratio: 300 / 360; transform: translateX(-50%); }
+.lbd-person img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+.lbd-person--flip img { transform: scaleX(-1); }
+.lbd-person--idle img { transform-origin: 50% 100%; animation: lbdBreathe 3.6s ease-in-out infinite; }
+.lbd-person--flip.lbd-person--idle img { animation-name: lbdBreatheFlip; }
+@keyframes lbdBreathe     { 50% { transform: translateY(-1%) scaleY(1.012); } }
+@keyframes lbdBreatheFlip { 0%, 100% { transform: scaleX(-1); } 50% { transform: scaleX(-1) translateY(-1%) scaleY(1.012); } }
+
+/* two-frame animation: frame A and B swap */
+.lbd-frame--b { opacity: 0; }
+.lbd-person--dance .lbd-frame--a { animation: lbdFrameA 0.9s steps(1) infinite; }
+.lbd-person--dance .lbd-frame--b { animation: lbdFrameB 0.9s steps(1) infinite; }
+.lbd-person--dance { animation: lbdHop 0.45s ease-in-out infinite; }
+@keyframes lbdHop { 50% { transform: translateX(-50%) translateY(-5%); } }
+.lbd-person--sway .lbd-frame--a { animation: lbdFrameA 1.6s steps(1) infinite; }
+.lbd-person--sway .lbd-frame--b { animation: lbdFrameB 1.6s steps(1) infinite; }
+.lbd-person--sway { transform-origin: 50% 100%; animation: lbdSway 1.6s ease-in-out infinite; }
+@keyframes lbdSway { 0%, 100% { transform: translateX(-50%) rotate(-2deg); } 50% { transform: translateX(-50%) rotate(2deg) translateY(-2%); } }
+@keyframes lbdFrameA { 0% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes lbdFrameB { 0% { opacity: 0; } 50% { opacity: 1; } }
+
+/* the lesson stays readable: page colour at the top, a light wash over everything */
+.lbd-fade {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, #fbd3ea 0%, rgba(251, 211, 234, 0.4) 26%, rgba(255, 240, 248, 0.08) 58%, rgba(255, 240, 248, 0) 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lbd *, .lbd { animation: none !important; }
+}
+
+/* while the guide is talking, the villagers step back so the two never stand on top of each other */
+.lbd-person { transition: opacity 0.3s ease; }
+body:has(.ls-gfb) .lbd-person, body:has(.rs) .lbd-person, body:has(.ps) .lbd-person { opacity: 0; }

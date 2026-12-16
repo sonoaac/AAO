@@ -1,0 +1,43 @@
+/* Profile screen shell: light pink game look, mobile first (12/08). Cards live in ProfileProgress.css. */
+.ps-screen { min-height: 100dvh; display: flex; flex-direction: column; color: #4a1233; position: relative; z-index: 5; }
+.ps-header {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 10px;
+  padding: max(10px, env(safe-area-inset-top)) 14px 10px; background: #fde4f1; border-bottom: 2px solid #f0c6da;
+}
+.ps-back-btn {
+  flex-shrink: 0; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; border: 2px solid #4a1233;
+  background: #fff; color: #4a1233; cursor: pointer; box-shadow: 0 2px 0 #4a1233;
+}
+.ps-title { flex: 1; margin: 0; font-size: 1.15rem; font-weight: 800; color: #4a1233; }
+.ps-ego {
+  flex-shrink: 0; display: flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px;
+  border: 2px solid #4a1233; background: #fff7e8; color: #4a1233; font: inherit; font-weight: 800; box-shadow: 0 2px 0 #4a1233; cursor: pointer;
+}
+.ps-body {
+  flex: 1; width: 100%; max-width: 560px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px;
+  padding: 14px 14px max(40px, calc(env(safe-area-inset-bottom) + 24px));
+}
+
+.ps-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-weight: 700; }
+.ps-empty p { margin: 0; color: #4a1233; }
+.ps-me { border: none; background: none; padding: 0; cursor: pointer; }
+.ps-avatar-emoji { font-size: 4rem; }
+.ps-me-btn { min-height: 48px; padding: 0 20px; border-radius: 999px; border: 3px solid #4a1233; background: #e0218a; color: #fff; font: inherit; font-weight: 800; cursor: pointer; box-shadow: 0 3px 0 #4a1233; }
+
+.ps-section { display: flex; flex-direction: column; gap: 8px; }
+.ps-section-title { margin: 0 0 0 4px; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8a4466; }
+.ps-list { border-radius: 18px; overflow: hidden; border: 3px solid #4a1233; background: #fff; box-shadow: 0 4px 0 #4a1233; }
+.ps-row {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 14px; box-sizing: border-box;
+  background: #fff; border: none; border-bottom: 2px solid #f6dbe8; color: #4a1233; font: inherit; text-align: left; cursor: pointer;
+}
+.ps-row:last-child { border-bottom: none; }
+.ps-row:not(.ps-row--static):active { background: #fff0f7; }
+.ps-row--static { cursor: default; }
+.ps-row-label { flex: 1; font-weight: 700; }
+.ps-row-meta { color: #8a4466; font-size: 0.85rem; font-weight: 700; }
+.ps-chev { font-size: 1.4rem; color: #e0218a; line-height: 1; }
+.ps-toggle { display: flex; border: 2px solid #4a1233; border-radius: 12px; overflow: hidden; }
+.ps-toggle button { min-width: 48px; min-height: 40px; border: none; background: #fff; color: #8a4466; font: inherit; font-weight: 800; cursor: pointer; }
+.ps-toggle button.is-on { background: #e0218a; color: #fff; }
+.ps-saved { margin: 4px 0 0; text-align: center; font-size: 0.8rem; color: #8a4466; }

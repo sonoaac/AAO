@@ -1,0 +1,1430 @@
+{
+ "1-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Gịnị bụ nke a?",
+   "gloss": [
+    "What is this?",
+    "Qu'est-ce que c'est ?"
+   ],
+   "help": [
+    "Ask who and what with Ugo",
+    "Demande qui et quoi avec Ugo"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ebee ka ị na-aga?",
+   "gloss": [
+    "Where are you going?",
+    "Où vas-tu ?"
+   ],
+   "help": [
+    "Ask where, and show the way",
+    "Demande où, et montre le chemin"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Olee mgbe ị ga-abịa ọzọ?",
+   "gloss": [
+    "When will you come again?",
+    "Quand reviendras-tu ?"
+   ],
+   "help": [
+    "When and how many, at the yam barn",
+    "Quand et combien, à la grange d'ignames"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "Gịnị mere?",
+   "gloss": [
+    "What happened?",
+    "Qu'est-ce qui s'est passé ?"
+   ],
+   "help": [
+    "Why and because, with Obinna",
+    "Pourquoi et parce que, avec Obinna"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the questions to open the chest",
+    "Révise les questions pour ouvrir le coffre"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ajụjụ m nwere!",
+   "gloss": [
+    "I have questions!",
+    "J'ai des questions !"
+   ],
+   "help": [
+    "Answer the elders at the Obi",
+    "Réponds aux anciens à l'Obi"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ị dịla njikere?",
+   "gloss": [
+    "Are you ready?",
+    "Es-tu prêt ?"
+   ],
+   "help": [
+    "Pass Ichie's question test",
+    "Réussis l'épreuve des questions d'Ichie"
+   ]
+  }
+ ],
+ "1-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ilu bụ mmanụ e ji eri okwu.",
+   "gloss": [
+    "Proverbs are the palm oil of words.",
+    "Les proverbes sont l'huile des paroles."
+   ],
+   "help": [
+    "Learn what proverbs are",
+    "Découvre les proverbes"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Egbe bere, ugo bere.",
+   "gloss": [
+    "Let the kite and the eagle perch.",
+    "Que le milan et l'aigle se perchent."
+   ],
+   "help": [
+    "Live and let live",
+    "Vivre et laisser vivre"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Onye ajụjụ anaghị efu ụzọ.",
+   "gloss": [
+    "Who asks never gets lost.",
+    "Qui demande ne se perd jamais."
+   ],
+   "help": [
+    "Ask, and never leave your brother",
+    "Demande, et n'abandonne jamais ton frère"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Onye wetara ọjị, wetara ndụ.",
+   "gloss": [
+    "Who brings kola brings life.",
+    "Qui apporte la kola apporte la vie."
+   ],
+   "help": [
+    "Kola and clean hands",
+    "La kola et les mains propres"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the proverbs to open the chest",
+    "Révise les proverbes pour ouvrir le coffre"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Gee nụ ntị, ụmụ m!",
+   "gloss": [
+    "Listen, my children!",
+    "Écoutez, mes enfants !"
+   ],
+   "help": [
+    "Proverbs at night in the Obi",
+    "Proverbes le soir à l'Obi"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Egbe bere…",
+   "gloss": [
+    "Let the kite perch…",
+    "Que le milan se perche…"
+   ],
+   "help": [
+    "Pass Ichie's proverb test",
+    "Réussis l'épreuve des proverbes d'Ichie"
+   ]
+  }
+ ],
+ "2-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "A na m agụ akwụkwọ!",
+   "gloss": [
+    "I am reading!",
+    "Je lis !"
+   ],
+   "help": [
+    "Read and write in class",
+    "Lis et écris en classe"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Gee nụ ntị!",
+   "gloss": [
+    "Listen, everyone!",
+    "Écoutez tous !"
+   ],
+   "help": [
+    "Listen and speak",
+    "Écoute et parle"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Enwere m ajụjụ.",
+   "gloss": [
+    "I have a question.",
+    "J'ai une question."
+   ],
+   "help": [
+    "Ask the teacher",
+    "Demande à la maîtresse"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "Ọ bụ onye nkụzi anyị.",
+   "gloss": [
+    "She is our teacher.",
+    "C'est notre maîtresse."
+   ],
+   "help": [
+    "Name the things in class",
+    "Nomme les choses de la classe"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the classroom words",
+    "Révise les mots de la classe"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Ụtụtụ ọma, ụmụaka!",
+   "gloss": [
+    "Good morning, children!",
+    "Bonjour, les enfants !"
+   ],
+   "help": [
+    "A whole school day",
+    "Toute une journée d'école"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ule klas taa!",
+   "gloss": [
+    "Class test today!",
+    "Contrôle aujourd'hui !"
+   ],
+   "help": [
+    "Pass the class test",
+    "Réussis le contrôle"
+   ]
+  }
+ ],
+ "2-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Iri na otu, iri na abụọ…",
+   "gloss": [
+    "Eleven, twelve…",
+    "Onze, douze…"
+   ],
+   "help": [
+    "Count from 11 to 15",
+    "Compte de 11 à 15"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "Ndị egwu iri na isii!",
+   "gloss": [
+    "Sixteen dancers!",
+    "Seize danseurs !"
+   ],
+   "help": [
+    "Count from 16 to 20",
+    "Compte de 16 à 20"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Afọ ole ka ị dị?",
+   "gloss": [
+    "How old are you?",
+    "Quel âge as-tu ?"
+   ],
+   "help": [
+    "Say how old you are",
+    "Dis ton âge"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ego ole ka ọ bụ?",
+   "gloss": [
+    "How much is it?",
+    "Combien ça coûte ?"
+   ],
+   "help": [
+    "Count at the food stall",
+    "Compte à l'étal"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the numbers",
+    "Révise les nombres"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Bịa gụọ ọnụ ya na m!",
+   "gloss": [
+    "Come and count with me!",
+    "Viens compter avec moi !"
+   ],
+   "help": [
+    "A counting day at the market",
+    "Une journée de comptes au marché"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ị ma ịgụ ọnụ?",
+   "gloss": [
+    "Can you count?",
+    "Sais-tu compter ?"
+   ],
+   "help": [
+    "Pass the number test",
+    "Réussis le contrôle des nombres"
+   ]
+  }
+ ],
+ "3-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Achọrọ m achịcha!",
+   "gloss": [
+    "I want bread!",
+    "Je veux du pain !"
+   ],
+   "help": [
+    "Say what you want",
+    "Dis ce que tu veux"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ị nwere ncha?",
+   "gloss": [
+    "Do you have soap?",
+    "As-tu du savon ?"
+   ],
+   "help": [
+    "Say what you have",
+    "Dis ce que tu as"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Gịnị ka ị na-ere?",
+   "gloss": [
+    "What do you sell?",
+    "Que vends-tu ?"
+   ],
+   "help": [
+    "Buy and sell",
+    "Acheter et vendre"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ọ bụ nke m!",
+   "gloss": [
+    "It is mine!",
+    "C'est à moi !"
+   ],
+   "help": [
+    "Mine and yours",
+    "Le mien et le tien"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise want and have",
+    "Révise vouloir et avoir"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ree nke ọma!",
+   "gloss": [
+    "Sell well!",
+    "Vends bien !"
+   ],
+   "help": [
+    "A busy day at the shop",
+    "Une journée chargée"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ị nwere ihe niile?",
+   "gloss": [
+    "Do you have everything?",
+    "As-tu tout ?"
+   ],
+   "help": [
+    "Pass Emeka's shop day test",
+    "Réussis l'épreuve d'Emeka"
+   ]
+  }
+ ],
+ "3-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Nnukwu iko ka obere iko?",
+   "gloss": [
+    "Big cup or small cup?",
+    "Grande ou petite tasse ?"
+   ],
+   "help": [
+    "Big and small",
+    "Grand et petit"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Uwe gị dị ochie!",
+   "gloss": [
+    "Your shirt is old!",
+    "Ta chemise est vieille !"
+   ],
+   "help": [
+    "New and old",
+    "Neuf et vieux"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ọ dị ọkụ!",
+   "gloss": [
+    "It is hot!",
+    "C'est chaud !"
+   ],
+   "help": [
+    "Hot and cold",
+    "Chaud et froid"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ọ dị oke ọnụ!",
+   "gloss": [
+    "Too expensive!",
+    "Trop cher !"
+   ],
+   "help": [
+    "Dear or cheap, heavy or light",
+    "Cher ou bon marché"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the describing words",
+    "Révise les descriptions"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Oyi na-atụ m!",
+   "gloss": [
+    "I am cold!",
+    "J'ai froid !"
+   ],
+   "help": [
+    "A harmattan market day",
+    "Un jour de marché pendant l'harmattan"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "Kọwaa ya!",
+   "gloss": [
+    "Describe it!",
+    "Décris-le !"
+   ],
+   "help": [
+    "Pass Emeka's describing test",
+    "Réussis l'épreuve des descriptions"
+   ]
+  }
+ ],
+ "4-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Ahụ adịghị m.",
+   "gloss": [
+    "I'm not well.",
+    "Je ne me sens pas bien."
+   ],
+   "help": [
+    "Say how you feel",
+    "Dis comment tu te sens"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Afọ na-afụ m ụfụ.",
+   "gloss": [
+    "My belly hurts.",
+    "J'ai mal au ventre."
+   ],
+   "help": [
+    "Show where it hurts",
+    "Montre où tu as mal"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Gaa ụlọ ọgwụ.",
+   "gloss": [
+    "Go to the clinic.",
+    "Va à la clinique."
+   ],
+   "help": [
+    "At the clinic",
+    "À la clinique"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Daalụ maka ịbịa.",
+   "gloss": [
+    "Thanks for coming.",
+    "Merci d'être venu."
+   ],
+   "help": [
+    "Get well soon",
+    "Bon rétablissement"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the health words",
+    "Révise les mots de la santé"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ụkwụ na-afụ m ụfụ.",
+   "gloss": [
+    "My leg hurts.",
+    "J'ai mal à la jambe."
+   ],
+   "help": [
+    "Help Ichie on Nkwọ day",
+    "Aide Ichie le jour de Nkwọ"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ebee na-afụ gị ụfụ?",
+   "gloss": [
+    "Where does it hurt?",
+    "Où as-tu mal ?"
+   ],
+   "help": [
+    "Pass the clinic test",
+    "Réussis l'épreuve de la clinique"
+   ]
+  }
+ ],
+ "4-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Lee ụgbọ elu!",
+   "gloss": [
+    "Look, a plane!",
+    "Regarde, un avion !"
+   ],
+   "help": [
+    "Cars, okadas and kekes",
+    "Voitures, okadas et kekes"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Mba, ọ dị nso.",
+   "gloss": [
+    "No, it's near.",
+    "Non, c'est près."
+   ],
+   "help": [
+    "Near and far",
+    "Près et loin"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Jiri nwayọọ!",
+   "gloss": [
+    "Go slowly!",
+    "Doucement !"
+   ],
+   "help": [
+    "Stop, wait, hurry",
+    "Arrête, attends, vite"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "A na m aga Enugu!",
+   "gloss": [
+    "I am going to Enugu!",
+    "Je vais à Enugu !"
+   ],
+   "help": [
+    "A journey",
+    "Un voyage"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the travel words",
+    "Révise les mots du voyage"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Chere m!",
+   "gloss": [
+    "Wait for me!",
+    "Attends-moi !"
+   ],
+   "help": [
+    "Off to Enugu",
+    "En route pour Enugu"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ị ma ụzọ?",
+   "gloss": [
+    "Do you know the way?",
+    "Connais-tu le chemin ?"
+   ],
+   "help": [
+    "Pass the travel test",
+    "Réussis l'épreuve du voyage"
+   ]
+  }
+ ],
+ "5-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Bilie n'ụra!",
+   "gloss": [
+    "Get up!",
+    "Lève-toi !"
+   ],
+   "help": [
+    "Wake up and wash",
+    "Réveille-toi et lave-toi"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Zachaa nụ ụlọ!",
+   "gloss": [
+    "Sweep the house!",
+    "Balayez la maison !"
+   ],
+   "help": [
+    "Do the chores",
+    "Fais les tâches"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Ị riela nri?",
+   "gloss": [
+    "Have you eaten?",
+    "As-tu mangé ?"
+   ],
+   "help": [
+    "Talk about meals",
+    "Parle des repas"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Ụra na-atụ m.",
+   "gloss": [
+    "I'm sleepy.",
+    "J'ai sommeil."
+   ],
+   "help": [
+    "Bedtime",
+    "L'heure de dormir"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the routine",
+    "Révise le quotidien"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ụbọchị ọhụrụ!",
+   "gloss": [
+    "A new day!",
+    "Un nouveau jour !"
+   ],
+   "help": [
+    "One whole day at home",
+    "Une journée entière à la maison"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ị ma elekọta ụlọ?",
+   "gloss": [
+    "Can you run a home?",
+    "Sais-tu tenir une maison ?"
+   ],
+   "help": [
+    "Pass Nne's day test",
+    "Réussis l'épreuve de Nne"
+   ]
+  }
+ ],
+ "5-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ugo nọ ebee?",
+   "gloss": [
+    "Where is Ugo?",
+    "Où est Ugo ?"
+   ],
+   "help": [
+    "Inside and outside",
+    "Dedans et dehors"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Meghee windo!",
+   "gloss": [
+    "Open the window!",
+    "Ouvre la fenêtre !"
+   ],
+   "help": [
+    "Name the furniture",
+    "Nomme les meubles"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Nkịta na-agbọ ụja!",
+   "gloss": [
+    "The dog is barking!",
+    "Le chien aboie !"
+   ],
+   "help": [
+    "Animals at home",
+    "Les animaux de la maison"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Nnu nọ ebee?",
+   "gloss": [
+    "Where is the salt?",
+    "Où est le sel ?"
+   ],
+   "help": [
+    "Say where things are",
+    "Dis où sont les choses"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the house words",
+    "Révise les mots de la maison"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ndị ọbịa na-abịa!",
+   "gloss": [
+    "Visitors are coming!",
+    "Des visiteurs arrivent !"
+   ],
+   "help": [
+    "Get the house ready",
+    "Prépare la maison"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ada",
+   "name": "Adaeze",
+   "sprite": "talk/woman",
+   "poses": true,
+   "line": "Ọ nọ ebee?",
+   "gloss": [
+    "Where is it?",
+    "Où est-il ?"
+   ],
+   "help": [
+    "Pass Nne's house test",
+    "Réussis l'épreuve de la maison"
+   ]
+  }
+ ],
+ "6-1": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Gịnị ka aha gị pụtara?",
+   "gloss": [
+    "What does your name mean?",
+    "Que veut dire ton prénom ?"
+   ],
+   "help": [
+    "Names with Chi",
+    "Les prénoms avec Chi"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "obinna",
+   "name": "Obinna",
+   "sprite": "backdrop/dancer_a",
+   "poses": false,
+   "line": "Aha m pụtara obi nna!",
+   "gloss": [
+    "My name means father's heart!",
+    "Mon prénom veut dire cœur du père !"
+   ],
+   "help": [
+    "Family names",
+    "Les prénoms de la famille"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Ugo pụtara ugo!",
+   "gloss": [
+    "Ugo means eagle!",
+    "Ugo veut dire aigle !"
+   ],
+   "help": [
+    "Blessing names",
+    "Les prénoms de bénédiction"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Gịnị bụ aha nwa ahụ?",
+   "gloss": [
+    "What is the baby's name?",
+    "Comment s'appelle le bébé ?"
+   ],
+   "help": [
+    "Market-day names",
+    "Les prénoms des jours de marché"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the names",
+    "Révise les prénoms"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Iku aha taa!",
+   "gloss": [
+    "Naming day today!",
+    "Baptême aujourd'hui !"
+   ],
+   "help": [
+    "A naming ceremony",
+    "Un baptême"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Obinna. Gịnị ka ọ pụtara?",
+   "gloss": [
+    "Obinna. What does it mean?",
+    "Obinna. Que veut-il dire ?"
+   ],
+   "help": [
+    "Pass Ichie's names test",
+    "Réussis l'épreuve des prénoms"
+   ]
+  }
+ ],
+ "6-2": [
+  {
+   "slot": 0,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Kọọrọ anyị akụkọ!",
+   "gloss": [
+    "Tell us a story!",
+    "Raconte-nous une histoire !"
+   ],
+   "help": [
+    "Story time",
+    "L'heure du conte"
+   ]
+  },
+  {
+   "slot": 1,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Oriri dị n'elu igwe!",
+   "gloss": [
+    "A feast in the sky!",
+    "Un festin dans le ciel !"
+   ],
+   "help": [
+    "Mbe and the birds",
+    "Mbe et les oiseaux"
+   ]
+  },
+  {
+   "slot": 2,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Mbe dara n'ala!",
+   "gloss": [
+    "Tortoise fell!",
+    "La tortue est tombée !"
+   ],
+   "help": [
+    "Why the shell is cracked",
+    "Pourquoi la carapace est fendue"
+   ]
+  },
+  {
+   "slot": 3,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Kọọrọ anyị akụkọ gị!",
+   "gloss": [
+    "Tell us your story!",
+    "Raconte-nous ton histoire !"
+   ],
+   "help": [
+    "Tell your own story",
+    "Raconte ta propre histoire"
+   ]
+  },
+  {
+   "slot": 4,
+   "kind": "chest",
+   "name": "Akpati",
+   "sprite": "items/akpati",
+   "line": "Meghee akpati!",
+   "gloss": [
+    "Open the chest!",
+    "Ouvre le coffre !"
+   ],
+   "help": [
+    "Revise the tales",
+    "Révise les contes"
+   ]
+  },
+  {
+   "slot": 5,
+   "kind": "villager",
+   "friend": "ugo",
+   "name": "Ugo",
+   "sprite": "talk/ugo",
+   "poses": true,
+   "line": "Ọnwa apụtala!",
+   "gloss": [
+    "The moon is out!",
+    "La lune est levée !"
+   ],
+   "help": [
+    "Tales under the full moon",
+    "Contes sous la pleine lune"
+   ]
+  },
+  {
+   "slot": 6,
+   "kind": "villager",
+   "friend": "ichie",
+   "name": "Ichie Nnamdi",
+   "sprite": "talk/elder",
+   "poses": true,
+   "line": "Malite akụkọ ahụ!",
+   "gloss": [
+    "Begin the story!",
+    "Commence l'histoire !"
+   ],
+   "help": [
+    "Pass Ichie's storyteller test",
+    "Réussis l'épreuve du conteur"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>54ling · Igbo voice recorder</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Comic Sans MS", "Comic Sans", cursive; background: #fde4ef; color: #4a1233; }
+  header { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 2px solid #f3b6d1; padding: 12px 18px; }
+  h1 { margin: 0 0 4px; font-size: 1.2rem; color: #c2185b; }
+  .tip { margin: 0; font-size: 0.85rem; color: #8a4466; }
+  .bar { display: flex; gap: 10px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+  .bar select, .bar label { font: inherit; font-size: 0.85rem; }
+  .meter { flex: 1; min-width: 160px; height: 8px; border-radius: 99px; background: #f6d3e3; overflow: hidden; }
+  .meter i { display: block; height: 100%; width: 0; background: #e0218a; transition: width 0.05s; }
+  main { max-width: 760px; margin: 0 auto; padding: 14px; }
+  h2 { font-size: 0.95rem; margin: 18px 4px 6px; color: #8a4466; }
+  .item { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; background: #fff;
+          border: 2px solid transparent; border-radius: 14px; padding: 10px 14px; margin: 6px 0; cursor: pointer; }
+  .item.on { border-color: #e0218a; box-shadow: 0 3px 0 rgba(106, 24, 70, 0.15); }
+  .item.done .text::after { content: " ✓"; color: #2bb673; }
+  .text { font-size: 1.35rem; font-weight: 700; }
+  .mean { font-size: 0.85rem; color: #8a4466; }
+  .say { font-size: 0.8rem; color: #a0587e; font-style: italic; }
+  .btns { grid-row: span 3; display: flex; gap: 6px; }
+  button { font: inherit; border: 0; border-radius: 99px; padding: 8px 14px; cursor: pointer; background: #fbe3ef; color: #4a1233; }
+  button.rec { background: #e0218a; color: #fff; min-width: 92px; }
+  button.rec.live { background: #b00020; animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.6; } }
+  .count { font-weight: 700; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Igbo voice recorder</h1>
+  <p class="tip">Say each line the way you would to a friend. <b>R</b> record / stop · <b>P</b> play back · <b>↓ ↑</b> next / previous. Saved takes play in the app straight away (refresh it).</p>
+  <div class="bar">
+    <span class="count" id="count"></span>
+    <label><input type="checkbox" id="todo" /> only not recorded</label>
+    <label><input type="checkbox" id="auto" checked /> next after saving</label>
+    <div class="meter"><i id="lvl"></i></div>
+  </div>
+</header>
+<main id="list"></main>
+<script>
+let items = [], cur = 0, rec = null, chunks = [], stream = null;
+const $ = id => document.getElementById(id);
+
+async function load() {
+  items = await (await fetch('/items')).json();
+  render();
+}
+function visible() { return items.filter(i => !$('todo').checked || !i.file); }
+function render() {
+  const list = $('list'); list.innerHTML = '';
+  let group = '';
+  visible().forEach(it => {
+    if (it.where !== group) { group = it.where; const h = document.createElement('h2'); h.textContent = group; list.appendChild(h); }
+    const d = document.createElement('div');
+    d.className = 'item' + (it.file ? ' done' : '') + (items.indexOf(it) === cur ? ' on' : '');
+    d.innerHTML = `<div class="text"></div><div class="btns"><button class="rec">● Record</button><button class="play">▶</button><button class="del" title="delete">✕</button></div><div class="mean"></div><div class="say"></div>`;
+    d.querySelector('.text').textContent = it.text;
+    d.querySelector('.mean').textContent = it.mean;
+    d.querySelector('.say').textContent = it.say ? 'sounds like: ' + it.say : '';
+    d.onclick = e => { cur = items.indexOf(it); mark(); if (e.target.classList.contains('rec')) toggle(); if (e.target.classList.contains('play')) play(); if (e.target.classList.contains('del')) del(); };
+    it.el = d; list.appendChild(d);
+  });
+  $('count').textContent = `${items.filter(i => i.file).length} / ${items.length} recorded`;
+}
+function mark() { items.forEach((it, i) => it.el && it.el.classList.toggle('on', i === cur)); items[cur].el?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+
+async function mic() {
+  if (stream) return stream;
+  stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+  const ctx = new AudioContext(); const an = ctx.createAnalyser(); an.fftSize = 512;
+  ctx.createMediaStreamSource(stream).connect(an);
+  const buf = new Uint8Array(an.fftSize);
+  (function tick() { an.getByteTimeDomainData(buf); let p = 0; for (const v of buf) p = Math.max(p, Math.abs(v - 128)); $('lvl').style.width = Math.min(100, p / 1.28) + '%'; requestAnimationFrame(tick); })();
+  return stream;
+}
+async function toggle() {
+  const btn = items[cur].el?.querySelector('.rec');
+  if (rec && rec.state === 'recording') { rec.stop(); return; }
+  const s = await mic();
+  chunks = []; rec = new MediaRecorder(s);
+  rec.ondataavailable = e => chunks.push(e.data);
+  rec.onstop = async () => {
+    btn?.classList.remove('live'); if (btn) btn.textContent = 'saving…';
+    const it = items[cur];
+    const r = await fetch('/save?key=' + encodeURIComponent(it.key), { method: 'POST', body: new Blob(chunks) });
+    if (!r.ok) { alert('Saving failed: ' + await r.text()); if (btn) btn.textContent = '● Record'; return; }
+    it.file = (await r.json()).file;
+    play();
+    if ($('auto').checked) setTimeout(() => { const v = visible(); const i = v.indexOf(it); render(); if (i >= 0 && i + 1 < v.length) { cur = items.indexOf(v[i + 1]); } mark(); }, 900);
+    else { render(); mark(); }
+  };
+  rec.start(); btn?.classList.add('live'); if (btn) btn.textContent = '■ Stop';
+}
+function play() { const f = items[cur].file; if (f) new Audio('/audio/' + f + '?t=' + Date.now()).play(); }
+async function del() { const it = items[cur]; if (!it.file) return; await fetch('/delete?key=' + encodeURIComponent(it.key), { method: 'POST' }); it.file = null; render(); mark(); }
+
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  const v = visible(); const i = v.indexOf(items[cur]);
+  if (e.key === 'r' || e.key === 'R') { e.preventDefault(); toggle(); }
+  else if (e.key === 'p' || e.key === 'P') play();
+  else if (e.key === 'ArrowDown' && i + 1 < v.length) { e.preventDefault(); cur = items.indexOf(v[i + 1]); mark(); }
+  else if (e.key === 'ArrowUp' && i > 0) { e.preventDefault(); cur = items.indexOf(v[i - 1]); mark(); }
+});
+$('todo').onchange = () => { render(); mark(); };
+load();
+</script>
+</body>
+</html>

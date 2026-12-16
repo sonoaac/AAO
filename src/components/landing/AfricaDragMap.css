@@ -1,0 +1,324 @@
+/* First view: the drag-around Blender map. Colours follow the user's pink
+   AfroSlang map reference (12/07): pink sea, bright countries, white cards. */
+.adm {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: #ffdbf6;            /* = the render's sea at its edges, so no seam shows when zoomed out */
+  isolation: isolate;
+}
+.adm-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.adm-view:active { cursor: grabbing; }
+.adm-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+.adm-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* Village pins: a name tag on a short stem, standing on the village */
+.adm-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 0 2px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: flex-end;
+}
+.adm-pin-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: #6a1846;
+  font-weight: 700;
+  font-size: 15px;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #e0218a, 0 6px 14px rgba(80, 10, 50, 0.25);
+  transition: transform 0.15s ease;
+}
+.adm-pin-stem {
+  width: 3px;
+  height: 18px;
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(80, 10, 50, 0.25);
+}
+.adm-pin:hover .adm-pin-tag,
+.adm-pin--on .adm-pin-tag { transform: translateY(-3px) scale(1.06); }
+.adm-pin--on .adm-pin-tag { background: #e0218a; color: #fff; box-shadow: 0 3px 0 #9c105c, 0 6px 14px rgba(80, 10, 50, 0.3); }
+.adm-pin-done {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: #35b729;
+  color: #fff;
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+}
+
+/* Title over the sea, top left */
+.adm-title {
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  pointer-events: none;
+  z-index: 2;
+  padding: 10px 18px 12px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 4px 0 #e0218a;
+}
+.adm-title h1 {
+  margin: 0;
+  font-size: clamp(20px, 3.2vw, 34px);
+  color: #d0187f;
+}
+.adm-title h1 b { color: #9c105c; }
+.adm-title p {
+  margin: 2px 0 0;
+  font-size: clamp(14px, 1.6vw, 18px);
+  color: #9c105c;
+  text-shadow: 0 1px 0 #fff;
+}
+
+.adm-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #9c105c;
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: adm-bob 1.6s ease-in-out infinite;
+  z-index: 2;
+}
+@keyframes adm-bob { 50% { transform: translate(-50%, -5px); } }
+
+/* Language card */
+.adm-card {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  width: min(320px, calc(100% - 36px));
+  padding: 18px 18px 16px;
+  border-radius: 22px;
+  background: #fff;
+  color: #4a1233;
+  box-shadow: 0 6px 0 #e0218a, 0 16px 40px rgba(80, 10, 50, 0.3);
+  z-index: 3;
+  animation: adm-in 0.2s ease-out;
+}
+@keyframes adm-in { from { opacity: 0; transform: translateY(12px); } }
+.adm-card h3 { margin: 4px 0 2px; font-size: 26px; color: #d0187f; }
+.adm-card p { margin: 0 0 4px; font-size: 14px; color: #6a1846; }
+.adm-card-progress { color: #2a8a20 !important; font-weight: 700; }
+.adm-card-x {
+  position: absolute;
+  right: 6px;
+  top: 4px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: #9c105c;
+  font-size: 26px;
+  cursor: pointer;
+}
+.adm-card-go {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 50px;
+  border: 0;
+  border-radius: 999px;
+  background: #e0218a;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #9c105c;
+}
+.adm-card-go:active { transform: translateY(3px); box-shadow: 0 1px 0 #9c105c; }
+
+@media (max-width: 700px) {
+  .adm-pin-tag { font-size: 13px; padding: 5px 10px; }
+  .adm-title { left: 10px; top: 10px; padding: 6px 12px 8px; }
+  .adm-card { left: 12px; right: 12px; bottom: 12px; width: auto; }
+}
+
+/* ── Zoom (12/07): opens zoomed out; + / − buttons, wheel and pinch ── */
+.adm-zoom {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 0 #e0218a, 0 8px 18px rgba(80, 10, 50, 0.2);
+}
+.adm-zoom button {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: #fff;
+  color: #d0187f;
+  font-family: inherit;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+.adm-zoom button + button { border-top: 2px solid #fbd3ea; }
+.adm-zoom button:hover:not(:disabled) { background: #fde4f1; }
+.adm-zoom button:disabled { color: #e9b8d3; cursor: default; }
+
+/* Zoomed out: smaller tags so neighbouring villages stay readable */
+.adm--far .adm-pin-tag { font-size: 12px; padding: 4px 9px; gap: 4px; }
+.adm--far .adm-pin-stem { height: 10px; }
+.adm--far .adm-pin-done { min-width: 16px; height: 16px; line-height: 16px; font-size: 10px; }
+
+/* Title sits over the open Atlantic (bottom left) on wide screens, clear of the continent */
+@media (min-width: 701px) {
+  .adm-title { top: auto; bottom: 18px; left: 18px; }
+}
+
+/* Phones: zoom buttons bottom right, clear of the title */
+@media (max-width: 700px) {
+  .adm-zoom { top: auto; bottom: 64px; right: 12px; }
+}
+
+/* Soften the picture's edges into the background (no seam when zoomed out) */
+.adm-img {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%),
+                      linear-gradient(180deg, transparent 0, #000 4%, #000 96%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%),
+              linear-gradient(180deg, transparent 0, #000 4%, #000 96%, transparent 100%);
+  mask-composite: intersect;
+}
+.adm-title { transition: opacity 0.3s ease, transform 0.3s ease; }
+/* Phones: once you start moving the map, the title steps aside */
+@media (max-width: 700px) {
+  .adm-title--away { opacity: 0; transform: translateY(-12px); }
+}
+
+/* ── Countries view (zoomed out) → languages view (zoomed in), 12/07 ── */
+.adm-countries {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.adm-country {
+  fill: rgba(255, 255, 255, 0);
+  stroke: none;
+  pointer-events: all;
+  cursor: pointer;
+  transition: fill 0.15s ease;
+}
+.adm--countries .adm-country:hover { fill: rgba(255, 255, 255, 0.3); }
+.adm--languages .adm-country:hover { fill: rgba(255, 255, 255, 0.1); }
+.adm-country--on { fill: rgba(255, 255, 255, 0.2); }
+
+.adm-cname {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 3px #5a1238, 0 1px 2px #5a1238, 1px 0 2px #5a1238, -1px 0 2px #5a1238;
+  animation: adm-fade 0.25s ease-out;
+}
+@keyframes adm-fade { from { opacity: 0; } }
+
+/* Village tags only in the languages view */
+.adm-pin { transition: opacity 0.25s ease; }
+.adm--countries .adm-pin { opacity: 0; pointer-events: none; }
+
+/* Language buttons on a country's card */
+.adm-card-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.adm-card-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #e0218a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #9c105c;
+}
+.adm-card-lang:active { transform: translateY(2px); box-shadow: 0 1px 0 #9c105c; }
+
+/* "All of Africa": fly back out to the countries view */
+.adm-back {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  transform: translateX(-50%);
+  z-index: 3;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #d0187f;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #e0218a, 0 6px 14px rgba(80, 10, 50, 0.2);
+  animation: adm-fade 0.25s ease-out;
+}
+
+/* Phones: a card covers the bottom, so the zoom buttons step aside while it is open */
+@media (max-width: 700px) {
+  .adm--card .adm-zoom { opacity: 0; pointer-events: none; }
+  .adm-zoom { transition: opacity 0.2s ease; }
+}

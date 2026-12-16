@@ -1,0 +1,90 @@
+.as { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+.as-ask { margin: 0; font-weight: 800; color: #4a1233; text-align: center; }
+.as-stage {
+  position: relative; width: 100%; aspect-ratio: 960 / 600; overflow: hidden; border-radius: 18px; border: 3px solid #4a1233;
+  box-shadow: 0 4px 0 #4a1233; background: #e9dcc0; user-select: none; -webkit-user-select: none;
+}
+.as-stage--yes { border-color: #2e8b57; box-shadow: 0 4px 0 #2e8b57; }
+.as-stage--no { border-color: #c62828; box-shadow: 0 4px 0 #c62828; }
+.as-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.as-prop { transition-property: transform; transition-timing-function: linear; z-index: 4; }
+.as-prop.is-carried { z-index: 8; }
+.as-front { z-index: 7; }
+
+/* the chalk writing */
+.as-board { position: absolute; z-index: 1; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.as-chalk {
+  color: rgba(246, 243, 236, 0.88); font-weight: 700; font-size: clamp(0.7rem, 3.4vw, 1.35rem); line-height: 1.3; text-align: center;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.6); letter-spacing: 0.06em; transition: clip-path 0.17s linear;
+}
+.as-chalk--name { font-size: clamp(0.9rem, 4.4vw, 1.7rem); animation: asWrite 0.9s steps(12) both; clip-path: inset(0 0 0 0); }
+@keyframes asWrite { from { clip-path: inset(0 100% 0 0); } }
+.as-ring { position: absolute; left: 50%; top: 50%; width: 34%; aspect-ratio: 1; border: 3px solid #f6c21c; border-radius: 50%; transform: translate(-50%, -50%); animation: asRing 0.9s ease-out infinite; }
+@keyframes asRing { from { opacity: 1; transform: translate(-50%, -50%) scale(0.4); } to { opacity: 0; transform: translate(-50%, -50%) scale(1.1); } }
+
+.as-teacher { position: absolute; z-index: 2; pointer-events: none; }
+
+/* you */
+.as-me { position: absolute; z-index: 5; transition-property: left, top, height, width; transition-timing-function: linear; pointer-events: none; }
+.as-me img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.as-me.is-walking img { animation: asBob 0.32s steps(2) infinite; }
+.as-me.is-seated { transition-timing-function: ease-out; }
+.as-me.is-hop img { animation: asHop 0.3s ease-out 1; }
+@keyframes asBob { 0% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-3%) rotate(2deg); } }
+@keyframes asHop { 50% { transform: translateY(-8%); } }
+.as-point { position: absolute; right: -6%; top: 22%; font-size: clamp(0.9rem, 4vw, 1.5rem); transform: rotate(-20deg); animation: asPoint 0.45s ease-in-out infinite alternate; }
+@keyframes asPoint { to { transform: rotate(-20deg) translateY(-14%); } }
+
+.as-bubble {
+  position: absolute; z-index: 9; max-width: 52%; padding: 6px 10px; border-radius: 14px; background: #fff; border: 2px solid #4a1233;
+  box-shadow: 0 3px 0 #4a1233; color: #4a1233; font-size: clamp(0.78rem, 3.4vw, 1.05rem); animation: asPop 0.25s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.as-bubble span { color: #8a4466; font-size: 0.8em; }
+@keyframes asPop { from { transform: scale(0.8); opacity: 0; } }
+.as-hear { margin-left: 4px; border: none; background: none; cursor: pointer; }
+
+.as-spot { position: absolute; z-index: 10; background: transparent; border: none; border-radius: 10px; cursor: pointer; padding: 0; }
+.as-spot:focus-visible { outline: 3px solid #e0218a; }
+.as-spot:disabled { cursor: default; }
+.as-goal { position: absolute; z-index: 11; border: 3px dashed #2e8b57; border-radius: 10px; background: rgba(46, 139, 87, 0.18); pointer-events: none; animation: asRing2 1s ease-in-out infinite alternate; }
+@keyframes asRing2 { to { background: rgba(46, 139, 87, 0.32); } }
+.as-overview { margin: 0; padding: 8px 12px; border-radius: 12px; background: #fff; color: #4a1233; text-align: center; border: 2px solid #f0c6da; }
+/* ActStage: dancing + the left / right ground chips */
+.as-me.is-dance img { animation: asDance 0.42s ease-in-out infinite alternate; transform-origin: 50% 90%; }
+@keyframes asDance { 0% { transform: rotate(-7deg) translateY(0); } 50% { transform: rotate(0deg) translateY(-6%); } 100% { transform: rotate(7deg) translateY(0); } }
+.as-notes { position: absolute; left: 62%; top: 4%; font-size: clamp(0.9rem, 4vw, 1.5rem); animation: asPoint 0.4s ease-in-out infinite alternate; }
+.as-spot--arrow { display: flex; align-items: center; justify-content: center; }
+.as-spot--arrow span {
+  display: grid; place-items: center; width: clamp(34px, 9vw, 48px); height: clamp(34px, 9vw, 48px); border-radius: 50%; background: #fff;
+  border: 3px solid #4a1233; box-shadow: 0 3px 0 #4a1233; color: #4a1233; font-size: clamp(1rem, 4.5vw, 1.4rem); font-weight: 900;
+}
+@media (prefers-reduced-motion: reduce) { .as-me, .as-prop { transition-duration: 0ms !important; } .as-me img, .as-ring, .as-point, .as-bubble, .as-goal, .as-notes { animation: none !important; } }
+
+/* counting steps (12/09): the number in Igbo pops over the host, Give / undo under the stage */
+.as-count { position: absolute; transform: translateX(-100%); background: #fff; color: #4a1233; border: 2px solid #4a1233; border-radius: 999px;
+  padding: 2px 10px; font-size: clamp(0.8rem, 3.4vw, 1rem); white-space: nowrap; box-shadow: 0 3px 0 #4a1233; animation: as-pop 0.25s ease-out; }
+.as-count b { color: #e0218a; }
+@keyframes as-pop { from { transform: translateX(-100%) scale(0.6); } to { transform: translateX(-100%) scale(1); } }
+.as-countbar { display: flex; gap: 8px; justify-content: center; margin-top: 10px; }
+.as-countbtn { min-height: 44px; min-width: 44px; padding: 0 18px; border-radius: 14px; border: 2px solid #4a1233; background: #e0218a; color: #fff;
+  font-weight: 700; font-size: 1rem; box-shadow: 0 4px 0 #4a1233; cursor: pointer; }
+.as-countbtn--undo { background: #fff; color: #4a1233; padding: 0 12px; }
+.as-countbtn:disabled { opacity: 0.5; cursor: default; }
+/* put mode (12/09): once you carry something, the places pulse so you know where it can go */
+.as-spot--place { outline: 3px dashed rgba(224, 33, 138, 0.85); outline-offset: -3px; animation: as-place 1.1s ease-in-out infinite; }
+@keyframes as-place { 50% { outline-color: rgba(224, 33, 138, 0.25); } }
+
+/* body scene (12/09): your own character big, a face close-up + the whole body; tap the part that is named */
+.bs-stage { position: relative; border-radius: 16px; border: 3px solid #4a1233; box-shadow: 0 4px 0 #4a1233; overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #fff7fb 0%, #ffd9ec 70%, #f7b8d6 100%); padding: 52px 10px 12px; }
+.bs-bubble { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); background: #fff; border: 2px solid #4a1233; border-radius: 14px;
+  padding: 4px 12px; white-space: nowrap; color: #4a1233; font-size: clamp(0.85rem, 3.6vw, 1.05rem); box-shadow: 0 3px 0 #4a1233; z-index: 3; }
+.bs-bubble small { color: #8a4466; }
+.bs-panels { display: grid; grid-template-columns: 54fr 46fr; gap: 10px; align-items: end; max-width: 400px; margin: 0 auto; }
+.bs-panel { position: relative; overflow: hidden; width: 100%; }
+.bs-panel img { pointer-events: none; max-width: none; max-height: none; }
+.bs-panel--face { background: rgba(255, 255, 255, 0.55); border: 2px solid #4a1233; border-radius: 14px; align-self: center; }
+.bs-zone { position: absolute; background: transparent; border: none; padding: 0; border-radius: 40%; cursor: pointer; }
+.bs-zone:focus-visible { outline: 3px solid #e0218a; }
+.bs-zone.is-tapped { box-shadow: 0 0 0 3px #e0218a, 0 0 14px 4px rgba(224, 33, 138, 0.55); animation: as-place 0.8s ease-in-out infinite; }
+.bs-zone.is-goal { box-shadow: 0 0 0 3px #2dc653, 0 0 14px 4px rgba(45, 198, 83, 0.6); }

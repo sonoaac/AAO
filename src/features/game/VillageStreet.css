@@ -1,0 +1,124 @@
+/* The interactive village path (VillageStreet.tsx): villagers on a winding sandy road. */
+.vs { width: 100%; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+
+.vs-top { display: flex; flex-direction: column; gap: 8px; }
+.vs-greet {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; cursor: pointer;
+  padding: 10px 14px; border-radius: 16px; border: 2px solid #4a1233; background: #fff7e8; color: #4a1233;
+  box-shadow: 0 3px 0 #4a1233;
+}
+.vs-greet-icon { font-size: 1.6rem; }
+.vs-greet b { display: block; font-size: 1.1rem; }
+.vs-greet small { color: #8a4466; }
+.vs-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.vs-chip {
+  display: inline-flex; align-items: baseline; gap: 5px; padding: 6px 10px; border-radius: 999px; cursor: pointer;
+  border: 2px solid #4a1233; background: #fff; color: #4a1233; font-weight: 700; font-size: 0.9rem; box-shadow: 0 2px 0 #4a1233;
+}
+.vs-chip small { font-weight: 400; color: #8a4466; font-size: 0.75rem; }
+.vs-chip--title { cursor: default; background: #fde4ef; }
+.vs-chip--hot { background: #ffd65c; animation: vsHot 1.2s ease-in-out infinite; }
+@keyframes vsHot { 50% { transform: scale(1.06); } }
+
+.vs-street {
+  position: relative; width: 100%; border-radius: 18px; overflow: hidden; border: 3px solid #4a1233;
+  background: #d9b072 url('/world/igbo/ground.webp') 30% 40% / 1100px auto; box-shadow: 0 4px 0 #4a1233;
+}
+.vs-road { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.vs-road polyline {
+  fill: none; stroke: #f3dcae; stroke-width: 26; stroke-linecap: round; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; filter: drop-shadow(0 2px 0 rgba(74, 18, 51, 0.25));
+}
+
+.vs-stop {
+  position: absolute; transform: translateX(-50%); width: 128px; height: 150px; padding: 0; border: 0;
+  background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+}
+.vs-patch { position: absolute; bottom: 30px; width: 88px; height: 22px; border-radius: 50%; background: rgba(74, 40, 20, 0.28); }
+.vs-sprite { position: relative; height: 112px; width: auto; margin-bottom: 2px; transition: transform 0.15s; }
+.vs-stop--chest .vs-sprite { height: 72px; margin-bottom: 18px; }
+.vs-stop:hover .vs-sprite, .vs-stop:focus-visible .vs-sprite { transform: translateY(-4px); }
+.vs-stop--locked .vs-sprite { filter: grayscale(0.85) brightness(0.85); opacity: 0.85; }
+.vs-stop--next .vs-sprite { animation: vsIdle 1.6s ease-in-out infinite; }
+@keyframes vsIdle { 50% { transform: translateY(-3px); } }
+.vs-name {
+  position: relative; white-space: nowrap; padding: 2px 9px; border-radius: 999px; background: #fff; color: #4a1233;
+  border: 2px solid #4a1233; font-size: 0.8rem; font-weight: 700; line-height: 1.2;
+}
+.vs-hearts { margin-left: 5px; color: #e0218a; letter-spacing: 1px; }
+.vs-stop--done .vs-name { background: #dff5e3; }
+.vs-num {
+  position: absolute; top: 18px; left: 8px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
+  background: #4a1233; color: #fff; font-size: 0.75rem; font-weight: 700;
+}
+.vs-bang {
+  position: absolute; top: -6px; z-index: 2; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center;
+  background: #ffd65c; color: #4a1233; border: 2px solid #4a1233; font-weight: 900; font-size: 1.2rem;
+  animation: vsBang 0.9s ease-in-out infinite;
+}
+.vs-bang--gold { background: #fff1a8; }
+@keyframes vsBang { 50% { transform: translateY(-6px); } }
+
+.vs-item {
+  position: absolute; transform: translateX(-50%); width: 56px; height: 56px; padding: 0; border: 0; background: none; cursor: pointer;
+  animation: vsBob 2.2s ease-in-out infinite;
+}
+.vs-item img { width: 56px; height: 56px; filter: drop-shadow(0 3px 0 rgba(74, 40, 20, 0.35)); }
+.vs-item-spark {
+  position: absolute; top: -10px; right: -6px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+  background: #fff; border: 2px solid #4a1233; color: #4a1233; font-size: 0.75rem; font-weight: 900;
+}
+@keyframes vsBob { 50% { transform: translate(-50%, -4px); } }
+
+/* talk / quiz sheet */
+.vs-sheet-back {
+  position: fixed; inset: 0; z-index: 1200; background: rgba(40, 10, 28, 0.45); display: flex; align-items: flex-end; justify-content: center;
+  animation: vsFade 0.18s ease-out;
+}
+@keyframes vsFade { from { opacity: 0; } }
+.vs-sheet {
+  position: relative; width: 100%; max-width: 520px; max-height: 92vh; overflow: auto; background: #fff7fb; color: #4a1233;
+  border-radius: 22px 22px 0 0; border: 3px solid #4a1233; border-bottom: 0; padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+  animation: vsUp 0.25s cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+@keyframes vsUp { from { transform: translateY(40px); opacity: 0.4; } }
+.vs-x { position: absolute; top: 10px; right: 12px; width: 36px; height: 36px; border-radius: 50%; border: 2px solid #4a1233; background: #fff; font-size: 1.3rem; cursor: pointer; color: #4a1233; }
+.vs-sheet-who { display: flex; align-items: flex-end; gap: 12px; }
+.vs-sheet-who img { height: 120px; }
+.vs-sheet h3, .vs-sheet-who h3 { margin: 0; font-size: 1.3rem; color: #4a1233; }
+.vs-sheet-hearts { margin: 2px 0 0; color: #e0218a; font-size: 1.1rem; }
+.vs-sheet-hearts small { color: #8a4466; font-size: 0.75rem; }
+.vs-say {
+  display: block; width: 100%; text-align: left; margin: 12px 0 8px; padding: 12px 14px; border-radius: 16px; cursor: pointer;
+  background: #fff; border: 2px solid #4a1233; color: #4a1233; box-shadow: 0 3px 0 #4a1233;
+}
+.vs-say b { font-size: 1.3rem; }
+.vs-say small { display: block; color: #8a4466; margin-top: 2px; }
+.vs-help { margin: 4px 0; font-size: 1rem; color: #4a1233; opacity: 1; }
+.vs-lesson { margin: 0 0 12px; font-size: 0.82rem; color: #8a4466; opacity: 1; }
+.vs-go {
+  width: 100%; padding: 14px; border-radius: 16px; border: 2px solid #4a1233; background: #e0218a; color: #fff;
+  font-weight: 800; font-size: 1.05rem; cursor: pointer; box-shadow: 0 4px 0 #4a1233;
+}
+.vs-go:active { transform: translateY(3px); box-shadow: 0 1px 0 #4a1233; }
+.vs-go--gold { background: #f2a516; color: #4a1233; }
+.vs-locked { margin: 6px 0 0; padding: 12px; border-radius: 14px; background: #f3e6ee; text-align: center; }
+.vs-shake { animation: vsShake 0.5s ease-in-out 2; }
+@keyframes vsShake { 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+
+.vs-quiz { text-align: center; }
+.vs-quiz-pic { width: 128px; height: 128px; }
+.vs-quiz h3 { margin: 6px 0 12px; }
+.vs-quiz-opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.vs-quiz-opts button {
+  padding: 14px 6px; border-radius: 14px; border: 2px solid #4a1233; background: #fff; color: #4a1233; font-size: 1.1rem;
+  font-weight: 700; cursor: pointer; box-shadow: 0 3px 0 #4a1233;
+}
+.vs-quiz-opts .is-right { background: #c9f2d2; }
+.vs-quiz-opts .is-wrong { background: #ffd2d2; }
+.vs-quiz-out { margin: 12px 0; }
+.vs-mini { border: 0; background: #fbe3ef; border-radius: 999px; padding: 2px 8px; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  .vs-stop--next .vs-sprite, .vs-bang, .vs-item, .vs-chip--hot, .vs-sheet, .vs-shake { animation: none; }
+}

@@ -1,0 +1,149 @@
+/* Profile "My progress": warm pink game look (same family as CharacterCreator + MarketStall). Mobile first. */
+.pp { display: flex; flex-direction: column; gap: 14px; color: #4a1233; }
+.pp-card {
+  background: #fff; border: 3px solid #4a1233; border-radius: 20px; box-shadow: 0 4px 0 #4a1233;
+  padding: 14px; color: #4a1233; text-align: left; width: 100%; font: inherit; box-sizing: border-box;
+}
+.pp-h { margin: 0 0 10px; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8a4466; }
+.pp-h-ig { text-transform: none; letter-spacing: 0; color: #c2185b; margin-left: 4px; }
+.pp-row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pp-row b { font-size: 0.98rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pp-row small { color: #8a4466; font-weight: 700; flex-shrink: 0; }
+
+/* ── player card ───────────────────────────────────────────── */
+.pp-hero {
+  display: flex; align-items: flex-end; gap: 10px; padding: 12px 12px 14px; border-radius: 22px; border: 3px solid #4a1233;
+  box-shadow: 0 4px 0 #4a1233; overflow: hidden;
+  background: linear-gradient(180deg, #ffe7b8 0%, #ffd2a1 70%, #d9a26b 70%, #c98f5a 100%);
+}
+.pp-me {
+  position: relative; flex-shrink: 0; display: flex; align-items: flex-end; justify-content: center; width: 42%; max-width: 170px;
+  min-height: 170px; padding: 0; border: none; cursor: pointer; border-radius: 16px;
+  background: radial-gradient(ellipse 45% 8% at 50% 96%, rgba(74,18,51,0.3), transparent 70%);
+}
+.pp-me img { }
+.pp-me-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 160px; font-size: 2.4rem; border: 3px dashed #4a1233; border-radius: 16px; background: rgba(255,255,255,0.55); }
+.pp-me-empty small { font-size: 0.85rem; font-weight: 800; color: #4a1233; }
+.pp-me-edit {
+  position: absolute; bottom: 2px; right: 0; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%;
+  background: #fff; border: 2px solid #4a1233; box-shadow: 0 2px 0 #4a1233; font-size: 1rem;
+}
+.pp-id { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding-bottom: 46px; }
+.pp-lang { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; padding: 2px 8px; border-radius: 999px; background: #4a1233; color: #fff; }
+.pp-name { background: none; border: none; color: #4a1233; font: inherit; cursor: pointer; min-height: 44px; padding: 0; text-align: left; max-width: 100%; }
+.pp-name b { font-size: clamp(1.25rem, 6vw, 1.6rem); line-height: 1.1; overflow-wrap: anywhere; }
+.pp-pen { font-size: 0.9rem; }
+.pp-aha { display: block; font-size: 0.75rem; font-weight: 700; color: #8a4466; }
+.pp-title-chip {
+  max-width: 100%; padding: 4px 10px; border-radius: 12px; background: linear-gradient(160deg, #fff3b0, #ffd65c); border: 2px solid #4a1233;
+  font-weight: 800; font-size: 0.82rem; line-height: 1.2;
+}
+.pp-title-chip small { display: block; font-weight: 700; color: #8a4466; }
+.pp-name-edit { display: flex; gap: 6px; width: 100%; }
+.pp-name-edit input {
+  flex: 1; min-width: 0; min-height: 44px; padding: 0 10px; border-radius: 12px; border: 2px solid #4a1233;
+  background: #fff; color: #4a1233; font: inherit; font-size: 1rem;   /* 16px: no zoom on iPhone */
+}
+.pp-name-edit button { width: 44px; min-height: 44px; border-radius: 12px; border: 2px solid #4a1233; background: #e0218a; color: #fff; font-weight: 800; font-size: 1.1rem; cursor: pointer; }
+.pp-level { display: flex; align-items: center; gap: 6px; width: 100%; }
+.pp-lv { flex-shrink: 0; padding: 2px 8px; border-radius: 8px; background: #e0218a; color: #fff; font-weight: 800; font-size: 0.8rem; border: 2px solid #4a1233; }
+.pp-level .pp-bar { flex: 1; margin: 0; }
+.pp-level small { flex-shrink: 0; font-size: 0.72rem; font-weight: 700; color: #4a1233; }
+
+/* ── stat tiles: 2x2 on phones, 4 across from 520px ───────────── */
+.pp-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pp-tile {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; border-radius: 16px; border: 3px solid #4a1233;
+  box-shadow: 0 3px 0 #4a1233; background: #fff;
+}
+.pp-tile b { font-size: 1.3rem; line-height: 1.1; white-space: nowrap; }
+.pp-tile small { font-size: 0.75rem; font-weight: 700; color: #8a4466; }
+.pp-tile--fire { background: #fff1e0; }
+.pp-tile--xp { background: #fff8d6; }
+.pp-tile--ls { background: #e6f6ff; }
+.pp-tile--wd { background: #e9f8ee; }
+@media (min-width: 520px) { .pp-tiles { grid-template-columns: repeat(4, 1fr); } }
+.pp-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.pp-chips span { padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 2px solid #f0c6da; font-size: 0.8rem; font-weight: 700; }
+
+.pp-go {
+  width: 100%; min-height: 52px; border-radius: 16px; border: 3px solid #4a1233; background: #e0218a; color: #fff;
+  font: inherit; font-weight: 800; font-size: 1.05rem; cursor: pointer; box-shadow: 0 4px 0 #4a1233;
+}
+.pp-go:active { transform: translateY(3px); box-shadow: 0 1px 0 #4a1233; }
+
+/* ── journey ───────────────────────────────────────────────── */
+.pp-road { display: grid; grid-template-columns: repeat(auto-fit, 44px); justify-content: space-between; gap: 8px 2px; padding: 4px 2px 12px; }
+.pp-dot {
+  width: 44px; height: 44px; border-radius: 50%; border: 3px solid #4a1233; background: #f3e6ee; color: #8a4466;
+  font: inherit; font-weight: 800; font-size: 0.95rem; cursor: pointer; padding: 0;
+}
+.pp-dot--done { background: #2bb673; color: #fff; }
+.pp-dot--now { background: #ffd65c; color: #4a1233; }
+.pp-dot--locked { font-size: 0.8rem; opacity: 0.7; }
+.pp-dot.is-on { box-shadow: 0 0 0 3px #fff, 0 0 0 6px #e0218a; opacity: 1; }
+.pp-stage { padding: 10px 12px; border-radius: 14px; background: #fff6fa; border: 2px solid #f0c6da; }
+.pp-stage--done { background: #e9f8ee; border-color: #9edbb8; }
+.pp-stage--now { background: #fff8e1; border-color: #ffd65c; }
+.pp-stage-note { display: block; margin-top: 6px; color: #8a4466; font-weight: 700; }
+.pp-bar { height: 10px; border-radius: 999px; background: #f3e1ea; border: 2px solid #4a1233; overflow: hidden; margin-top: 6px; }
+.pp-bar i { display: block; height: 100%; background: linear-gradient(90deg, #2bb673, #5bc8ff); border-radius: 999px; transition: width 0.5s; }
+.pp-bar--gold i { background: linear-gradient(90deg, #ffb703, #e0218a); }
+.pp-bar--xp { background: rgba(255,255,255,0.7); }
+.pp-bar--xp i { background: linear-gradient(90deg, #e0218a, #ff7ab8); }
+
+/* ── album ─────────────────────────────────────────────────── */
+.pp-album { cursor: pointer; }
+.pp-album:active { transform: translateY(3px); box-shadow: 0 1px 0 #4a1233; }
+.pp-open { color: #e0218a !important; }
+.pp-stars { display: flex; gap: 14px; margin-top: 8px; font-size: 0.85rem; font-weight: 800; color: #c98a00; }
+
+/* ── friends: 4 across on phones, scroll on tiny ones ─────────── */
+.pp-friends { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 8px; }
+.pp-friend { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; border-radius: 14px; background: #fff6fa; border: 2px solid #f0c6da; }
+.pp-friend img { height: 64px; object-fit: contain; }
+.pp-friend b { font-size: 0.78rem; text-align: center; line-height: 1.15; }
+.pp-friend--new img { filter: brightness(0) opacity(0.35); }
+.pp-friend--new b { color: #b48aa0; }
+.pp-hearts { color: #e0218a; letter-spacing: 1px; font-size: 0.9rem; }
+
+/* ── titles ladder ─────────────────────────────────────────── */
+.pp-titles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.pp-tl { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 4px; border-radius: 14px; background: #f6eef2; border: 2px dashed #d7b6c6; text-align: center; color: #9b7a8b; }
+.pp-tl b { font-size: 0.86rem; line-height: 1.15; }
+.pp-tl small { font-size: 0.7rem; line-height: 1.2; }
+.pp-tl--got { background: linear-gradient(160deg, #fff3b0, #ffd65c); border: 2px solid #4a1233; color: #4a1233; }
+
+/* ── words to practise ─────────────────────────────────────── */
+.pp-note { margin: 0; font-weight: 700; color: #8a4466 !important; }
+.pp-weak { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pp-weak-w {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 76px; padding: 8px 10px; border-radius: 14px;
+  border: 2px solid #4a1233; background: #fff6fa; color: #4a1233; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 3px 0 #4a1233;
+}
+.pp-weak-w b { font-size: 1.1rem; overflow-wrap: anywhere; }
+.pp-weak-w small { color: #8a4466; font-weight: 700; }
+.pp-weak-w span { margin-top: auto; color: #e0218a; font-weight: 800; font-size: 0.85rem; }
+.pp-weak-w:active { transform: translateY(2px); box-shadow: 0 1px 0 #4a1233; }
+.pp-quiz-q { margin: 0 0 10px; font-weight: 700; color: #4a1233 !important; }
+.pp-quiz-q b { font-size: 1.3rem; color: #c2185b; }
+.pp-quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pp-quiz-opts button {
+  min-height: 52px; padding: 6px 8px; border-radius: 14px; border: 2px solid #4a1233; background: #fff; color: #4a1233;
+  font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 3px 0 #4a1233;
+}
+.pp-quiz-opts button:disabled { cursor: default; opacity: 0.6; }
+.pp-quiz-opts button.is-right { background: #2bb673; color: #fff; opacity: 1; }
+.pp-quiz-opts button.is-wrong { background: #e53950; color: #fff; opacity: 1; }
+.pp-quiz-end { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-weight: 700; flex-wrap: wrap; }
+.pp-quiz-end button, .pp-quiz-x {
+  min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #4a1233; background: #e0218a; color: #fff; font: inherit; font-weight: 800; cursor: pointer;
+}
+.pp-quiz-x { margin-top: 10px; background: #fff; color: #4a1233; }
+
+@media (max-width: 340px) {
+  .pp-hero { flex-direction: column; align-items: center; }
+  .pp-me { width: 100%; max-width: none; }
+  .pp-id { align-items: center; text-align: center; padding-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .pp-bar i { transition: none; } }
