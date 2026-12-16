@@ -19,6 +19,7 @@ import lingalaArt from './art/lingala.json';
 import shonaArt from './art/shona.json';
 import chichewaArt from './art/chichewa.json';
 import wolofArt from './art/wolof.json';
+import somaliArt from './art/somali.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -281,6 +282,22 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Tsiku la Ufulu', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
       sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Chichewa names', 'Les prénoms chichewa'), S('Nthano: folk tales', 'Nthano : les contes')] },
   ],
+  somali: [
+    { stageIndex: 0, localName: 'Fagaaraha', name: 'The Town Square', nameFr: 'La place de la ville',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Aqalka Awoowe Nuur', name: "Awoowe Nuur's House", nameFr: "La maison d'Awoowe Nuur",
+      sections: [S("At Awoowe Nuur's", "Chez Awoowe Nuur"), S('Questions and answers', 'Questions et réponses'), S('Maahmaahyo: proverbs', 'Maahmaahyo : les proverbes')] },
+    { stageIndex: 2, localName: 'Dugsiga iyo makhaayadda', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Dukaanka Eedo Sahra', name: "Eedo Sahra's Shop", nameFr: "La boutique d'Eedo Sahra",
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Suuqa weyn', name: 'The Big Market', nameFr: 'Le grand marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Jikada Hooyo', name: "Hooyo's Kitchen", nameFr: 'La cuisine de Hooyo',
+      sections: [S('Cooking and Somali food', 'Cuisine et plats somaliens'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Xuska Xorriyadda', name: 'Independence Day', nameFr: "La fête de l'indépendance",
+      sections: [S('The flag, dhaanto and wishes', 'Le drapeau, la dhaanto et les vœux'), S('Somali names', 'Les prénoms somaliens'), S('Sheeko: folk tales', 'Sheeko : les contes')] },
+  ],
   wolof: [
     { stageIndex: 0, localName: 'Sunu gox', name: 'Our Neighbourhood', nameFr: 'Notre quartier',
       sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
@@ -516,3 +533,25 @@ WORLDS.wolof = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.wolof.map((st, i) => ({ ...st, ...WO_HOSTS[i], roadIndex: 0 })),
 }, wolofArt as WorldArt);
+/** The Somali town map (12/16, art/blender/somali_village.py): a Marka-style coast town, one place per stage. Lines need native review. */
+const SO_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'so-fagaare', kind: 'square', host: 'Hodan, under the acacia', hostFr: "Hodan, sous l'acacia",
+    line: 'Assalaamu calaykum! Is ka warran?', lineEn: 'Peace be with you! How are you?', lineFr: 'La paix soit sur toi ! Comment vas-tu ?' },
+  { id: 'so-aqal', kind: 'obi', host: 'Awoowe Nuur at his house', hostFr: 'Awoowe Nuur chez lui',
+    line: 'Soo dhawoow!', lineEn: 'Welcome!', lineFr: 'Bienvenue !' },
+  { id: 'so-dugsi', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Kaalay wax cun!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'so-dukaan', kind: 'shop', host: 'Eedo Sahra, at her shop', hostFr: 'Eedo Sahra, à sa boutique',
+    line: 'Maxaad rabtaa?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'so-suuq', kind: 'market', host: 'The sellers at Suuqa weyn', hostFr: 'Les vendeuses du grand marché',
+    line: 'Waa imisa?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'so-jikada', kind: 'kitchen', host: 'Hooyo, making canjeero', hostFr: 'Hooyo, qui prépare le canjeero',
+    line: 'Wax ma cuntay?', lineEn: 'Have you eaten?', lineFr: 'As-tu mangé ?' },
+  { id: 'so-xorriyad', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'Hambalyo!', lineEn: 'Congratulations!', lineFr: 'Félicitations !' },
+];
+WORLDS.somali = withArt({
+  languageId: 'somali', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.somali.map((st, i) => ({ ...st, ...SO_HOSTS[i], roadIndex: 0 })),
+}, somaliArt as WorldArt);

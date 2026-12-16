@@ -6,6 +6,7 @@ import { SWAHILI_WORDS, SWAHILI_PHRASES, SWAHILI_ALSO, swahiliBreakdown, swahili
 import { ZULU_WORDS, ZULU_PHRASES, ZULU_ALSO, zuluBreakdown, zuluPhrase, zuluFor, zuluKey } from './zuluWords';
 import { TWI_WORDS, TWI_PHRASES, TWI_ALSO, twiBreakdown, twiPhrase, twiFor, twiKey } from './twiWords';
 import { WOLOF_WORDS, WOLOF_PHRASES, WOLOF_ALSO, wolofBreakdown, wolofPhrase, wolofFor, wolofKey } from './wolofWords';
+import { SOMALI_WORDS, SOMALI_PHRASES, SOMALI_ALSO, somaliBreakdown, somaliPhrase, somaliFor, somaliKey } from './somaliWords';
 import { CHICHEWA_WORDS, CHICHEWA_PHRASES, CHICHEWA_ALSO, chichewaBreakdown, chichewaPhrase, chichewaFor, chichewaKey } from './chichewaWords';
 import { SHONA_WORDS, SHONA_PHRASES, SHONA_ALSO, shonaBreakdown, shonaPhrase, shonaFor, shonaKey } from './shonaWords';
 import { LINGALA_WORDS, LINGALA_PHRASES, LINGALA_ALSO, lingalaBreakdown, lingalaPhrase, lingalaFor, lingalaKey } from './lingalaWords';
@@ -57,6 +58,9 @@ const LISTS: Record<string, LangWords> = {
   // Wolof (CLAD spelling): ë ñ ŋ mark Wolof text
   wolof: { id: 'wolof', name: 'Wolof', words: WOLOF_WORDS, phrases: WOLOF_PHRASES, also: WOLOF_ALSO, breakdown: wolofBreakdown,
            phrase: wolofPhrase, forEnglish: wolofFor, key: wolofKey, letters: /[ëñŋ]/i },
+  // Somali (1972 Latin spelling): no letters of its own, only the word list marks text as Somali
+  somali: { id: 'somali', name: 'Somali', words: SOMALI_WORDS, phrases: SOMALI_PHRASES, also: SOMALI_ALSO, breakdown: somaliBreakdown,
+            phrase: somaliPhrase, forEnglish: somaliFor, key: somaliKey, letters: /(?!)/ },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

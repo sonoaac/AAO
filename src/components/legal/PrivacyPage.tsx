@@ -220,7 +220,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
             textTransform: 'uppercase',
             margin: 0,
           }}>
-            Last updated June 2025 · com.afroslang.app
+            Last updated 16 December 2026 · 54ling.com
           </p>
         </div>
 
@@ -250,7 +250,7 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
             letterSpacing: '0.04em',
             margin: 0,
           }}>
-            © 2025 54ling · Ahamefuna Team · support@afroslang.com
+            © 2026 54ling · Ahamefuna Team · support@afroslang.com
           </p>
         </div>
 
@@ -263,38 +263,47 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ onBack }) => {
 const SECTIONS: { title: string; html: string }[] = [
   {
     title: '01 — Information We Collect',
-    html: `Nothing on our servers. 54ling has <strong>no accounts and no payments</strong>. Your lesson progress, XP, streak and language preference are kept only in your own browser.`,
+    html: `54ling has <strong>no accounts</strong> and keeps nothing about you on our servers. Your lesson progress, XP, streak, character, settings and language choices are saved only in your own browser.`,
   },
   {
-    title: '02 — How It Is Used',
-    html: `Your saved progress is only used on your device, to show your learning path and your stats.`,
+    title: '02 — No Tracking, No Ads',
+    html: `We do not use advertising, tracking pixels, analytics tools, session recording or third-party cookies. We do not sell or share personal information, and we do not build profiles of anyone.`,
   },
   {
-    title: '03 — Local Storage & Cookies',
-    html: `54ling uses browser <strong>localStorage</strong> to keep your language preference and lesson progress on your device. We do not use third-party tracking cookies. On the web version, Google AdSense may serve contextual ads.`,
+    title: '03 — Local Storage',
+    html: `54ling uses your browser's <strong>localStorage</strong> only to remember your progress and settings on your device. This is needed for the app to work, so there is no cookie banner. It is never sent to us.`,
   },
   {
-    title: '04 — Children\'s Privacy',
-    html: `54ling does not collect personal information from anyone, including children.`,
+    title: '04 — Hosting',
+    html: `The site is hosted by Vercel and delivered through Cloudflare. Like every website host, they handle your IP address and basic request details to deliver and protect the site, under their own privacy policies. We do not use these logs to identify or track you.`,
   },
   {
-    title: '05 — Deleting Your Data',
+    title: '05 — Donations',
+    html: `The "Buy a bissap" button is optional. It opens a Stripe payment page in a new tab; Stripe handles the payment under its own privacy policy, and we never see your card details. 54ling itself has nothing to buy.`,
+  },
+  {
+    title: '06 — Children\'s Privacy',
+    html: `54ling is for learners of all ages. Because we collect no personal information and show no ads, children can use it without sharing anything about themselves. If accounts are ever added, this policy will be updated first.`,
+  },
+  {
+    title: '07 — Deleting Your Data',
     html: `Clear this site's data in your browser settings to delete all of your progress. Nothing else is kept.`,
   },
   {
-    title: '06 — Terms of Use',
+    title: '08 — Terms of Use',
     html: `<ul>
-      <li>54ling is free. There is nothing to buy</li>
+      <li>54ling is free to use</li>
       <li>Progress lives only on your device; clearing browser data removes it</li>
+      <li>Lessons are still being reviewed by native speakers and may contain mistakes</li>
       <li>The app is provided "as is" with no warranty of uninterrupted or error-free service</li>
     </ul>`,
   },
   {
-    title: '07 — Changes to This Policy',
-    html: `We may update this policy from time to time. We will show significant changes by updating the date above.`,
+    title: '09 — Changes to This Policy',
+    html: `We may update this policy from time to time. We will show changes by updating the date above.`,
   },
   {
-    title: '08 — Contact',
+    title: '10 — Contact',
     html: `For questions: <strong>support@afroslang.com</strong>`,
   },
 ];

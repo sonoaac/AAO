@@ -289,6 +289,8 @@ const TIMES: Record<string, [string, string, string, string]> = {
   lingala: ['Ntongo malamu', 'Moi malamu', 'Mpokwa malamu', 'Butu malamu'],
   shona: ['Mangwanani', 'Masikati', 'Manheru', 'Murare zvakanaka'],
   chichewa: ['Mwadzuka bwanji', 'Mwaswera bwanji', 'Madzulo abwino', 'Gonani bwino'],
+  wolof: ['Jàmm nga fanaane', 'Jàmm nga yendoo', 'Naka ngoon si', 'Fanaanal jàmm'],
+  somali: ['Subax wanaagsan', 'Galab wanaagsan', 'Fiid wanaagsan', 'Habeen wanaagsan'],
 };
 
 /** The greeting for the real time of day in a language (Igbo when it has none). */

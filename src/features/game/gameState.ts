@@ -252,6 +252,15 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   wo_doomumarse: ['Doomu marse', 'Child of the market', 'Enfant du marché'],
   wo_toggkat: ['Toggkat', 'Cook', 'Cuisinier'],
   wo_xaran: ['Xarañ ci Wolof', 'Wolof expert', 'Expert du wolof'],
+  // Somali (notes/somali-plan.md; native review)
+  so_marti: ['Marti', 'Guest', 'Invité'],
+  so_ilmahamagaalada: ['Ilmaha Magaalada', 'Child of the town', 'Enfant de la ville'],
+  so_ilmoedebleh: ['Ilmo edeb leh', 'Polite child', 'Enfant poli'],
+  so_arday: ['Arday wanaagsan', 'Good student', 'Bon élève'],
+  so_ganacsi: ['Ganacsi', 'Trader', 'Commerçant'],
+  so_ilmahasuuqa: ['Ilmaha suuqa', 'Child of the market', 'Enfant du marché'],
+  so_cuntokaris: ['Cunto karis', 'Cook', 'Cuisinier'],
+  so_aqoonyahan: ['Aqoonyahan Af Soomaali', 'Somali scholar', 'Savant du somali'],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -325,6 +334,13 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   wo_doomumarse: ['Doomu marse nga!', 'You are a child of the market!', 'Tu es un enfant du marché !'],
   wo_toggkat: ['Toggkat nga!', 'You are a cook!', 'Tu es cuisinier !'],
   wo_xaran: ['Léegi xarañ nga ci wolof!', 'Now you are a Wolof expert!', 'Te voilà expert du wolof !'],
+  so_ilmahamagaalada: ['Aad u fiican! Ilmaha Magaalada baad tahay!', 'Very good! You are a child of the town!', 'Très bien ! Tu es un enfant de la ville !'],
+  so_ilmoedebleh: ['Ilmo edeb leh baad tahay!', 'You are a polite child!', 'Tu es un enfant poli !'],
+  so_arday: ['Arday wanaagsan baad tahay!', 'You are a good student!', 'Tu es un bon élève !'],
+  so_ganacsi: ['Ganacsiga waad taqaannaa!', 'You know trade!', 'Tu connais le commerce !'],
+  so_ilmahasuuqa: ['Ilmaha suuqa baad tahay!', 'You are a child of the market!', 'Tu es un enfant du marché !'],
+  so_cuntokaris: ['Cunto karinta waad taqaannaa!', 'You know how to cook!', 'Tu sais cuisiner !'],
+  so_aqoonyahan: ['Aqoonyahan Af Soomaali baad tahay!', 'You are a Somali scholar!', 'Tu es un savant du somali !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
@@ -334,6 +350,7 @@ const LADDERS: Record<string, string[]> = {
   zulu: ['zu_isivakashi', 'zu_ilungu', 'zu_onenhlonipho', 'zu_umfundi', 'zu_umthengisi', 'zu_umthengi', 'zu_umpheki', 'zu_ingcweti'],
   twi: ['tw_ohoho', 'tw_kuromba', 'tw_onipapa', 'tw_sukuuni', 'tw_odwadini', 'tw_kejetiaba', 'tw_aduannoafo', 'tw_nimdefo'],
   chichewa: ['ny_mlendo', 'ny_mwanawamudzi', 'ny_mwanawabwino', 'ny_wophunzira', 'ny_wogulitsa', 'ny_mwanawamsika', 'ny_wophika', 'ny_katswiri'],
+  somali: ['so_marti', 'so_ilmahamagaalada', 'so_ilmoedebleh', 'so_arday', 'so_ganacsi', 'so_ilmahasuuqa', 'so_cuntokaris', 'so_aqoonyahan'],
   wolof: ['wo_gan', 'wo_doomugox', 'wo_doomjubaax', 'wo_ndongo', 'wo_jaaykat', 'wo_doomumarse', 'wo_toggkat', 'wo_xaran'],
   shona: ['sn_muenzi', 'sn_mwanawemusha', 'sn_mwanaakanaka', 'sn_mudzidzi', 'sn_mutengesi', 'sn_mwanawemusika', 'sn_mubiki', 'sn_nyanzvi'],
   lingala: ['ln_mopaya', 'ln_mwanamboka', 'ln_mwanamalamu', 'ln_moyekoli', 'ln_moteki', 'ln_mwanazando', 'ln_molambi', 'ln_nkolo'],
@@ -352,6 +369,7 @@ const LESSON_TITLES: Record<string, Record<string, string>> = {
   zulu: { 'zu-lesson-7': 'zu_ilungu', 'zu-k2a-7': 'zu_onenhlonipho', 'zu-k3a-7': 'zu_umfundi', 'zu-k4a-7': 'zu_umthengisi', 'zu-k5a-7': 'zu_umthengi', 'zu-k6a-7': 'zu_umpheki', 'zu-k7a-7': 'zu_ingcweti' },
   twi: { 'tw-lesson-7': 'tw_kuromba', 'tw-k2a-7': 'tw_onipapa', 'tw-k3a-7': 'tw_sukuuni', 'tw-k4a-7': 'tw_odwadini', 'tw-k5a-7': 'tw_kejetiaba', 'tw-k6a-7': 'tw_aduannoafo', 'tw-k7a-7': 'tw_nimdefo' },
   chichewa: { 'ny-lesson-7': 'ny_mwanawamudzi', 'ny-k2a-7': 'ny_mwanawabwino', 'ny-k3a-7': 'ny_wophunzira', 'ny-k4a-7': 'ny_wogulitsa', 'ny-k5a-7': 'ny_mwanawamsika', 'ny-k6a-7': 'ny_wophika', 'ny-k7a-7': 'ny_katswiri' },
+  somali: { 'so-lesson-7': 'so_ilmahamagaalada', 'so-k2a-7': 'so_ilmoedebleh', 'so-k3a-7': 'so_arday', 'so-k4a-7': 'so_ganacsi', 'so-k5a-7': 'so_ilmahasuuqa', 'so-k6a-7': 'so_cuntokaris', 'so-k7a-7': 'so_aqoonyahan' },
   wolof: { 'wo-lesson-7': 'wo_doomugox', 'wo-k2a-7': 'wo_doomjubaax', 'wo-k3a-7': 'wo_ndongo', 'wo-k4a-7': 'wo_jaaykat', 'wo-k5a-7': 'wo_doomumarse', 'wo-k6a-7': 'wo_toggkat', 'wo-k7a-7': 'wo_xaran' },
   shona: { 'sn-lesson-7': 'sn_mwanawemusha', 'sn-k2a-7': 'sn_mwanaakanaka', 'sn-k3a-7': 'sn_mudzidzi', 'sn-k4a-7': 'sn_mutengesi', 'sn-k5a-7': 'sn_mwanawemusika', 'sn-k6a-7': 'sn_mubiki', 'sn-k7a-7': 'sn_nyanzvi' },
   lingala: { 'ln-lesson-7': 'ln_mwanamboka', 'ln-k2a-7': 'ln_mwanamalamu', 'ln-k3a-7': 'ln_moyekoli', 'ln-k4a-7': 'ln_moteki', 'ln-k5a-7': 'ln_mwanazando', 'ln-k6a-7': 'ln_molambi', 'ln-k7a-7': 'ln_nkolo' },

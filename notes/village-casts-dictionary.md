@@ -66,3 +66,9 @@ Own dictionary for the rest: chichewadictionary.org / Paas.
 - not found: bwino, chete, denga, ichi, imodzi, khalani, khitchini, khumi, kukutentha, kumanzere, kwambiri, langa, lanu, lili, liti, lobadwa, lowani, makolo, masana, mtolo, mukupita, muli, mwachita, mwadzuka, mwaswera, ndatopa, palibe, pamodzi, pang'ono, pensulo, sasochera, sindikumva, tili, tsabola, uli, umodzi, wamkulu, wanga, wofunsa, zingati, zisanu, ziwiri
 - lookup failed (retry): bokosi, bwanji, kuti, kuwerenga, mphatso, mphunzitsi, ndavulala, ndi, susenza, tebulo, zabwino, zaka
 
+## Somali (somali): 156 of 170 words found (12/16)
+
+Checked with the course's own Somali checker (`sodict.py`: Larajasse 1897, Kirk, Sampson, ERIC ED036423, the phrasebook, *Ilmada Ilmaha*), not Wiktionary (thin for Somali); see `somali-dictionary-check.md`.
+
+- not found, each already explained in `somali-dictionary-check.md`: assalaamu / calaykum (Arabic greeting), bismillaah (Arabic), canjeero (dish name), bakayle (Larajasse "bakatla"), qaybi (Larajasse "haibi"), isbitaal (texts have isbitaalka); inflected forms of found roots: dhaawacmay, dhalashadayda, gaajaysanahay, xanuunaya, ugaarsi; proverb words dhaqdo, qodaxi.
+- found in old spelling only: akhri, baray, degayaa, dhaayo, dhawoow, dhim, durbaan, isniin, karis, maahmaah, reerku, sheekadii, socde, tagayaa, toddoba, xaabo, xorriyad.

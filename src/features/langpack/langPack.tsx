@@ -68,6 +68,12 @@ import WO_FOOD from './art/wo_act_food.json';
 import WO_KITCHEN from './art/wo_act_kitchen.json';
 import WO_SHOP from './art/wo_act_shop.json';
 import WO_CLOTH from './art/wo_act_cloth.json';
+import SO_OBI from './art/so_act_obi.json';
+import SO_SCHOOL from './art/so_act_school.json';
+import SO_FOOD from './art/so_act_food.json';
+import SO_KITCHEN from './art/so_act_kitchen.json';
+import SO_SHOP from './art/so_act_shop.json';
+import SO_CLOTH from './art/so_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -413,7 +419,36 @@ export const WOLOF_PACK: LangPack = {
   no: 'Déedéet!', good: 'Baax na!', thanks: 'Jërëjëf!', yesGood: 'Waaw! Baax na!', myName: 'Maa ngi tudd', cur: 'F ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK, chichewa: CHICHEWA_PACK, wolof: WOLOF_PACK };
+const SO_NUM = ['kow', 'laba', 'saddex', 'afar', 'shan', 'lix', 'toddoba', 'siddeed', 'sagaal', 'toban'];
+const SO_TENS: Record<number, string> = { 20: 'labaatan', 30: 'soddon', 40: 'afartan', 50: 'konton', 100: 'boqol' };
+/** Somali counting words: kow, laba ...; 11-19 = the unit + iyo toban (and ten); 20 labaatan, 30 soddon (native review) */
+export function somaliNumber(n: number): string {
+  if (n >= 1 && n <= 10) return SO_NUM[n - 1];
+  if (n > 10 && n < 20) return `${SO_NUM[n - 11]} iyo toban`;
+  return SO_TENS[n] ?? String(n);
+}
+
+export const SOMALI_PACK: LangPack = {
+  id: 'somali', name: 'Somali', art: '/world/somali',
+  cast: { woman: 'Hodan', ugo: 'Cabdi', elder: 'Awoowe Nuur', obinna: 'Xasan' },
+  noPoses: ['obinna'],
+  number: somaliNumber,
+  // every scene is a Somali coast-town render of the Igbo layout (art/blender/somali_scene.py); Awoowe Nuur's house front plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: SO_OBI, school: SO_SCHOOL, food: SO_FOOD, kitchen: SO_KITCHEN, shop: SO_SHOP, cloth: SO_CLOTH },
+  alt: {
+    obi: ["Awoowe Nuur's house", "La maison d'Awoowe Nuur"],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Hooyo's kitchen with the fire", 'La cuisine de Hooyo avec le feu'],
+    cloth: ['A cloth stall at the big market', 'Un étal de tissus au grand marché'],
+    shop: ["Eedo Sahra's shop", "La boutique d'Eedo Sahra"],
+  },
+  body: { head: 'madax', eye: 'il', nose: 'san', mouth: 'af', ear: 'dheg', hand: 'gacan', belly: 'calool', leg: 'lug' },
+  roadTags: { ahead: ['Suuq', 'market', 'marché'], left: ['Guri', 'home', 'maison'], right: ['Dugsi', 'school', 'école'] },
+  chalk: ['a e i o u', 'Assalaamu calaykum!'],
+  no: 'Maya!', good: 'Waa fiican!', thanks: 'Mahadsanid!', yesGood: 'Haa! Waa fiican!', myName: 'Magacaygu waa', cur: 'Sh. ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK, chichewa: CHICHEWA_PACK, wolof: WOLOF_PACK, somali: SOMALI_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);

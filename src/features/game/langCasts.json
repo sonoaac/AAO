@@ -22507,5 +22507,2506 @@
     ]
    }
   ]
+ },
+ "somali": {
+  "0-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Assalaamu calaykum!",
+    "gloss": [
+     "Hello",
+     "Bonjour"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mahadsanid!",
+    "gloss": [
+     "Thank you",
+     "Merci"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waa fiican",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Suuq",
+    "gloss": [
+     "Market",
+     "Marché"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Toos u soco",
+    "gloss": [
+     "Go straight",
+     "Va tout droit"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Galab wanaagsan!",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Aad u fiican!",
+    "gloss": [
+     "Very good",
+     "Très bien"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "0-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Subax",
+    "gloss": [
+     "Morning",
+     "Le matin"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Duhur",
+    "gloss": [
+     "Midday",
+     "Midi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Waan daalanahay.",
+    "gloss": [
+     "I am tired",
+     "Je suis fatigué"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Maanta",
+    "gloss": [
+     "Today",
+     "Aujourd'hui"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Subax",
+    "gloss": [
+     "Morning",
+     "Le matin"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Galab wanaagsan!",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kaalay halkan",
+    "gloss": [
+     "Come here",
+     "Viens ici"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "0-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ma nabad baa?",
+    "gloss": [
+     "Is it peace? (are you well?)",
+     "Tout va bien ?"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Aabo",
+    "gloss": [
+     "Father",
+     "Père"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Waan tagayaa.",
+    "gloss": [
+     "I am off, I am going",
+     "Je m'en vais"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Reerku ma nabad baa?",
+    "gloss": [
+     "Is the family well?",
+     "La famille va bien ?"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Qoys",
+    "gloss": [
+     "Family",
+     "Famille"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Soo dhawoow!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Soo dhawoow",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "1-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Soo dhawoow!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Aad baad u mahadsantahay!",
+    "gloss": [
+     "Thank you very much",
+     "Merci beaucoup"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waan dhaawacmay!",
+    "gloss": [
+     "I am hurt",
+     "Je me suis blessé"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Xasan",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Durbaan",
+    "gloss": [
+     "Drum",
+     "Tambour"
+    ],
+    "help": [
+     "Xasan needs your help",
+     "Xasan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Bismillaah",
+    "gloss": [
+     "Come in, help yourself",
+     "Entre, sers-toi"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Aqal",
+    "gloss": [
+     "House, home (traditional)",
+     "Maison (traditionnelle)"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Soo dhawoow!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "1-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waa kuma?",
+    "gloss": [
+     "Who is it?",
+     "Qui est-ce ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Xaggee baad u socotaa?",
+    "gloss": [
+     "Where are you going?",
+     "Où vas-tu ?"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Imisa?",
+    "gloss": [
+     "How many?",
+     "Combien ?"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Goorma?",
+    "gloss": [
+     "When?",
+     "Quand ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Afar",
+    "gloss": [
+     "Four",
+     "Quatre"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Xaggee baad u socotaa?",
+    "gloss": [
+     "Where are you going?",
+     "Où vas-tu ?"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Saddex",
+    "gloss": [
+     "Three",
+     "Trois"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "1-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Maahmaah",
+    "gloss": [
+     "A proverb, saying",
+     "Un proverbe"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Far keliya fool ma dhaqdo.",
+    "gloss": [
+     "One finger cannot wash a face",
+     "Un seul doigt ne lave pas un visage"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Nimaan dhul marin dhaayo la'.",
+    "gloss": [
+     "Who has not travelled has no eyes",
+     "Qui n'a pas voyagé n'a pas d'yeux"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Qunyar socde qodaxi ma mudo.",
+    "gloss": [
+     "Whoever walks slowly is not pricked by thorns",
+     "Qui marche doucement n'est pas piqué par les épines"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Shaqo",
+    "gloss": [
+     "Work",
+     "Travail"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Aqoon",
+    "gloss": [
+     "Knowledge",
+     "Savoir"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Socdaal",
+    "gloss": [
+     "Travel, a journey",
+     "Voyage"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "2-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Macallin",
+    "gloss": [
+     "Teacher",
+     "Enseignant(e)"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waa imisa?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Xaabo",
+    "gloss": [
+     "Firewood",
+     "Bois de chauffe"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lix",
+    "gloss": [
+     "Six",
+     "Six"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Toddoba",
+    "gloss": [
+     "Seven",
+     "Sept"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kaalay wax cun",
+    "gloss": [
+     "Come and eat",
+     "Viens manger"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Moos",
+    "gloss": [
+     "Banana",
+     "Banane"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "2-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Akhri",
+    "gloss": [
+     "Read",
+     "Lis"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Si fiican baad u samaysay!",
+    "gloss": [
+     "Well done (to one)",
+     "Bravo (à un seul)"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Xasan",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Tartiib",
+    "gloss": [
+     "Slowly",
+     "Doucement"
+    ],
+    "help": [
+     "Xasan needs your help",
+     "Xasan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Qalin ma haysaa?",
+    "gloss": [
+     "Do you have a pen?",
+     "As-tu un stylo ?"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Miis",
+    "gloss": [
+     "Table, desk",
+     "Table, bureau"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Xaraf",
+    "gloss": [
+     "Letter (of the alphabet)",
+     "Lettre (de l'alphabet)"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ma aqaan",
+    "gloss": [
+     "I don't know",
+     "Je ne sais pas"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "2-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kow iyo toban",
+    "gloss": [
+     "Eleven",
+     "Onze"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tiro",
+    "gloss": [
+     "Number",
+     "Nombre"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Immisa jir baad tahay?",
+    "gloss": [
+     "How old are you?",
+     "Quel âge as-tu ?"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Maanta waa dhalashadayda!",
+    "gloss": [
+     "Today is my birthday",
+     "Aujourd'hui c'est mon anniversaire"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Toddoba iyo toban",
+    "gloss": [
+     "Seventeen",
+     "Dix-sept"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Hadiyad",
+    "gloss": [
+     "Gift",
+     "Cadeau"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Laba iyo toban",
+    "gloss": [
+     "Twelve",
+     "Douze"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "3-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Saabuun",
+    "gloss": [
+     "Soap",
+     "Savon"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Cas",
+    "gloss": [
+     "Red",
+     "Rouge"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Shilin",
+    "gloss": [
+     "Shilling",
+     "Shilling"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Saar",
+    "gloss": [
+     "Put on (top of)",
+     "Pose sur"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Dhig",
+    "gloss": [
+     "Put down",
+     "Pose"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Buluug",
+    "gloss": [
+     "Blue",
+     "Bleu"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Fadlan...",
+    "gloss": [
+     "Please",
+     "S'il te plaît"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "3-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Maxaad rabtaa?",
+    "gloss": [
+     "What do you want?",
+     "Que veux-tu ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Lacag ma haysto...",
+    "gloss": [
+     "I don't have money",
+     "Je n'ai pas d'argent"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Waa jiraa",
+    "gloss": [
+     "There is some",
+     "Il y en a"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kayga",
+    "gloss": [
+     "Mine",
+     "À moi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Badan",
+    "gloss": [
+     "A lot, many",
+     "Beaucoup"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Maxaad rabtaa?",
+    "gloss": [
+     "What do you want?",
+     "Que veux-tu ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kan",
+    "gloss": [
+     "This (one)",
+     "Celui-ci"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "3-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Weyn",
+    "gloss": [
+     "Big",
+     "Grand"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Cusub",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kulul",
+    "gloss": [
+     "Hot",
+     "Chaud"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Qaali",
+    "gloss": [
+     "Expensive",
+     "Cher"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Maro",
+    "gloss": [
+     "Cloth, wrap cloth",
+     "Tissu, pagne"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kuleyl",
+    "gloss": [
+     "Heat",
+     "La chaleur"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Eeg",
+    "gloss": [
+     "Look",
+     "Regarde"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "4-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Suuqa weyn",
+    "gloss": [
+     "The big market",
+     "Le grand marché"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Isniin",
+    "gloss": [
+     "Monday",
+     "Lundi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Qiimaha dhim",
+    "gloss": [
+     "Lower the price",
+     "Baisse le prix"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Madax",
+    "gloss": [
+     "Head",
+     "Tête"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Aad u badan",
+    "gloss": [
+     "Too much",
+     "Trop"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Il",
+    "gloss": [
+     "Eye",
+     "Œil"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Konton!",
+    "gloss": [
+     "Fifty",
+     "Cinquante"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "4-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Waan bukaa...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Madaxa ayaa i xanuunaya",
+    "gloss": [
+     "My head hurts",
+     "J'ai mal à la tête"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Isbitaal",
+    "gloss": [
+     "Hospital",
+     "Hôpital"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Waan bukaa...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Dawo",
+    "gloss": [
+     "Medicine",
+     "Médicament"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Qandho",
+    "gloss": [
+     "Fever",
+     "Fièvre"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Maxaa ku xanuunaya?",
+    "gloss": [
+     "What hurts?",
+     "Qu'est-ce qui te fait mal ?"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "4-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Bas",
+    "gloss": [
+     "Bus, minibus",
+     "Bus, minibus"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Dhow",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Halkan ayaan ka degayaa",
+    "gloss": [
+     "I am getting off here",
+     "Je descends ici"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Soo dhawoow!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Safar wanaagsan",
+    "gloss": [
+     "Safe journey",
+     "Bon voyage"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Halkan",
+    "gloss": [
+     "Here",
+     "Ici"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Baabuur",
+    "gloss": [
+     "Car, vehicle",
+     "Voiture, véhicule"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "5-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Karis",
+    "gloss": [
+     "Cook",
+     "Cuisine"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Waan gaajaysanahay!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Canjeero",
+    "gloss": [
+     "Canjeero flatbread",
+     "Galette canjeero"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Quraac",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Qado",
+    "gloss": [
+     "Lunch",
+     "Déjeuner"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Shub",
+    "gloss": [
+     "Pour",
+     "Verse"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Miiska dushiisa",
+    "gloss": [
+     "On the table",
+     "Sur la table"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "5-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Toos",
+    "gloss": [
+     "Wake up, get up",
+     "Réveille-toi"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Qubeyso",
+    "gloss": [
+     "Take a bath, wash",
+     "Lave-toi"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Wax ma cuntay?",
+    "gloss": [
+     "Have you eaten?",
+     "As-tu mangé ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waan seexanayaa.",
+    "gloss": [
+     "I am going to sleep",
+     "Je vais dormir"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Biyo dhaami",
+    "gloss": [
+     "Fetch water",
+     "Va chercher de l'eau"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Waa subax",
+    "gloss": [
+     "It is morning",
+     "C'est le matin"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Toos",
+    "gloss": [
+     "Wake up, get up",
+     "Réveille-toi"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "5-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Guri",
+    "gloss": [
+     "House, home",
+     "Maison"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kursi",
+    "gloss": [
+     "Chair",
+     "Chaise"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Xasan",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Bakayle",
+    "gloss": [
+     "Hare",
+     "Lièvre"
+    ],
+    "help": [
+     "Xasan needs your help",
+     "Xasan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Xaggee buu yaal?",
+    "gloss": [
+     "Where is it?",
+     "Où est-ce ?"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Ri",
+    "gloss": [
+     "Goat",
+     "Chèvre"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Daaqad",
+    "gloss": [
+     "Window",
+     "Fenêtre"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Miis",
+    "gloss": [
+     "Table",
+     "Table"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "6-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Xorriyad",
+    "gloss": [
+     "Freedom, independence",
+     "Liberté, indépendance"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Xasan",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Durbaan",
+    "gloss": [
+     "Drum",
+     "Tambour"
+    ],
+    "help": [
+     "Xasan needs your help",
+     "Xasan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Dabaaldeg wanaagsan!",
+    "gloss": [
+     "Happy celebration",
+     "Bonne fête"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Hilib geel",
+    "gloss": [
+     "Camel meat",
+     "Viande de chameau"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Qaybi",
+    "gloss": [
+     "Share out, divide",
+     "Partage, divise"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Dabaaldeg wanaagsan!",
+    "gloss": [
+     "Happy celebration",
+     "Bonne fête"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Xorriyad",
+    "gloss": [
+     "Freedom, independence",
+     "Liberté, indépendance"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "6-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Cabdi",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Aabbe",
+    "gloss": [
+     "Father",
+     "Père"
+    ],
+    "help": [
+     "Cabdi needs your help",
+     "Cabdi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ka weyn",
+    "gloss": [
+     "Older than",
+     "Plus âgé que"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Magac bixin",
+    "gloss": [
+     "Naming (giving the name)",
+     "Le baptême (donner le nom)"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Hooyo",
+    "gloss": [
+     "Mum, mother",
+     "Maman, mère"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Aabbe",
+    "gloss": [
+     "Father",
+     "Père"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Hodan",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Magaca aabbe",
+    "gloss": [
+     "Father's name",
+     "Le nom du père"
+    ],
+    "help": [
+     "Hodan needs your help",
+     "Hodan a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Magacaygu waa",
+    "gloss": [
+     "My name is",
+     "Je m'appelle"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ],
+  "6-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Sheeko sheeko!",
+    "gloss": [
+     "A story, a story! (the opening call)",
+     "Une histoire, une histoire ! (appel d'ouverture)"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ugaarsi",
+    "gloss": [
+     "Hunting",
+     "La chasse"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yaa ku baray?",
+    "gloss": [
+     "Who taught you?",
+     "Qui t'a appris ?"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Sheekadii waa dhammaatay!",
+    "gloss": [
+     "The story is over",
+     "L'histoire est finie"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Sanduuq",
+    "sprite": "items/akpati",
+    "line": "Yaa ku baray?",
+    "gloss": [
+     "Who taught you?",
+     "Qui t'a appris ?"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Waraabe",
+    "gloss": [
+     "Hyena",
+     "Hyène"
+    ],
+    "help": [
+     "Awoowe Nuur needs your help",
+     "Awoowe Nuur a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Awoowe Nuur",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Qayb",
+    "gloss": [
+     "Share, part",
+     "Part"
+    ],
+    "help": [
+     "Pass Awoowe Nuur's test",
+     "Réussis l'épreuve de Awoowe Nuur"
+    ]
+   }
+  ]
  }
 }
