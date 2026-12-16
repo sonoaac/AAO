@@ -344,3 +344,25 @@
   .adm-flip { left: 12px; top: auto; bottom: 64px; transform: none; }
   .adm-flip button { min-width: 64px; min-height: 44px; padding: 0 12px; font-size: 14px; }
 }
+
+/* ── "Click a flag to learn" typewriter cue (12/15): white face, black outline, red then black 3D depth ── */
+.adm-cue {
+  position: absolute; left: 50%; top: 70px; transform: translateX(-50%); z-index: 2; pointer-events: none;
+  white-space: nowrap; font-size: clamp(24px, 3.1vw, 42px); font-weight: 900; letter-spacing: 0.02em; line-height: 1.1;
+  color: #ffffff; -webkit-text-stroke: 2px #141414; paint-order: stroke fill;
+  text-shadow: 1px 1px 0 #b00020, 2px 2px 0 #b00020, 3px 3px 0 #b00020, 4px 4px 0 #141414, 5px 5px 0 #141414, 6px 8px 10px rgba(20, 20, 20, 0.35);
+}
+.adm-cue em { font-style: normal; color: #e0102f; }
+.adm-cue-caret {
+  display: inline-block; width: 0.09em; height: 0.95em; margin-left: 0.08em; vertical-align: -0.1em;
+  background: #141414; animation: adm-caret 0.9s steps(1) infinite;
+}
+@keyframes adm-caret { 50% { opacity: 0; } }
+@media (max-width: 700px) {
+  .adm-cue { top: 112px; font-size: clamp(22px, 7vw, 30px); -webkit-text-stroke-width: 1.5px; }
+}
+/* PC: the cue takes the top centre, right above the continent; the Names / Flags switch moves beside the zoom buttons */
+@media (min-width: 701px) {
+  .adm-cue { top: 12px; }
+  .adm-flip { left: auto; right: 84px; top: 16px; transform: none; }
+}

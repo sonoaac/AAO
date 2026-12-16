@@ -66,6 +66,8 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const [hint, setHint] = useState(true);
   // Names / Flags switch (12/15): the countries view shows each country's flag instead of its name
   const [flags, setFlags] = useState(() => localStorage.getItem('afroslang_map_flags') !== '0');   // flags by default (user 12/15)
+  // "Click a flag to learn" typed out above the map until the first country tap (12/15, user)
+  const [tapped, setTapped] = useState(false);
   const flipFlags = (on: boolean) => { setFlags(on); localStorage.setItem('afroslang_map_flags', on ? '1' : '0'); };
   const pos = useRef({ x: 0, y: 0 });
   const vel = useRef({ x: 0, y: 0 });
@@ -145,7 +147,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const pickCountry = (iso: string) => {
     const c = LAYOUT.countries[iso];
     if (!c) return;
-    setCountry(iso); setPicked(null); setHint(false);
+    setCountry(iso); setPicked(null); setHint(false); setTapped(true);
     const { vw, vh } = viewSize();
     const [x0, y0, x1, y1] = c.box;
     const fit = Math.min((vw * 0.7) / Math.max(0.01, x1 - x0), (vh * 0.6) / (Math.max(0.01, y1 - y0) * ASPECT));
@@ -404,6 +406,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         <button className="adm-back" onClick={showAll}>← All of Africa</button>
       )}
 
+      {far && !country && !lang && !tapped && <TypeCue key={flags ? 'f' : 'n'} words={flags ? 'flag' : 'country'} />}
       <div className="adm-flip" role="group" aria-label="Map look">
         <button className={flags ? '' : 'on'} aria-pressed={!flags} onClick={() => flipFlags(false)}>Names</button>
         <button className={flags ? 'on' : ''} aria-pressed={flags} onClick={() => flipFlags(true)}>Flags</button>
@@ -452,5 +455,29 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         </div>
       )}
     </section>
+  );
+}
+
+/** "Click a flag to learn", typed letter by letter in chunky white / red / black 3D letters. */
+function TypeCue({ words }: { words: string }) {
+  const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
+  const before = `${touch ? 'Tap' : 'Click'} a `, after = ' to learn';
+  const full = before + words + after;
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setN(full.length); return; }
+    const id = window.setInterval(() => setN(k => (k >= full.length ? (window.clearInterval(id), k) : k + 1)), 75);
+    return () => window.clearInterval(id);
+  }, [full]);
+  const a = before.length, b = a + words.length;
+  return (
+    <div className="adm-cue" role="status" aria-label={full}>
+      <span aria-hidden="true">
+        {full.slice(0, Math.min(n, a))}
+        {n > a && <em>{full.slice(a, Math.min(n, b))}</em>}
+        {n > b && full.slice(b, n)}
+        <i className="adm-cue-caret" />
+      </span>
+    </div>
   );
 }
