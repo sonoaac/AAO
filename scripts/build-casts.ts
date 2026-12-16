@@ -15,7 +15,7 @@ import { getStagesForLanguage } from '../src/data/lessons';
 import { wordsOf } from '../src/data/langWords';
 import { packOf } from '../src/features/langpack/langPack';
 
-const LANGS = ['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa'];
+const LANGS = ['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof'];
 type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 const SPRITE: Record<Role, string> = { ugo: 'talk/ugo', woman: 'talk/woman', elder: 'talk/elder', obinna: 'backdrop/dancer_a' };
 const ROTATE: Role[] = ['ugo', 'woman', 'obinna', 'woman', 'woman', 'ugo', 'elder'];   // Igbo stage 1's order, when a lesson names nobody

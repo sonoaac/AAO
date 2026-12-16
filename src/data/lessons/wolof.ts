@@ -47618,379 +47618,7599 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-6
-  // <<< new course end
-  // Stage 1, Mission 1: Basic Greetings
+  // >>> stage-7 (art/lessons/wolof_stage7.py)
   {
-    id: 'wo-vocab-1-1',
-    stageId: 'wolof-stage-1',
-    lessonNumber: 1,
-    type: 'vocabulary',
-    title: 'Basic Greetings',
-    titleFr: 'Salutations de base',
-    xpReward: 10,
-    exercises: [
+    "id": "wo-k7a-1",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tabaski: the feast of the ram",
+    "titleFr": "Tabaski : la fête du mouton",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'wo-v1-1-1',
-        type: 'multiple-choice',
-        question: 'How do you say "Hello" in Wolof?',
-        questionFr: 'Comment dit-on "Bonjour" en Wolof?',
-        correctAnswer: 'Salaam aleekum',
-        correctAnswerFr: 'Salaam aleekum',
-        options: ['Salaam aleekum', 'Ba beneen yoon', 'Baal ma', 'Fanaanal ak jàmm']
+        "id": "wo-k7a1-q1",
+        "type": "multiple-choice",
+        "question": "Once a year every family that can buys a ram, and the whole country celebrates. Which feast is it?",
+        "questionFr": "Une fois par an chaque famille qui le peut achète un mouton, et tout le pays fait la fête. Quelle fête ?",
+        "correctAnswer": "Tabaski",
+        "options": [
+          "Tabaski",
+          "Marse",
+          "Lekkool",
+          "Lopitaal"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Tey Tabaski la!",
+          "wave": true,
+          "reply": "Waaw!"
+        }
       },
       {
-        id: 'wo-v1-1-2',
-        type: 'multiple-choice',
-        question: 'What does "Salaam aleekum" mean?',
-        questionFr: 'Que signifie "Salaam aleekum"?',
-        correctAnswer: 'Hello',
-        correctAnswerFr: 'Bonjour',
-        options: ['Hello', 'Goodbye', 'Thank you', 'Please'],
-        optionsFr: ['Bonjour', 'Au revoir', 'Merci', 'S\'il vous plaît']
+        "id": "wo-k7a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tabaski\" mean?",
+        "questionFr": "Que veut dire « Tabaski » ?",
+        "correctAnswer": "Tabaski (feast of the ram)",
+        "options": [
+          "Tabaski (feast of the ram)",
+          "Sheep, ram",
+          "Boubou (long robe)",
+          "Mosque"
+        ],
+        "correctAnswerFr": "Tabaski (fête du mouton)",
+        "optionsFr": [
+          "Tabaski (fête du mouton)",
+          "Mouton",
+          "Boubou",
+          "Mosquée"
+        ],
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
       },
       {
-        id: 'wo-v1-1-3',
-        type: 'type-answer',
-        question: 'Type the Wolof word for "Goodbye"',
-        questionFr: 'Tapez le mot Wolof pour "Au revoir"',
-        correctAnswer: 'Ba beneen yoon',
-        correctAnswerFr: 'Ba beneen yoon',
-        acceptedAnswers: ['Mangi dem']
+        "id": "wo-k7a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xar\" mean?",
+        "questionFr": "Que veut dire « Xar » ?",
+        "correctAnswer": "Sheep, ram",
+        "options": [
+          "Prayer",
+          "Gathering",
+          "Mosque",
+          "Sheep, ram"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Prière",
+          "Réunion, rassemblement",
+          "Mosquée",
+          "Mouton"
+        ],
+        "explain": "\"Xar\" = Sheep, ram.",
+        "explainFr": "« Xar » = Mouton."
       },
       {
-        id: 'wo-v1-1-4',
-        type: 'multiple-choice',
-        question: 'What is "Good morning" in Wolof?',
-        questionFr: 'Comment dit-on "Bonjour" (matin) en Wolof?',
-        correctAnswer: 'Jàmm nga fanaane?',
-        correctAnswerFr: 'Jàmm nga fanaane?',
-        options: ['Jàmm nga fanaane?', 'Baal ma', 'Fanaanal ak jàmm', 'Xawma']
+        "id": "wo-k7a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Dalal ak jàmm! Toogal ak ñun.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Dalal ak jàmm! Toogal ak ñun. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Maam welcomes you to the feast: sit with us.",
+        "explainFr": "Maam t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Dalal ak jàmm! Toogal ak ñun.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'wo-v1-1-5',
-        type: 'multiple-choice',
-        question: '"Nanga def?" means:',
-        questionFr: '"Nanga def?" signifie:',
-        correctAnswer: 'How are you?',
-        correctAnswerFr: 'Comment allez-vous?',
-        options: ['Hello', 'How are you?', 'Thank you', 'Goodbye'],
-        optionsFr: ['Bonjour', 'Comment allez-vous?', 'Merci', 'Au revoir']
+        "id": "wo-k7a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Julli\" mean?",
+        "questionFr": "Que veut dire « Julli » ?",
+        "correctAnswer": "Prayer",
+        "options": [
+          "Sheep, ram",
+          "Boubou (long robe)",
+          "Prayer",
+          "Tabaski (feast of the ram)"
+        ],
+        "correctAnswerFr": "Prière",
+        "optionsFr": [
+          "Mouton",
+          "Boubou",
+          "Prière",
+          "Tabaski (fête du mouton)"
+        ],
+        "explain": "\"Julli\" = Prayer.",
+        "explainFr": "« Julli » = Prière."
       },
       {
-        id: 'wo-v1-1-6',
-        type: 'type-answer',
-        question: 'Type "Thank you" in Wolof',
-        questionFr: 'Tapez "Merci" en Wolof',
-        correctAnswer: 'Jërëjëf',
-        correctAnswerFr: 'Jërëjëf',
-        acceptedAnswers: ['Jërejëf', 'Jerejef']
+        "id": "wo-k7a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jàkka\" mean?",
+        "questionFr": "Que veut dire « Jàkka » ?",
+        "correctAnswer": "Mosque",
+        "options": [
+          "Mosque",
+          "Tabaski (feast of the ram)",
+          "Sheep, ram",
+          "Boubou (long robe)"
+        ],
+        "correctAnswerFr": "Mosquée",
+        "optionsFr": [
+          "Mosquée",
+          "Tabaski (fête du mouton)",
+          "Mouton",
+          "Boubou"
+        ],
+        "explain": "\"Jàkka\" = Mosque.",
+        "explainFr": "« Jàkka » = Mosquée."
       },
       {
-        id: 'wo-v1-1-7',
-        type: 'multiple-choice',
-        question: 'What is "Please" in Wolof?',
-        questionFr: 'Comment dit-on "S\'il vous plaît" en Wolof?',
-        correctAnswer: 'Bu la neexee',
-        correctAnswerFr: 'Bu la neexee',
-        options: ['Bu la neexee', 'Fanaanal ak jàmm', 'Xawma', 'Maa ngi fi']
+        "id": "wo-k7a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mbubb\" mean?",
+        "questionFr": "Que veut dire « Mbubb » ?",
+        "correctAnswer": "Boubou (long robe)",
+        "options": [
+          "Tabaski (feast of the ram)",
+          "Prayer",
+          "Boubou (long robe)",
+          "Gathering"
+        ],
+        "correctAnswerFr": "Boubou",
+        "optionsFr": [
+          "Tabaski (fête du mouton)",
+          "Prière",
+          "Boubou",
+          "Réunion, rassemblement"
+        ],
+        "explain": "\"Mbubb\" = the long flowing robe: everyone wears a new one for Tabaski.",
+        "explainFr": "« Mbubb » = la longue robe ample : tout le monde en porte un neuf pour la Tabaski."
       },
       {
-        id: 'wo-v1-1-8',
-        type: 'multiple-choice',
-        question: 'How do you respond to "Nanga def?"?',
-        questionFr: 'Comment répondez-vous à "Nanga def?"?',
-        correctAnswer: 'Maa ngi fi',
-        correctAnswerFr: 'Maa ngi fi',
-        acceptedAnswers: ['Mangi fi'],
-        options: ['Maa ngi fi', 'Ba beneen yoon', 'Bég naa ci la xam', 'Waaw']
+        "id": "wo-k7a1-q8",
+        "type": "multiple-choice",
+        "question": "Everyone wears a new long robe for the feast. What is it?",
+        "questionFr": "Tout le monde porte une longue robe neuve pour la fête. Qu'est-ce que c'est ?",
+        "correctAnswer": "Mbubb",
+        "options": [
+          "Mbubb",
+          "Malaan",
+          "Sabar",
+          "Lampa"
+        ],
+        "explain": "\"Mbubb\" = the boubou; women often wear a matching head-tie (musóor).",
+        "explainFr": "« Mbubb » = le boubou ; les femmes portent souvent un foulard assorti (musóor)."
       },
       {
-        id: 'wo-v1-1-9',
-        type: 'type-answer',
-        question: 'Type "Excuse me" in Wolof',
-        questionFr: 'Tapez "Excusez-moi" en Wolof',
-        correctAnswer: 'Baal ma',
-        correctAnswerFr: 'Baal ma'
+        "id": "wo-k7a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaje\" mean?",
+        "questionFr": "Que veut dire « Ndaje » ?",
+        "correctAnswer": "Gathering",
+        "options": [
+          "Gathering",
+          "Tabaski (feast of the ram)",
+          "Mosque",
+          "Boubou (long robe)"
+        ],
+        "correctAnswerFr": "Réunion, rassemblement",
+        "optionsFr": [
+          "Réunion, rassemblement",
+          "Tabaski (fête du mouton)",
+          "Mosquée",
+          "Boubou"
+        ],
+        "explain": "\"Ndaje\" = Gathering.",
+        "explainFr": "« Ndaje » = Réunion, rassemblement."
       },
       {
-        id: 'wo-v1-1-10',
-        type: 'multiple-choice',
-        question: 'What is "Sorry" in Wolof?',
-        questionFr: 'Comment dit-on "Désolé" en Wolof?',
-        correctAnswer: 'Baal ma',
-        correctAnswerFr: 'Baal ma',
-        options: ['Baal ma', 'Xawma', 'Bu la neexee', 'Naka ngoon si?']
+        "id": "wo-k7a1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Boubou (long robe)\" in Wolof?",
+        "questionFr": "Comment dit-on « Boubou » en wolof ?",
+        "correctAnswer": "Mbubb",
+        "options": [
+          "Ndaje",
+          "Julli",
+          "Mbubb",
+          "Xar"
+        ],
+        "explain": "\"Mbubb\" = the long flowing robe: everyone wears a new one for Tabaski.",
+        "explainFr": "« Mbubb » = la longue robe ample : tout le monde en porte un neuf pour la Tabaski."
       },
       {
-        id: 'wo-v1-1-11',
-        type: 'multiple-choice',
-        question: 'How do you say "Nice to meet you" in Wolof?',
-        questionFr: 'Comment dit-on "Ravi de vous rencontrer" en Wolof?',
-        correctAnswer: 'Bég naa ci la xam',
-        correctAnswerFr: 'Bég naa ci la xam',
-        options: ['Bég naa ci la xam', 'Baal ma', 'Waaw', 'Salaam aleekum']
+        "id": "wo-k7a1-q11",
+        "type": "type-answer",
+        "question": "Type \"Sheep, ram\" in Wolof",
+        "questionFr": "Écris « Mouton » en wolof",
+        "correctAnswer": "Xar",
+        "explain": "\"Xar\" = Sheep, ram.",
+        "explainFr": "« Xar » = Mouton."
       },
       {
-        id: 'wo-v1-1-12',
-        type: 'type-answer',
-        question: 'Type "See you later" in Wolof',
-        questionFr: 'Tapez "À bientôt" en Wolof',
-        correctAnswer: 'Ba ci kanam',
-        correctAnswerFr: 'Ba ci kanam'
+        "id": "wo-k7a1-q12",
+        "type": "multiple-choice",
+        "question": "\"Jàkka\" means ...?",
+        "questionFr": "« Jàkka » veut dire ... ?",
+        "correctAnswer": "Mosque",
+        "options": [
+          "Mosque",
+          "Market",
+          "Drum",
+          "Flag"
+        ],
+        "correctAnswerFr": "Mosquée",
+        "optionsFr": [
+          "Mosquée",
+          "Marché",
+          "Tambour",
+          "Drapeau"
+        ]
       },
       {
-        id: 'wo-v1-1-13',
-        type: 'multiple-choice',
-        question: 'What is "You\'re welcome" in Wolof?',
-        questionFr: 'Comment dit-on "De rien" en Wolof?',
-        correctAnswer: 'Ñoo ko bokk',
-        correctAnswerFr: 'Ñoo ko bokk',
-        options: ['Ñoo ko bokk', 'Bu la neexee', 'Naka ngoon si?', 'Dégguma']
+        "id": "wo-k7a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gathering\" in Wolof?",
+        "questionFr": "Comment dit-on « Réunion, rassemblement » en wolof ?",
+        "correctAnswer": "Ndaje",
+        "options": [
+          "Ndaje",
+          "Xar",
+          "Tabaski",
+          "Jàkka"
+        ],
+        "explain": "\"Ndaje\" = Gathering.",
+        "explainFr": "« Ndaje » = Réunion, rassemblement."
       },
       {
-        id: 'wo-v1-1-14',
-        type: 'multiple-choice',
-        question: 'How do you say "Good evening" in Wolof?',
-        questionFr: 'Comment dit-on "Bonsoir" en Wolof?',
-        correctAnswer: 'Naka ngoon si?',
-        correctAnswerFr: 'Naka ngoon si?',
-        options: ['Naka ngoon si?', 'Waaw', 'Salaam aleekum', 'Maa ngi fi']
+        "id": "wo-k7a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep, ram\" in Wolof?",
+        "questionFr": "Comment dit-on « Mouton » en wolof ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Tabaski",
+          "Ndaje",
+          "Jàkka",
+          "Xar"
+        ],
+        "explain": "\"Xar\" = Sheep, ram.",
+        "explainFr": "« Xar » = Mouton."
       },
       {
-        id: 'wo-v1-1-15',
-        type: 'type-answer',
-        question: 'Type "Good night" in Wolof',
-        questionFr: 'Tapez "Bonne nuit" en Wolof',
-        correctAnswer: 'Fanaanal ak jàmm',
-        correctAnswerFr: 'Fanaanal ak jàmm'
+        "id": "wo-k7a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mosque\" in Wolof?",
+        "questionFr": "Comment dit-on « Mosquée » en wolof ?",
+        "correctAnswer": "Jàkka",
+        "options": [
+          "Julli",
+          "Jàkka",
+          "Tabaski",
+          "Xar"
+        ],
+        "explain": "\"Jàkka\" = Mosque.",
+        "explainFr": "« Jàkka » = Mosquée."
       },
       {
-        id: 'wo-v1-1-16',
-        type: 'multiple-choice',
-        question: 'What is "Yes" in Wolof?',
-        questionFr: 'Comment dit-on "Oui" en Wolof?',
-        correctAnswer: 'Waaw',
-        correctAnswerFr: 'Waaw',
-        options: ['Waaw', 'Ñoo ko bokk', 'Dégguma', 'Jërëjëf']
+        "id": "wo-k7a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Jógal! Julli gi dina tàmbali.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Jógal! Julli gi dina tàmbali. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "\"Julli gi dina tàmbali\" = the prayer will start: stand.",
+        "explainFr": "« Julli gi dina tàmbali » = la prière va commencer : lève-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal! Julli gi dina tàmbali.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
       },
       {
-        id: 'wo-v1-1-17',
-        type: 'multiple-choice',
-        question: 'How do you say "No" in Wolof?',
-        questionFr: 'Comment dit-on "Non" en Wolof?',
-        correctAnswer: 'Déedéet',
-        correctAnswerFr: 'Déedéet',
-        options: ['Déedéet', 'Salaam aleekum', 'Maa ngi fi', 'Naka ngoon si?']
+        "id": "wo-k7a1-q17",
+        "type": "type-answer",
+        "question": "Type \"Tabaski (feast of the ram)\" in Wolof",
+        "questionFr": "Écris « Tabaski (fête du mouton) » en wolof",
+        "correctAnswer": "Tabaski",
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
       },
       {
-        id: 'wo-v1-1-18',
-        type: 'type-answer',
-        question: 'Type "Maybe" in Wolof',
-        questionFr: 'Tapez "Peut-être" en Wolof',
-        correctAnswer: 'Xéy na',
-        correctAnswerFr: 'Xéy na'
+        "id": "wo-k7a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer\" in Wolof?",
+        "questionFr": "Comment dit-on « Prière » en wolof ?",
+        "correctAnswer": "Julli",
+        "options": [
+          "Xar",
+          "Tabaski",
+          "Julli",
+          "Jàkka"
+        ],
+        "explain": "\"Julli\" = Prayer.",
+        "explainFr": "« Julli » = Prière."
       },
       {
-        id: 'wo-v1-1-19',
-        type: 'multiple-choice',
-        question: 'What is "I don\'t understand" in Wolof?',
-        questionFr: 'Comment dit-on "Je ne comprends pas" en Wolof?',
-        correctAnswer: 'Dégguma',
-        correctAnswerFr: 'Dégguma',
-        options: ['Dégguma', 'Xéy na', 'Jërëjëf', 'Ba ci kanam']
+        "id": "wo-k7a1-q19",
+        "type": "multiple-choice",
+        "question": "Families look for this animal weeks before the feast. Which one?",
+        "questionFr": "Les familles cherchent cet animal des semaines avant la fête. Lequel ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Xar",
+          "Bey",
+          "Ginaar",
+          "Xaj"
+        ]
       },
       {
-        id: 'wo-v1-1-20',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t know" in Wolof?',
-        questionFr: 'Comment dit-on "Je ne sais pas" en Wolof?',
-        correctAnswer: 'Xawma',
-        correctAnswerFr: 'Xawma',
-        options: ['Xawma', 'Maa ngi fi', 'Naka ngoon si?', 'Dégguma']
+        "id": "wo-k7a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tabaski (feast of the ram)\" in Wolof?",
+        "questionFr": "Comment dit-on « Tabaski (fête du mouton) » en wolof ?",
+        "correctAnswer": "Tabaski",
+        "options": [
+          "Xar",
+          "Julli",
+          "Tabaski",
+          "Jàkka"
+        ],
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
       }
     ]
   },
-  // Stage 1, Mission 2: Common Phrases
   {
-    id: 'wo-vocab-1-2',
-    stageId: 'wolof-stage-1',
-    lessonNumber: 2,
-    type: 'vocabulary',
-    title: 'Common Phrases',
-    titleFr: 'Phrases courantes',
-    xpReward: 10,
-    exercises: [
+    "id": "wo-k7a-2",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sabar: music and dance",
+    "titleFr": "Sabar : musique et danse",
+    "xpReward": 15,
+    "exercises": [
       {
-        id: 'wo-v1-2-1',
-        type: 'multiple-choice',
-        question: 'How do you say "What is your name?" in Wolof?',
-        questionFr: 'Comment dit-on "Comment vous appelez-vous?" en Wolof?',
-        correctAnswer: 'Naka nga tudd?',
-        correctAnswerFr: 'Naka nga tudd?',
-        options: ['Naka nga tudd?', 'Ban liggéey ngay def?', 'Ndax mën nga ma dimbali?', 'Dégg naa']
+        "id": "wo-k7a2-q1",
+        "type": "multiple-choice",
+        "question": "Mbaye plays it with one hand and a stick, and the dancers go wild. What is it?",
+        "questionFr": "Mbaye en joue d'une main et d'une baguette, et les danseurs s'enflamment. Qu'est-ce que c'est ?",
+        "correctAnswer": "Sabar",
+        "options": [
+          "Sabar",
+          "Mbubb",
+          "Jàkka",
+          "Cin"
+        ]
       },
       {
-        id: 'wo-v1-2-2',
-        type: 'type-answer',
-        question: 'Type "My name is..." in Wolof',
-        questionFr: 'Tapez "Je m\'appelle..." en Wolof',
-        correctAnswer: 'Maa ngi tudd...',
-        correctAnswerFr: 'Maa ngi tudd...'
+        "id": "wo-k7a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum and dance",
+        "options": [
+          "Clap your hands",
+          "Sabar drum and dance",
+          "To dance",
+          "Play the sabar"
+        ],
+        "correctAnswerFr": "Tambour et danse sabar",
+        "optionsFr": [
+          "Taper des mains",
+          "Tambour et danse sabar",
+          "Danser",
+          "Jouer du sabar"
+        ],
+        "explain": "\"Sabar\" = the drum played with one hand and one stick, and the fast dance that goes with it.",
+        "explainFr": "« Sabar » = le tambour joué d'une main et d'une baguette, et la danse rapide qui l'accompagne."
       },
       {
-        id: 'wo-v1-2-3',
-        type: 'multiple-choice',
-        question: 'What is "Where are you from?" in Wolof?',
-        questionFr: 'Comment dit-on "D\'où venez-vous?" en Wolof?',
-        correctAnswer: 'Fan nga jóge?',
-        correctAnswerFr: 'Fan nga jóge?',
-        options: ['Fan nga jóge?', 'Maa ngi jóge...', 'Ban liggéey ngay def?', 'Ndax mën nga ma dimbali?']
+        "id": "wo-k7a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tëgg sabar\" mean?",
+        "questionFr": "Que veut dire « Tëgg sabar » ?",
+        "correctAnswer": "Play the sabar",
+        "options": [
+          "Song; to sing",
+          "To dance",
+          "Play the sabar",
+          "Sabar drum and dance"
+        ],
+        "correctAnswerFr": "Jouer du sabar",
+        "optionsFr": [
+          "Chant ; chanter",
+          "Danser",
+          "Jouer du sabar",
+          "Tambour et danse sabar"
+        ],
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
       },
       {
-        id: 'wo-v1-2-4',
-        type: 'type-answer',
-        question: 'Type "I am from..." in Wolof',
-        questionFr: 'Tapez "Je viens de..." en Wolof',
-        correctAnswer: 'Maa ngi jóge...',
-        correctAnswerFr: 'Maa ngi jóge...'
+        "id": "wo-k7a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Fecc! Fecc ak ñun!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Fecc! Fecc ak ñun! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Fecc ak ñun\" = dance with us.",
+        "explainFr": "« Fecc ak ñun » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Fecc! Fecc ak ñun!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'wo-v1-2-5',
-        type: 'multiple-choice',
-        question: 'How do you say "How old are you?" in Wolof?',
-        questionFr: 'Comment dit-on "Quel âge avez-vous?" en Wolof?',
-        correctAnswer: 'Ñaata at nga am?',
-        correctAnswerFr: 'Ñaata at nga am?',
-        options: ['Ñaata at nga am?', 'Waxal ndànk', 'Fan nga jóge?', 'Ban liggéey ngay def?']
+        "id": "wo-k7a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fecc\" mean?",
+        "questionFr": "Que veut dire « Fecc » ?",
+        "correctAnswer": "To dance",
+        "options": [
+          "Song; to sing",
+          "Joy",
+          "To dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Danser",
+        "optionsFr": [
+          "Chant ; chanter",
+          "Joie",
+          "Danser",
+          "Taper des mains"
+        ],
+        "explain": "\"Fecc\" = To dance.",
+        "explainFr": "« Fecc » = Danser."
       },
       {
-        id: 'wo-v1-2-6',
-        type: 'type-answer',
-        question: 'Type "I am ... years old" in Wolof',
-        questionFr: 'Tapez "J\'ai ... ans" en Wolof',
-        correctAnswer: 'Am naa ... at',
-        correctAnswerFr: 'Am naa ... at'
+        "id": "wo-k7a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Woy\" mean?",
+        "questionFr": "Que veut dire « Woy » ?",
+        "correctAnswer": "Song; to sing",
+        "options": [
+          "Clap your hands",
+          "Song; to sing",
+          "Sabar drum and dance",
+          "Play the sabar"
+        ],
+        "correctAnswerFr": "Chant ; chanter",
+        "optionsFr": [
+          "Taper des mains",
+          "Chant ; chanter",
+          "Tambour et danse sabar",
+          "Jouer du sabar"
+        ],
+        "explain": "\"Woy\" = Song; to sing.",
+        "explainFr": "« Woy » = Chant ; chanter."
       },
       {
-        id: 'wo-v1-2-7',
-        type: 'multiple-choice',
-        question: 'What is "Where do you live?" in Wolof?',
-        questionFr: 'Comment dit-on "Où habitez-vous?" en Wolof?',
-        correctAnswer: 'Fan nga dëkk?',
-        correctAnswerFr: 'Fan nga dëkk?',
-        options: ['Fan nga dëkk?', 'Waxuma Wolof bu baax', 'Waxal ndànk', 'Fan nga jóge?']
+        "id": "wo-k7a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tàccu\" mean?",
+        "questionFr": "Que veut dire « Tàccu » ?",
+        "correctAnswer": "Clap your hands",
+        "options": [
+          "Joy",
+          "Song; to sing",
+          "Sabar drum and dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Taper des mains",
+        "optionsFr": [
+          "Joie",
+          "Chant ; chanter",
+          "Tambour et danse sabar",
+          "Taper des mains"
+        ],
+        "explain": "\"Tàccu\" = Clap your hands.",
+        "explainFr": "« Tàccu » = Taper des mains."
       },
       {
-        id: 'wo-v1-2-8',
-        type: 'type-answer',
-        question: 'Type "I live in..." in Wolof',
-        questionFr: 'Tapez "J\'habite à..." en Wolof',
-        correctAnswer: 'Maa ngi dëkk...',
-        correctAnswerFr: 'Maa ngi dëkk...'
+        "id": "wo-k7a2-q8",
+        "type": "multiple-choice",
+        "question": "\"Woy\" means ...?",
+        "questionFr": "« Woy » veut dire ... ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Song",
+          "Drum",
+          "Flag",
+          "Robe"
+        ],
+        "correctAnswerFr": "Chant",
+        "optionsFr": [
+          "Chant",
+          "Tambour",
+          "Drapeau",
+          "Boubou"
+        ]
       },
       {
-        id: 'wo-v1-2-9',
-        type: 'multiple-choice',
-        question: 'How do you say "What do you do?" in Wolof?',
-        questionFr: 'Comment dit-on "Que faites-vous?" en Wolof?',
-        correctAnswer: 'Ban liggéey ngay def?',
-        correctAnswerFr: 'Ban liggéey ngay def?',
-        options: ['Ban liggéey ngay def?', 'Fan nga dëkk?', 'Waxuma Wolof bu baax', 'Waxal ndànk']
+        "id": "wo-k7a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Mbég\" mean?",
+        "questionFr": "Que veut dire « Mbég » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "Play the sabar",
+          "Song; to sing",
+          "Sabar drum and dance",
+          "Joy"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Jouer du sabar",
+          "Chant ; chanter",
+          "Tambour et danse sabar",
+          "Joie"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
       },
       {
-        id: 'wo-v1-2-10',
-        type: 'type-answer',
-        question: 'Type "I am a student" in Wolof',
-        questionFr: 'Tapez "Je suis étudiant" en Wolof',
-        correctAnswer: 'Ndongo laa',
-        correctAnswerFr: 'Ndongo laa'
+        "id": "wo-k7a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the sabar\" in Wolof?",
+        "questionFr": "Comment dit-on « Jouer du sabar » en wolof ?",
+        "correctAnswer": "Tëgg sabar",
+        "options": [
+          "Tëgg sabar",
+          "Fecc",
+          "Sabar",
+          "Tàccu"
+        ],
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
       },
       {
-        id: 'wo-v1-2-11',
-        type: 'multiple-choice',
-        question: 'What is "I am learning Wolof" in Wolof?',
-        questionFr: 'Comment dit-on "J\'apprends le Wolof" en Wolof?',
-        correctAnswer: 'Maa ngi jàng Wolof',
-        correctAnswerFr: 'Maa ngi jàng Wolof',
-        options: ['Maa ngi jàng Wolof', 'Maa ngi tudd...', 'Fan nga dëkk?', 'Waxuma Wolof bu baax']
+        "id": "wo-k7a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Song; to sing\" in Wolof?",
+        "questionFr": "Comment dit-on « Chant ; chanter » en wolof ?",
+        "correctAnswer": "Woy",
+        "options": [
+          "Sabar",
+          "Woy",
+          "Fecc",
+          "Mbég"
+        ],
+        "explain": "\"Woy\" = Song; to sing.",
+        "explainFr": "« Woy » = Chant ; chanter."
       },
       {
-        id: 'wo-v1-2-12',
-        type: 'type-answer',
-        question: 'Type "I speak a little Wolof" in Wolof',
-        questionFr: 'Tapez "Je parle un peu Wolof" en Wolof',
-        correctAnswer: 'Damay wax Wolof tuuti',
-        correctAnswerFr: 'Damay wax Wolof tuuti'
+        "id": "wo-k7a2-q12",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Demal ci ndeyjoor, Mbaye ngi tëgg sabar!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Demal ci ndeyjoor, Mbaye ngi tëgg sabar! »",
+        "correctAnswer": "Go right",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Go right, Mbaye is drumming.",
+        "explainFr": "Va à droite, Mbaye joue du sabar.",
+        "act": {
+          "scene": "obi",
+          "line": "Demal ci ndeyjoor, Mbaye ngi tëgg sabar!",
+          "npc": "obinna"
+        }
       },
       {
-        id: 'wo-v1-2-13',
-        type: 'multiple-choice',
-        question: 'How do you say "I don\'t speak Wolof well" in Wolof?',
-        questionFr: 'Comment dit-on "Je ne parle pas bien Wolof" en Wolof?',
-        correctAnswer: 'Waxuma Wolof bu baax',
-        correctAnswerFr: 'Waxuma Wolof bu baax',
-        options: ['Waxuma Wolof bu baax', 'Ndax mën nga ko waxaat?', 'Maa ngi tudd...', 'Fan nga dëkk?']
+        "id": "wo-k7a2-q13",
+        "type": "type-answer",
+        "question": "Type \"Play the sabar\" in Wolof",
+        "questionFr": "Écris « Jouer du sabar » en wolof",
+        "correctAnswer": "Tëgg sabar",
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
       },
       {
-        id: 'wo-v1-2-14',
-        type: 'type-answer',
-        question: 'Type "Can you help me?" in Wolof',
-        questionFr: 'Tapez "Pouvez-vous m\'aider?" en Wolof',
-        correctAnswer: 'Ndax mën nga ma dimbali?',
-        correctAnswerFr: 'Ndax mën nga ma dimbali?'
+        "id": "wo-k7a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sabar drum and dance\" in Wolof?",
+        "questionFr": "Comment dit-on « Tambour et danse sabar » en wolof ?",
+        "correctAnswer": "Sabar",
+        "options": [
+          "Fecc",
+          "Sabar",
+          "Tàccu",
+          "Tëgg sabar"
+        ],
+        "explain": "\"Sabar\" = the drum played with one hand and one stick, and the fast dance that goes with it.",
+        "explainFr": "« Sabar » = le tambour joué d'une main et d'une baguette, et la danse rapide qui l'accompagne."
       },
       {
-        id: 'wo-v1-2-15',
-        type: 'multiple-choice',
-        question: 'What is "Of course" in Wolof?',
-        questionFr: 'Comment dit-on "Bien sûr" en Wolof?',
-        correctAnswer: 'Waaw kay',
-        correctAnswerFr: 'Waaw kay',
-        options: ['Waaw kay', 'Maa ngi jàng Wolof', 'Ndax mën nga ko waxaat?', 'Maa ngi tudd...']
+        "id": "wo-k7a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dance\" in Wolof?",
+        "questionFr": "Comment dit-on « Danser » en wolof ?",
+        "correctAnswer": "Fecc",
+        "options": [
+          "Mbég",
+          "Tëgg sabar",
+          "Woy",
+          "Fecc"
+        ],
+        "explain": "\"Fecc\" = To dance.",
+        "explainFr": "« Fecc » = Danser."
       },
       {
-        id: 'wo-v1-2-16',
-        type: 'multiple-choice',
-        question: 'How do you say "I need help" in Wolof?',
-        questionFr: 'Comment dit-on "J\'ai besoin d\'aide" en Wolof?',
-        correctAnswer: 'Soxla naa ndimbal',
-        correctAnswerFr: 'Soxla naa ndimbal',
-        options: ['Soxla naa ndimbal', 'Dégg naa', 'Maa ngi jóge...', 'Ban liggéey ngay def?']
+        "id": "wo-k7a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Nanu woy! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Nanu woy! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "\"Nanu woy\" = let us sing: sit down for the song.",
+        "explainFr": "« Nanu woy » = chantons : assieds-toi pour le chant.",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu woy! Toogal.",
+          "npc": "elder"
+        }
       },
       {
-        id: 'wo-v1-2-17',
-        type: 'type-answer',
-        question: 'Type "Can you repeat that?" in Wolof',
-        questionFr: 'Tapez "Pouvez-vous répéter?" en Wolof',
-        correctAnswer: 'Ndax mën nga ko waxaat?',
-        correctAnswerFr: 'Ndax mën nga ko waxaat?'
+        "id": "wo-k7a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Sabar drum and dance\" in Wolof",
+        "questionFr": "Écris « Tambour et danse sabar » en wolof",
+        "correctAnswer": "Sabar",
+        "explain": "\"Sabar\" = the drum played with one hand and one stick, and the fast dance that goes with it.",
+        "explainFr": "« Sabar » = le tambour joué d'une main et d'une baguette, et la danse rapide qui l'accompagne."
       },
       {
-        id: 'wo-v1-2-18',
-        type: 'multiple-choice',
-        question: 'What is "Speak slowly" in Wolof?',
-        questionFr: 'Comment dit-on "Parlez lentement" en Wolof?',
-        correctAnswer: 'Waxal ndànk',
-        correctAnswerFr: 'Waxal ndànk',
-        options: ['Waxal ndànk', 'Waxuma Wolof bu baax', 'Dégg naa', 'Maa ngi jóge...']
+        "id": "wo-k7a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Wolof?",
+        "questionFr": "Comment dit-on « Taper des mains » en wolof ?",
+        "correctAnswer": "Tàccu",
+        "options": [
+          "Tàccu",
+          "Tëgg sabar",
+          "Woy",
+          "Fecc"
+        ],
+        "explain": "\"Tàccu\" = Clap your hands.",
+        "explainFr": "« Tàccu » = Taper des mains."
       },
       {
-        id: 'wo-v1-2-19',
-        type: 'type-answer',
-        question: 'Type "I understand" in Wolof',
-        questionFr: 'Tapez "Je comprends" en Wolof',
-        correctAnswer: 'Dégg naa',
-        correctAnswerFr: 'Dégg naa'
+        "id": "wo-k7a2-q19",
+        "type": "type-answer",
+        "question": "Say \"play the sabar\".",
+        "questionFr": "Dis « jouer du sabar ».",
+        "correctAnswer": "Tëgg sabar"
       },
       {
-        id: 'wo-v1-2-20',
-        type: 'multiple-choice',
-        question: 'How do you say "That\'s correct" in Wolof?',
-        questionFr: 'Comment dit-on "C\'est correct" en Wolof?',
-        correctAnswer: 'Dëgg la',
-        correctAnswerFr: 'Dëgg la',
-        options: ['Dëgg la', 'Maa ngi dëkk...', 'Waxuma Wolof bu baax', 'Waxal ndànk']
+        "id": "wo-k7a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Wolof?",
+        "questionFr": "Comment dit-on « Joie » en wolof ?",
+        "correctAnswer": "Mbég",
+        "options": [
+          "Mbég",
+          "Tëgg sabar",
+          "Fecc",
+          "Sabar"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
       }
     ]
-  }
+  },
+  {
+    "id": "wo-k7a-3",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Dewenati! Feast wishes",
+    "titleFr": "Dewenati ! Les vœux de fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7a3-q1",
+        "type": "multiple-choice",
+        "question": "Maam greets you on the feast day: \"Dewenati!\" What do you answer?",
+        "questionFr": "Maam te salue le jour de fête : « Dewenati ! » Que réponds-tu ?",
+        "correctAnswer": "Dewenati ak jàmm",
+        "options": [
+          "Dewenati ak jàmm",
+          "Jërëjëf lool",
+          "Fanaanal jàmm",
+          "Dem ak jàmm"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dewenati!",
+          "wave": true,
+          "reply": "Dewenati ak jàmm!"
+        }
+      },
+      {
+        "id": "wo-k7a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dewenati\" mean?",
+        "questionFr": "Que veut dire « Dewenati » ?",
+        "correctAnswer": "Happy feast (may we see next year)",
+        "options": [
+          "Well done",
+          "I forgive you",
+          "Blessing",
+          "Happy feast (may we see next year)"
+        ],
+        "correctAnswerFr": "Bonne fête (à l'année prochaine)",
+        "optionsFr": [
+          "Bravo",
+          "Je te pardonne",
+          "Bénédiction",
+          "Bonne fête (à l'année prochaine)"
+        ],
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dewenati ak jàmm\" mean?",
+        "questionFr": "Que veut dire « Dewenati ak jàmm » ?",
+        "correctAnswer": "And next year in peace",
+        "options": [
+          "Happy feast (may we see next year)",
+          "Blessing",
+          "I forgive you",
+          "And next year in peace"
+        ],
+        "correctAnswerFr": "Et l'an prochain en paix",
+        "optionsFr": [
+          "Bonne fête (à l'année prochaine)",
+          "Bénédiction",
+          "Je te pardonne",
+          "Et l'an prochain en paix"
+        ],
+        "explain": "\"Dewenati ak jàmm\" = And next year in peace.",
+        "explainFr": "« Dewenati ak jàmm » = Et l'an prochain en paix."
+      },
+      {
+        "id": "wo-k7a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma àq\" mean?",
+        "questionFr": "Que veut dire « Baal ma àq » ?",
+        "correctAnswer": "Forgive me my wrongs",
+        "options": [
+          "I forgive you",
+          "Blessing",
+          "Well done",
+          "Forgive me my wrongs"
+        ],
+        "correctAnswerFr": "Pardonne-moi mes torts",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bénédiction",
+          "Bravo",
+          "Pardonne-moi mes torts"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Def nga ko bu baax! Kaay fii!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Def nga ko bu baax! Kaay fii! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mbaye drummed well: come and congratulate him.",
+        "explainFr": "Mbaye a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Def nga ko bu baax! Kaay fii!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baal naa la\" mean?",
+        "questionFr": "Que veut dire « Baal naa la » ?",
+        "correctAnswer": "I forgive you",
+        "options": [
+          "Happy feast (may we see next year)",
+          "And next year in peace",
+          "I forgive you",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Je te pardonne",
+        "optionsFr": [
+          "Bonne fête (à l'année prochaine)",
+          "Et l'an prochain en paix",
+          "Je te pardonne",
+          "Bénédiction"
+        ],
+        "explain": "\"Baal naa la\" = I forgive you.",
+        "explainFr": "« Baal naa la » = Je te pardonne."
+      },
+      {
+        "id": "wo-k7a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Def nga ko bu baax\" mean?",
+        "questionFr": "Que veut dire « Def nga ko bu baax » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Forgive me my wrongs",
+          "Well done",
+          "Blessing",
+          "I forgive you"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Pardonne-moi mes torts",
+          "Bravo",
+          "Bénédiction",
+          "Je te pardonne"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done.",
+        "explainFr": "« Def nga ko bu baax » = Bravo."
+      },
+      {
+        "id": "wo-k7a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Barke\" mean?",
+        "questionFr": "Que veut dire « Barke » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "And next year in peace",
+          "Forgive me my wrongs",
+          "Happy feast (may we see next year)",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Et l'an prochain en paix",
+          "Pardonne-moi mes torts",
+          "Bonne fête (à l'année prochaine)",
+          "Bénédiction"
+        ],
+        "explain": "\"Barke\" = Blessing.",
+        "explainFr": "« Barke » = Bénédiction."
+      },
+      {
+        "id": "wo-k7a3-q9",
+        "type": "multiple-choice",
+        "question": "On the feast morning Awa says to you \"Baal ma àq.\" What does she ask?",
+        "questionFr": "Le matin de la fête Awa te dit « Baal ma àq. » Que demande-t-elle ?",
+        "correctAnswer": "To forgive her wrongs",
+        "options": [
+          "To forgive her wrongs",
+          "To give her money",
+          "To dance with her",
+          "To go home"
+        ],
+        "correctAnswerFr": "De lui pardonner ses torts",
+        "optionsFr": [
+          "De lui pardonner ses torts",
+          "De lui donner de l'argent",
+          "De danser avec elle",
+          "De rentrer"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Baal ma àq.",
+          "reply": "Baal naa la!"
+        }
+      },
+      {
+        "id": "wo-k7a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy feast (may we see next year)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bonne fête (à l'année prochaine) » en wolof ?",
+        "correctAnswer": "Dewenati",
+        "options": [
+          "Baal ma àq",
+          "Dewenati ak jàmm",
+          "Dewenati",
+          "Baal naa la"
+        ],
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo » en wolof ?",
+        "correctAnswer": "Def nga ko bu baax",
+        "options": [
+          "Barke",
+          "Def nga ko bu baax",
+          "Baal ma àq",
+          "Dewenati ak jàmm"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done.",
+        "explainFr": "« Def nga ko bu baax » = Bravo."
+      },
+      {
+        "id": "wo-k7a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Happy feast (may we see next year)\" in Wolof",
+        "questionFr": "Écris « Bonne fête (à l'année prochaine) » en wolof",
+        "correctAnswer": "Dewenati",
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a3-q13",
+        "type": "multiple-choice",
+        "question": "Maam: \"Yàlla na la Yàlla may barke!\" What does he give you?",
+        "questionFr": "Maam : « Yàlla na la Yàlla may barke ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "wo-k7a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I forgive you\" in Wolof?",
+        "questionFr": "Comment dit-on « Je te pardonne » en wolof ?",
+        "correctAnswer": "Baal naa la",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Def nga ko bu baax",
+          "Dewenati"
+        ],
+        "explain": "\"Baal naa la\" = I forgive you.",
+        "explainFr": "« Baal naa la » = Je te pardonne."
+      },
+      {
+        "id": "wo-k7a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"And next year in peace\" in Wolof?",
+        "questionFr": "Comment dit-on « Et l'an prochain en paix » en wolof ?",
+        "correctAnswer": "Dewenati ak jàmm",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Dewenati ak jàmm",
+          "Baal ma àq"
+        ],
+        "explain": "\"Dewenati ak jàmm\" = And next year in peace.",
+        "explainFr": "« Dewenati ak jàmm » = Et l'an prochain en paix."
+      },
+      {
+        "id": "wo-k7a3-q16",
+        "type": "type-answer",
+        "question": "Type \"And next year in peace\" in Wolof",
+        "questionFr": "Écris « Et l'an prochain en paix » en wolof",
+        "correctAnswer": "Dewenati ak jàmm",
+        "explain": "\"Dewenati ak jàmm\" = And next year in peace.",
+        "explainFr": "« Dewenati ak jàmm » = Et l'an prochain en paix."
+      },
+      {
+        "id": "wo-k7a3-q17",
+        "type": "type-answer",
+        "question": "Wish everyone a happy feast.",
+        "questionFr": "Souhaite une bonne fête à tous.",
+        "correctAnswer": "Dewenati"
+      },
+      {
+        "id": "wo-k7a3-q18",
+        "type": "type-answer",
+        "question": "Type \"Forgive me my wrongs\" in Wolof",
+        "questionFr": "Écris « Pardonne-moi mes torts » en wolof",
+        "correctAnswer": "Baal ma àq",
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Wolof?",
+        "questionFr": "Comment dit-on « Bénédiction » en wolof ?",
+        "correctAnswer": "Barke",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Baal ma àq",
+          "Def nga ko bu baax"
+        ],
+        "explain": "\"Barke\" = Blessing.",
+        "explainFr": "« Barke » = Bénédiction."
+      },
+      {
+        "id": "wo-k7a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me my wrongs\" in Wolof?",
+        "questionFr": "Comment dit-on « Pardonne-moi mes torts » en wolof ?",
+        "correctAnswer": "Baal ma àq",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Dewenati",
+          "Baal ma àq"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7a-4",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Yàppu xar: the feast",
+    "titleFr": "Yàppu xar : le festin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7a4-q1",
+        "type": "multiple-choice",
+        "question": "The feast plate: ram meat with onions. What is it?",
+        "questionFr": "L'assiette de fête : de la viande de mouton aux oignons. Qu'est-ce ?",
+        "correctAnswer": "Yàppu xar",
+        "options": [
+          "Yàppu xar",
+          "Kafe ak mburu",
+          "Ceere",
+          "Mburu"
+        ]
+      },
+      {
+        "id": "wo-k7a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yàppu xar\" mean?",
+        "questionFr": "Que veut dire « Yàppu xar » ?",
+        "correctAnswer": "Mutton, ram meat",
+        "options": [
+          "Mutton, ram meat",
+          "Grilled meat",
+          "Share",
+          "Onion"
+        ],
+        "correctAnswerFr": "Viande de mouton",
+        "optionsFr": [
+          "Viande de mouton",
+          "Viande grillée",
+          "Partager",
+          "Oignon"
+        ],
+        "explain": "\"Yàppu xar\" = the meat of the ram: grilled, or cooked with onions and shared with neighbours and the poor.",
+        "explainFr": "« Yàppu xar » = la viande du mouton : grillée, ou cuite aux oignons et partagée avec les voisins et les pauvres."
+      },
+      {
+        "id": "wo-k7a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dibi\" mean?",
+        "questionFr": "Que veut dire « Dibi » ?",
+        "correctAnswer": "Grilled meat",
+        "options": [
+          "Onion",
+          "Hibiscus drink",
+          "Grilled meat",
+          "Share"
+        ],
+        "correctAnswerFr": "Viande grillée",
+        "optionsFr": [
+          "Oignon",
+          "Jus de bissap",
+          "Viande grillée",
+          "Partager"
+        ],
+        "explain": "\"Dibi\" = Grilled meat.",
+        "explainFr": "« Dibi » = Viande grillée."
+      },
+      {
+        "id": "wo-k7a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Soble\" mean?",
+        "questionFr": "Que veut dire « Soble » ?",
+        "correctAnswer": "Onion",
+        "options": [
+          "Onion",
+          "All of us",
+          "Mutton, ram meat",
+          "Share"
+        ],
+        "correctAnswerFr": "Oignon",
+        "optionsFr": [
+          "Oignon",
+          "Nous tous",
+          "Viande de mouton",
+          "Partager"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k7a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal matt ci safara si, nanu togg yàpp wi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal matt ci safara si, nanu togg yàpp wi. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois sur le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal matt ci safara si, nanu togg yàpp wi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k7a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Bisaab\" mean?",
+        "questionFr": "Que veut dire « Bisaab » ?",
+        "correctAnswer": "Hibiscus drink",
+        "options": [
+          "Onion",
+          "All of us",
+          "Hibiscus drink",
+          "Share"
+        ],
+        "correctAnswerFr": "Jus de bissap",
+        "optionsFr": [
+          "Oignon",
+          "Nous tous",
+          "Jus de bissap",
+          "Partager"
+        ],
+        "explain": "\"Bisaab\" = Hibiscus drink.",
+        "explainFr": "« Bisaab » = Jus de bissap."
+      },
+      {
+        "id": "wo-k7a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bokk\" mean?",
+        "questionFr": "Que veut dire « Bokk » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Share",
+          "Onion",
+          "Grilled meat",
+          "Mutton, ram meat"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Partager",
+          "Oignon",
+          "Viande grillée",
+          "Viande de mouton"
+        ],
+        "explain": "\"Bokk\" = Share.",
+        "explainFr": "« Bokk » = Partager."
+      },
+      {
+        "id": "wo-k7a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ñun ñépp\" mean?",
+        "questionFr": "Que veut dire « Ñun ñépp » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "Grilled meat",
+          "Share",
+          "Hibiscus drink",
+          "All of us"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Viande grillée",
+          "Partager",
+          "Jus de bissap",
+          "Nous tous"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      },
+      {
+        "id": "wo-k7a4-q9",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Ñun ñépp ñu ngi ñëw! Indil ma juróom ñetti ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Ñun ñépp ñu ngi ñëw! Indil ma juróom ñetti ndab. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Everyone is coming: eight plates (\"juróom ñett\" = five and three).",
+        "explainFr": "Tout le monde vient : huit assiettes (« juróom ñett » = cinq et trois).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñun ñépp ñu ngi ñëw! Indil ma juróom ñetti ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k7a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grilled meat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viande grillée » en wolof ?",
+        "correctAnswer": "Dibi",
+        "options": [
+          "Soble",
+          "Bisaab",
+          "Yàppu xar",
+          "Dibi"
+        ],
+        "explain": "\"Dibi\" = Grilled meat.",
+        "explainFr": "« Dibi » = Viande grillée."
+      },
+      {
+        "id": "wo-k7a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Wolof?",
+        "questionFr": "Comment dit-on « Partager » en wolof ?",
+        "correctAnswer": "Bokk",
+        "options": [
+          "Bisaab",
+          "Bokk",
+          "Yàppu xar",
+          "Soble"
+        ],
+        "explain": "\"Bokk\" = Share.",
+        "explainFr": "« Bokk » = Partager."
+      },
+      {
+        "id": "wo-k7a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mutton, ram meat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viande de mouton » en wolof ?",
+        "correctAnswer": "Yàppu xar",
+        "options": [
+          "Bisaab",
+          "Yàppu xar",
+          "Bokk",
+          "Soble"
+        ],
+        "explain": "\"Yàppu xar\" = the meat of the ram: grilled, or cooked with onions and shared with neighbours and the poor.",
+        "explainFr": "« Yàppu xar » = la viande du mouton : grillée, ou cuite aux oignons et partagée avec les voisins et les pauvres."
+      },
+      {
+        "id": "wo-k7a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Yàpp wi ñor na. Indil ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Yàpp wi ñor na. Indil ko. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the meat.",
+        "explainFr": "Apporte la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Yàpp wi ñor na. Indil ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Wolof?",
+        "questionFr": "Comment dit-on « Nous tous » en wolof ?",
+        "correctAnswer": "Ñun ñépp",
+        "options": [
+          "Dibi",
+          "Soble",
+          "Yàppu xar",
+          "Ñun ñépp"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      },
+      {
+        "id": "wo-k7a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Onion\" in Wolof",
+        "questionFr": "Écris « Oignon » en wolof",
+        "correctAnswer": "Soble",
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k7a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Grilled meat\" in Wolof",
+        "questionFr": "Écris « Viande grillée » en wolof",
+        "correctAnswer": "Dibi",
+        "explain": "\"Dibi\" = Grilled meat.",
+        "explainFr": "« Dibi » = Viande grillée."
+      },
+      {
+        "id": "wo-k7a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Kaay lekk! Ñun ñépp!\"",
+        "questionFr": "Fais ce que demande Awa : « Kaay lekk! Ñun ñépp! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "The feast: all of us, come and eat!",
+        "explainFr": "Le festin : nous tous, venez manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaay lekk! Ñun ñépp!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7a4-q18",
+        "type": "type-answer",
+        "question": "Type \"Mutton, ram meat\" in Wolof",
+        "questionFr": "Écris « Viande de mouton » en wolof",
+        "correctAnswer": "Yàppu xar",
+        "explain": "\"Yàppu xar\" = the meat of the ram: grilled, or cooked with onions and shared with neighbours and the poor.",
+        "explainFr": "« Yàppu xar » = la viande du mouton : grillée, ou cuite aux oignons et partagée avec les voisins et les pauvres."
+      },
+      {
+        "id": "wo-k7a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hibiscus drink\" in Wolof?",
+        "questionFr": "Comment dit-on « Jus de bissap » en wolof ?",
+        "correctAnswer": "Bisaab",
+        "options": [
+          "Dibi",
+          "Yàppu xar",
+          "Bisaab",
+          "Ñun ñépp"
+        ],
+        "explain": "\"Bisaab\" = Hibiscus drink.",
+        "explainFr": "« Bisaab » = Jus de bissap."
+      },
+      {
+        "id": "wo-k7a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Onion\" in Wolof?",
+        "questionFr": "Comment dit-on « Oignon » en wolof ?",
+        "correctAnswer": "Soble",
+        "options": [
+          "Soble",
+          "Dibi",
+          "Bokk",
+          "Ñun ñépp"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7a-5",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the festival chest",
+    "titleFr": "Révision : le coffre de la fête",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Dalal ak jàmm! Toogal ak ñun.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Dalal ak jàmm! Toogal ak ñun. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Maam welcomes you to the feast: sit with us.",
+        "explainFr": "Maam t'accueille à la fête : assieds-toi avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Dalal ak jàmm! Toogal ak ñun.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7a5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Fecc! Fecc ak ñun!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Fecc! Fecc ak ñun! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "\"Fecc ak ñun\" = dance with us.",
+        "explainFr": "« Fecc ak ñun » = danse avec nous.",
+        "act": {
+          "scene": "obi",
+          "line": "Fecc! Fecc ak ñun!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7a5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the sabar\" in Wolof?",
+        "questionFr": "Comment dit-on « Jouer du sabar » en wolof ?",
+        "correctAnswer": "Tëgg sabar",
+        "options": [
+          "Tëgg sabar",
+          "Fecc",
+          "Sabar",
+          "Tàccu"
+        ],
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
+      },
+      {
+        "id": "wo-k7a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gathering\" in Wolof?",
+        "questionFr": "Comment dit-on « Réunion, rassemblement » en wolof ?",
+        "correctAnswer": "Ndaje",
+        "options": [
+          "Ndaje",
+          "Xar",
+          "Tabaski",
+          "Jàkka"
+        ],
+        "explain": "\"Ndaje\" = Gathering.",
+        "explainFr": "« Ndaje » = Réunion, rassemblement."
+      },
+      {
+        "id": "wo-k7a5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dance\" in Wolof?",
+        "questionFr": "Comment dit-on « Danser » en wolof ?",
+        "correctAnswer": "Fecc",
+        "options": [
+          "Mbég",
+          "Tëgg sabar",
+          "Woy",
+          "Fecc"
+        ],
+        "explain": "\"Fecc\" = To dance.",
+        "explainFr": "« Fecc » = Danser."
+      },
+      {
+        "id": "wo-k7a5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma àq\" mean?",
+        "questionFr": "Que veut dire « Baal ma àq » ?",
+        "correctAnswer": "Forgive me my wrongs",
+        "options": [
+          "I forgive you",
+          "Blessing",
+          "Well done",
+          "Forgive me my wrongs"
+        ],
+        "correctAnswerFr": "Pardonne-moi mes torts",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bénédiction",
+          "Bravo",
+          "Pardonne-moi mes torts"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dewenati\" mean?",
+        "questionFr": "Que veut dire « Dewenati » ?",
+        "correctAnswer": "Happy feast (may we see next year)",
+        "options": [
+          "Well done",
+          "I forgive you",
+          "Blessing",
+          "Happy feast (may we see next year)"
+        ],
+        "correctAnswerFr": "Bonne fête (à l'année prochaine)",
+        "optionsFr": [
+          "Bravo",
+          "Je te pardonne",
+          "Bénédiction",
+          "Bonne fête (à l'année prochaine)"
+        ],
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mosque\" in Wolof?",
+        "questionFr": "Comment dit-on « Mosquée » en wolof ?",
+        "correctAnswer": "Jàkka",
+        "options": [
+          "Julli",
+          "Jàkka",
+          "Tabaski",
+          "Xar"
+        ],
+        "explain": "\"Jàkka\" = Mosque.",
+        "explainFr": "« Jàkka » = Mosquée."
+      },
+      {
+        "id": "wo-k7a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Tëgg sabar\" mean?",
+        "questionFr": "Que veut dire « Tëgg sabar » ?",
+        "correctAnswer": "Play the sabar",
+        "options": [
+          "Song; to sing",
+          "To dance",
+          "Play the sabar",
+          "Sabar drum and dance"
+        ],
+        "correctAnswerFr": "Jouer du sabar",
+        "optionsFr": [
+          "Chant ; chanter",
+          "Danser",
+          "Jouer du sabar",
+          "Tambour et danse sabar"
+        ],
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
+      },
+      {
+        "id": "wo-k7a5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Def nga ko bu baax! Kaay fii!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Def nga ko bu baax! Kaay fii! »",
+        "correctAnswer": "Come here",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Viens ici",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Mbaye drummed well: come and congratulate him.",
+        "explainFr": "Mbaye a bien joué : viens le féliciter.",
+        "act": {
+          "scene": "obi",
+          "line": "Def nga ko bu baax! Kaay fii!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Soble\" mean?",
+        "questionFr": "Que veut dire « Soble » ?",
+        "correctAnswer": "Onion",
+        "options": [
+          "Onion",
+          "All of us",
+          "Mutton, ram meat",
+          "Share"
+        ],
+        "correctAnswerFr": "Oignon",
+        "optionsFr": [
+          "Oignon",
+          "Nous tous",
+          "Viande de mouton",
+          "Partager"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k7a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Share\" in Wolof?",
+        "questionFr": "Comment dit-on « Partager » en wolof ?",
+        "correctAnswer": "Bokk",
+        "options": [
+          "Bisaab",
+          "Bokk",
+          "Yàppu xar",
+          "Soble"
+        ],
+        "explain": "\"Bokk\" = Share.",
+        "explainFr": "« Bokk » = Partager."
+      },
+      {
+        "id": "wo-k7a5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo » en wolof ?",
+        "correctAnswer": "Def nga ko bu baax",
+        "options": [
+          "Barke",
+          "Def nga ko bu baax",
+          "Baal ma àq",
+          "Dewenati ak jàmm"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done.",
+        "explainFr": "« Def nga ko bu baax » = Bravo."
+      },
+      {
+        "id": "wo-k7a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Tabaski\" mean?",
+        "questionFr": "Que veut dire « Tabaski » ?",
+        "correctAnswer": "Tabaski (feast of the ram)",
+        "options": [
+          "Tabaski (feast of the ram)",
+          "Sheep, ram",
+          "Boubou (long robe)",
+          "Mosque"
+        ],
+        "correctAnswerFr": "Tabaski (fête du mouton)",
+        "optionsFr": [
+          "Tabaski (fête du mouton)",
+          "Mouton",
+          "Boubou",
+          "Mosquée"
+        ],
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
+      },
+      {
+        "id": "wo-k7a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forgive me my wrongs\" in Wolof?",
+        "questionFr": "Comment dit-on « Pardonne-moi mes torts » en wolof ?",
+        "correctAnswer": "Baal ma àq",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Dewenati",
+          "Baal ma àq"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a5-q16",
+        "type": "type-answer",
+        "question": "Type \"Onion\" in Wolof",
+        "questionFr": "Écris « Oignon » en wolof",
+        "correctAnswer": "Soble",
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k7a5-q17",
+        "type": "type-answer",
+        "question": "Type \"Play the sabar\" in Wolof",
+        "questionFr": "Écris « Jouer du sabar » en wolof",
+        "correctAnswer": "Tëgg sabar",
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
+      },
+      {
+        "id": "wo-k7a5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mutton, ram meat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viande de mouton » en wolof ?",
+        "correctAnswer": "Yàppu xar",
+        "options": [
+          "Bisaab",
+          "Yàppu xar",
+          "Bokk",
+          "Soble"
+        ],
+        "explain": "\"Yàppu xar\" = the meat of the ram: grilled, or cooked with onions and shared with neighbours and the poor.",
+        "explainFr": "« Yàppu xar » = la viande du mouton : grillée, ou cuite aux oignons et partagée avec les voisins et les pauvres."
+      },
+      {
+        "id": "wo-k7a5-q19",
+        "type": "multiple-choice",
+        "question": "\"Jàkka\" means ...?",
+        "questionFr": "« Jàkka » veut dire ... ?",
+        "correctAnswer": "Mosque",
+        "options": [
+          "Mosque",
+          "Market",
+          "Drum",
+          "Flag"
+        ],
+        "correctAnswerFr": "Mosquée",
+        "optionsFr": [
+          "Mosquée",
+          "Marché",
+          "Tambour",
+          "Drapeau"
+        ]
+      },
+      {
+        "id": "wo-k7a5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal matt ci safara si, nanu togg yàpp wi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal matt ci safara si, nanu togg yàpp wi. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Wood on the fire for the meat.",
+        "explainFr": "Du bois sur le feu pour la viande.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal matt ci safara si, nanu togg yàpp wi.",
+          "npc": "woman",
+          "put": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k7a-6",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tabaski day",
+    "titleFr": "Le jour de la Tabaski",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7a6-q1",
+        "type": "multiple-choice",
+        "question": "Tabaski morning. Awa greets you. What does she say?",
+        "questionFr": "Le matin de la Tabaski. Awa te salue. Que dit-elle ?",
+        "correctAnswer": "Dewenati!",
+        "options": [
+          "Dewenati!",
+          "Fanaanal jàmm!",
+          "Maa ngi wàcc fii!",
+          "Yombal ko!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Dewenati!",
+          "wave": true,
+          "reply": "Dewenati ak jàmm!"
+        }
+      },
+      {
+        "id": "wo-k7a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tabaski (feast of the ram)\" in Wolof?",
+        "questionFr": "Comment dit-on « Tabaski (fête du mouton) » en wolof ?",
+        "correctAnswer": "Tabaski",
+        "options": [
+          "Xar",
+          "Julli",
+          "Tabaski",
+          "Jàkka"
+        ],
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
+      },
+      {
+        "id": "wo-k7a6-q3",
+        "type": "multiple-choice",
+        "question": "Maam: \"Yàlla na la Yàlla may barke!\" What does he give you?",
+        "questionFr": "Maam : « Yàlla na la Yàlla may barke ! » Que te donne-t-il ?",
+        "correctAnswer": "A blessing",
+        "options": [
+          "A blessing",
+          "Money",
+          "A drum",
+          "Food"
+        ],
+        "correctAnswerFr": "Une bénédiction",
+        "optionsFr": [
+          "Une bénédiction",
+          "De l'argent",
+          "Un tambour",
+          "De la nourriture"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma malaan bi, tey Tabaski la!\"",
+        "questionFr": "Fais ce que demande Awa : « May ma malaan bi, tey Tabaski la! »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The malaan for the feast.",
+        "explainFr": "Le malaan pour la fête.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma malaan bi, tey Tabaski la!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum and dance",
+        "options": [
+          "Clap your hands",
+          "Sabar drum and dance",
+          "To dance",
+          "Play the sabar"
+        ],
+        "correctAnswerFr": "Tambour et danse sabar",
+        "optionsFr": [
+          "Taper des mains",
+          "Tambour et danse sabar",
+          "Danser",
+          "Jouer du sabar"
+        ],
+        "explain": "\"Sabar\" = the drum played with one hand and one stick, and the fast dance that goes with it.",
+        "explainFr": "« Sabar » = le tambour joué d'une main et d'une baguette, et la danse rapide qui l'accompagne."
+      },
+      {
+        "id": "wo-k7a6-q6",
+        "type": "multiple-choice",
+        "question": "\"Jàkka\" means ...?",
+        "questionFr": "« Jàkka » veut dire ... ?",
+        "correctAnswer": "Mosque",
+        "options": [
+          "Mosque",
+          "Market",
+          "Drum",
+          "Flag"
+        ],
+        "correctAnswerFr": "Mosquée",
+        "optionsFr": [
+          "Mosquée",
+          "Marché",
+          "Tambour",
+          "Drapeau"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Jógal! Julli gi dina tàmbali.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Jógal! Julli gi dina tàmbali. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the prayer starts.",
+        "explainFr": "Lève-toi, la prière commence.",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal! Julli gi dina tàmbali.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "wo-k7a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Wolof?",
+        "questionFr": "Comment dit-on « Bénédiction » en wolof ?",
+        "correctAnswer": "Barke",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Baal ma àq",
+          "Def nga ko bu baax"
+        ],
+        "explain": "\"Barke\" = Blessing.",
+        "explainFr": "« Barke » = Bénédiction."
+      },
+      {
+        "id": "wo-k7a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dance\" in Wolof?",
+        "questionFr": "Comment dit-on « Danser » en wolof ?",
+        "correctAnswer": "Fecc",
+        "options": [
+          "Mbég",
+          "Tëgg sabar",
+          "Woy",
+          "Fecc"
+        ],
+        "explain": "\"Fecc\" = To dance.",
+        "explainFr": "« Fecc » = Danser."
+      },
+      {
+        "id": "wo-k7a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Fecc ak ñun!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Fecc ak ñun! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Mbaye.",
+        "explainFr": "Danse avec Mbaye.",
+        "act": {
+          "scene": "obi",
+          "line": "Fecc ak ñun!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clap your hands\" in Wolof?",
+        "questionFr": "Comment dit-on « Taper des mains » en wolof ?",
+        "correctAnswer": "Tàccu",
+        "options": [
+          "Tàccu",
+          "Tëgg sabar",
+          "Woy",
+          "Fecc"
+        ],
+        "explain": "\"Tàccu\" = Clap your hands.",
+        "explainFr": "« Tàccu » = Taper des mains."
+      },
+      {
+        "id": "wo-k7a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma àq\" mean?",
+        "questionFr": "Que veut dire « Baal ma àq » ?",
+        "correctAnswer": "Forgive me my wrongs",
+        "options": [
+          "I forgive you",
+          "Blessing",
+          "Well done",
+          "Forgive me my wrongs"
+        ],
+        "correctAnswerFr": "Pardonne-moi mes torts",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bénédiction",
+          "Bravo",
+          "Pardonne-moi mes torts"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a6-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma juróom benn ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma juróom benn ndab. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six plates for the feast.",
+        "explainFr": "Six assiettes pour le festin.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma juróom benn ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k7a6-q14",
+        "type": "multiple-choice",
+        "question": "\"Woy\" means ...?",
+        "questionFr": "« Woy » veut dire ... ?",
+        "correctAnswer": "Song",
+        "options": [
+          "Song",
+          "Drum",
+          "Flag",
+          "Robe"
+        ],
+        "correctAnswerFr": "Chant",
+        "optionsFr": [
+          "Chant",
+          "Tambour",
+          "Drapeau",
+          "Boubou"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Soble\" mean?",
+        "questionFr": "Que veut dire « Soble » ?",
+        "correctAnswer": "Onion",
+        "options": [
+          "Onion",
+          "All of us",
+          "Mutton, ram meat",
+          "Share"
+        ],
+        "correctAnswerFr": "Oignon",
+        "optionsFr": [
+          "Oignon",
+          "Nous tous",
+          "Viande de mouton",
+          "Partager"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k7a6-q16",
+        "type": "multiple-choice",
+        "question": "Mbaye stops drumming. What do you shout?",
+        "questionFr": "Mbaye arrête de jouer. Que cries-tu ?",
+        "correctAnswer": "Def nga ko bu baax!",
+        "options": [
+          "Def nga ko bu baax!",
+          "Suur naa!",
+          "Xaar ma!",
+          "Mënuma!"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Def nga ko bu baax\" mean?",
+        "questionFr": "Que veut dire « Def nga ko bu baax » ?",
+        "correctAnswer": "Well done",
+        "options": [
+          "Forgive me my wrongs",
+          "Well done",
+          "Blessing",
+          "I forgive you"
+        ],
+        "correctAnswerFr": "Bravo",
+        "optionsFr": [
+          "Pardonne-moi mes torts",
+          "Bravo",
+          "Bénédiction",
+          "Je te pardonne"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done.",
+        "explainFr": "« Def nga ko bu baax » = Bravo."
+      },
+      {
+        "id": "wo-k7a6-q18",
+        "type": "multiple-choice",
+        "question": "The feast plate: ram meat with onions. What is it?",
+        "questionFr": "L'assiette de fête : de la viande de mouton aux oignons. Qu'est-ce ?",
+        "correctAnswer": "Yàppu xar",
+        "options": [
+          "Yàppu xar",
+          "Kafe ak mburu",
+          "Ceere",
+          "Mburu"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q19",
+        "type": "multiple-choice",
+        "question": "Families look for this animal weeks before the feast. Which one?",
+        "questionFr": "Les familles cherchent cet animal des semaines avant la fête. Lequel ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Xar",
+          "Bey",
+          "Ginaar",
+          "Xaj"
+        ]
+      },
+      {
+        "id": "wo-k7a6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Fecc\" mean?",
+        "questionFr": "Que veut dire « Fecc » ?",
+        "correctAnswer": "To dance",
+        "options": [
+          "Song; to sing",
+          "Joy",
+          "To dance",
+          "Clap your hands"
+        ],
+        "correctAnswerFr": "Danser",
+        "optionsFr": [
+          "Chant ; chanter",
+          "Joie",
+          "Danser",
+          "Taper des mains"
+        ],
+        "explain": "\"Fecc\" = To dance.",
+        "explainFr": "« Fecc » = Danser."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7a-7",
+    "stageId": "wolof-stage-7",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The final test",
+    "titleFr": "L'épreuve finale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7a7-q1",
+        "type": "multiple-choice",
+        "question": "The final test. Maam greets you: \"Dewenati!\" The right answer?",
+        "questionFr": "L'épreuve finale. Maam te salue : « Dewenati ! » La bonne réponse ?",
+        "correctAnswer": "Dewenati ak jàmm",
+        "options": [
+          "Dewenati ak jàmm",
+          "Jërëjëf lool",
+          "Baal naa la",
+          "Def nga ko bu baax"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Dewenati, sama doom!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k7a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Dibi\" mean?",
+        "questionFr": "Que veut dire « Dibi » ?",
+        "correctAnswer": "Grilled meat",
+        "options": [
+          "Onion",
+          "Hibiscus drink",
+          "Grilled meat",
+          "Share"
+        ],
+        "correctAnswerFr": "Viande grillée",
+        "optionsFr": [
+          "Oignon",
+          "Jus de bissap",
+          "Viande grillée",
+          "Partager"
+        ],
+        "explain": "\"Dibi\" = Grilled meat.",
+        "explainFr": "« Dibi » = Viande grillée."
+      },
+      {
+        "id": "wo-k7a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Play the sabar\" in Wolof",
+        "questionFr": "Écris « Jouer du sabar » en wolof",
+        "correctAnswer": "Tëgg sabar",
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
+      },
+      {
+        "id": "wo-k7a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Fecc ak ñun!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Fecc ak ñun! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Dance with Mbaye.",
+        "explainFr": "Danse avec Mbaye.",
+        "act": {
+          "scene": "obi",
+          "line": "Fecc ak ñun!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Wolof?",
+        "questionFr": "Comment dit-on « Joie » en wolof ?",
+        "correctAnswer": "Mbég",
+        "options": [
+          "Mbég",
+          "Tëgg sabar",
+          "Fecc",
+          "Sabar"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
+      },
+      {
+        "id": "wo-k7a7-m5",
+        "type": "multiple-choice",
+        "question": "The feast plate: ram meat with onions. What is it?",
+        "questionFr": "L'assiette de fête : de la viande de mouton aux oignons. Qu'est-ce ?",
+        "correctAnswer": "Yàppu xar",
+        "options": [
+          "Yàppu xar",
+          "Kafe ak mburu",
+          "Ceere",
+          "Mburu"
+        ]
+      },
+      {
+        "id": "wo-k7a7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I forgive you\" in Wolof?",
+        "questionFr": "Comment dit-on « Je te pardonne » en wolof ?",
+        "correctAnswer": "Baal naa la",
+        "options": [
+          "Barke",
+          "Baal naa la",
+          "Def nga ko bu baax",
+          "Dewenati"
+        ],
+        "explain": "\"Baal naa la\" = I forgive you.",
+        "explainFr": "« Baal naa la » = Je te pardonne."
+      },
+      {
+        "id": "wo-k7a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep, ram\" in Wolof?",
+        "questionFr": "Comment dit-on « Mouton » en wolof ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Tabaski",
+          "Ndaje",
+          "Jàkka",
+          "Xar"
+        ],
+        "explain": "\"Xar\" = Sheep, ram.",
+        "explainFr": "« Xar » = Mouton."
+      },
+      {
+        "id": "wo-k7a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Baal ma àq\" mean?",
+        "questionFr": "Que veut dire « Baal ma àq » ?",
+        "correctAnswer": "Forgive me my wrongs",
+        "options": [
+          "I forgive you",
+          "Blessing",
+          "Well done",
+          "Forgive me my wrongs"
+        ],
+        "correctAnswerFr": "Pardonne-moi mes torts",
+        "optionsFr": [
+          "Je te pardonne",
+          "Bénédiction",
+          "Bravo",
+          "Pardonne-moi mes torts"
+        ],
+        "explain": "\"Baal ma àq\" = forgive me what I owe you: on the feast morning people ask each other, and answer \"Baal naa la\".",
+        "explainFr": "« Baal ma àq » = pardonne-moi mes torts : le matin de la fête on se le demande, et on répond « Baal naa la »."
+      },
+      {
+        "id": "wo-k7a7-m9",
+        "type": "type-answer",
+        "question": "Type \"Grilled meat\" in Wolof",
+        "questionFr": "Écris « Viande grillée » en wolof",
+        "correctAnswer": "Dibi",
+        "explain": "\"Dibi\" = Grilled meat.",
+        "explainFr": "« Dibi » = Viande grillée."
+      },
+      {
+        "id": "wo-k7a7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Jógal! Julli gi dina tàmbali.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Jógal! Julli gi dina tàmbali. »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Dance"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Danse"
+        ],
+        "explain": "Stand, the prayer starts.",
+        "explainFr": "Lève-toi, la prière commence.",
+        "act": {
+          "scene": "obi",
+          "line": "Jógal! Julli gi dina tàmbali.",
+          "npc": "elder",
+          "start": {
+            "seated": true
+          }
+        }
+      },
+      {
+        "id": "wo-k7a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Happy feast (may we see next year)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bonne fête (à l'année prochaine) » en wolof ?",
+        "correctAnswer": "Dewenati",
+        "options": [
+          "Baal ma àq",
+          "Dewenati ak jàmm",
+          "Dewenati",
+          "Baal naa la"
+        ],
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Sabar\" mean?",
+        "questionFr": "Que veut dire « Sabar » ?",
+        "correctAnswer": "Sabar drum and dance",
+        "options": [
+          "Clap your hands",
+          "Sabar drum and dance",
+          "To dance",
+          "Play the sabar"
+        ],
+        "correctAnswerFr": "Tambour et danse sabar",
+        "optionsFr": [
+          "Taper des mains",
+          "Tambour et danse sabar",
+          "Danser",
+          "Jouer du sabar"
+        ],
+        "explain": "\"Sabar\" = the drum played with one hand and one stick, and the fast dance that goes with it.",
+        "explainFr": "« Sabar » = le tambour joué d'une main et d'une baguette, et la danse rapide qui l'accompagne."
+      },
+      {
+        "id": "wo-k7a7-m13",
+        "type": "type-answer",
+        "question": "Type \"Happy feast (may we see next year)\" in Wolof",
+        "questionFr": "Écris « Bonne fête (à l'année prochaine) » en wolof",
+        "correctAnswer": "Dewenati",
+        "explain": "\"Dewenati!\" = may we see next year's feast too: the feast-day wish.",
+        "explainFr": "« Dewenati ! » = puissions-nous voir la fête l'an prochain : le vœu du jour de fête."
+      },
+      {
+        "id": "wo-k7a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Bokk\" mean?",
+        "questionFr": "Que veut dire « Bokk » ?",
+        "correctAnswer": "Share",
+        "options": [
+          "Share",
+          "Onion",
+          "Grilled meat",
+          "Mutton, ram meat"
+        ],
+        "correctAnswerFr": "Partager",
+        "optionsFr": [
+          "Partager",
+          "Oignon",
+          "Viande grillée",
+          "Viande de mouton"
+        ],
+        "explain": "\"Bokk\" = Share.",
+        "explainFr": "« Bokk » = Partager."
+      },
+      {
+        "id": "wo-k7a7-m15",
+        "type": "multiple-choice",
+        "question": "Families look for this animal weeks before the feast. Which one?",
+        "questionFr": "Les familles cherchent cet animal des semaines avant la fête. Lequel ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Xar",
+          "Bey",
+          "Ginaar",
+          "Xaj"
+        ]
+      },
+      {
+        "id": "wo-k7a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Play the sabar\" in Wolof?",
+        "questionFr": "Comment dit-on « Jouer du sabar » en wolof ?",
+        "correctAnswer": "Tëgg sabar",
+        "options": [
+          "Tëgg sabar",
+          "Fecc",
+          "Sabar",
+          "Tàccu"
+        ],
+        "explain": "\"Tëgg\" = beat (a drum); \"tëggkat\" = drummer.",
+        "explainFr": "« Tëgg » = frapper (un tambour) ; « tëggkat » = tambourineur."
+      },
+      {
+        "id": "wo-k7a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Prayer\" in Wolof?",
+        "questionFr": "Comment dit-on « Prière » en wolof ?",
+        "correctAnswer": "Julli",
+        "options": [
+          "Xar",
+          "Tabaski",
+          "Julli",
+          "Jàkka"
+        ],
+        "explain": "\"Julli\" = Prayer.",
+        "explainFr": "« Julli » = Prière."
+      },
+      {
+        "id": "wo-k7a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Tabaski\" mean?",
+        "questionFr": "Que veut dire « Tabaski » ?",
+        "correctAnswer": "Tabaski (feast of the ram)",
+        "options": [
+          "Tabaski (feast of the ram)",
+          "Sheep, ram",
+          "Boubou (long robe)",
+          "Mosque"
+        ],
+        "correctAnswerFr": "Tabaski (fête du mouton)",
+        "optionsFr": [
+          "Tabaski (fête du mouton)",
+          "Mouton",
+          "Boubou",
+          "Mosquée"
+        ],
+        "explain": "\"Tabaski\" = the biggest feast of the year in Senegal: every family that can sacrifices a ram and shares the meat.",
+        "explainFr": "« Tabaski » = la plus grande fête de l'année au Sénégal : chaque famille qui le peut sacrifie un mouton et partage la viande."
+      },
+      {
+        "id": "wo-k7a7-q20",
+        "type": "multiple-choice",
+        "question": "Maam stands: \"Léegi xarañ nga ci wolof!\" What are you now?",
+        "questionFr": "Maam se lève : « Léegi xarañ nga ci wolof ! » Que es-tu maintenant ?",
+        "correctAnswer": "A Wolof expert",
+        "options": [
+          "A Wolof expert",
+          "A visitor",
+          "A trader",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un expert du wolof",
+        "optionsFr": [
+          "Un expert du wolof",
+          "Un visiteur",
+          "Un commerçant",
+          "Un tambourineur"
+        ],
+        "explain": "\"Xarañ ci wolof\" = expert in Wolof: the highest title!",
+        "explainFr": "« Xarañ ci wolof » = expert du wolof : le plus haut titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Léegi xarañ nga ci wolof!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-1",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Tur ak sant: first names and family names",
+    "titleFr": "Tur ak sant : prénoms et noms de famille",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b1-q1",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye, Awa Ndiaye, Moodu Ndiaye. Which part do they share?",
+        "questionFr": "Maam Ndiaye, Awa Ndiaye, Moodu Ndiaye. Quelle partie ont-ils en commun ?",
+        "correctAnswer": "The sant (family name)",
+        "options": [
+          "The sant (family name)",
+          "The tur (first name)",
+          "The age",
+          "The town"
+        ],
+        "correctAnswerFr": "Le sant (nom de famille)",
+        "optionsFr": [
+          "Le sant (nom de famille)",
+          "Le tur (prénom)",
+          "L'âge",
+          "La ville"
+        ]
+      },
+      {
+        "id": "wo-k7b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tur\" mean?",
+        "questionFr": "Que veut dire « Tur » ?",
+        "correctAnswer": "Name, first name",
+        "options": [
+          "Fall (a family name)",
+          "Name, first name",
+          "Family name",
+          "Ndiaye (a family name)"
+        ],
+        "correctAnswerFr": "Nom, prénom",
+        "optionsFr": [
+          "Fall (un nom de famille)",
+          "Nom, prénom",
+          "Nom de famille",
+          "Ndiaye (un nom de famille)"
+        ],
+        "explain": "\"Tur\" = Name, first name.",
+        "explainFr": "« Tur » = Nom, prénom."
+      },
+      {
+        "id": "wo-k7b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sant\" mean?",
+        "questionFr": "Que veut dire « Sant » ?",
+        "correctAnswer": "Family name",
+        "options": [
+          "Name, first name",
+          "Family name",
+          "What is your name?",
+          "Fall (a family name)"
+        ],
+        "correctAnswerFr": "Nom de famille",
+        "optionsFr": [
+          "Nom, prénom",
+          "Nom de famille",
+          "Comment tu t'appelles ?",
+          "Fall (un nom de famille)"
+        ],
+        "explain": "\"Sant\" = the family name. People greet each other by it: \"Ndiaye!\", and the answer is the family's praise.",
+        "explainFr": "« Sant » = le nom de famille. On se salue par lui : « Ndiaye ! », et on répond par la louange de la famille."
+      },
+      {
+        "id": "wo-k7b1-q4",
+        "type": "multiple-choice",
+        "question": "\"Awa\" is her ...?",
+        "questionFr": "« Awa » est son ... ?",
+        "correctAnswer": "Tur",
+        "options": [
+          "Tur",
+          "Sant",
+          "Mbubb",
+          "Ngénte"
+        ]
+      },
+      {
+        "id": "wo-k7b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Naka nga tudd?\" mean?",
+        "questionFr": "Que veut dire « Naka nga tudd? » ?",
+        "correctAnswer": "What is your name?",
+        "options": [
+          "What is your name?",
+          "Fall (a family name)",
+          "Name, first name",
+          "Ndiaye (a family name)"
+        ],
+        "correctAnswerFr": "Comment tu t'appelles ?",
+        "optionsFr": [
+          "Comment tu t'appelles ?",
+          "Fall (un nom de famille)",
+          "Nom, prénom",
+          "Ndiaye (un nom de famille)"
+        ],
+        "explain": "\"Naka nga tudd?\" = What is your name?",
+        "explainFr": "« Naka nga tudd? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "wo-k7b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ndiaye\" mean?",
+        "questionFr": "Que veut dire « Ndiaye » ?",
+        "correctAnswer": "Ndiaye (a family name)",
+        "options": [
+          "Ndiaye (a family name)",
+          "Family name",
+          "Diop (a family name)",
+          "Name, first name"
+        ],
+        "correctAnswerFr": "Ndiaye (un nom de famille)",
+        "optionsFr": [
+          "Ndiaye (un nom de famille)",
+          "Nom de famille",
+          "Diop (un nom de famille)",
+          "Nom, prénom"
+        ],
+        "explain": "\"Ndiaye\" = Ndiaye (a family name).",
+        "explainFr": "« Ndiaye » = Ndiaye (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Diop\" mean?",
+        "questionFr": "Que veut dire « Diop » ?",
+        "correctAnswer": "Diop (a family name)",
+        "options": [
+          "Family name",
+          "What is your name?",
+          "Diop (a family name)",
+          "Ndiaye (a family name)"
+        ],
+        "correctAnswerFr": "Diop (un nom de famille)",
+        "optionsFr": [
+          "Nom de famille",
+          "Comment tu t'appelles ?",
+          "Diop (un nom de famille)",
+          "Ndiaye (un nom de famille)"
+        ],
+        "explain": "\"Diop\" = Diop (a family name).",
+        "explainFr": "« Diop » = Diop (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b1-q8",
+        "type": "multiple-choice",
+        "question": "A new friend asks \"Naka nga tudd?\" What does he want to know?",
+        "questionFr": "Un nouvel ami demande « Naka nga tudd ? » Que veut-il savoir ?",
+        "correctAnswer": "Your name",
+        "options": [
+          "Your name",
+          "Your age",
+          "Your town",
+          "Your price"
+        ],
+        "correctAnswerFr": "Ton nom",
+        "optionsFr": [
+          "Ton nom",
+          "Ton âge",
+          "Ta ville",
+          "Ton prix"
+        ]
+      },
+      {
+        "id": "wo-k7b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Fall\" mean?",
+        "questionFr": "Que veut dire « Fall » ?",
+        "correctAnswer": "Fall (a family name)",
+        "options": [
+          "Fall (a family name)",
+          "What is your name?",
+          "Name, first name",
+          "Family name"
+        ],
+        "correctAnswerFr": "Fall (un nom de famille)",
+        "optionsFr": [
+          "Fall (un nom de famille)",
+          "Comment tu t'appelles ?",
+          "Nom, prénom",
+          "Nom de famille"
+        ],
+        "explain": "\"Fall\" = Fall (a family name).",
+        "explainFr": "« Fall » = Fall (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ndiaye (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Ndiaye (un nom de famille) » en wolof ?",
+        "correctAnswer": "Ndiaye",
+        "options": [
+          "Diop",
+          "Tur",
+          "Ndiaye",
+          "Naka nga tudd?"
+        ],
+        "explain": "\"Ndiaye\" = Ndiaye (a family name).",
+        "explainFr": "« Ndiaye » = Ndiaye (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family name\" in Wolof?",
+        "questionFr": "Comment dit-on « Nom de famille » en wolof ?",
+        "correctAnswer": "Sant",
+        "options": [
+          "Diop",
+          "Naka nga tudd?",
+          "Sant",
+          "Tur"
+        ],
+        "explain": "\"Sant\" = the family name. People greet each other by it: \"Ndiaye!\", and the answer is the family's praise.",
+        "explainFr": "« Sant » = le nom de famille. On se salue par lui : « Ndiaye ! », et on répond par la louange de la famille."
+      },
+      {
+        "id": "wo-k7b1-q12",
+        "type": "multiple-choice",
+        "question": "Which of these is a family name (sant)?",
+        "questionFr": "Lequel est un nom de famille (sant) ?",
+        "correctAnswer": "Diop",
+        "options": [
+          "Diop",
+          "Awa",
+          "Moodu",
+          "Tabaski"
+        ]
+      },
+      {
+        "id": "wo-k7b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Family name\" in Wolof",
+        "questionFr": "Écris « Nom de famille » en wolof",
+        "correctAnswer": "Sant",
+        "explain": "\"Sant\" = the family name. People greet each other by it: \"Ndiaye!\", and the answer is the family's praise.",
+        "explainFr": "« Sant » = le nom de famille. On se salue par lui : « Ndiaye ! », et on répond par la louange de la famille."
+      },
+      {
+        "id": "wo-k7b1-q14",
+        "type": "type-answer",
+        "question": "Type \"Name, first name\" in Wolof",
+        "questionFr": "Écris « Nom, prénom » en wolof",
+        "correctAnswer": "Tur",
+        "explain": "\"Tur\" = Name, first name.",
+        "explainFr": "« Tur » = Nom, prénom."
+      },
+      {
+        "id": "wo-k7b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name, first name\" in Wolof?",
+        "questionFr": "Comment dit-on « Nom, prénom » en wolof ?",
+        "correctAnswer": "Tur",
+        "options": [
+          "Sant",
+          "Ndiaye",
+          "Fall",
+          "Tur"
+        ],
+        "explain": "\"Tur\" = Name, first name.",
+        "explainFr": "« Tur » = Nom, prénom."
+      },
+      {
+        "id": "wo-k7b1-q16",
+        "type": "multiple-choice",
+        "question": "Moodu is the Wolof form of an Arabic name. Which one?",
+        "questionFr": "Moodu est la forme wolof d'un prénom arabe. Lequel ?",
+        "correctAnswer": "Muhammad",
+        "options": [
+          "Muhammad",
+          "Ibrahim",
+          "Musa",
+          "Yusuf"
+        ],
+        "correctAnswerFr": "Mohammed",
+        "optionsFr": [
+          "Mohammed",
+          "Ibrahim",
+          "Moussa",
+          "Youssouf"
+        ],
+        "explain": "Moodu (Mamadou) = Muhammad; Awa = Eve; many Wolof first names come from Arabic.",
+        "explainFr": "Moodu (Mamadou) = Mohammed ; Awa = Ève ; beaucoup de prénoms wolof viennent de l'arabe."
+      },
+      {
+        "id": "wo-k7b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Wolof?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en wolof ?",
+        "correctAnswer": "Naka nga tudd?",
+        "options": [
+          "Sant",
+          "Naka nga tudd?",
+          "Diop",
+          "Fall"
+        ],
+        "explain": "\"Naka nga tudd?\" = What is your name?",
+        "explainFr": "« Naka nga tudd? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "wo-k7b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Fall (un nom de famille) » en wolof ?",
+        "correctAnswer": "Fall",
+        "options": [
+          "Tur",
+          "Naka nga tudd?",
+          "Fall",
+          "Ndiaye"
+        ],
+        "explain": "\"Fall\" = Fall (a family name).",
+        "explainFr": "« Fall » = Fall (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b1-q19",
+        "type": "type-answer",
+        "question": "Type the family name \"Fall\".",
+        "questionFr": "Écris le nom de famille « Fall ».",
+        "correctAnswer": "Fall"
+      },
+      {
+        "id": "wo-k7b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Diop (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Diop (un nom de famille) » en wolof ?",
+        "correctAnswer": "Diop",
+        "options": [
+          "Naka nga tudd?",
+          "Sant",
+          "Diop",
+          "Tur"
+        ],
+        "explain": "\"Diop\" = Diop (a family name).",
+        "explainFr": "« Diop » = Diop (un nom de famille)."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-2",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Séex: twins and siblings",
+    "titleFr": "Séex : jumeaux et frères et sœurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b2-q1",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What is a twin called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeau ?",
+        "correctAnswer": "Séex",
+        "options": [
+          "Séex",
+          "Mag",
+          "Rakk",
+          "Gan"
+        ]
+      },
+      {
+        "id": "wo-k7b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Séex\" mean?",
+        "questionFr": "Que veut dire « Séex » ?",
+        "correctAnswer": "Twin",
+        "options": [
+          "Twin",
+          "Older sibling",
+          "Child",
+          "Assane and Ousseynou (twin boys)"
+        ],
+        "correctAnswerFr": "Jumeau",
+        "optionsFr": [
+          "Jumeau",
+          "Aîné(e)",
+          "Enfant",
+          "Assane et Ousseynou (jumeaux)"
+        ],
+        "explain": "\"Séex\" = Twin.",
+        "explainFr": "« Séex » = Jumeau."
+      },
+      {
+        "id": "wo-k7b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mag\" mean?",
+        "questionFr": "Que veut dire « Mag » ?",
+        "correctAnswer": "Older sibling",
+        "options": [
+          "Assane and Ousseynou (twin boys)",
+          "Older sibling",
+          "Child",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Aîné(e)",
+        "optionsFr": [
+          "Assane et Ousseynou (jumeaux)",
+          "Aîné(e)",
+          "Enfant",
+          "Cadet(te)"
+        ],
+        "explain": "\"Mag\" = Older sibling.",
+        "explainFr": "« Mag » = Aîné(e)."
+      },
+      {
+        "id": "wo-k7b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Rakk\" mean?",
+        "questionFr": "Que veut dire « Rakk » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "Twin",
+          "Awa and Adama (twin girls)",
+          "Assane and Ousseynou (twin boys)",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Jumeau",
+          "Awa et Adama (jumelles)",
+          "Assane et Ousseynou (jumeaux)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b2-q5",
+        "type": "multiple-choice",
+        "question": "Twin girls are born. Which names do families often give?",
+        "questionFr": "Des jumelles naissent. Quels prénoms donne-t-on souvent ?",
+        "correctAnswer": "Awa ak Adama",
+        "options": [
+          "Awa ak Adama",
+          "Assan ak Useyni",
+          "Moodu ak Mbaye",
+          "Lëg ak Bukki"
+        ]
+      },
+      {
+        "id": "wo-k7b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Awa ak Adama\" mean?",
+        "questionFr": "Que veut dire « Awa ak Adama » ?",
+        "correctAnswer": "Awa and Adama (twin girls)",
+        "options": [
+          "Younger sibling",
+          "Child",
+          "Awa and Adama (twin girls)",
+          "Twin"
+        ],
+        "correctAnswerFr": "Awa et Adama (jumelles)",
+        "optionsFr": [
+          "Cadet(te)",
+          "Enfant",
+          "Awa et Adama (jumelles)",
+          "Jumeau"
+        ],
+        "explain": "\"Awa ak Adama\": twin girls are often named Awa and Adama (Eve and Adam).",
+        "explainFr": "« Awa ak Adama » : les jumelles s'appellent souvent Awa et Adama (Ève et Adam)."
+      },
+      {
+        "id": "wo-k7b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Assan ak Useyni\" mean?",
+        "questionFr": "Que veut dire « Assan ak Useyni » ?",
+        "correctAnswer": "Assane and Ousseynou (twin boys)",
+        "options": [
+          "Assane and Ousseynou (twin boys)",
+          "Twin",
+          "Older sibling",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Assane et Ousseynou (jumeaux)",
+        "optionsFr": [
+          "Assane et Ousseynou (jumeaux)",
+          "Jumeau",
+          "Aîné(e)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Assan ak Useyni\" = Assane and Ousseynou (twin boys).",
+        "explainFr": "« Assan ak Useyni » = Assane et Ousseynou (jumeaux)."
+      },
+      {
+        "id": "wo-k7b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Doom\" mean?",
+        "questionFr": "Que veut dire « Doom » ?",
+        "correctAnswer": "Child",
+        "options": [
+          "Awa and Adama (twin girls)",
+          "Older sibling",
+          "Younger sibling",
+          "Child"
+        ],
+        "correctAnswerFr": "Enfant",
+        "optionsFr": [
+          "Awa et Adama (jumelles)",
+          "Aîné(e)",
+          "Cadet(te)",
+          "Enfant"
+        ],
+        "explain": "\"Doom\" = Child.",
+        "explainFr": "« Doom » = Enfant."
+      },
+      {
+        "id": "wo-k7b2-q9",
+        "type": "multiple-choice",
+        "question": "Awa is 14, Moodu 12. Moodu is her ...?",
+        "questionFr": "Awa a 14 ans, Moodu 12. Moodu est son ... ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Rakk",
+          "Mag",
+          "Maam",
+          "Baay"
+        ]
+      },
+      {
+        "id": "wo-k7b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Twin\" in Wolof",
+        "questionFr": "Écris « Jumeau » en wolof",
+        "correctAnswer": "Séex",
+        "explain": "\"Séex\" = Twin.",
+        "explainFr": "« Séex » = Jumeau."
+      },
+      {
+        "id": "wo-k7b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Wolof?",
+        "questionFr": "Comment dit-on « Cadet(te) » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Rakk",
+          "Awa ak Adama",
+          "Mag",
+          "Doom"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Child\" in Wolof?",
+        "questionFr": "Comment dit-on « Enfant » en wolof ?",
+        "correctAnswer": "Doom",
+        "options": [
+          "Doom",
+          "Rakk",
+          "Assan ak Useyni",
+          "Awa ak Adama"
+        ],
+        "explain": "\"Doom\" = Child.",
+        "explainFr": "« Doom » = Enfant."
+      },
+      {
+        "id": "wo-k7b2-q13",
+        "type": "multiple-choice",
+        "question": "Twin boys are born. Which names fit?",
+        "questionFr": "Des jumeaux naissent. Quels prénoms conviennent ?",
+        "correctAnswer": "Assan ak Useyni",
+        "options": [
+          "Assan ak Useyni",
+          "Awa ak Adama",
+          "Ndiaye ak Diop",
+          "Tur ak Sant"
+        ]
+      },
+      {
+        "id": "wo-k7b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Wolof",
+        "questionFr": "Écris « Cadet(te) » en wolof",
+        "correctAnswer": "Rakk",
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Awa and Adama (twin girls)\" in Wolof?",
+        "questionFr": "Comment dit-on « Awa et Adama (jumelles) » en wolof ?",
+        "correctAnswer": "Awa ak Adama",
+        "options": [
+          "Rakk",
+          "Doom",
+          "Séex",
+          "Awa ak Adama"
+        ],
+        "explain": "\"Awa ak Adama\": twin girls are often named Awa and Adama (Eve and Adam).",
+        "explainFr": "« Awa ak Adama » : les jumelles s'appellent souvent Awa et Adama (Ève et Adam)."
+      },
+      {
+        "id": "wo-k7b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Assane and Ousseynou (twin boys)\" in Wolof?",
+        "questionFr": "Comment dit-on « Assane et Ousseynou (jumeaux) » en wolof ?",
+        "correctAnswer": "Assan ak Useyni",
+        "options": [
+          "Rakk",
+          "Awa ak Adama",
+          "Doom",
+          "Assan ak Useyni"
+        ],
+        "explain": "\"Assan ak Useyni\" = Assane and Ousseynou (twin boys).",
+        "explainFr": "« Assan ak Useyni » = Assane et Ousseynou (jumeaux)."
+      },
+      {
+        "id": "wo-k7b2-q17",
+        "type": "multiple-choice",
+        "question": "Awa is older than Moodu. To Moodu she is his ...?",
+        "questionFr": "Awa est plus âgée que Moodu. Pour Moodu elle est sa ... ?",
+        "correctAnswer": "Mag",
+        "options": [
+          "Mag",
+          "Rakk",
+          "Séex",
+          "Doom"
+        ]
+      },
+      {
+        "id": "wo-k7b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Older sibling\" in Wolof",
+        "questionFr": "Écris « Aîné(e) » en wolof",
+        "correctAnswer": "Mag",
+        "explain": "\"Mag\" = Older sibling.",
+        "explainFr": "« Mag » = Aîné(e)."
+      },
+      {
+        "id": "wo-k7b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older sibling\" in Wolof?",
+        "questionFr": "Comment dit-on « Aîné(e) » en wolof ?",
+        "correctAnswer": "Mag",
+        "options": [
+          "Assan ak Useyni",
+          "Doom",
+          "Awa ak Adama",
+          "Mag"
+        ],
+        "explain": "\"Mag\" = Older sibling.",
+        "explainFr": "« Mag » = Aîné(e)."
+      },
+      {
+        "id": "wo-k7b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twin\" in Wolof?",
+        "questionFr": "Comment dit-on « Jumeau » en wolof ?",
+        "correctAnswer": "Séex",
+        "options": [
+          "Assan ak Useyni",
+          "Rakk",
+          "Séex",
+          "Mag"
+        ],
+        "explain": "\"Séex\" = Twin.",
+        "explainFr": "« Séex » = Jumeau."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-3",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ngénte: the naming day",
+    "titleFr": "Ngénte : le baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b3-q1",
+        "type": "multiple-choice",
+        "question": "A week after the birth the family gathers and the baby's name is told. What is this day?",
+        "questionFr": "Une semaine après la naissance la famille se réunit et on annonce le nom du bébé. Quel est ce jour ?",
+        "correctAnswer": "Ngénte",
+        "options": [
+          "Ngénte",
+          "Tabaski",
+          "Marse",
+          "Tukki"
+        ]
+      },
+      {
+        "id": "wo-k7b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ngénte\" mean?",
+        "questionFr": "Que veut dire « Ngénte » ?",
+        "correctAnswer": "Naming day",
+        "options": [
+          "Namesake",
+          "Family, household",
+          "Blessing",
+          "Naming day"
+        ],
+        "correctAnswerFr": "Baptême",
+        "optionsFr": [
+          "Homonyme",
+          "Famille, foyer",
+          "Bénédiction",
+          "Baptême"
+        ],
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Liir\" mean?",
+        "questionFr": "Que veut dire « Liir » ?",
+        "correctAnswer": "Baby",
+        "options": [
+          "Baby",
+          "Blessing",
+          "Relative",
+          "Family, household"
+        ],
+        "correctAnswerFr": "Bébé",
+        "optionsFr": [
+          "Bébé",
+          "Bénédiction",
+          "Parent, proche",
+          "Famille, foyer"
+        ],
+        "explain": "\"Liir\" = Baby.",
+        "explainFr": "« Liir » = Bébé."
+      },
+      {
+        "id": "wo-k7b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Turandoo\" mean?",
+        "questionFr": "Que veut dire « Turandoo » ?",
+        "correctAnswer": "Namesake",
+        "options": [
+          "Baby",
+          "Namesake",
+          "Family, household",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Homonyme",
+        "optionsFr": [
+          "Bébé",
+          "Homonyme",
+          "Famille, foyer",
+          "Bénédiction"
+        ],
+        "explain": "\"Turandoo\" = the person the baby is named after: a relative or friend who stays close to the child all its life.",
+        "explainFr": "« Turandoo » = la personne dont le bébé porte le nom : un parent ou un ami qui reste proche de l'enfant toute sa vie."
+      },
+      {
+        "id": "wo-k7b3-q5",
+        "type": "multiple-choice",
+        "question": "The baby is named after Maam. What is Maam to the baby?",
+        "questionFr": "Le bébé porte le nom de Maam. Qu'est Maam pour le bébé ?",
+        "correctAnswer": "Turandoo",
+        "options": [
+          "Turandoo",
+          "Séex",
+          "Rakk",
+          "Jaaykat"
+        ],
+        "explain": "\"Turandoo\" = namesake: the baby and Maam share one name (tur).",
+        "explainFr": "« Turandoo » = homonyme : le bébé et Maam partagent un nom (tur)."
+      },
+      {
+        "id": "wo-k7b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Njaboot\" mean?",
+        "questionFr": "Que veut dire « Njaboot » ?",
+        "correctAnswer": "Family, household",
+        "options": [
+          "Relative",
+          "Namesake",
+          "Blessing",
+          "Family, household"
+        ],
+        "correctAnswerFr": "Famille, foyer",
+        "optionsFr": [
+          "Parent, proche",
+          "Homonyme",
+          "Bénédiction",
+          "Famille, foyer"
+        ],
+        "explain": "\"Njaboot\" = Family, household.",
+        "explainFr": "« Njaboot » = Famille, foyer."
+      },
+      {
+        "id": "wo-k7b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mbokk\" mean?",
+        "questionFr": "Que veut dire « Mbokk » ?",
+        "correctAnswer": "Relative",
+        "options": [
+          "Naming day",
+          "Baby",
+          "Namesake",
+          "Relative"
+        ],
+        "correctAnswerFr": "Parent, proche",
+        "optionsFr": [
+          "Baptême",
+          "Bébé",
+          "Homonyme",
+          "Parent, proche"
+        ],
+        "explain": "\"Mbokk\" = Relative.",
+        "explainFr": "« Mbokk » = Parent, proche."
+      },
+      {
+        "id": "wo-k7b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Barke\" mean?",
+        "questionFr": "Que veut dire « Barke » ?",
+        "correctAnswer": "Blessing",
+        "options": [
+          "Namesake",
+          "Naming day",
+          "Blessing",
+          "Family, household"
+        ],
+        "correctAnswerFr": "Bénédiction",
+        "optionsFr": [
+          "Homonyme",
+          "Baptême",
+          "Bénédiction",
+          "Famille, foyer"
+        ],
+        "explain": "\"Barke\" = Blessing.",
+        "explainFr": "« Barke » = Bénédiction."
+      },
+      {
+        "id": "wo-k7b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Yóbbul pañe bi ci yaayu liir bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Yóbbul pañe bi ci yaayu liir bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Carry the basket of gifts to the baby's mother.",
+        "explainFr": "Porte le panier de cadeaux à la mère du bébé.",
+        "act": {
+          "scene": "obi",
+          "line": "Yóbbul pañe bi ci yaayu liir bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Namesake\" in Wolof?",
+        "questionFr": "Comment dit-on « Homonyme » en wolof ?",
+        "correctAnswer": "Turandoo",
+        "options": [
+          "Barke",
+          "Liir",
+          "Njaboot",
+          "Turandoo"
+        ],
+        "explain": "\"Turandoo\" = the person the baby is named after: a relative or friend who stays close to the child all its life.",
+        "explainFr": "« Turandoo » = la personne dont le bébé porte le nom : un parent ou un ami qui reste proche de l'enfant toute sa vie."
+      },
+      {
+        "id": "wo-k7b3-q11",
+        "type": "type-answer",
+        "question": "Type \"Baby\" in Wolof",
+        "questionFr": "Écris « Bébé » en wolof",
+        "correctAnswer": "Liir",
+        "explain": "\"Liir\" = Baby.",
+        "explainFr": "« Liir » = Bébé."
+      },
+      {
+        "id": "wo-k7b3-q12",
+        "type": "type-answer",
+        "question": "Type \"Namesake\" in Wolof",
+        "questionFr": "Écris « Homonyme » en wolof",
+        "correctAnswer": "Turandoo",
+        "explain": "\"Turandoo\" = the person the baby is named after: a relative or friend who stays close to the child all its life.",
+        "explainFr": "« Turandoo » = la personne dont le bébé porte le nom : un parent ou un ami qui reste proche de l'enfant toute sa vie."
+      },
+      {
+        "id": "wo-k7b3-q13",
+        "type": "multiple-choice",
+        "question": "What is \"njaboot\"?",
+        "questionFr": "Qu'est-ce que « njaboot » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "wo-k7b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Naming day\" in Wolof?",
+        "questionFr": "Comment dit-on « Baptême » en wolof ?",
+        "correctAnswer": "Ngénte",
+        "options": [
+          "Turandoo",
+          "Ngénte",
+          "Mbokk",
+          "Barke"
+        ],
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Baby\" in Wolof?",
+        "questionFr": "Comment dit-on « Bébé » en wolof ?",
+        "correctAnswer": "Liir",
+        "options": [
+          "Barke",
+          "Njaboot",
+          "Mbokk",
+          "Liir"
+        ],
+        "explain": "\"Liir\" = Baby.",
+        "explainFr": "« Liir » = Bébé."
+      },
+      {
+        "id": "wo-k7b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family, household\" in Wolof?",
+        "questionFr": "Comment dit-on « Famille, foyer » en wolof ?",
+        "correctAnswer": "Njaboot",
+        "options": [
+          "Njaboot",
+          "Liir",
+          "Barke",
+          "Mbokk"
+        ],
+        "explain": "\"Njaboot\" = Family, household.",
+        "explainFr": "« Njaboot » = Famille, foyer."
+      },
+      {
+        "id": "wo-k7b3-q17",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Duggal, toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Duggal, toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Duggal, toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Blessing\" in Wolof?",
+        "questionFr": "Comment dit-on « Bénédiction » en wolof ?",
+        "correctAnswer": "Barke",
+        "options": [
+          "Mbokk",
+          "Turandoo",
+          "Barke",
+          "Liir"
+        ],
+        "explain": "\"Barke\" = Blessing.",
+        "explainFr": "« Barke » = Bénédiction."
+      },
+      {
+        "id": "wo-k7b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Relative\" in Wolof?",
+        "questionFr": "Comment dit-on « Parent, proche » en wolof ?",
+        "correctAnswer": "Mbokk",
+        "options": [
+          "Mbokk",
+          "Liir",
+          "Njaboot",
+          "Turandoo"
+        ],
+        "explain": "\"Mbokk\" = Relative.",
+        "explainFr": "« Mbokk » = Parent, proche."
+      },
+      {
+        "id": "wo-k7b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Naming day\" in Wolof",
+        "questionFr": "Écris « Baptême » en wolof",
+        "correctAnswer": "Ngénte",
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-4",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Maa ngi tudd: telling your name",
+    "titleFr": "Maa ngi tudd : dire son nom",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b4-q1",
+        "type": "multiple-choice",
+        "question": "Mbaye introduces himself. What does he say first?",
+        "questionFr": "Mbaye se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Maa ngi tudd Mbaye",
+        "options": [
+          "Maa ngi tudd Mbaye",
+          "Naka nga tudd Mbaye",
+          "Mbaye, kan la",
+          "Salaam aleekum Mbaye"
+        ]
+      },
+      {
+        "id": "wo-k7b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi tudd\" mean?",
+        "questionFr": "Que veut dire « Maa ngi tudd » ?",
+        "correctAnswer": "My name is",
+        "options": [
+          "Mother",
+          "I was born",
+          "My name is",
+          "My relatives"
+        ],
+        "correctAnswerFr": "Je m'appelle",
+        "optionsFr": [
+          "Mère",
+          "Je suis né",
+          "Je m'appelle",
+          "Mes proches"
+        ],
+        "explain": "\"Maa ngi tudd\" = My name is.",
+        "explainFr": "« Maa ngi tudd » = Je m'appelle."
+      },
+      {
+        "id": "wo-k7b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Juddu naa\" mean?",
+        "questionFr": "Que veut dire « Juddu naa » ?",
+        "correctAnswer": "I was born",
+        "options": [
+          "Father",
+          "I was born",
+          "Mother",
+          "My name is"
+        ],
+        "correctAnswerFr": "Je suis né",
+        "optionsFr": [
+          "Père",
+          "Je suis né",
+          "Mère",
+          "Je m'appelle"
+        ],
+        "explain": "\"Juddu naa\" = I was born.",
+        "explainFr": "« Juddu naa » = Je suis né."
+      },
+      {
+        "id": "wo-k7b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ci àjjuma laa juddu\" mean?",
+        "questionFr": "Que veut dire « Ci àjjuma laa juddu » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "I was born",
+          "My name is",
+          "My relatives",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je suis né",
+          "Je m'appelle",
+          "Mes proches",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Ci àjjuma laa juddu\" = I was born on Friday.",
+        "explainFr": "« Ci àjjuma laa juddu » = Je suis né un vendredi."
+      },
+      {
+        "id": "wo-k7b4-q5",
+        "type": "multiple-choice",
+        "question": "Mbaye: \"Ci àjjuma laa juddu.\" When was he born?",
+        "questionFr": "Mbaye : « Ci àjjuma laa juddu. » Quand est-il né ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Monday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Lundi",
+          "Dimanche",
+          "Samedi"
+        ]
+      },
+      {
+        "id": "wo-k7b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Sama mbokk\" mean?",
+        "questionFr": "Que veut dire « Sama mbokk » ?",
+        "correctAnswer": "My relatives",
+        "options": [
+          "I was born on Friday",
+          "My relatives",
+          "My name is",
+          "Father"
+        ],
+        "correctAnswerFr": "Mes proches",
+        "optionsFr": [
+          "Je suis né un vendredi",
+          "Mes proches",
+          "Je m'appelle",
+          "Père"
+        ],
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Baay\" mean?",
+        "questionFr": "Que veut dire « Baay » ?",
+        "correctAnswer": "Father",
+        "options": [
+          "Mother",
+          "Father",
+          "I was born on Friday",
+          "My relatives"
+        ],
+        "correctAnswerFr": "Père",
+        "optionsFr": [
+          "Mère",
+          "Père",
+          "Je suis né un vendredi",
+          "Mes proches"
+        ],
+        "explain": "\"Baay\" = Father.",
+        "explainFr": "« Baay » = Père."
+      },
+      {
+        "id": "wo-k7b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yaay\" mean?",
+        "questionFr": "Que veut dire « Yaay » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "Mother",
+          "I was born",
+          "Father",
+          "My name is"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Mère",
+          "Je suis né",
+          "Père",
+          "Je m'appelle"
+        ],
+        "explain": "\"Yaay\" = Mother.",
+        "explainFr": "« Yaay » = Mère."
+      },
+      {
+        "id": "wo-k7b4-q9",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Mbokk",
+        "options": [
+          "Mbokk",
+          "Gan",
+          "Séex",
+          "Jëndkat"
+        ]
+      },
+      {
+        "id": "wo-k7b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en wolof ?",
+        "correctAnswer": "Ci àjjuma laa juddu",
+        "options": [
+          "Ci àjjuma laa juddu",
+          "Baay",
+          "Yaay",
+          "Juddu naa"
+        ],
+        "explain": "\"Ci àjjuma laa juddu\" = I was born on Friday.",
+        "explainFr": "« Ci àjjuma laa juddu » = Je suis né un vendredi."
+      },
+      {
+        "id": "wo-k7b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis né » en wolof ?",
+        "correctAnswer": "Juddu naa",
+        "options": [
+          "Maa ngi tudd",
+          "Juddu naa",
+          "Yaay",
+          "Ci àjjuma laa juddu"
+        ],
+        "explain": "\"Juddu naa\" = I was born.",
+        "explainFr": "« Juddu naa » = Je suis né."
+      },
+      {
+        "id": "wo-k7b4-q12",
+        "type": "type-answer",
+        "question": "Type \"My relatives\" in Wolof",
+        "questionFr": "Écris « Mes proches » en wolof",
+        "correctAnswer": "Sama mbokk",
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b4-q13",
+        "type": "multiple-choice",
+        "question": "Which word is \"father\"?",
+        "questionFr": "Quel mot veut dire « père » ?",
+        "correctAnswer": "Baay",
+        "options": [
+          "Baay",
+          "Yaay",
+          "Maam",
+          "Mag"
+        ]
+      },
+      {
+        "id": "wo-k7b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My relatives\" in Wolof?",
+        "questionFr": "Comment dit-on « Mes proches » en wolof ?",
+        "correctAnswer": "Sama mbokk",
+        "options": [
+          "Sama mbokk",
+          "Ci àjjuma laa juddu",
+          "Juddu naa",
+          "Yaay"
+        ],
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"My name is\" in Wolof?",
+        "questionFr": "Comment dit-on « Je m'appelle » en wolof ?",
+        "correctAnswer": "Maa ngi tudd",
+        "options": [
+          "Yaay",
+          "Sama mbokk",
+          "Maa ngi tudd",
+          "Juddu naa"
+        ],
+        "explain": "\"Maa ngi tudd\" = My name is.",
+        "explainFr": "« Maa ngi tudd » = Je m'appelle."
+      },
+      {
+        "id": "wo-k7b4-q16",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Wolof",
+        "questionFr": "Écris « Je suis né » en wolof",
+        "correctAnswer": "Juddu naa",
+        "explain": "\"Juddu naa\" = I was born.",
+        "explainFr": "« Juddu naa » = Je suis né."
+      },
+      {
+        "id": "wo-k7b4-q17",
+        "type": "type-answer",
+        "question": "Say you were born on Saturday.",
+        "questionFr": "Dis que tu es né un samedi.",
+        "correctAnswer": "Ci gaawu laa juddu"
+      },
+      {
+        "id": "wo-k7b4-q18",
+        "type": "type-answer",
+        "question": "Type \"My name is\" in Wolof",
+        "questionFr": "Écris « Je m'appelle » en wolof",
+        "correctAnswer": "Maa ngi tudd",
+        "explain": "\"Maa ngi tudd\" = My name is.",
+        "explainFr": "« Maa ngi tudd » = Je m'appelle."
+      },
+      {
+        "id": "wo-k7b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Wolof?",
+        "questionFr": "Comment dit-on « Mère » en wolof ?",
+        "correctAnswer": "Yaay",
+        "options": [
+          "Juddu naa",
+          "Maa ngi tudd",
+          "Sama mbokk",
+          "Yaay"
+        ],
+        "explain": "\"Yaay\" = Mother.",
+        "explainFr": "« Yaay » = Mère."
+      },
+      {
+        "id": "wo-k7b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Father\" in Wolof?",
+        "questionFr": "Comment dit-on « Père » en wolof ?",
+        "correctAnswer": "Baay",
+        "options": [
+          "Baay",
+          "Sama mbokk",
+          "Maa ngi tudd",
+          "Ci àjjuma laa juddu"
+        ],
+        "explain": "\"Baay\" = Father.",
+        "explainFr": "« Baay » = Père."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-5",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the names chest",
+    "titleFr": "Révision : le coffre des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born on Friday\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis né un vendredi » en wolof ?",
+        "correctAnswer": "Ci àjjuma laa juddu",
+        "options": [
+          "Ci àjjuma laa juddu",
+          "Baay",
+          "Yaay",
+          "Juddu naa"
+        ],
+        "explain": "\"Ci àjjuma laa juddu\" = I was born on Friday.",
+        "explainFr": "« Ci àjjuma laa juddu » = Je suis né un vendredi."
+      },
+      {
+        "id": "wo-k7b5-q2",
+        "type": "type-answer",
+        "question": "Type \"Naming day\" in Wolof",
+        "questionFr": "Écris « Baptême » en wolof",
+        "correctAnswer": "Ngénte",
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sama mbokk\" mean?",
+        "questionFr": "Que veut dire « Sama mbokk » ?",
+        "correctAnswer": "My relatives",
+        "options": [
+          "I was born on Friday",
+          "My relatives",
+          "My name is",
+          "Father"
+        ],
+        "correctAnswerFr": "Mes proches",
+        "optionsFr": [
+          "Je suis né un vendredi",
+          "Mes proches",
+          "Je m'appelle",
+          "Père"
+        ],
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b5-q4",
+        "type": "multiple-choice",
+        "question": "What is \"njaboot\"?",
+        "questionFr": "Qu'est-ce que « njaboot » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "wo-k7b5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ndiaye (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Ndiaye (un nom de famille) » en wolof ?",
+        "correctAnswer": "Ndiaye",
+        "options": [
+          "Diop",
+          "Tur",
+          "Ndiaye",
+          "Naka nga tudd?"
+        ],
+        "explain": "\"Ndiaye\" = Ndiaye (a family name).",
+        "explainFr": "« Ndiaye » = Ndiaye (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Awa ak Adama\" mean?",
+        "questionFr": "Que veut dire « Awa ak Adama » ?",
+        "correctAnswer": "Awa and Adama (twin girls)",
+        "options": [
+          "Younger sibling",
+          "Child",
+          "Awa and Adama (twin girls)",
+          "Twin"
+        ],
+        "correctAnswerFr": "Awa et Adama (jumelles)",
+        "optionsFr": [
+          "Cadet(te)",
+          "Enfant",
+          "Awa et Adama (jumelles)",
+          "Jumeau"
+        ],
+        "explain": "\"Awa ak Adama\": twin girls are often named Awa and Adama (Eve and Adam).",
+        "explainFr": "« Awa ak Adama » : les jumelles s'appellent souvent Awa et Adama (Ève et Adam)."
+      },
+      {
+        "id": "wo-k7b5-q7",
+        "type": "type-answer",
+        "question": "Type \"I was born\" in Wolof",
+        "questionFr": "Écris « Je suis né » en wolof",
+        "correctAnswer": "Juddu naa",
+        "explain": "\"Juddu naa\" = I was born.",
+        "explainFr": "« Juddu naa » = Je suis né."
+      },
+      {
+        "id": "wo-k7b5-q8",
+        "type": "type-answer",
+        "question": "Type \"Family name\" in Wolof",
+        "questionFr": "Écris « Nom de famille » en wolof",
+        "correctAnswer": "Sant",
+        "explain": "\"Sant\" = the family name. People greet each other by it: \"Ndiaye!\", and the answer is the family's praise.",
+        "explainFr": "« Sant » = le nom de famille. On se salue par lui : « Ndiaye ! », et on répond par la louange de la famille."
+      },
+      {
+        "id": "wo-k7b5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I was born\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis né » en wolof ?",
+        "correctAnswer": "Juddu naa",
+        "options": [
+          "Maa ngi tudd",
+          "Juddu naa",
+          "Yaay",
+          "Ci àjjuma laa juddu"
+        ],
+        "explain": "\"Juddu naa\" = I was born.",
+        "explainFr": "« Juddu naa » = Je suis né."
+      },
+      {
+        "id": "wo-k7b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"What is your name?\" in Wolof?",
+        "questionFr": "Comment dit-on « Comment tu t'appelles ? » en wolof ?",
+        "correctAnswer": "Naka nga tudd?",
+        "options": [
+          "Sant",
+          "Naka nga tudd?",
+          "Diop",
+          "Fall"
+        ],
+        "explain": "\"Naka nga tudd?\" = What is your name?",
+        "explainFr": "« Naka nga tudd? » = Comment tu t'appelles ?"
+      },
+      {
+        "id": "wo-k7b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fall (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Fall (un nom de famille) » en wolof ?",
+        "correctAnswer": "Fall",
+        "options": [
+          "Tur",
+          "Naka nga tudd?",
+          "Fall",
+          "Ndiaye"
+        ],
+        "explain": "\"Fall\" = Fall (a family name).",
+        "explainFr": "« Fall » = Fall (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Family, household\" in Wolof?",
+        "questionFr": "Comment dit-on « Famille, foyer » en wolof ?",
+        "correctAnswer": "Njaboot",
+        "options": [
+          "Njaboot",
+          "Liir",
+          "Barke",
+          "Mbokk"
+        ],
+        "explain": "\"Njaboot\" = Family, household.",
+        "explainFr": "« Njaboot » = Famille, foyer."
+      },
+      {
+        "id": "wo-k7b5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Awa and Adama (twin girls)\" in Wolof?",
+        "questionFr": "Comment dit-on « Awa et Adama (jumelles) » en wolof ?",
+        "correctAnswer": "Awa ak Adama",
+        "options": [
+          "Rakk",
+          "Doom",
+          "Séex",
+          "Awa ak Adama"
+        ],
+        "explain": "\"Awa ak Adama\": twin girls are often named Awa and Adama (Eve and Adam).",
+        "explainFr": "« Awa ak Adama » : les jumelles s'appellent souvent Awa et Adama (Ève et Adam)."
+      },
+      {
+        "id": "wo-k7b5-q14",
+        "type": "type-answer",
+        "question": "Type \"Younger sibling\" in Wolof",
+        "questionFr": "Écris « Cadet(te) » en wolof",
+        "correctAnswer": "Rakk",
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Fall\" mean?",
+        "questionFr": "Que veut dire « Fall » ?",
+        "correctAnswer": "Fall (a family name)",
+        "options": [
+          "Fall (a family name)",
+          "What is your name?",
+          "Name, first name",
+          "Family name"
+        ],
+        "correctAnswerFr": "Fall (un nom de famille)",
+        "optionsFr": [
+          "Fall (un nom de famille)",
+          "Comment tu t'appelles ?",
+          "Nom, prénom",
+          "Nom de famille"
+        ],
+        "explain": "\"Fall\" = Fall (a family name).",
+        "explainFr": "« Fall » = Fall (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b5-q16",
+        "type": "multiple-choice",
+        "question": "Awa is 14, Moodu 12. Moodu is her ...?",
+        "questionFr": "Awa a 14 ans, Moodu 12. Moodu est son ... ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Rakk",
+          "Mag",
+          "Maam",
+          "Baay"
+        ]
+      },
+      {
+        "id": "wo-k7b5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Wolof?",
+        "questionFr": "Comment dit-on « Cadet(te) » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Rakk",
+          "Awa ak Adama",
+          "Mag",
+          "Doom"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Duggal, toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Duggal, toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Come in and sit.",
+        "explainFr": "Entre et assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Duggal, toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mother\" in Wolof?",
+        "questionFr": "Comment dit-on « Mère » en wolof ?",
+        "correctAnswer": "Yaay",
+        "options": [
+          "Juddu naa",
+          "Maa ngi tudd",
+          "Sama mbokk",
+          "Yaay"
+        ],
+        "explain": "\"Yaay\" = Mother.",
+        "explainFr": "« Yaay » = Mère."
+      },
+      {
+        "id": "wo-k7b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Turandoo\" mean?",
+        "questionFr": "Que veut dire « Turandoo » ?",
+        "correctAnswer": "Namesake",
+        "options": [
+          "Baby",
+          "Namesake",
+          "Family, household",
+          "Blessing"
+        ],
+        "correctAnswerFr": "Homonyme",
+        "optionsFr": [
+          "Bébé",
+          "Homonyme",
+          "Famille, foyer",
+          "Bénédiction"
+        ],
+        "explain": "\"Turandoo\" = the person the baby is named after: a relative or friend who stays close to the child all its life.",
+        "explainFr": "« Turandoo » = la personne dont le bébé porte le nom : un parent ou un ami qui reste proche de l'enfant toute sa vie."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-6",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A naming day",
+    "titleFr": "Un baptême",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b6-q1",
+        "type": "multiple-choice",
+        "question": "Awa's aunt had two babies at once, both girls. What are they called?",
+        "questionFr": "La tante d'Awa a eu deux bébés d'un coup, deux filles. Comment s'appellent-elles ?",
+        "correctAnswer": "Awa ak Adama",
+        "options": [
+          "Awa ak Adama",
+          "Assan ak Useyni",
+          "Lëg ak Bukki",
+          "Tur ak Sant"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q2",
+        "type": "multiple-choice",
+        "question": "What is \"njaboot\"?",
+        "questionFr": "Qu'est-ce que « njaboot » ?",
+        "correctAnswer": "Family",
+        "options": [
+          "Family",
+          "Water",
+          "Name",
+          "Baby"
+        ],
+        "correctAnswerFr": "Famille",
+        "optionsFr": [
+          "Famille",
+          "Eau",
+          "Nom",
+          "Bébé"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q3",
+        "type": "multiple-choice",
+        "question": "A week after the birth the family gathers and the baby's name is told. What is this day?",
+        "questionFr": "Une semaine après la naissance la famille se réunit et on annonce le nom du bébé. Quel est ce jour ?",
+        "correctAnswer": "Ngénte",
+        "options": [
+          "Ngénte",
+          "Tabaski",
+          "Marse",
+          "Tukki"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Awa and Adama (twin girls)\" in Wolof?",
+        "questionFr": "Comment dit-on « Awa et Adama (jumelles) » en wolof ?",
+        "correctAnswer": "Awa ak Adama",
+        "options": [
+          "Rakk",
+          "Doom",
+          "Séex",
+          "Awa ak Adama"
+        ],
+        "explain": "\"Awa ak Adama\": twin girls are often named Awa and Adama (Eve and Adam).",
+        "explainFr": "« Awa ak Adama » : les jumelles s'appellent souvent Awa et Adama (Ève et Adam)."
+      },
+      {
+        "id": "wo-k7b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Older sibling\" in Wolof",
+        "questionFr": "Écris « Aîné(e) » en wolof",
+        "correctAnswer": "Mag",
+        "explain": "\"Mag\" = Older sibling.",
+        "explainFr": "« Mag » = Aîné(e)."
+      },
+      {
+        "id": "wo-k7b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Dalal ak jàmm! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Dalal ak jàmm! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the ngénte.",
+        "explainFr": "Assieds-toi pour le baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Dalal ak jàmm! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Rakk\" mean?",
+        "questionFr": "Que veut dire « Rakk » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "Twin",
+          "Awa and Adama (twin girls)",
+          "Assane and Ousseynou (twin boys)",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Jumeau",
+          "Awa et Adama (jumelles)",
+          "Assane et Ousseynou (jumeaux)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b6-q9",
+        "type": "type-answer",
+        "question": "Type \"Naming day\" in Wolof",
+        "questionFr": "Écris « Baptême » en wolof",
+        "correctAnswer": "Ngénte",
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b6-q10",
+        "type": "multiple-choice",
+        "question": "Maam gives the babies ...?",
+        "questionFr": "Maam donne aux bébés ... ?",
+        "correctAnswer": "Barke",
+        "options": [
+          "Barke",
+          "Xaalis",
+          "Sabar",
+          "Séex"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name, first name\" in Wolof?",
+        "questionFr": "Comment dit-on « Nom, prénom » en wolof ?",
+        "correctAnswer": "Tur",
+        "options": [
+          "Sant",
+          "Ndiaye",
+          "Fall",
+          "Tur"
+        ],
+        "explain": "\"Tur\" = Name, first name.",
+        "explainFr": "« Tur » = Nom, prénom."
+      },
+      {
+        "id": "wo-k7b6-q12",
+        "type": "multiple-choice",
+        "question": "Cousins, aunts and uncles are all your ...?",
+        "questionFr": "Les cousins, tantes et oncles sont tous tes ... ?",
+        "correctAnswer": "Mbokk",
+        "options": [
+          "Mbokk",
+          "Gan",
+          "Séex",
+          "Jëndkat"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma juróom ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma juróom ndab. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the guests.",
+        "explainFr": "Cinq assiettes pour les invités.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma juróom ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k7b6-q14",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What is a twin called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeau ?",
+        "correctAnswer": "Séex",
+        "options": [
+          "Séex",
+          "Mag",
+          "Rakk",
+          "Gan"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q15",
+        "type": "type-answer",
+        "question": "Type \"My relatives\" in Wolof",
+        "questionFr": "Écris « Mes proches » en wolof",
+        "correctAnswer": "Sama mbokk",
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b6-q16",
+        "type": "multiple-choice",
+        "question": "A guest asks your name. What do you say?",
+        "questionFr": "Un invité demande ton nom. Que dis-tu ?",
+        "correctAnswer": "Maa ngi tudd ...",
+        "options": [
+          "Maa ngi tudd ...",
+          "Naka nga tudd?",
+          "Juddu naa",
+          "Dewenati"
+        ]
+      },
+      {
+        "id": "wo-k7b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Diop\" mean?",
+        "questionFr": "Que veut dire « Diop » ?",
+        "correctAnswer": "Diop (a family name)",
+        "options": [
+          "Family name",
+          "What is your name?",
+          "Diop (a family name)",
+          "Ndiaye (a family name)"
+        ],
+        "correctAnswerFr": "Diop (un nom de famille)",
+        "optionsFr": [
+          "Nom de famille",
+          "Comment tu t'appelles ?",
+          "Diop (un nom de famille)",
+          "Ndiaye (un nom de famille)"
+        ],
+        "explain": "\"Diop\" = Diop (a family name).",
+        "explainFr": "« Diop » = Diop (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Younger sibling\" in Wolof?",
+        "questionFr": "Comment dit-on « Cadet(te) » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Rakk",
+          "Awa ak Adama",
+          "Mag",
+          "Doom"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b6-q19",
+        "type": "multiple-choice",
+        "question": "The baby is named after Maam. What is Maam to the baby?",
+        "questionFr": "Le bébé porte le nom de Maam. Qu'est Maam pour le bébé ?",
+        "correctAnswer": "Turandoo",
+        "options": [
+          "Turandoo",
+          "Séex",
+          "Rakk",
+          "Jaaykat"
+        ],
+        "explain": "\"Turandoo\" = namesake: the baby and Maam share one name (tur).",
+        "explainFr": "« Turandoo » = homonyme : le bébé et Maam partagent un nom (tur)."
+      },
+      {
+        "id": "wo-k7b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twin\" in Wolof?",
+        "questionFr": "Comment dit-on « Jumeau » en wolof ?",
+        "correctAnswer": "Séex",
+        "options": [
+          "Assan ak Useyni",
+          "Rakk",
+          "Séex",
+          "Mag"
+        ],
+        "explain": "\"Séex\" = Twin.",
+        "explainFr": "« Séex » = Jumeau."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7b-7",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The names test",
+    "titleFr": "L'épreuve des noms",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7b7-q1",
+        "type": "multiple-choice",
+        "question": "The names test. The twin sister of Awa is called ...?",
+        "questionFr": "L'épreuve des noms. La jumelle d'Awa s'appelle ... ?",
+        "correctAnswer": "Adama",
+        "options": [
+          "Adama",
+          "Useyni",
+          "Ndiaye",
+          "Mbaye"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Naka la tudd?"
+        }
+      },
+      {
+        "id": "wo-k7b7-m1",
+        "type": "multiple-choice",
+        "question": "Two babies are born together. What is a twin called?",
+        "questionFr": "Deux bébés naissent ensemble. Comment dit-on jumeau ?",
+        "correctAnswer": "Séex",
+        "options": [
+          "Séex",
+          "Mag",
+          "Rakk",
+          "Gan"
+        ]
+      },
+      {
+        "id": "wo-k7b7-m2",
+        "type": "multiple-choice",
+        "question": "Twin boys are born. Which names fit?",
+        "questionFr": "Des jumeaux naissent. Quels prénoms conviennent ?",
+        "correctAnswer": "Assan ak Useyni",
+        "options": [
+          "Assan ak Useyni",
+          "Awa ak Adama",
+          "Ndiaye ak Diop",
+          "Tur ak Sant"
+        ]
+      },
+      {
+        "id": "wo-k7b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ci àjjuma laa juddu\" mean?",
+        "questionFr": "Que veut dire « Ci àjjuma laa juddu » ?",
+        "correctAnswer": "I was born on Friday",
+        "options": [
+          "I was born",
+          "My name is",
+          "My relatives",
+          "I was born on Friday"
+        ],
+        "correctAnswerFr": "Je suis né un vendredi",
+        "optionsFr": [
+          "Je suis né",
+          "Je m'appelle",
+          "Mes proches",
+          "Je suis né un vendredi"
+        ],
+        "explain": "\"Ci àjjuma laa juddu\" = I was born on Friday.",
+        "explainFr": "« Ci àjjuma laa juddu » = Je suis né un vendredi."
+      },
+      {
+        "id": "wo-k7b7-m4",
+        "type": "multiple-choice",
+        "question": "Mbaye introduces himself. What does he say first?",
+        "questionFr": "Mbaye se présente. Que dit-il d'abord ?",
+        "correctAnswer": "Maa ngi tudd Mbaye",
+        "options": [
+          "Maa ngi tudd Mbaye",
+          "Naka nga tudd Mbaye",
+          "Mbaye, kan la",
+          "Salaam aleekum Mbaye"
+        ]
+      },
+      {
+        "id": "wo-k7b7-m5",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Dalal ak jàmm! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Dalal ak jàmm! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the ngénte.",
+        "explainFr": "Assieds-toi pour le baptême.",
+        "act": {
+          "scene": "obi",
+          "line": "Dalal ak jàmm! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Yaay\" mean?",
+        "questionFr": "Que veut dire « Yaay » ?",
+        "correctAnswer": "Mother",
+        "options": [
+          "Mother",
+          "I was born",
+          "Father",
+          "My name is"
+        ],
+        "correctAnswerFr": "Mère",
+        "optionsFr": [
+          "Mère",
+          "Je suis né",
+          "Père",
+          "Je m'appelle"
+        ],
+        "explain": "\"Yaay\" = Mother.",
+        "explainFr": "« Yaay » = Mère."
+      },
+      {
+        "id": "wo-k7b7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Ngénte\" mean?",
+        "questionFr": "Que veut dire « Ngénte » ?",
+        "correctAnswer": "Naming day",
+        "options": [
+          "Namesake",
+          "Family, household",
+          "Blessing",
+          "Naming day"
+        ],
+        "correctAnswerFr": "Baptême",
+        "optionsFr": [
+          "Homonyme",
+          "Famille, foyer",
+          "Bénédiction",
+          "Baptême"
+        ],
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Rakk\" mean?",
+        "questionFr": "Que veut dire « Rakk » ?",
+        "correctAnswer": "Younger sibling",
+        "options": [
+          "Twin",
+          "Awa and Adama (twin girls)",
+          "Assane and Ousseynou (twin boys)",
+          "Younger sibling"
+        ],
+        "correctAnswerFr": "Cadet(te)",
+        "optionsFr": [
+          "Jumeau",
+          "Awa et Adama (jumelles)",
+          "Assane et Ousseynou (jumeaux)",
+          "Cadet(te)"
+        ],
+        "explain": "\"Rakk\" = Younger sibling.",
+        "explainFr": "« Rakk » = Cadet(te)."
+      },
+      {
+        "id": "wo-k7b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Name, first name\" in Wolof?",
+        "questionFr": "Comment dit-on « Nom, prénom » en wolof ?",
+        "correctAnswer": "Tur",
+        "options": [
+          "Sant",
+          "Ndiaye",
+          "Fall",
+          "Tur"
+        ],
+        "explain": "\"Tur\" = Name, first name.",
+        "explainFr": "« Tur » = Nom, prénom."
+      },
+      {
+        "id": "wo-k7b7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Bring the basket of gifts.",
+        "explainFr": "Apporte le panier de cadeaux.",
+        "act": {
+          "scene": "obi",
+          "line": "Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Namesake\" in Wolof?",
+        "questionFr": "Comment dit-on « Homonyme » en wolof ?",
+        "correctAnswer": "Turandoo",
+        "options": [
+          "Barke",
+          "Liir",
+          "Njaboot",
+          "Turandoo"
+        ],
+        "explain": "\"Turandoo\" = the person the baby is named after: a relative or friend who stays close to the child all its life.",
+        "explainFr": "« Turandoo » = la personne dont le bébé porte le nom : un parent ou un ami qui reste proche de l'enfant toute sa vie."
+      },
+      {
+        "id": "wo-k7b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Diop\" mean?",
+        "questionFr": "Que veut dire « Diop » ?",
+        "correctAnswer": "Diop (a family name)",
+        "options": [
+          "Family name",
+          "What is your name?",
+          "Diop (a family name)",
+          "Ndiaye (a family name)"
+        ],
+        "correctAnswerFr": "Diop (un nom de famille)",
+        "optionsFr": [
+          "Nom de famille",
+          "Comment tu t'appelles ?",
+          "Diop (un nom de famille)",
+          "Ndiaye (un nom de famille)"
+        ],
+        "explain": "\"Diop\" = Diop (a family name).",
+        "explainFr": "« Diop » = Diop (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Older sibling\" in Wolof?",
+        "questionFr": "Comment dit-on « Aîné(e) » en wolof ?",
+        "correctAnswer": "Mag",
+        "options": [
+          "Assan ak Useyni",
+          "Doom",
+          "Awa ak Adama",
+          "Mag"
+        ],
+        "explain": "\"Mag\" = Older sibling.",
+        "explainFr": "« Mag » = Aîné(e)."
+      },
+      {
+        "id": "wo-k7b7-m14",
+        "type": "type-answer",
+        "question": "Type the family name \"Fall\".",
+        "questionFr": "Écris le nom de famille « Fall ».",
+        "correctAnswer": "Fall"
+      },
+      {
+        "id": "wo-k7b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Diop (a family name)\" in Wolof?",
+        "questionFr": "Comment dit-on « Diop (un nom de famille) » en wolof ?",
+        "correctAnswer": "Diop",
+        "options": [
+          "Naka nga tudd?",
+          "Sant",
+          "Diop",
+          "Tur"
+        ],
+        "explain": "\"Diop\" = Diop (a family name).",
+        "explainFr": "« Diop » = Diop (un nom de famille)."
+      },
+      {
+        "id": "wo-k7b7-m16",
+        "type": "multiple-choice",
+        "question": "The baby is named after Maam. What is Maam to the baby?",
+        "questionFr": "Le bébé porte le nom de Maam. Qu'est Maam pour le bébé ?",
+        "correctAnswer": "Turandoo",
+        "options": [
+          "Turandoo",
+          "Séex",
+          "Rakk",
+          "Jaaykat"
+        ],
+        "explain": "\"Turandoo\" = namesake: the baby and Maam share one name (tur).",
+        "explainFr": "« Turandoo » = homonyme : le bébé et Maam partagent un nom (tur)."
+      },
+      {
+        "id": "wo-k7b7-m17",
+        "type": "type-answer",
+        "question": "Type \"Naming day\" in Wolof",
+        "questionFr": "Écris « Baptême » en wolof",
+        "correctAnswer": "Ngénte",
+        "explain": "\"Ngénte\" = the naming day, a week after the birth: the name is only told that day.",
+        "explainFr": "« Ngénte » = le baptême, une semaine après la naissance : le nom n'est révélé que ce jour-là."
+      },
+      {
+        "id": "wo-k7b7-m18",
+        "type": "type-answer",
+        "question": "Type \"My relatives\" in Wolof",
+        "questionFr": "Écris « Mes proches » en wolof",
+        "correctAnswer": "Sama mbokk",
+        "explain": "\"Sama mbokk\" = My relatives.",
+        "explainFr": "« Sama mbokk » = Mes proches."
+      },
+      {
+        "id": "wo-k7b7-q20",
+        "type": "multiple-choice",
+        "question": "Maam: \"Xam nga sunu tur yi!\" What does he say?",
+        "questionFr": "Maam : « Xam nga sunu tur yi ! » Que dit-il ?",
+        "correctAnswer": "You know our names!",
+        "options": [
+          "You know our names!",
+          "You forgot your name!",
+          "You are a twin!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais nos prénoms !",
+        "optionsFr": [
+          "Tu connais nos prénoms !",
+          "Tu as oublié ton nom !",
+          "Tu es un jumeau !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga sunu tur yi!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-1",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Léeboon! Opening a tale",
+    "titleFr": "Léeboon ! Ouvrir un conte",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c1-q1",
+        "type": "multiple-choice",
+        "question": "At night Maam tells a tale. Who is the clever hero of Wolof tales?",
+        "questionFr": "Le soir Maam raconte un conte. Qui est le héros rusé des contes wolof ?",
+        "correctAnswer": "The hare",
+        "options": [
+          "The hare",
+          "Moodu",
+          "The king",
+          "Baay Samba"
+        ],
+        "correctAnswerFr": "Le lièvre",
+        "optionsFr": [
+          "Le lièvre",
+          "Moodu",
+          "Le roi",
+          "Baay Samba"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Déglu leen léeb bi!"
+        }
+      },
+      {
+        "id": "wo-k7c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Léeb\" mean?",
+        "questionFr": "Que veut dire « Léeb » ?",
+        "correctAnswer": "A folk tale",
+        "options": [
+          "The listeners' reply",
+          "A folk tale",
+          "A tale! (the opening call)",
+          "Once there was"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "La réponse du public",
+          "Un conte",
+          "Un conte ! (appel d'ouverture)",
+          "Il était une fois"
+        ],
+        "explain": "\"Léeb\" = a folk tale, told at night in the courtyard; the listeners answer the teller.",
+        "explainFr": "« Léeb » = un conte, raconté le soir dans la cour ; le public répond au conteur."
+      },
+      {
+        "id": "wo-k7c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Léeboon\" mean?",
+        "questionFr": "Que veut dire « Léeboon » ?",
+        "correctAnswer": "A tale! (the opening call)",
+        "options": [
+          "A tale! (the opening call)",
+          "Hare",
+          "A folk tale",
+          "The listeners' reply"
+        ],
+        "correctAnswerFr": "Un conte ! (appel d'ouverture)",
+        "optionsFr": [
+          "Un conte ! (appel d'ouverture)",
+          "Lièvre",
+          "Un conte",
+          "La réponse du public"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Déglul! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Déglul! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoute : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Déglul! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7c1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lippóon\" mean?",
+        "questionFr": "Que veut dire « Lippóon » ?",
+        "correctAnswer": "The listeners' reply",
+        "options": [
+          "Once there was",
+          "A tale! (the opening call)",
+          "Hare",
+          "The listeners' reply"
+        ],
+        "correctAnswerFr": "La réponse du public",
+        "optionsFr": [
+          "Il était une fois",
+          "Un conte ! (appel d'ouverture)",
+          "Lièvre",
+          "La réponse du public"
+        ],
+        "explain": "\"Lippóon\" = The listeners' reply.",
+        "explainFr": "« Lippóon » = La réponse du public."
+      },
+      {
+        "id": "wo-k7c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Amoon na fi\" mean?",
+        "questionFr": "Que veut dire « Amoon na fi » ?",
+        "correctAnswer": "Once there was",
+        "options": [
+          "A folk tale",
+          "Hyena",
+          "Once there was",
+          "The listeners' reply"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Un conte",
+          "Hyène",
+          "Il était une fois",
+          "La réponse du public"
+        ],
+        "explain": "\"Amoon na fi...\" = there once was here...; the listeners answer \"Daan na am\" = so it was.",
+        "explainFr": "« Amoon na fi... » = il y avait ici... ; le public répond « Daan na am » = il en était ainsi."
+      },
+      {
+        "id": "wo-k7c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lëg\" mean?",
+        "questionFr": "Que veut dire « Lëg » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Hare",
+          "Once there was",
+          "A folk tale",
+          "A tale! (the opening call)"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lièvre",
+          "Il était une fois",
+          "Un conte",
+          "Un conte ! (appel d'ouverture)"
+        ],
+        "explain": "\"Lëg\" = Hare.",
+        "explainFr": "« Lëg » = Lièvre."
+      },
+      {
+        "id": "wo-k7c1-q8",
+        "type": "multiple-choice",
+        "question": "Maam starts: \"Léeboon!\" What do the listeners answer?",
+        "questionFr": "Maam commence : « Léeboon ! » Que répond le public ?",
+        "correctAnswer": "Lippóon!",
+        "options": [
+          "Lippóon!",
+          "Dewenati!",
+          "Suur naa!",
+          "Def nga ko bu baax!"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Léeboon!",
+          "wave": true,
+          "reply": "Lippóon!"
+        }
+      },
+      {
+        "id": "wo-k7c1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bukki\" mean?",
+        "questionFr": "Que veut dire « Bukki » ?",
+        "correctAnswer": "Hyena",
+        "options": [
+          "A folk tale",
+          "Hyena",
+          "Once there was",
+          "A tale! (the opening call)"
+        ],
+        "correctAnswerFr": "Hyène",
+        "optionsFr": [
+          "Un conte",
+          "Hyène",
+          "Il était une fois",
+          "Un conte ! (appel d'ouverture)"
+        ],
+        "explain": "\"Bukki\" = the hyena: greedy and foolish in the tales, always tricked by Lëg.",
+        "explainFr": "« Bukki » = l'hyène : gourmande et sotte dans les contes, toujours trompée par Lëg."
+      },
+      {
+        "id": "wo-k7c1-q10",
+        "type": "type-answer",
+        "question": "Type \"A tale! (the opening call)\" in Wolof",
+        "questionFr": "Écris « Un conte ! (appel d'ouverture) » en wolof",
+        "correctAnswer": "Léeboon",
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Once there was\" in Wolof?",
+        "questionFr": "Comment dit-on « Il était une fois » en wolof ?",
+        "correctAnswer": "Amoon na fi",
+        "options": [
+          "Lëg",
+          "Lippóon",
+          "Amoon na fi",
+          "Bukki"
+        ],
+        "explain": "\"Amoon na fi...\" = there once was here...; the listeners answer \"Daan na am\" = so it was.",
+        "explainFr": "« Amoon na fi... » = il y avait ici... ; le public répond « Daan na am » = il en était ainsi."
+      },
+      {
+        "id": "wo-k7c1-q12",
+        "type": "multiple-choice",
+        "question": "\"Amoon na fi\" comes next. What does it mean?",
+        "questionFr": "« Amoon na fi » vient ensuite. Que veut-il dire ?",
+        "correctAnswer": "Once there was",
+        "options": [
+          "Once there was",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Il était une fois",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "wo-k7c1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Wolof?",
+        "questionFr": "Comment dit-on « Lièvre » en wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Léeboon",
+          "Lëg",
+          "Lippóon",
+          "Léeb"
+        ],
+        "explain": "\"Lëg\" = Hare.",
+        "explainFr": "« Lëg » = Lièvre."
+      },
+      {
+        "id": "wo-k7c1-q14",
+        "type": "type-answer",
+        "question": "Type \"A folk tale\" in Wolof",
+        "questionFr": "Écris « Un conte » en wolof",
+        "correctAnswer": "Léeb",
+        "explain": "\"Léeb\" = a folk tale, told at night in the courtyard; the listeners answer the teller.",
+        "explainFr": "« Léeb » = un conte, raconté le soir dans la cour ; le public répond au conteur."
+      },
+      {
+        "id": "wo-k7c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"The listeners' reply\" in Wolof?",
+        "questionFr": "Comment dit-on « La réponse du public » en wolof ?",
+        "correctAnswer": "Lippóon",
+        "options": [
+          "Léeb",
+          "Lippóon",
+          "Lëg",
+          "Bukki"
+        ],
+        "explain": "\"Lippóon\" = The listeners' reply.",
+        "explainFr": "« Lippóon » = La réponse du public."
+      },
+      {
+        "id": "wo-k7c1-q16",
+        "type": "multiple-choice",
+        "question": "Who is greedy and foolish in the tales?",
+        "questionFr": "Qui est gourmand et sot dans les contes ?",
+        "correctAnswer": "Bukki the hyena",
+        "options": [
+          "Bukki the hyena",
+          "The hare",
+          "Maam",
+          "Mbaye"
+        ],
+        "correctAnswerFr": "Bukki l'hyène",
+        "optionsFr": [
+          "Bukki l'hyène",
+          "Le lièvre",
+          "Maam",
+          "Mbaye"
+        ]
+      },
+      {
+        "id": "wo-k7c1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"A tale! (the opening call)\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte ! (appel d'ouverture) » en wolof ?",
+        "correctAnswer": "Léeboon",
+        "options": [
+          "Bukki",
+          "Léeb",
+          "Léeboon",
+          "Lippóon"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hyena\" in Wolof?",
+        "questionFr": "Comment dit-on « Hyène » en wolof ?",
+        "correctAnswer": "Bukki",
+        "options": [
+          "Bukki",
+          "Léeb",
+          "Lëg",
+          "Lippóon"
+        ],
+        "explain": "\"Bukki\" = the hyena: greedy and foolish in the tales, always tricked by Lëg.",
+        "explainFr": "« Bukki » = l'hyène : gourmande et sotte dans les contes, toujours trompée par Lëg."
+      },
+      {
+        "id": "wo-k7c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte » en wolof ?",
+        "correctAnswer": "Léeb",
+        "options": [
+          "Lippóon",
+          "Lëg",
+          "Bukki",
+          "Léeb"
+        ],
+        "explain": "\"Léeb\" = a folk tale, told at night in the courtyard; the listeners answer the teller.",
+        "explainFr": "« Léeb » = un conte, raconté le soir dans la cour ; le public répond au conteur."
+      },
+      {
+        "id": "wo-k7c1-q20",
+        "type": "type-answer",
+        "question": "Type \"The listeners' reply\" in Wolof",
+        "questionFr": "Écris « La réponse du public » en wolof",
+        "correctAnswer": "Lippóon",
+        "explain": "\"Lippóon\" = The listeners' reply.",
+        "explainFr": "« Lippóon » = La réponse du public."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-2",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Lëg and the well in the drought",
+    "titleFr": "Lëg et le puits de la sécheresse",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c2-q1",
+        "type": "multiple-choice",
+        "question": "A great drought comes and the rivers are dry. The animals dig a well together. What does Lëg do?",
+        "questionFr": "Une grande sécheresse arrive et les rivières sont sèches. Les animaux creusent un puits ensemble. Que fait Lëg ?",
+        "correctAnswer": "He will not dig",
+        "options": [
+          "He will not dig",
+          "He digs the most",
+          "He brings food",
+          "He sings for them"
+        ],
+        "correctAnswerFr": "Il ne veut pas creuser",
+        "optionsFr": [
+          "Il ne veut pas creuser",
+          "Il creuse le plus",
+          "Il apporte à manger",
+          "Il chante pour eux"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Ndox amul ci réew mi!"
+        }
+      },
+      {
+        "id": "wo-k7c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndox amul\" mean?",
+        "questionFr": "Que veut dire « Ndox amul » ?",
+        "correctAnswer": "There is no water",
+        "options": [
+          "Figure, image",
+          "To stick",
+          "There is no water",
+          "Animal (wild)"
+        ],
+        "correctAnswerFr": "Il n'y a pas d'eau",
+        "optionsFr": [
+          "Figure, image",
+          "Coller",
+          "Il n'y a pas d'eau",
+          "Animal (sauvage)"
+        ],
+        "explain": "\"Ndox amul\" = There is no water.",
+        "explainFr": "« Ndox amul » = Il n'y a pas d'eau."
+      },
+      {
+        "id": "wo-k7c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Teen\" mean?",
+        "questionFr": "Que veut dire « Teen » ?",
+        "correctAnswer": "Well",
+        "options": [
+          "There is no water",
+          "To dig",
+          "Figure, image",
+          "Well"
+        ],
+        "correctAnswerFr": "Puits",
+        "optionsFr": [
+          "Il n'y a pas d'eau",
+          "Creuser",
+          "Figure, image",
+          "Puits"
+        ],
+        "explain": "\"Teen\" = Well.",
+        "explainFr": "« Teen » = Puits."
+      },
+      {
+        "id": "wo-k7c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Gas\" mean?",
+        "questionFr": "Que veut dire « Gas » ?",
+        "correctAnswer": "To dig",
+        "options": [
+          "To dig",
+          "Well",
+          "Figure, image",
+          "To stick"
+        ],
+        "correctAnswerFr": "Creuser",
+        "optionsFr": [
+          "Creuser",
+          "Puits",
+          "Figure, image",
+          "Coller"
+        ],
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c2-q5",
+        "type": "multiple-choice",
+        "question": "At night the water in the well goes down. Who comes to drink in secret?",
+        "questionFr": "La nuit l'eau du puits baisse. Qui vient boire en cachette ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Lëg",
+          "The elephant",
+          "Maam",
+          "Mbaye"
+        ],
+        "correctAnswerFr": "Lëg",
+        "optionsFr": [
+          "Lëg",
+          "L'éléphant",
+          "Maam",
+          "Mbaye"
+        ],
+        "explain": "Lëg would not dig, but every night he drinks from the well (teen) the others dug.",
+        "explainFr": "Lëg n'a pas voulu creuser, mais chaque nuit il boit au puits (teen) que les autres ont creusé."
+      },
+      {
+        "id": "wo-k7c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Rab\" mean?",
+        "questionFr": "Que veut dire « Rab » ?",
+        "correctAnswer": "Animal (wild)",
+        "options": [
+          "Figure, image",
+          "To dig",
+          "Well",
+          "Animal (wild)"
+        ],
+        "correctAnswerFr": "Animal (sauvage)",
+        "optionsFr": [
+          "Figure, image",
+          "Creuser",
+          "Puits",
+          "Animal (sauvage)"
+        ],
+        "explain": "\"Rab\" = Animal (wild).",
+        "explainFr": "« Rab » = Animal (sauvage)."
+      },
+      {
+        "id": "wo-k7c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nataal\" mean?",
+        "questionFr": "Que veut dire « Nataal » ?",
+        "correctAnswer": "Figure, image",
+        "options": [
+          "To dig",
+          "To stick",
+          "Figure, image",
+          "Well"
+        ],
+        "correctAnswerFr": "Figure, image",
+        "optionsFr": [
+          "Creuser",
+          "Coller",
+          "Figure, image",
+          "Puits"
+        ],
+        "explain": "\"Nataal\" = Figure, image.",
+        "explainFr": "« Nataal » = Figure, image."
+      },
+      {
+        "id": "wo-k7c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Taq\" mean?",
+        "questionFr": "Que veut dire « Taq » ?",
+        "correctAnswer": "To stick",
+        "options": [
+          "There is no water",
+          "To stick",
+          "Figure, image",
+          "To dig"
+        ],
+        "correctAnswerFr": "Coller",
+        "optionsFr": [
+          "Il n'y a pas d'eau",
+          "Coller",
+          "Figure, image",
+          "Creuser"
+        ],
+        "explain": "\"Taq\" = To stick.",
+        "explainFr": "« Taq » = Coller."
+      },
+      {
+        "id": "wo-k7c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lëg goes to the well: straight down the road!",
+        "explainFr": "Lëg va au puits : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Lëg ngi dem ca teen ba, jubal!"
+        }
+      },
+      {
+        "id": "wo-k7c2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Figure, image\" in Wolof?",
+        "questionFr": "Comment dit-on « Figure, image » en wolof ?",
+        "correctAnswer": "Nataal",
+        "options": [
+          "Gas",
+          "Taq",
+          "Teen",
+          "Nataal"
+        ],
+        "explain": "\"Nataal\" = Figure, image.",
+        "explainFr": "« Nataal » = Figure, image."
+      },
+      {
+        "id": "wo-k7c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Animal (wild)\" in Wolof?",
+        "questionFr": "Comment dit-on « Animal (sauvage) » en wolof ?",
+        "correctAnswer": "Rab",
+        "options": [
+          "Teen",
+          "Taq",
+          "Gas",
+          "Rab"
+        ],
+        "explain": "\"Rab\" = Animal (wild).",
+        "explainFr": "« Rab » = Animal (sauvage)."
+      },
+      {
+        "id": "wo-k7c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Well\" in Wolof",
+        "questionFr": "Écris « Puits » en wolof",
+        "correctAnswer": "Teen",
+        "explain": "\"Teen\" = Well.",
+        "explainFr": "« Teen » = Puits."
+      },
+      {
+        "id": "wo-k7c2-q13",
+        "type": "multiple-choice",
+        "question": "The animals make a figure (nataal) covered in sticky gum by the well. What happens to Lëg?",
+        "questionFr": "Les animaux font une figure (nataal) couverte de gomme collante près du puits. Qu'arrive-t-il à Lëg ?",
+        "correctAnswer": "He gets stuck",
+        "options": [
+          "He gets stuck",
+          "He flies away",
+          "He finds gold",
+          "He falls asleep"
+        ],
+        "correctAnswerFr": "Il reste collé",
+        "optionsFr": [
+          "Il reste collé",
+          "Il s'envole",
+          "Il trouve de l'or",
+          "Il s'endort"
+        ],
+        "explain": "\"Taq\" = stick: Lëg hits the figure and his paws stick to it.",
+        "explainFr": "« Taq » = coller : Lëg frappe la figure et ses pattes y restent collées."
+      },
+      {
+        "id": "wo-k7c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is no water\" in Wolof?",
+        "questionFr": "Comment dit-on « Il n'y a pas d'eau » en wolof ?",
+        "correctAnswer": "Ndox amul",
+        "options": [
+          "Gas",
+          "Nataal",
+          "Teen",
+          "Ndox amul"
+        ],
+        "explain": "\"Ndox amul\" = There is no water.",
+        "explainFr": "« Ndox amul » = Il n'y a pas d'eau."
+      },
+      {
+        "id": "wo-k7c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dig\" in Wolof?",
+        "questionFr": "Comment dit-on « Creuser » en wolof ?",
+        "correctAnswer": "Gas",
+        "options": [
+          "Taq",
+          "Rab",
+          "Gas",
+          "Ndox amul"
+        ],
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c2-q16",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Wolof",
+        "questionFr": "Écris « Creuser » en wolof",
+        "correctAnswer": "Gas",
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c2-q17",
+        "type": "multiple-choice",
+        "question": "The animals dig in the drought. What do they dig?",
+        "questionFr": "Les animaux creusent pendant la sécheresse. Que creusent-ils ?",
+        "correctAnswer": "Teen",
+        "options": [
+          "Teen",
+          "Nataal",
+          "Rab",
+          "Cin"
+        ]
+      },
+      {
+        "id": "wo-k7c2-q18",
+        "type": "type-answer",
+        "question": "Type \"There is no water\" in Wolof",
+        "questionFr": "Écris « Il n'y a pas d'eau » en wolof",
+        "correctAnswer": "Ndox amul",
+        "explain": "\"Ndox amul\" = There is no water.",
+        "explainFr": "« Ndox amul » = Il n'y a pas d'eau."
+      },
+      {
+        "id": "wo-k7c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well\" in Wolof?",
+        "questionFr": "Comment dit-on « Puits » en wolof ?",
+        "correctAnswer": "Teen",
+        "options": [
+          "Nataal",
+          "Teen",
+          "Ndox amul",
+          "Gas"
+        ],
+        "explain": "\"Teen\" = Well.",
+        "explainFr": "« Teen » = Puits."
+      },
+      {
+        "id": "wo-k7c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Wolof?",
+        "questionFr": "Comment dit-on « Coller » en wolof ?",
+        "correctAnswer": "Taq",
+        "options": [
+          "Gas",
+          "Nataal",
+          "Taq",
+          "Teen"
+        ],
+        "explain": "\"Taq\" = To stick.",
+        "explainFr": "« Taq » = Coller."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-3",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Xel ak tayel: the moral",
+    "titleFr": "Xel ak tayel : la morale",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c3-q1",
+        "type": "multiple-choice",
+        "question": "What is the moral of the tale?",
+        "questionFr": "Quelle est la morale du conte ?",
+        "correctAnswer": "Help with the work if you want to share the reward",
+        "options": [
+          "Help with the work if you want to share the reward",
+          "Hares are fast",
+          "Never drink water",
+          "Gum is bad"
+        ],
+        "correctAnswerFr": "Aide au travail si tu veux partager la récompense",
+        "optionsFr": [
+          "Aide au travail si tu veux partager la récompense",
+          "Les lièvres sont rapides",
+          "Ne bois jamais d'eau",
+          "La gomme est mauvaise"
+        ]
+      },
+      {
+        "id": "wo-k7c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Xel\" mean?",
+        "questionFr": "Que veut dire « Xel » ?",
+        "correctAnswer": "Cleverness, mind",
+        "options": [
+          "Work",
+          "Laziness",
+          "Go together",
+          "Cleverness, mind"
+        ],
+        "correctAnswerFr": "Intelligence, esprit",
+        "optionsFr": [
+          "Travail",
+          "Paresse",
+          "Aller ensemble",
+          "Intelligence, esprit"
+        ],
+        "explain": "\"Xel\" = Cleverness, mind.",
+        "explainFr": "« Xel » = Intelligence, esprit."
+      },
+      {
+        "id": "wo-k7c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tayal\" mean?",
+        "questionFr": "Que veut dire « Tayal » ?",
+        "correctAnswer": "Laziness",
+        "options": [
+          "Cleverness, mind",
+          "Laziness",
+          "To help one another",
+          "Work"
+        ],
+        "correctAnswerFr": "Paresse",
+        "optionsFr": [
+          "Intelligence, esprit",
+          "Paresse",
+          "S'entraider",
+          "Travail"
+        ],
+        "explain": "\"Tayal\" = Laziness.",
+        "explainFr": "« Tayal » = Paresse."
+      },
+      {
+        "id": "wo-k7c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dimbalante\" mean?",
+        "questionFr": "Que veut dire « Dimbalante » ?",
+        "correctAnswer": "To help one another",
+        "options": [
+          "A person is the remedy of a person",
+          "Laziness",
+          "Work",
+          "To help one another"
+        ],
+        "correctAnswerFr": "S'entraider",
+        "optionsFr": [
+          "L'homme est le remède de l'homme",
+          "Paresse",
+          "Travail",
+          "S'entraider"
+        ],
+        "explain": "\"Dimbalante\" = To help one another.",
+        "explainFr": "« Dimbalante » = S'entraider."
+      },
+      {
+        "id": "wo-k7c3-q5",
+        "type": "multiple-choice",
+        "question": "Lëg would not dig. What was his fault?",
+        "questionFr": "Lëg n'a pas voulu creuser. Quel était son défaut ?",
+        "correctAnswer": "Tayal",
+        "options": [
+          "Tayal",
+          "Xel",
+          "Dimbalante",
+          "Ànd"
+        ]
+      },
+      {
+        "id": "wo-k7c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Liggéey\" mean?",
+        "questionFr": "Que veut dire « Liggéey » ?",
+        "correctAnswer": "Work",
+        "options": [
+          "Cleverness, mind",
+          "A person is the remedy of a person",
+          "Go together",
+          "Work"
+        ],
+        "correctAnswerFr": "Travail",
+        "optionsFr": [
+          "Intelligence, esprit",
+          "L'homme est le remède de l'homme",
+          "Aller ensemble",
+          "Travail"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k7c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Go together",
+        "options": [
+          "A person is the remedy of a person",
+          "Go together",
+          "To help one another",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Aller ensemble",
+        "optionsFr": [
+          "L'homme est le remède de l'homme",
+          "Aller ensemble",
+          "S'entraider",
+          "Paresse"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nit nittay garabam\" mean?",
+        "questionFr": "Que veut dire « Nit nittay garabam » ?",
+        "correctAnswer": "A person is the remedy of a person",
+        "options": [
+          "Laziness",
+          "A person is the remedy of a person",
+          "Cleverness, mind",
+          "Work"
+        ],
+        "correctAnswerFr": "L'homme est le remède de l'homme",
+        "optionsFr": [
+          "Paresse",
+          "L'homme est le remède de l'homme",
+          "Intelligence, esprit",
+          "Travail"
+        ],
+        "explain": "\"Nit nittay garabam\" = people need people: a famous Wolof saying.",
+        "explainFr": "« Nit nittay garabam » = les gens ont besoin des gens : un dicton wolof célèbre."
+      },
+      {
+        "id": "wo-k7c3-q9",
+        "type": "multiple-choice",
+        "question": "Lëg is small, but in most tales he wins with ...?",
+        "questionFr": "Lëg est petit, mais dans la plupart des contes il gagne avec ... ?",
+        "correctAnswer": "Xel",
+        "options": [
+          "Xel",
+          "Nataal",
+          "Teen",
+          "Sabar"
+        ]
+      },
+      {
+        "id": "wo-k7c3-q10",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Wolof",
+        "questionFr": "Écris « S'entraider » en wolof",
+        "correctAnswer": "Dimbalante",
+        "explain": "\"Dimbalante\" = To help one another.",
+        "explainFr": "« Dimbalante » = S'entraider."
+      },
+      {
+        "id": "wo-k7c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go together\" in Wolof?",
+        "questionFr": "Comment dit-on « Aller ensemble » en wolof ?",
+        "correctAnswer": "Ànd",
+        "options": [
+          "Nit nittay garabam",
+          "Xel",
+          "Ànd",
+          "Tayal"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To help one another\" in Wolof?",
+        "questionFr": "Comment dit-on « S'entraider » en wolof ?",
+        "correctAnswer": "Dimbalante",
+        "options": [
+          "Nit nittay garabam",
+          "Liggéey",
+          "Dimbalante",
+          "Xel"
+        ],
+        "explain": "\"Dimbalante\" = To help one another.",
+        "explainFr": "« Dimbalante » = S'entraider."
+      },
+      {
+        "id": "wo-k7c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Nanu dimbalante! Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Nanu dimbalante! Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nanu dimbalante\" = let us help each other: carry the basket.",
+        "explainFr": "« Nanu dimbalante » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu dimbalante! Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Cleverness, mind\" in Wolof",
+        "questionFr": "Écris « Intelligence, esprit » en wolof",
+        "correctAnswer": "Xel",
+        "explain": "\"Xel\" = Cleverness, mind.",
+        "explainFr": "« Xel » = Intelligence, esprit."
+      },
+      {
+        "id": "wo-k7c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Xel",
+          "Liggéey",
+          "Dimbalante",
+          "Nit nittay garabam"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k7c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laziness\" in Wolof?",
+        "questionFr": "Comment dit-on « Paresse » en wolof ?",
+        "correctAnswer": "Tayal",
+        "options": [
+          "Ànd",
+          "Xel",
+          "Liggéey",
+          "Tayal"
+        ],
+        "explain": "\"Tayal\" = Laziness.",
+        "explainFr": "« Tayal » = Paresse."
+      },
+      {
+        "id": "wo-k7c3-q17",
+        "type": "type-answer",
+        "question": "Type the Wolof for \"to help one another\".",
+        "questionFr": "Écris le mot wolof pour « s'entraider ».",
+        "correctAnswer": "Dimbalante"
+      },
+      {
+        "id": "wo-k7c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A person is the remedy of a person\" in Wolof?",
+        "questionFr": "Comment dit-on « L'homme est le remède de l'homme » en wolof ?",
+        "correctAnswer": "Nit nittay garabam",
+        "options": [
+          "Nit nittay garabam",
+          "Ànd",
+          "Dimbalante",
+          "Tayal"
+        ],
+        "explain": "\"Nit nittay garabam\" = people need people: a famous Wolof saying.",
+        "explainFr": "« Nit nittay garabam » = les gens ont besoin des gens : un dicton wolof célèbre."
+      },
+      {
+        "id": "wo-k7c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cleverness, mind\" in Wolof?",
+        "questionFr": "Comment dit-on « Intelligence, esprit » en wolof ?",
+        "correctAnswer": "Xel",
+        "options": [
+          "Nit nittay garabam",
+          "Xel",
+          "Liggéey",
+          "Dimbalante"
+        ],
+        "explain": "\"Xel\" = Cleverness, mind.",
+        "explainFr": "« Xel » = Intelligence, esprit."
+      },
+      {
+        "id": "wo-k7c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Laziness\" in Wolof",
+        "questionFr": "Écris « Paresse » en wolof",
+        "correctAnswer": "Tayal",
+        "explain": "\"Tayal\" = Laziness.",
+        "explainFr": "« Tayal » = Paresse."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-4",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Foofa la léeb doxe tàbbi géej: closing and telling your own",
+    "titleFr": "Foofa la léeb doxe tàbbi géej : finir et raconter le tien",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c4-q1",
+        "type": "multiple-choice",
+        "question": "Maam ends: \"Foofa la léeb doxe tàbbi géej.\" What does he say?",
+        "questionFr": "Maam finit : « Foofa la léeb doxe tàbbi géej. » Que dit-il ?",
+        "correctAnswer": "The tale is finished",
+        "options": [
+          "The tale is finished",
+          "Go to sleep now",
+          "Pay for the tale",
+          "Forget the tale"
+        ],
+        "correctAnswerFr": "Le conte est fini",
+        "optionsFr": [
+          "Le conte est fini",
+          "Dormez maintenant",
+          "Payez le conte",
+          "Oubliez le conte"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Foofa la léeb doxe tàbbi géej!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k7c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Foofa la léeb doxe tàbbi géej\" mean?",
+        "questionFr": "Que veut dire « Foofa la léeb doxe tàbbi géej » ?",
+        "correctAnswer": "There the tale went into the sea (the end)",
+        "options": [
+          "There the tale went into the sea (the end)",
+          "Tell, recount",
+          "Again, repeat",
+          "Tell us a tale"
+        ],
+        "correctAnswerFr": "Là le conte est entré dans la mer (fin)",
+        "optionsFr": [
+          "Là le conte est entré dans la mer (fin)",
+          "Raconter",
+          "Encore, répète",
+          "Raconte-nous un conte"
+        ],
+        "explain": "\"Foofa la léeb doxe tàbbi géej\" = there the tale walked into the sea: the closing words of a Wolof tale.",
+        "explainFr": "« Foofa la léeb doxe tàbbi géej » = là le conte est parti dans la mer : les mots de fin d'un conte wolof."
+      },
+      {
+        "id": "wo-k7c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Neex na\" mean?",
+        "questionFr": "Que veut dire « Neex na » ?",
+        "correctAnswer": "It is nice",
+        "options": [
+          "Tell us a tale",
+          "Then, after that",
+          "Tell, recount",
+          "It is nice"
+        ],
+        "correctAnswerFr": "C'est bon, c'est agréable",
+        "optionsFr": [
+          "Raconte-nous un conte",
+          "Ensuite, après",
+          "Raconter",
+          "C'est bon, c'est agréable"
+        ],
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      },
+      {
+        "id": "wo-k7c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Léebal nu\" mean?",
+        "questionFr": "Que veut dire « Léebal nu » ?",
+        "correctAnswer": "Tell us a tale",
+        "options": [
+          "Tell, recount",
+          "Tell us a tale",
+          "There the tale went into the sea (the end)",
+          "Then, after that"
+        ],
+        "correctAnswerFr": "Raconte-nous un conte",
+        "optionsFr": [
+          "Raconter",
+          "Raconte-nous un conte",
+          "Là le conte est entré dans la mer (fin)",
+          "Ensuite, après"
+        ],
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c4-q5",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Waatal! Waatal!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Waatal ! Waatal ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "wo-k7c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Nettali\" mean?",
+        "questionFr": "Que veut dire « Nettali » ?",
+        "correctAnswer": "Tell, recount",
+        "options": [
+          "Tell, recount",
+          "Then, after that",
+          "Tell us a tale",
+          "There the tale went into the sea (the end)"
+        ],
+        "correctAnswerFr": "Raconter",
+        "optionsFr": [
+          "Raconter",
+          "Ensuite, après",
+          "Raconte-nous un conte",
+          "Là le conte est entré dans la mer (fin)"
+        ],
+        "explain": "\"Nettali\" = Tell, recount.",
+        "explainFr": "« Nettali » = Raconter."
+      },
+      {
+        "id": "wo-k7c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ba noppi\" mean?",
+        "questionFr": "Que veut dire « Ba noppi » ?",
+        "correctAnswer": "Then, after that",
+        "options": [
+          "Then, after that",
+          "Tell us a tale",
+          "It is nice",
+          "Tell, recount"
+        ],
+        "correctAnswerFr": "Ensuite, après",
+        "optionsFr": [
+          "Ensuite, après",
+          "Raconte-nous un conte",
+          "C'est bon, c'est agréable",
+          "Raconter"
+        ],
+        "explain": "\"Ba noppi\" = Then, after that.",
+        "explainFr": "« Ba noppi » = Ensuite, après."
+      },
+      {
+        "id": "wo-k7c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Waatal\" mean?",
+        "questionFr": "Que veut dire « Waatal » ?",
+        "correctAnswer": "Again, repeat",
+        "options": [
+          "It is nice",
+          "There the tale went into the sea (the end)",
+          "Then, after that",
+          "Again, repeat"
+        ],
+        "correctAnswerFr": "Encore, répète",
+        "optionsFr": [
+          "C'est bon, c'est agréable",
+          "Là le conte est entré dans la mer (fin)",
+          "Ensuite, après",
+          "Encore, répète"
+        ],
+        "explain": "\"Waatal\" = Again, repeat.",
+        "explainFr": "« Waatal » = Encore, répète."
+      },
+      {
+        "id": "wo-k7c4-q9",
+        "type": "multiple-choice",
+        "question": "Maam: \"Léegi yow, léebal nu!\" What should you do?",
+        "questionFr": "Maam : « Léegi yow, léebal nu ! » Que dois-tu faire ?",
+        "correctAnswer": "Tell your own tale",
+        "options": [
+          "Tell your own tale",
+          "Go home",
+          "Eat",
+          "Dance"
+        ],
+        "correctAnswerFr": "Raconter ton conte",
+        "optionsFr": [
+          "Raconter ton conte",
+          "Rentrer",
+          "Manger",
+          "Danser"
+        ]
+      },
+      {
+        "id": "wo-k7c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Tell us a tale\" in Wolof",
+        "questionFr": "Écris « Raconte-nous un conte » en wolof",
+        "correctAnswer": "Léebal nu",
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c4-q11",
+        "type": "type-answer",
+        "question": "Type \"It is nice\" in Wolof",
+        "questionFr": "Écris « C'est bon, c'est agréable » en wolof",
+        "correctAnswer": "Neex na",
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      },
+      {
+        "id": "wo-k7c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell us a tale\" in Wolof?",
+        "questionFr": "Comment dit-on « Raconte-nous un conte » en wolof ?",
+        "correctAnswer": "Léebal nu",
+        "options": [
+          "Léebal nu",
+          "Waatal",
+          "Nettali",
+          "Foofa la léeb doxe tàbbi géej"
+        ],
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c4-q13",
+        "type": "multiple-choice",
+        "question": "How do you start your own tale?",
+        "questionFr": "Comment commences-tu ton conte ?",
+        "correctAnswer": "Léeboon!",
+        "options": [
+          "Léeboon!",
+          "Foofa la léeb doxe tàbbi géej",
+          "Dewenati",
+          "Fanaanal jàmm"
+        ]
+      },
+      {
+        "id": "wo-k7c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tell, recount\" in Wolof?",
+        "questionFr": "Comment dit-on « Raconter » en wolof ?",
+        "correctAnswer": "Nettali",
+        "options": [
+          "Nettali",
+          "Ba noppi",
+          "Waatal",
+          "Léebal nu"
+        ],
+        "explain": "\"Nettali\" = Tell, recount.",
+        "explainFr": "« Nettali » = Raconter."
+      },
+      {
+        "id": "wo-k7c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again, repeat\" in Wolof?",
+        "questionFr": "Comment dit-on « Encore, répète » en wolof ?",
+        "correctAnswer": "Waatal",
+        "options": [
+          "Léebal nu",
+          "Waatal",
+          "Neex na",
+          "Nettali"
+        ],
+        "explain": "\"Waatal\" = Again, repeat.",
+        "explainFr": "« Waatal » = Encore, répète."
+      },
+      {
+        "id": "wo-k7c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Then, after that\" in Wolof?",
+        "questionFr": "Comment dit-on « Ensuite, après » en wolof ?",
+        "correctAnswer": "Ba noppi",
+        "options": [
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Neex na",
+          "Nettali"
+        ],
+        "explain": "\"Ba noppi\" = Then, after that.",
+        "explainFr": "« Ba noppi » = Ensuite, après."
+      },
+      {
+        "id": "wo-k7c4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Sa léeb neex na! Fecc!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Sa léeb neex na! Fecc! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sa léeb neex na! Fecc!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There the tale went into the sea (the end)\" in Wolof?",
+        "questionFr": "Comment dit-on « Là le conte est entré dans la mer (fin) » en wolof ?",
+        "correctAnswer": "Foofa la léeb doxe tàbbi géej",
+        "options": [
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Léebal nu",
+          "Neex na"
+        ],
+        "explain": "\"Foofa la léeb doxe tàbbi géej\" = there the tale walked into the sea: the closing words of a Wolof tale.",
+        "explainFr": "« Foofa la léeb doxe tàbbi géej » = là le conte est parti dans la mer : les mots de fin d'un conte wolof."
+      },
+      {
+        "id": "wo-k7c4-q19",
+        "type": "type-answer",
+        "question": "Type \"Tell, recount\" in Wolof",
+        "questionFr": "Écris « Raconter » en wolof",
+        "correctAnswer": "Nettali",
+        "explain": "\"Nettali\" = Tell, recount.",
+        "explainFr": "« Nettali » = Raconter."
+      },
+      {
+        "id": "wo-k7c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is nice\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est bon, c'est agréable » en wolof ?",
+        "correctAnswer": "Neex na",
+        "options": [
+          "Neex na",
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Waatal"
+        ],
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-5",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the tales chest",
+    "titleFr": "Révision : le coffre des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"A tale! (the opening call)\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte ! (appel d'ouverture) » en wolof ?",
+        "correctAnswer": "Léeboon",
+        "options": [
+          "Bukki",
+          "Léeb",
+          "Léeboon",
+          "Lippóon"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Go together",
+        "options": [
+          "A person is the remedy of a person",
+          "Go together",
+          "To help one another",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Aller ensemble",
+        "optionsFr": [
+          "L'homme est le remède de l'homme",
+          "Aller ensemble",
+          "S'entraider",
+          "Paresse"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Nanu dimbalante! Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Nanu dimbalante! Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "\"Nanu dimbalante\" = let us help each other: carry the basket.",
+        "explainFr": "« Nanu dimbalante » = entraidons-nous : porte le panier.",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu dimbalante! Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7c5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Déglul! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Déglul! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Listen: sit down.",
+        "explainFr": "Écoute : assieds-toi.",
+        "act": {
+          "scene": "obi",
+          "line": "Déglul! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is nice\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est bon, c'est agréable » en wolof ?",
+        "correctAnswer": "Neex na",
+        "options": [
+          "Neex na",
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Waatal"
+        ],
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      },
+      {
+        "id": "wo-k7c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Again, repeat\" in Wolof?",
+        "questionFr": "Comment dit-on « Encore, répète » en wolof ?",
+        "correctAnswer": "Waatal",
+        "options": [
+          "Léebal nu",
+          "Waatal",
+          "Neex na",
+          "Nettali"
+        ],
+        "explain": "\"Waatal\" = Again, repeat.",
+        "explainFr": "« Waatal » = Encore, répète."
+      },
+      {
+        "id": "wo-k7c5-q7",
+        "type": "multiple-choice",
+        "question": "What is the moral of the tale?",
+        "questionFr": "Quelle est la morale du conte ?",
+        "correctAnswer": "Help with the work if you want to share the reward",
+        "options": [
+          "Help with the work if you want to share the reward",
+          "Hares are fast",
+          "Never drink water",
+          "Gum is bad"
+        ],
+        "correctAnswerFr": "Aide au travail si tu veux partager la récompense",
+        "optionsFr": [
+          "Aide au travail si tu veux partager la récompense",
+          "Les lièvres sont rapides",
+          "Ne bois jamais d'eau",
+          "La gomme est mauvaise"
+        ]
+      },
+      {
+        "id": "wo-k7c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Wolof?",
+        "questionFr": "Comment dit-on « Lièvre » en wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Léeboon",
+          "Lëg",
+          "Lippóon",
+          "Léeb"
+        ],
+        "explain": "\"Lëg\" = Hare.",
+        "explainFr": "« Lëg » = Lièvre."
+      },
+      {
+        "id": "wo-k7c5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Wolof?",
+        "questionFr": "Comment dit-on « Coller » en wolof ?",
+        "correctAnswer": "Taq",
+        "options": [
+          "Gas",
+          "Nataal",
+          "Taq",
+          "Teen"
+        ],
+        "explain": "\"Taq\" = To stick.",
+        "explainFr": "« Taq » = Coller."
+      },
+      {
+        "id": "wo-k7c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"A folk tale\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte » en wolof ?",
+        "correctAnswer": "Léeb",
+        "options": [
+          "Lippóon",
+          "Lëg",
+          "Bukki",
+          "Léeb"
+        ],
+        "explain": "\"Léeb\" = a folk tale, told at night in the courtyard; the listeners answer the teller.",
+        "explainFr": "« Léeb » = un conte, raconté le soir dans la cour ; le public répond au conteur."
+      },
+      {
+        "id": "wo-k7c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Teen\" mean?",
+        "questionFr": "Que veut dire « Teen » ?",
+        "correctAnswer": "Well",
+        "options": [
+          "There is no water",
+          "To dig",
+          "Figure, image",
+          "Well"
+        ],
+        "correctAnswerFr": "Puits",
+        "optionsFr": [
+          "Il n'y a pas d'eau",
+          "Creuser",
+          "Figure, image",
+          "Puits"
+        ],
+        "explain": "\"Teen\" = Well.",
+        "explainFr": "« Teen » = Puits."
+      },
+      {
+        "id": "wo-k7c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Gas\" mean?",
+        "questionFr": "Que veut dire « Gas » ?",
+        "correctAnswer": "To dig",
+        "options": [
+          "To dig",
+          "Well",
+          "Figure, image",
+          "To stick"
+        ],
+        "correctAnswerFr": "Creuser",
+        "optionsFr": [
+          "Creuser",
+          "Puits",
+          "Figure, image",
+          "Coller"
+        ],
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Mbaye says: \"Sa léeb neex na! Fecc!\"",
+        "questionFr": "Fais ce que dit Mbaye : « Sa léeb neex na! Fecc! »",
+        "correctAnswer": "Dance",
+        "options": [
+          "Sit down",
+          "Dance",
+          "Go left",
+          "Go right"
+        ],
+        "correctAnswerFr": "Danse",
+        "optionsFr": [
+          "Assieds-toi",
+          "Danse",
+          "Va à gauche",
+          "Va à droite"
+        ],
+        "explain": "Your tale was great: dance!",
+        "explainFr": "Ton conte était super : danse !",
+        "act": {
+          "scene": "obi",
+          "line": "Sa léeb neex na! Fecc!",
+          "npc": "obinna"
+        }
+      },
+      {
+        "id": "wo-k7c5-q14",
+        "type": "multiple-choice",
+        "question": "The children loved it: \"Waatal! Waatal!\" What do they want?",
+        "questionFr": "Les enfants ont adoré : « Waatal ! Waatal ! » Que veulent-ils ?",
+        "correctAnswer": "Again!",
+        "options": [
+          "Again!",
+          "Food!",
+          "Sleep!",
+          "Quiet!"
+        ],
+        "correctAnswerFr": "Encore !",
+        "optionsFr": [
+          "Encore !",
+          "À manger !",
+          "Dormir !",
+          "Silence !"
+        ]
+      },
+      {
+        "id": "wo-k7c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Xel",
+          "Liggéey",
+          "Dimbalante",
+          "Nit nittay garabam"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k7c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Rab\" mean?",
+        "questionFr": "Que veut dire « Rab » ?",
+        "correctAnswer": "Animal (wild)",
+        "options": [
+          "Figure, image",
+          "To dig",
+          "Well",
+          "Animal (wild)"
+        ],
+        "correctAnswerFr": "Animal (sauvage)",
+        "optionsFr": [
+          "Figure, image",
+          "Creuser",
+          "Puits",
+          "Animal (sauvage)"
+        ],
+        "explain": "\"Rab\" = Animal (wild).",
+        "explainFr": "« Rab » = Animal (sauvage)."
+      },
+      {
+        "id": "wo-k7c5-q17",
+        "type": "multiple-choice",
+        "question": "Lëg would not dig. What was his fault?",
+        "questionFr": "Lëg n'a pas voulu creuser. Quel était son défaut ?",
+        "correctAnswer": "Tayal",
+        "options": [
+          "Tayal",
+          "Xel",
+          "Dimbalante",
+          "Ànd"
+        ]
+      },
+      {
+        "id": "wo-k7c5-q18",
+        "type": "multiple-choice",
+        "question": "Who is greedy and foolish in the tales?",
+        "questionFr": "Qui est gourmand et sot dans les contes ?",
+        "correctAnswer": "Bukki the hyena",
+        "options": [
+          "Bukki the hyena",
+          "The hare",
+          "Maam",
+          "Mbaye"
+        ],
+        "correctAnswerFr": "Bukki l'hyène",
+        "optionsFr": [
+          "Bukki l'hyène",
+          "Le lièvre",
+          "Maam",
+          "Mbaye"
+        ]
+      },
+      {
+        "id": "wo-k7c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Léebal nu\" mean?",
+        "questionFr": "Que veut dire « Léebal nu » ?",
+        "correctAnswer": "Tell us a tale",
+        "options": [
+          "Tell, recount",
+          "Tell us a tale",
+          "There the tale went into the sea (the end)",
+          "Then, after that"
+        ],
+        "correctAnswerFr": "Raconte-nous un conte",
+        "optionsFr": [
+          "Raconter",
+          "Raconte-nous un conte",
+          "Là le conte est entré dans la mer (fin)",
+          "Ensuite, après"
+        ],
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c5-q20",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lëg goes to the well: straight down the road!",
+        "explainFr": "Lëg va au puits : tout droit sur la route !",
+        "place": {
+          "kind": "road",
+          "line": "Lëg ngi dem ca teen ba, jubal!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-6",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Tales in the courtyard",
+    "titleFr": "Contes dans la cour",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c6-q1",
+        "type": "multiple-choice",
+        "question": "After the feast, everyone sits in the courtyard. Maam: \"Déglu leen!\" What comes?",
+        "questionFr": "Après la fête, tout le monde est dans la cour. Maam : « Déglu leen ! » Que vient-il ?",
+        "correctAnswer": "A tale",
+        "options": [
+          "A tale",
+          "A meal",
+          "A drum",
+          "A test"
+        ],
+        "correctAnswerFr": "Un conte",
+        "optionsFr": [
+          "Un conte",
+          "Un repas",
+          "Un tambour",
+          "Une épreuve"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Go together",
+        "options": [
+          "A person is the remedy of a person",
+          "Go together",
+          "To help one another",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Aller ensemble",
+        "optionsFr": [
+          "L'homme est le remède de l'homme",
+          "Aller ensemble",
+          "S'entraider",
+          "Paresse"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c6-q3",
+        "type": "type-answer",
+        "question": "Type \"It is nice\" in Wolof",
+        "questionFr": "Écris « C'est bon, c'est agréable » en wolof",
+        "correctAnswer": "Neex na",
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      },
+      {
+        "id": "wo-k7c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Déglul! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Déglul! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Déglul! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7c6-q5",
+        "type": "multiple-choice",
+        "question": "Lëg would not dig. What was his fault?",
+        "questionFr": "Lëg n'a pas voulu creuser. Quel était son défaut ?",
+        "correctAnswer": "Tayal",
+        "options": [
+          "Tayal",
+          "Xel",
+          "Dimbalante",
+          "Ànd"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Laziness\" in Wolof?",
+        "questionFr": "Comment dit-on « Paresse » en wolof ?",
+        "correctAnswer": "Tayal",
+        "options": [
+          "Ànd",
+          "Xel",
+          "Liggéey",
+          "Tayal"
+        ],
+        "explain": "\"Tayal\" = Laziness.",
+        "explainFr": "« Tayal » = Paresse."
+      },
+      {
+        "id": "wo-k7c6-q7",
+        "type": "multiple-choice",
+        "question": "Maam opens the tale. What does he say?",
+        "questionFr": "Maam ouvre le conte. Que dit-il ?",
+        "correctAnswer": "Léeboon!",
+        "options": [
+          "Léeboon!",
+          "Foofa la léeb doxe tàbbi géej",
+          "Def nga ko bu baax",
+          "Maa ngi wàcc fii"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Laziness\" in Wolof",
+        "questionFr": "Écris « Paresse » en wolof",
+        "correctAnswer": "Tayal",
+        "explain": "\"Tayal\" = Laziness.",
+        "explainFr": "« Tayal » = Paresse."
+      },
+      {
+        "id": "wo-k7c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Then, after that\" in Wolof?",
+        "questionFr": "Comment dit-on « Ensuite, après » en wolof ?",
+        "correctAnswer": "Ba noppi",
+        "options": [
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Neex na",
+          "Nettali"
+        ],
+        "explain": "\"Ba noppi\" = Then, after that.",
+        "explainFr": "« Ba noppi » = Ensuite, après."
+      },
+      {
+        "id": "wo-k7c6-q10",
+        "type": "multiple-choice",
+        "question": "In the tale, how do the animals catch Lëg at the well?",
+        "questionFr": "Dans le conte, comment les animaux attrapent-ils Lëg au puits ?",
+        "correctAnswer": "With a sticky gum figure",
+        "options": [
+          "With a sticky gum figure",
+          "With a net",
+          "With a song",
+          "They ask the king"
+        ],
+        "correctAnswerFr": "Avec une figure de gomme collante",
+        "optionsFr": [
+          "Avec une figure de gomme collante",
+          "Avec un filet",
+          "Avec un chant",
+          "Ils demandent au roi"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q11",
+        "type": "multiple-choice",
+        "question": "The animals make a figure (nataal) covered in sticky gum by the well. What happens to Lëg?",
+        "questionFr": "Les animaux font une figure (nataal) couverte de gomme collante près du puits. Qu'arrive-t-il à Lëg ?",
+        "correctAnswer": "He gets stuck",
+        "options": [
+          "He gets stuck",
+          "He flies away",
+          "He finds gold",
+          "He falls asleep"
+        ],
+        "correctAnswerFr": "Il reste collé",
+        "optionsFr": [
+          "Il reste collé",
+          "Il s'envole",
+          "Il trouve de l'or",
+          "Il s'endort"
+        ],
+        "explain": "\"Taq\" = stick: Lëg hits the figure and his paws stick to it.",
+        "explainFr": "« Taq » = coller : Lëg frappe la figure et ses pattes y restent collées."
+      },
+      {
+        "id": "wo-k7c6-q12",
+        "type": "type-answer",
+        "question": "Type \"Cleverness, mind\" in Wolof",
+        "questionFr": "Écris « Intelligence, esprit » en wolof",
+        "correctAnswer": "Xel",
+        "explain": "\"Xel\" = Cleverness, mind.",
+        "explainFr": "« Xel » = Intelligence, esprit."
+      },
+      {
+        "id": "wo-k7c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Nanu dimbalante! Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Nanu dimbalante! Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu dimbalante! Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Tell us a tale\" in Wolof",
+        "questionFr": "Écris « Raconte-nous un conte » en wolof",
+        "correctAnswer": "Léebal nu",
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c6-q15",
+        "type": "multiple-choice",
+        "question": "\"Amoon na fi\" comes next. What does it mean?",
+        "questionFr": "« Amoon na fi » vient ensuite. Que veut-il dire ?",
+        "correctAnswer": "Once there was",
+        "options": [
+          "Once there was",
+          "The end",
+          "Tomorrow",
+          "Listen"
+        ],
+        "correctAnswerFr": "Il était une fois",
+        "optionsFr": [
+          "Il était une fois",
+          "Fin",
+          "Demain",
+          "Écoute"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q16",
+        "type": "multiple-choice",
+        "question": "Maam closes the tale. What does he say?",
+        "questionFr": "Maam termine le conte. Que dit-il ?",
+        "correctAnswer": "Foofa la léeb doxe tàbbi géej",
+        "options": [
+          "Foofa la léeb doxe tàbbi géej",
+          "Léeboon",
+          "Amoon na fi",
+          "Déglul"
+        ]
+      },
+      {
+        "id": "wo-k7c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Nataal\" mean?",
+        "questionFr": "Que veut dire « Nataal » ?",
+        "correctAnswer": "Figure, image",
+        "options": [
+          "To dig",
+          "To stick",
+          "Figure, image",
+          "Well"
+        ],
+        "correctAnswerFr": "Figure, image",
+        "optionsFr": [
+          "Creuser",
+          "Coller",
+          "Figure, image",
+          "Puits"
+        ],
+        "explain": "\"Nataal\" = Figure, image.",
+        "explainFr": "« Nataal » = Figure, image."
+      },
+      {
+        "id": "wo-k7c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To dig\" in Wolof?",
+        "questionFr": "Comment dit-on « Creuser » en wolof ?",
+        "correctAnswer": "Gas",
+        "options": [
+          "Taq",
+          "Rab",
+          "Gas",
+          "Ndox amul"
+        ],
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"A tale! (the opening call)\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte ! (appel d'ouverture) » en wolof ?",
+        "correctAnswer": "Léeboon",
+        "options": [
+          "Bukki",
+          "Léeb",
+          "Léeboon",
+          "Lippóon"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Neex na\" mean?",
+        "questionFr": "Que veut dire « Neex na » ?",
+        "correctAnswer": "It is nice",
+        "options": [
+          "Tell us a tale",
+          "Then, after that",
+          "Tell, recount",
+          "It is nice"
+        ],
+        "correctAnswerFr": "C'est bon, c'est agréable",
+        "optionsFr": [
+          "Raconte-nous un conte",
+          "Ensuite, après",
+          "Raconter",
+          "C'est bon, c'est agréable"
+        ],
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      }
+    ]
+  },
+  {
+    "id": "wo-k7c-7",
+    "stageId": "wolof-stage-7",
+    "stage": 7,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The tale test",
+    "titleFr": "L'épreuve des contes",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k7c7-q1",
+        "type": "multiple-choice",
+        "question": "The tale test. Why did Lëg get stuck by the well?",
+        "questionFr": "L'épreuve des contes. Pourquoi Lëg est-il resté collé près du puits ?",
+        "correctAnswer": "He would not dig, but came to steal the water",
+        "options": [
+          "He would not dig, but came to steal the water",
+          "He dug too deep",
+          "He was asleep",
+          "The king caught him"
+        ],
+        "correctAnswerFr": "Il n'a pas voulu creuser, mais il est venu voler l'eau",
+        "optionsFr": [
+          "Il n'a pas voulu creuser, mais il est venu voler l'eau",
+          "Il a creusé trop profond",
+          "Il dormait",
+          "Le roi l'a attrapé"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lan la Lëg def?"
+        }
+      },
+      {
+        "id": "wo-k7c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is no water\" in Wolof?",
+        "questionFr": "Comment dit-on « Il n'y a pas d'eau » en wolof ?",
+        "correctAnswer": "Ndox amul",
+        "options": [
+          "Gas",
+          "Nataal",
+          "Teen",
+          "Ndox amul"
+        ],
+        "explain": "\"Ndox amul\" = There is no water.",
+        "explainFr": "« Ndox amul » = Il n'y a pas d'eau."
+      },
+      {
+        "id": "wo-k7c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Léeboon\" mean?",
+        "questionFr": "Que veut dire « Léeboon » ?",
+        "correctAnswer": "A tale! (the opening call)",
+        "options": [
+          "A tale! (the opening call)",
+          "Hare",
+          "A folk tale",
+          "The listeners' reply"
+        ],
+        "correctAnswerFr": "Un conte ! (appel d'ouverture)",
+        "optionsFr": [
+          "Un conte ! (appel d'ouverture)",
+          "Lièvre",
+          "Un conte",
+          "La réponse du public"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c7-m3",
+        "type": "type-answer",
+        "question": "Type \"To help one another\" in Wolof",
+        "questionFr": "Écris « S'entraider » en wolof",
+        "correctAnswer": "Dimbalante",
+        "explain": "\"Dimbalante\" = To help one another.",
+        "explainFr": "« Dimbalante » = S'entraider."
+      },
+      {
+        "id": "wo-k7c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To stick\" in Wolof?",
+        "questionFr": "Comment dit-on « Coller » en wolof ?",
+        "correctAnswer": "Taq",
+        "options": [
+          "Gas",
+          "Nataal",
+          "Taq",
+          "Teen"
+        ],
+        "explain": "\"Taq\" = To stick.",
+        "explainFr": "« Taq » = Coller."
+      },
+      {
+        "id": "wo-k7c7-m5",
+        "type": "type-answer",
+        "question": "Type \"The listeners' reply\" in Wolof",
+        "questionFr": "Écris « La réponse du public » en wolof",
+        "correctAnswer": "Lippóon",
+        "explain": "\"Lippóon\" = The listeners' reply.",
+        "explainFr": "« Lippóon » = La réponse du public."
+      },
+      {
+        "id": "wo-k7c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go together\" in Wolof?",
+        "questionFr": "Comment dit-on « Aller ensemble » en wolof ?",
+        "correctAnswer": "Ànd",
+        "options": [
+          "Nit nittay garabam",
+          "Xel",
+          "Ànd",
+          "Tayal"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Waatal\" mean?",
+        "questionFr": "Que veut dire « Waatal » ?",
+        "correctAnswer": "Again, repeat",
+        "options": [
+          "It is nice",
+          "There the tale went into the sea (the end)",
+          "Then, after that",
+          "Again, repeat"
+        ],
+        "correctAnswerFr": "Encore, répète",
+        "optionsFr": [
+          "C'est bon, c'est agréable",
+          "Là le conte est entré dans la mer (fin)",
+          "Ensuite, après",
+          "Encore, répète"
+        ],
+        "explain": "\"Waatal\" = Again, repeat.",
+        "explainFr": "« Waatal » = Encore, répète."
+      },
+      {
+        "id": "wo-k7c7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Déglul! Toogal.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Déglul! Toogal. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Come here",
+          "Bring water"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Viens ici",
+          "Apporte de l'eau"
+        ],
+        "explain": "Sit for the tale.",
+        "explainFr": "Assieds-toi pour le conte.",
+        "act": {
+          "scene": "obi",
+          "line": "Déglul! Toogal.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k7c7-m9",
+        "type": "type-answer",
+        "question": "Type \"To dig\" in Wolof",
+        "questionFr": "Écris « Creuser » en wolof",
+        "correctAnswer": "Gas",
+        "explain": "\"Gas\" = To dig.",
+        "explainFr": "« Gas » = Creuser."
+      },
+      {
+        "id": "wo-k7c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Tell us a tale\" in Wolof",
+        "questionFr": "Écris « Raconte-nous un conte » en wolof",
+        "correctAnswer": "Léebal nu",
+        "explain": "\"Léebal nu\" = Tell us a tale.",
+        "explainFr": "« Léebal nu » = Raconte-nous un conte."
+      },
+      {
+        "id": "wo-k7c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"There the tale went into the sea (the end)\" in Wolof?",
+        "questionFr": "Comment dit-on « Là le conte est entré dans la mer (fin) » en wolof ?",
+        "correctAnswer": "Foofa la léeb doxe tàbbi géej",
+        "options": [
+          "Foofa la léeb doxe tàbbi géej",
+          "Ba noppi",
+          "Léebal nu",
+          "Neex na"
+        ],
+        "explain": "\"Foofa la léeb doxe tàbbi géej\" = there the tale walked into the sea: the closing words of a Wolof tale.",
+        "explainFr": "« Foofa la léeb doxe tàbbi géej » = là le conte est parti dans la mer : les mots de fin d'un conte wolof."
+      },
+      {
+        "id": "wo-k7c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Wolof?",
+        "questionFr": "Comment dit-on « Lièvre » en wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Léeboon",
+          "Lëg",
+          "Lippóon",
+          "Léeb"
+        ],
+        "explain": "\"Lëg\" = Hare.",
+        "explainFr": "« Lëg » = Lièvre."
+      },
+      {
+        "id": "wo-k7c7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Ndox amul\" mean?",
+        "questionFr": "Que veut dire « Ndox amul » ?",
+        "correctAnswer": "There is no water",
+        "options": [
+          "Figure, image",
+          "To stick",
+          "There is no water",
+          "Animal (wild)"
+        ],
+        "correctAnswerFr": "Il n'y a pas d'eau",
+        "optionsFr": [
+          "Figure, image",
+          "Coller",
+          "Il n'y a pas d'eau",
+          "Animal (sauvage)"
+        ],
+        "explain": "\"Ndox amul\" = There is no water.",
+        "explainFr": "« Ndox amul » = Il n'y a pas d'eau."
+      },
+      {
+        "id": "wo-k7c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"A tale! (the opening call)\" in Wolof?",
+        "questionFr": "Comment dit-on « Un conte ! (appel d'ouverture) » en wolof ?",
+        "correctAnswer": "Léeboon",
+        "options": [
+          "Bukki",
+          "Léeb",
+          "Léeboon",
+          "Lippóon"
+        ],
+        "explain": "\"Léeboon!\" = the teller opens; the listeners answer \"Lippóon!\"",
+        "explainFr": "« Léeboon ! » = le conteur ouvre ; le public répond « Lippóon ! »"
+      },
+      {
+        "id": "wo-k7c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Xel",
+          "Liggéey",
+          "Dimbalante",
+          "Nit nittay garabam"
+        ],
+        "explain": "\"Liggéey\" = Work.",
+        "explainFr": "« Liggéey » = Travail."
+      },
+      {
+        "id": "wo-k7c7-m16",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Nanu dimbalante! Yóbbul pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Nanu dimbalante! Yóbbul pañe bi. »",
+        "correctAnswer": "Pick up the basket",
+        "options": [
+          "Sit down",
+          "Come here",
+          "Bring water",
+          "Pick up the basket"
+        ],
+        "correctAnswerFr": "Ramasse le panier",
+        "optionsFr": [
+          "Assieds-toi",
+          "Viens ici",
+          "Apporte de l'eau",
+          "Ramasse le panier"
+        ],
+        "explain": "Help one another.",
+        "explainFr": "Entraidez-vous.",
+        "act": {
+          "scene": "obi",
+          "line": "Nanu dimbalante! Yóbbul pañe bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k7c7-m17",
+        "type": "type-answer",
+        "question": "Type \"It is nice\" in Wolof",
+        "questionFr": "Écris « C'est bon, c'est agréable » en wolof",
+        "correctAnswer": "Neex na",
+        "explain": "\"Neex na\" = It is nice.",
+        "explainFr": "« Neex na » = C'est bon, c'est agréable."
+      },
+      {
+        "id": "wo-k7c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Ànd\" mean?",
+        "questionFr": "Que veut dire « Ànd » ?",
+        "correctAnswer": "Go together",
+        "options": [
+          "A person is the remedy of a person",
+          "Go together",
+          "To help one another",
+          "Laziness"
+        ],
+        "correctAnswerFr": "Aller ensemble",
+        "optionsFr": [
+          "L'homme est le remède de l'homme",
+          "Aller ensemble",
+          "S'entraider",
+          "Paresse"
+        ],
+        "explain": "\"Ànd\" = Go together.",
+        "explainFr": "« Ànd » = Aller ensemble."
+      },
+      {
+        "id": "wo-k7c7-q20",
+        "type": "multiple-choice",
+        "question": "Maam: \"Xam nga léeb!\" What are you?",
+        "questionFr": "Maam : « Xam nga léeb ! » Que es-tu ?",
+        "correctAnswer": "A good storyteller",
+        "options": [
+          "A good storyteller",
+          "A hare",
+          "A drummer",
+          "A cook"
+        ],
+        "correctAnswerFr": "Un bon conteur",
+        "optionsFr": [
+          "Un bon conteur",
+          "Un lièvre",
+          "Un tambourineur",
+          "Un cuisinier"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga léeb!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-7
+  // <<< new course end
+  // Stage 1, Mission 1: Basic Greetings
+  // Stage 1, Mission 2: Common Phrases
 ];

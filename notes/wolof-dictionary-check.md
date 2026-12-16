@@ -31,3 +31,11 @@ Hospital: the course writes "lopitaal" (8 hits), so the lessons use lopitaal, no
 ## Stage 6 (12/16): 56 of 61 found; the rest backed
 Built forms of found roots: nelaw+al, jéem (found)+al, lekk + -agul (the "not yet" ending, found) -> lekkaguma / lekkaguloo, siis+u.
 sócc / sóccu (chewing stick, clean the teeth): found as "socc", "soccu" (accent left off in the scan).
+
+## Stage 7 (12/16): 57 of 69 found; the rest backed or flagged
+- Festival: the Peace Corps course describes Tabaski / Korité visits asking forgiveness and wishing "deweneti (until next year)"; the lessons use the modern spelling Dewenati (same word).
+- tayal (be lazy) and yóbbu (carry) are the course spellings (lessons first had tayel / yobul).
+- Built forms: yaay+u, dimbali + -ante (each other), waat (found) + -al, nit nittay garabam = the proverb in art/WOLOF_RESEARCH.md.
+- Tale formulas Léeboon / Lippóon / Amoon na fi / Daan na am and the closing "Fa la lééb doxe tàbbi gééj" come from the Lycée Jean-Mermoz (Dakar) course on the Wolof tale (lyceemermozdakar.org, found by web search; the PDF is offline now).
+- Kobès 1923: sîh = twin (séex), lëb = fable, lëbal = tell a fable for someone.
+- NOT backed yet: xarañ (expert; the stage-7 title "Xarañ ci Wolof", set 12/15) and the twin name spelling Useyni (Ousseynou). Native review.

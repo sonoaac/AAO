@@ -20006,5 +20006,2506 @@
     ]
    }
   ]
+ },
+ "wolof": {
+  "0-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Salaam aleekum!",
+    "gloss": [
+     "Hello",
+     "Bonjour"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jërëjëf!",
+    "gloss": [
+     "Thank you",
+     "Merci"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Baax na",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Marse",
+    "gloss": [
+     "Market",
+     "Marché"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Ubbil",
+    "gloss": [
+     "Open",
+     "Ouvre"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jàmm nga yendoo?",
+    "gloss": [
+     "Did you spend the day in peace?",
+     "As-tu passé la journée en paix ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Bunt",
+    "gloss": [
+     "Door",
+     "Porte"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "0-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Jàmm nga fanaane?",
+    "gloss": [
+     "Did you sleep in peace? (good morning)",
+     "As-tu passé la nuit en paix ? (bonjour)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Bëccëg",
+    "gloss": [
+     "Midday",
+     "Midi"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Dama sonn.",
+    "gloss": [
+     "I am tired",
+     "Je suis fatigué"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ba ëllëg!",
+    "gloss": [
+     "See you tomorrow",
+     "À demain"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Waaw",
+    "gloss": [
+     "Yes",
+     "Oui"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jàmm nga yendoo!",
+    "gloss": [
+     "Did you spend the day in peace?",
+     "As-tu passé la journée en paix ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Jàmm nga fanaane!",
+    "gloss": [
+     "Did you sleep in peace? (good morning)",
+     "As-tu passé la nuit en paix ? (bonjour)"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "0-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Jàmm nga am?",
+    "gloss": [
+     "Are you at peace?",
+     "Es-tu en paix ?"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Baay",
+    "gloss": [
+     "Father, sir",
+     "Père, monsieur"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Maa ngi dem.",
+    "gloss": [
+     "I am off, I am going",
+     "Je m'en vais"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ana waa kër ga?",
+    "gloss": [
+     "How is everyone at home?",
+     "Comment va la famille ?"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Mag",
+    "gloss": [
+     "Older brother or sister",
+     "Grand frère, grande sœur"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Doom",
+    "gloss": [
+     "Child",
+     "Enfant"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndeysaan",
+    "gloss": [
+     "Poor you, sorry",
+     "Le pauvre, désolé"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "1-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Pénc",
+    "gloss": [
+     "Meeting place of the neighbourhood",
+     "Place de réunion du quartier"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Jërëjëf lool!",
+    "gloss": [
+     "Thank you very much",
+     "Merci beaucoup"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Gaañu naa!",
+    "gloss": [
+     "I am hurt",
+     "Je me suis blessé"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mbaye",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Sabar",
+    "gloss": [
+     "Sabar drum, drum dance",
+     "Tambour sabar, danse"
+    ],
+    "help": [
+     "Mbaye needs your help",
+     "Mbaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Demal",
+    "gloss": [
+     "Go",
+     "Va"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Gaañu naa",
+    "gloss": [
+     "I am hurt",
+     "Je me suis blessé"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Baal ma",
+    "gloss": [
+     "Sorry, forgive me",
+     "Pardon"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "1-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kan la?",
+    "gloss": [
+     "Who is it?",
+     "Qui est-ce ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Fan nga jëm?",
+    "gloss": [
+     "Where are you going?",
+     "Où vas-tu ?"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ñaata?",
+    "gloss": [
+     "How many?",
+     "Combien ?"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kañ?",
+    "gloss": [
+     "When?",
+     "Quand ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Lan?",
+    "gloss": [
+     "What?",
+     "Quoi ?"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Fan nga jëm?",
+    "gloss": [
+     "Where are you going?",
+     "Où vas-tu ?"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Juróom",
+    "gloss": [
+     "Five",
+     "Cinq"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "1-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Léebu",
+    "gloss": [
+     "A proverb, saying",
+     "Un proverbe"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Benn loxo du tàccu.",
+    "gloss": [
+     "One hand cannot clap",
+     "Une seule main ne peut pas applaudir"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ku laaj du réer.",
+    "gloss": [
+     "Whoever asks does not get lost",
+     "Qui demande ne se perd pas"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndànk ndànk mooy japp golo ci naay.",
+    "gloss": [
+     "Slowly, slowly catches the monkey in the bush",
+     "Doucement, doucement, on attrape le singe dans la brousse"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Nit nittay garabam",
+    "gloss": [
+     "A person is the remedy of a person",
+     "L'homme est le remède de l'homme"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Nit nittay garabam",
+    "gloss": [
+     "A person is the remedy of a person",
+     "L'homme est le remède de l'homme"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Garab",
+    "gloss": [
+     "Tree, medicine",
+     "Arbre, remède"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "2-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Jàngalekat",
+    "gloss": [
+     "Teacher",
+     "Enseignant(e)"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ñaata la?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Matt",
+    "gloss": [
+     "Firewood",
+     "Bois de chauffe"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Juróom benn",
+    "gloss": [
+     "Six",
+     "Six"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Téere",
+    "gloss": [
+     "Book",
+     "Livre"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tablo",
+    "gloss": [
+     "Board",
+     "Tableau"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ñaata la?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "2-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jàng",
+    "gloss": [
+     "To read, to learn",
+     "Lire, apprendre"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Def nga ko bu baax!",
+    "gloss": [
+     "Well done (to one)",
+     "Bravo (à un seul)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mbaye",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Xam naa",
+    "gloss": [
+     "I know",
+     "Je sais"
+    ],
+    "help": [
+     "Mbaye needs your help",
+     "Mbaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Am nga kereyo?",
+    "gloss": [
+     "Do you have a pencil?",
+     "As-tu un crayon ?"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Dégguma",
+    "gloss": [
+     "I don't understand",
+     "Je ne comprends pas"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Xam naa",
+    "gloss": [
+     "I know",
+     "Je sais"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Dégguma",
+    "gloss": [
+     "I don't understand",
+     "Je ne comprends pas"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "2-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Fukk ak benn",
+    "gloss": [
+     "Eleven",
+     "Onze"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ñun ñépp",
+    "gloss": [
+     "All of us",
+     "Nous tous"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ñaata at nga am?",
+    "gloss": [
+     "How old are you?",
+     "Quel âge as-tu ?"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tey mooy sama bésu juddu!",
+    "gloss": [
+     "Today is my birthday",
+     "Aujourd'hui c'est mon anniversaire"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Fukk ak ñeent",
+    "gloss": [
+     "Fourteen",
+     "Quatorze"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Maye",
+    "gloss": [
+     "Gift",
+     "Cadeau"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Rakk",
+    "gloss": [
+     "The younger one (sibling)",
+     "Le cadet"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "3-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Saabu",
+    "gloss": [
+     "Soap",
+     "Savon"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Xonq",
+    "gloss": [
+     "Red",
+     "Rouge"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Dërëm",
+    "gloss": [
+     "Five francs (counting unit)",
+     "Cinq francs"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ci kow",
+    "gloss": [
+     "On, on top of",
+     "Sur"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Ci suuf",
+    "gloss": [
+     "Under, below",
+     "Sous"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ci suuf",
+    "gloss": [
+     "Under, below",
+     "Sous"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Su la neexee...",
+    "gloss": [
+     "Please",
+     "S'il te plaît"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "3-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lan nga bëgg?",
+    "gloss": [
+     "What do you want?",
+     "Que veux-tu ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Amuma xaalis...",
+    "gloss": [
+     "I don't have money",
+     "Je n'ai pas d'argent"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Am na",
+    "gloss": [
+     "There is some",
+     "Il y en a"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sama",
+    "gloss": [
+     "My, mine",
+     "Mon, ma, à moi"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Sama saku",
+    "gloss": [
+     "My bag",
+     "Mon sac"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Amul",
+    "gloss": [
+     "There is none",
+     "Il n'y en a pas"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yeneen",
+    "gloss": [
+     "Others, some more",
+     "D'autres"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "3-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Rëy",
+    "gloss": [
+     "Big",
+     "Grand"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Bees",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tàng na!",
+    "gloss": [
+     "It is hot",
+     "Il fait chaud"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Seer",
+    "gloss": [
+     "Expensive",
+     "Cher"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Tàng",
+    "gloss": [
+     "Hot",
+     "Chaud"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Njëg",
+    "gloss": [
+     "Price",
+     "Prix"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Soos",
+    "gloss": [
+     "Sauce",
+     "Sauce"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "4-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Marse Sàndaga",
+    "gloss": [
+     "Sandaga market",
+     "Le marché Sandaga"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Alxames",
+    "gloss": [
+     "Thursday",
+     "Jeudi"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yombal ko",
+    "gloss": [
+     "Lower the price",
+     "Baisse le prix"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Bopp",
+    "gloss": [
+     "Head",
+     "Tête"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Yombal ko",
+    "gloss": [
+     "Lower the price",
+     "Baisse le prix"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jëndkat",
+    "gloss": [
+     "Customer, buyer",
+     "Client"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Juróom fukk!",
+    "gloss": [
+     "Fifty",
+     "Cinquante"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "4-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Dama feebar...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sama bopp dafa metti",
+    "gloss": [
+     "My head hurts",
+     "J'ai mal à la tête"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Lopitaal",
+    "gloss": [
+     "Hospital",
+     "Hôpital"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Dama feebar...",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Yaram",
+    "gloss": [
+     "Body",
+     "Corps"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Doole",
+    "gloss": [
+     "Strength",
+     "Force"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Fan moo lay metti?",
+    "gloss": [
+     "Where does it hurt?",
+     "Où as-tu mal ?"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "4-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kaar rapid",
+    "gloss": [
+     "Car rapide minibus",
+     "Car rapide"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Jege",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Maa ngi wàcc fii",
+    "gloss": [
+     "I am getting off here",
+     "Je descends ici"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ñibbisi nga?",
+    "gloss": [
+     "You are home?",
+     "Tu es rentré ?"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Dina yàgg",
+    "gloss": [
+     "It will take long",
+     "Ça va prendre du temps"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Taksi",
+    "gloss": [
+     "Taxi",
+     "Taxi"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Jege",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "5-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Togg",
+    "gloss": [
+     "To cook",
+     "Cuisiner"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Dama xiif!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yàssa",
+    "gloss": [
+     "Yassa",
+     "Yassa"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ndekki",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Dama xiif",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lekk",
+    "gloss": [
+     "To eat",
+     "Manger"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndekki",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "5-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Yewwu",
+    "gloss": [
+     "Wake up",
+     "Se réveiller"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sangu",
+    "gloss": [
+     "To wash, bathe",
+     "Se laver"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lekk nga?",
+    "gloss": [
+     "Have you eaten?",
+     "As-tu mangé ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Fanaanal jàmm",
+    "gloss": [
+     "Sleep well",
+     "Dors bien"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Fanaanal jàmm",
+    "gloss": [
+     "Sleep well",
+     "Dors bien"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sóccu",
+    "gloss": [
+     "Brush your teeth",
+     "Se brosser les dents"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Taalal lampa bi",
+    "gloss": [
+     "Light the lamp",
+     "Allume la lampe"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "5-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kër",
+    "gloss": [
+     "House, home",
+     "Maison"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Siis",
+    "gloss": [
+     "Chair",
+     "Chaise"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mbaye",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Xaj",
+    "gloss": [
+     "Dog",
+     "Chien"
+    ],
+    "help": [
+     "Mbaye needs your help",
+     "Mbaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Fan la nekk?",
+    "gloss": [
+     "Where is it?",
+     "Où est-ce ?"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Xaj",
+    "gloss": [
+     "Dog",
+     "Chien"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kër",
+    "gloss": [
+     "House, home",
+     "Maison"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Bank",
+    "gloss": [
+     "Bench",
+     "Banc"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "6-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Tabaski",
+    "gloss": [
+     "Tabaski (feast of the ram)",
+     "Tabaski (fête du mouton)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mbaye",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Sabar",
+    "gloss": [
+     "Sabar drum and dance",
+     "Tambour et danse sabar"
+    ],
+    "help": [
+     "Mbaye needs your help",
+     "Mbaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Dewenati!",
+    "gloss": [
+     "Happy feast (may we see next year)",
+     "Bonne fête (à l'année prochaine)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yàppu xar",
+    "gloss": [
+     "Mutton, ram meat",
+     "Viande de mouton"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Baal ma àq",
+    "gloss": [
+     "Forgive me my wrongs",
+     "Pardonne-moi mes torts"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Dewenati!",
+    "gloss": [
+     "Happy feast (may we see next year)",
+     "Bonne fête (à l'année prochaine)"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Dibi",
+    "gloss": [
+     "Grilled meat",
+     "Viande grillée"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "6-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Moodu",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Diop",
+    "gloss": [
+     "Diop (a family name)",
+     "Diop (un nom de famille)"
+    ],
+    "help": [
+     "Moodu needs your help",
+     "Moodu a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Awa ak Adama",
+    "gloss": [
+     "Awa and Adama (twin girls)",
+     "Awa et Adama (jumelles)"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ngénte",
+    "gloss": [
+     "Naming day",
+     "Baptême"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Maa ngi tudd",
+    "gloss": [
+     "My name is",
+     "Je m'appelle"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Sama mbokk",
+    "gloss": [
+     "My relatives",
+     "Mes proches"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Rakk",
+    "gloss": [
+     "Younger sibling",
+     "Cadet(te)"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ci àjjuma laa juddu",
+    "gloss": [
+     "I was born on Friday",
+     "Je suis né un vendredi"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ],
+  "6-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Léeboon!",
+    "gloss": [
+     "A tale! (the opening call)",
+     "Un conte ! (appel d'ouverture)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndox amul",
+    "gloss": [
+     "There is no water",
+     "Il n'y a pas d'eau"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Awa",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Xel",
+    "gloss": [
+     "Cleverness, mind",
+     "Intelligence, esprit"
+    ],
+    "help": [
+     "Awa needs your help",
+     "Awa a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Foofa la léeb doxe tàbbi géej!",
+    "gloss": [
+     "There the tale went into the sea (the end)",
+     "Là le conte est entré dans la mer (fin)"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Kees",
+    "sprite": "items/akpati",
+    "line": "Ànd",
+    "gloss": [
+     "Go together",
+     "Aller ensemble"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ànd",
+    "gloss": [
+     "Go together",
+     "Aller ensemble"
+    ],
+    "help": [
+     "Maam Ndiaye needs your help",
+     "Maam Ndiaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Maam Ndiaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Léeboon",
+    "gloss": [
+     "A tale! (the opening call)",
+     "Un conte ! (appel d'ouverture)"
+    ],
+    "help": [
+     "Pass Maam Ndiaye's test",
+     "Réussis l'épreuve de Maam Ndiaye"
+    ]
+   }
+  ]
  }
 }

@@ -35,7 +35,7 @@ const XS = [50, 24, 74, 30, 70, 26, 52];          // zigzag: x % of each stop
 const ROW = 168;                                     // px between stops
 const TOP = 40;
 // languages whose town map render wrote /world/<lang>/ground.webp (Chichewa: not yet, it keeps the Igbo ground)
-const HAS_GROUND = new Set(['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa']);
+const HAS_GROUND = new Set(['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof']);
 const GROUND = ['30% 40%', '78% 85%', '10% 90%', '90% 15%', '55% 5%', '5% 10%', '60% 60%'];   // ground.webp crop per stage
 
 type Talk = { stop: CastStop; lesson?: Lesson };

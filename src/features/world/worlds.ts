@@ -18,6 +18,7 @@ import twiArt from './art/twi.json';
 import lingalaArt from './art/lingala.json';
 import shonaArt from './art/shona.json';
 import chichewaArt from './art/chichewa.json';
+import wolofArt from './art/wolof.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -280,6 +281,22 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Tsiku la Ufulu', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
       sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Chichewa names', 'Les prénoms chichewa'), S('Nthano: folk tales', 'Nthano : les contes')] },
   ],
+  wolof: [
+    { stageIndex: 0, localName: 'Sunu gox', name: 'Our Neighbourhood', nameFr: 'Notre quartier',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Kër Maam Ndiaye', name: "Maam Ndiaye's House", nameFr: 'La maison de Maam Ndiaye',
+      sections: [S("At Maam Ndiaye's", 'Chez Maam Ndiaye'), S('Questions and answers', 'Questions et réponses'), S('Léebu: proverbs', 'Léebu : les proverbes')] },
+    { stageIndex: 2, localName: 'Lekkool ak marse', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Bitigu Baay Samba', name: "Baay Samba's Shop", nameFr: 'La boutique de Baay Samba',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Marse Sàndaga', name: 'Sandaga Market', nameFr: 'Le marché Sandaga',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Waañu Yaay', name: "Yaay's Kitchen", nameFr: 'La cuisine de Yaay',
+      sections: [S('Cooking and Senegalese food', 'Cuisine et plats sénégalais'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Tabaski', name: 'Tabaski', nameFr: 'La Tabaski',
+      sections: [S('The feast, sabar and wishes', 'La fête, le sabar et les vœux'), S('Wolof names', 'Les prénoms wolof'), S('Léeb: folk tales', 'Léeb : les contes')] },
+  ],
 };
 
 /** The Yoruba town map (12/11, art/blender/yoruba_village.py): one place per stage, names + sections from STAGE_PLANS.
@@ -476,3 +493,26 @@ WORLDS.chichewa = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.chichewa.map((st, i) => ({ ...st, ...NY_HOSTS[i], roadIndex: 0 })),
 }, chichewaArt as WorldArt);
+
+/** The Wolof town map (12/16, art/blender/wolof_village.py): a Dakar neighbourhood, one place per stage. Lines need native review. */
+const WO_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'wo-gox', kind: 'square', host: 'Awa, under the neem tree', hostFr: 'Awa, sous le neem',
+    line: 'Salaam aleekum! Na nga def?', lineEn: 'Peace be with you! How are you?', lineFr: 'La paix soit sur toi ! Comment vas-tu ?' },
+  { id: 'wo-ker', kind: 'obi', host: 'Maam Ndiaye at his house', hostFr: 'Maam Ndiaye chez lui',
+    line: 'Dalal ak jàmm, sama doom.', lineEn: 'Welcome, my child.', lineFr: 'Bienvenue, mon enfant.' },
+  { id: 'wo-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Jógal!', lineEn: 'Stand up!', lineFr: 'Lève-toi !' },
+  { id: 'wo-bitig', kind: 'shop', host: 'Baay Samba, at his shop', hostFr: 'Baay Samba, à sa boutique',
+    line: 'Lan nga bëgg?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'wo-sandaga', kind: 'market', host: 'The sellers at Sàndaga', hostFr: 'Les vendeuses de Sàndaga',
+    line: 'Ñaata la?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'wo-kitchen', kind: 'kitchen', host: 'Yaay, cooking ceebu jën', hostFr: 'Yaay, qui prépare le ceebu jën',
+    line: 'Kaay lekk!', lineEn: 'Come and eat!', lineFr: 'Viens manger !' },
+  { id: 'wo-tabaski', kind: 'festival', host: 'The whole neighbourhood', hostFr: 'Tout le quartier',
+    line: 'Dewenati!', lineEn: 'Happy feast!', lineFr: 'Bonne fête !' },
+];
+WORLDS.wolof = withArt({
+  languageId: 'wolof', title: 'Your neighbourhood', titleFr: 'Ton quartier',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.wolof.map((st, i) => ({ ...st, ...WO_HOSTS[i], roadIndex: 0 })),
+}, wolofArt as WorldArt);
