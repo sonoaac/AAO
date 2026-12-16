@@ -464,11 +464,24 @@ function TypeCue({ words }: { words: string }) {
   const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
   const full = `${touch ? 'Tap' : 'Click'} a ${words} to learn`;
   const [n, setN] = useState(0);
+  // type it out, keep it ~10 s, backspace it away, then it is gone (12/16, user)
+  const [gone, setGone] = useState(false);
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setN(full.length); return; }
-    const id = window.setInterval(() => setN(k => (k >= full.length ? (window.clearInterval(id), k) : k + 1)), 75);
-    return () => window.clearInterval(id);
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let k = still ? full.length : 0, dir = 1, t = 0;
+    setN(k);
+    const tick = () => {
+      if (still) { setGone(true); return; }
+      k += dir; setN(k);
+      if (k <= 0 && dir < 0) { setGone(true); return; }
+      let wait = dir > 0 ? 75 : 35;
+      if (k >= full.length) { dir = -1; wait = 10000; }
+      t = window.setTimeout(tick, wait);
+    };
+    t = window.setTimeout(tick, still ? 10000 : 75);
+    return () => window.clearTimeout(t);
   }, [full]);
+  if (gone) return null;
   let w = 0;
   const chars = [...full.slice(0, n)].map((ch, i) => {
     if (ch === ' ') { w++; return ' '; }

@@ -23,3 +23,7 @@ French loan kereyo (crayon) and Arabic loan araf (letter): native review.
 ## Stage 4 (12/15): 66 of 69 found; the rest backed
 bëgguma = bëgg + -uma, suufu = suuf + -u (found roots). mbaxana: Kobès 1923 spells it "mbahana" ("tiens ton bonnet").
 mboq as a colour (yellow): the Peace Corps course (micro_IA41155169) drills it among the colours (wert, xonq, weex, bulo, ñuul).
+
+## Stage 5 (12/15): 89 of 99 found; the rest backed
+Built forms of found roots: garaas+u, jënd+kat, mën+uma, njëg+u, jël+al, feebar+kat, la+nu, noppalu (found) + -l command, ñibbi (found) + -si (come home).
+Hospital: the course writes "lopitaal" (8 hits), so the lessons use lopitaal, not opitaal.

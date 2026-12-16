@@ -32119,6 +32119,7793 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-4
+  // >>> stage-5 (art/lessons/wolof_stage5.py)
+  {
+    "id": "wo-k5a-1",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Marse Sàndaga: at the cloth stall",
+    "titleFr": "Marse Sàndaga : au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Su la neexee, may ma malaan bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Su la neexee, may ma malaan bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The wax-print malaan is the queen of cloths at Sàndaga.",
+        "explainFr": "Le malaan en wax est la reine des tissus à Sàndaga.",
+        "act": {
+          "scene": "cloth",
+          "line": "Su la neexee, may ma malaan bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Marse Sàndaga\" mean?",
+        "questionFr": "Que veut dire « Marse Sàndaga » ?",
+        "correctAnswer": "Sandaga market",
+        "options": [
+          "Sandaga market",
+          "Buy",
+          "Bag",
+          "Customer, buyer"
+        ],
+        "correctAnswerFr": "Le marché Sandaga",
+        "optionsFr": [
+          "Le marché Sandaga",
+          "Achète",
+          "Sac",
+          "Client"
+        ],
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sol\" mean?",
+        "questionFr": "Que veut dire « Sol » ?",
+        "correctAnswer": "To wear, to put on",
+        "options": [
+          "Customer, buyer",
+          "To wear, to put on",
+          "Bag",
+          "Shop"
+        ],
+        "correctAnswerFr": "Porter, mettre",
+        "optionsFr": [
+          "Client",
+          "Porter, mettre",
+          "Sac",
+          "Boutique"
+        ],
+        "explain": "\"Sol\" = put on clothes: \"sol yére yu rafet\" = wear nice clothes.",
+        "explainFr": "« Sol » = mettre des habits : « sol yére yu rafet » = porter de beaux habits."
+      },
+      {
+        "id": "wo-k5a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Bëgg naa simis bii.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Bëgg naa simis bii. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Simis bii\" = this shirt.",
+        "explainFr": "« Simis bii » = cette chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa simis bii.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Jëndal\" mean?",
+        "questionFr": "Que veut dire « Jëndal » ?",
+        "correctAnswer": "Buy",
+        "options": [
+          "Shop",
+          "To wear, to put on",
+          "Buy",
+          "Sandaga market"
+        ],
+        "correctAnswerFr": "Achète",
+        "optionsFr": [
+          "Boutique",
+          "Porter, mettre",
+          "Achète",
+          "Le marché Sandaga"
+        ],
+        "explain": "\"Jëndal\" = Buy.",
+        "explainFr": "« Jëndal » = Achète."
+      },
+      {
+        "id": "wo-k5a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jëndkat\" mean?",
+        "questionFr": "Que veut dire « Jëndkat » ?",
+        "correctAnswer": "Customer, buyer",
+        "options": [
+          "Customer, buyer",
+          "To wear, to put on",
+          "Bag",
+          "Shop"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Porter, mettre",
+          "Sac",
+          "Boutique"
+        ],
+        "explain": "\"Jëndkat\" = customer (the one who buys); \"jaaykat\" = seller.",
+        "explainFr": "« Jëndkat » = client (celui qui achète) ; « jaaykat » = vendeur."
+      },
+      {
+        "id": "wo-k5a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mbuus bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mbuus bi. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Mbuus\" = bag.",
+        "explainFr": "« Mbuus » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma mbuus bi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mbuus\" mean?",
+        "questionFr": "Que veut dire « Mbuus » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Customer, buyer",
+          "To wear, to put on",
+          "Shop",
+          "Bag"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Client",
+          "Porter, mettre",
+          "Boutique",
+          "Sac"
+        ],
+        "explain": "\"Mbuus\" = Bag.",
+        "explainFr": "« Mbuus » = Sac."
+      },
+      {
+        "id": "wo-k5a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bitig\" mean?",
+        "questionFr": "Que veut dire « Bitig » ?",
+        "correctAnswer": "Shop",
+        "options": [
+          "Shop",
+          "Bag",
+          "Buy",
+          "To wear, to put on"
+        ],
+        "correctAnswerFr": "Boutique",
+        "optionsFr": [
+          "Boutique",
+          "Sac",
+          "Achète",
+          "Porter, mettre"
+        ],
+        "explain": "\"Bitig\" = Shop.",
+        "explainFr": "« Bitig » = Boutique."
+      },
+      {
+        "id": "wo-k5a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Musóor bu rafet bi, su la neexee.\"",
+        "questionFr": "Fais ce que demande Awa : « Musóor bu rafet bi, su la neexee. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Bu rafet\" = pretty: the pretty head-tie.",
+        "explainFr": "« Bu rafet » = joli : le joli foulard.",
+        "act": {
+          "scene": "cloth",
+          "line": "Musóor bu rafet bi, su la neexee.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to put on\" in Wolof?",
+        "questionFr": "Comment dit-on « Porter, mettre » en wolof ?",
+        "correctAnswer": "Sol",
+        "options": [
+          "Jëndal",
+          "Sol",
+          "Mbuus",
+          "Bitig"
+        ],
+        "explain": "\"Sol\" = put on clothes: \"sol yére yu rafet\" = wear nice clothes.",
+        "explainFr": "« Sol » = mettre des habits : « sol yére yu rafet » = porter de beaux habits."
+      },
+      {
+        "id": "wo-k5a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Wolof?",
+        "questionFr": "Comment dit-on « Sac » en wolof ?",
+        "correctAnswer": "Mbuus",
+        "options": [
+          "Mbuus",
+          "Bitig",
+          "Sol",
+          "Marse Sàndaga"
+        ],
+        "explain": "\"Mbuus\" = Bag.",
+        "explainFr": "« Mbuus » = Sac."
+      },
+      {
+        "id": "wo-k5a1-q13",
+        "type": "multiple-choice",
+        "question": "A seller calls you \"Jëndkat!\" What does it mean?",
+        "questionFr": "Une vendeuse t'appelle « Jëndkat ! » Que veut-il dire ?",
+        "correctAnswer": "Customer",
+        "options": [
+          "Customer",
+          "Thief",
+          "Teacher",
+          "Stranger"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Voleur",
+          "Enseignant",
+          "Étranger"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Jëndkat, kaay!",
+          "wave": true,
+          "reply": "Salaam aleekum!"
+        }
+      },
+      {
+        "id": "wo-k5a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sandaga market\" in Wolof?",
+        "questionFr": "Comment dit-on « Le marché Sandaga » en wolof ?",
+        "correctAnswer": "Marse Sàndaga",
+        "options": [
+          "Jëndkat",
+          "Jëndal",
+          "Marse Sàndaga",
+          "Bitig"
+        ],
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Wolof?",
+        "questionFr": "Comment dit-on « Achète » en wolof ?",
+        "correctAnswer": "Jëndal",
+        "options": [
+          "Jëndal",
+          "Sol",
+          "Marse Sàndaga",
+          "Bitig"
+        ],
+        "explain": "\"Jëndal\" = Buy.",
+        "explainFr": "« Jëndal » = Achète."
+      },
+      {
+        "id": "wo-k5a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal xaalis bi, jëndkat.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal xaalis bi, jëndkat. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Jëlal xaalis bi, jëndkat.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k5a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Wolof?",
+        "questionFr": "Comment dit-on « Boutique » en wolof ?",
+        "correctAnswer": "Bitig",
+        "options": [
+          "Jëndkat",
+          "Marse Sàndaga",
+          "Bitig",
+          "Jëndal"
+        ],
+        "explain": "\"Bitig\" = Shop.",
+        "explainFr": "« Bitig » = Boutique."
+      },
+      {
+        "id": "wo-k5a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer, buyer\" in Wolof?",
+        "questionFr": "Comment dit-on « Client » en wolof ?",
+        "correctAnswer": "Jëndkat",
+        "options": [
+          "Bitig",
+          "Jëndkat",
+          "Sol",
+          "Marse Sàndaga"
+        ],
+        "explain": "\"Jëndkat\" = customer (the one who buys); \"jaaykat\" = seller.",
+        "explainFr": "« Jëndkat » = client (celui qui achète) ; « jaaykat » = vendeur."
+      },
+      {
+        "id": "wo-k5a1-q19",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa dàll yii.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa dàll yii. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "The shoes (\"yii\" = these).",
+        "explainFr": "Les chaussures (« yii » = celles-ci).",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa dàll yii.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a1-q20",
+        "type": "type-answer",
+        "question": "Type \"Sandaga market\" in Wolof",
+        "questionFr": "Écris « Le marché Sandaga » en wolof",
+        "correctAnswer": "Marse Sàndaga",
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-2",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Altine to dibéer: the days",
+    "titleFr": "Altine à dibéer : les jours",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a2-q1",
+        "type": "multiple-choice",
+        "question": "Àjjuma is the day of the big midday prayer at the mosque. Which day is it?",
+        "questionFr": "Àjjuma est le jour de la grande prière de midi à la mosquée. Quel jour est-ce ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "Altine, talaata, àllarba, alxames, àjjuma, gaawu, dibéer: Monday to Sunday.",
+        "explainFr": "Altine, talaata, àllarba, alxames, àjjuma, gaawu, dibéer : de lundi à dimanche."
+      },
+      {
+        "id": "wo-k5a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Altine\" mean?",
+        "questionFr": "Que veut dire « Altine » ?",
+        "correctAnswer": "Monday",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Thursday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Lundi",
+        "optionsFr": [
+          "Lundi",
+          "Mardi",
+          "Jeudi",
+          "Mercredi"
+        ],
+        "explain": "\"Altine\" = Monday. Most Wolof day names come from Arabic.",
+        "explainFr": "« Altine » = lundi. La plupart des noms de jours wolof viennent de l'arabe."
+      },
+      {
+        "id": "wo-k5a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Talaata\" mean?",
+        "questionFr": "Que veut dire « Talaata » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Saturday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Samedi",
+          "Mardi"
+        ],
+        "explain": "\"Talaata\" = Tuesday.",
+        "explainFr": "« Talaata » = Mardi."
+      },
+      {
+        "id": "wo-k5a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Àllarba\" mean?",
+        "questionFr": "Que veut dire « Àllarba » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Saturday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Jeudi",
+          "Samedi",
+          "Mardi"
+        ],
+        "explain": "\"Àllarba\" = Wednesday.",
+        "explainFr": "« Àllarba » = Mercredi."
+      },
+      {
+        "id": "wo-k5a2-q5",
+        "type": "multiple-choice",
+        "question": "Tey altine la. Ëllëg ...?",
+        "questionFr": "Tey altine la. Ëllëg ... ?",
+        "correctAnswer": "Talaata",
+        "options": [
+          "Talaata",
+          "Dibéer",
+          "Àjjuma",
+          "Gaawu"
+        ],
+        "explain": "Today Monday, tomorrow Tuesday.",
+        "explainFr": "Aujourd'hui lundi, demain mardi."
+      },
+      {
+        "id": "wo-k5a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Alxames\" mean?",
+        "questionFr": "Que veut dire « Alxames » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Mardi",
+          "Samedi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Alxames\" = Thursday.",
+        "explainFr": "« Alxames » = Jeudi."
+      },
+      {
+        "id": "wo-k5a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Àjjuma\" mean?",
+        "questionFr": "Que veut dire « Àjjuma » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Thursday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Jeudi",
+          "Samedi"
+        ],
+        "explain": "\"Àjjuma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Àjjuma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "wo-k5a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gaawu\" mean?",
+        "questionFr": "Que veut dire « Gaawu » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Friday",
+          "Wednesday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Vendredi",
+          "Mercredi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"Gaawu\" = Saturday.",
+        "explainFr": "« Gaawu » = Samedi."
+      },
+      {
+        "id": "wo-k5a2-q9",
+        "type": "multiple-choice",
+        "question": "School is closed and families rest on Sunday. Which day?",
+        "questionFr": "L'école est fermée et les familles se reposent le dimanche. Quel jour ?",
+        "correctAnswer": "Dibéer",
+        "options": [
+          "Dibéer",
+          "Gaawu",
+          "Altine",
+          "Alxames"
+        ]
+      },
+      {
+        "id": "wo-k5a2-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Dibéer\" mean?",
+        "questionFr": "Que veut dire « Dibéer » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Dibéer\" = Sunday.",
+        "explainFr": "« Dibéer » = Dimanche."
+      },
+      {
+        "id": "wo-k5a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Monday\" in Wolof?",
+        "questionFr": "Comment dit-on « Lundi » en wolof ?",
+        "correctAnswer": "Altine",
+        "options": [
+          "Àllarba",
+          "Alxames",
+          "Dibéer",
+          "Altine"
+        ],
+        "explain": "\"Altine\" = Monday. Most Wolof day names come from Arabic.",
+        "explainFr": "« Altine » = lundi. La plupart des noms de jours wolof viennent de l'arabe."
+      },
+      {
+        "id": "wo-k5a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sunday\" in Wolof?",
+        "questionFr": "Comment dit-on « Dimanche » en wolof ?",
+        "correctAnswer": "Dibéer",
+        "options": [
+          "Talaata",
+          "Dibéer",
+          "Àjjuma",
+          "Alxames"
+        ],
+        "explain": "\"Dibéer\" = Sunday.",
+        "explainFr": "« Dibéer » = Dimanche."
+      },
+      {
+        "id": "wo-k5a2-q13",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "Àllarba",
+        "options": [
+          "Àllarba",
+          "Talaata",
+          "Gaawu",
+          "Dibéer"
+        ]
+      },
+      {
+        "id": "wo-k5a2-q14",
+        "type": "type-answer",
+        "question": "Type \"Monday\" in Wolof",
+        "questionFr": "Écris « Lundi » en wolof",
+        "correctAnswer": "Altine",
+        "explain": "\"Altine\" = Monday. Most Wolof day names come from Arabic.",
+        "explainFr": "« Altine » = lundi. La plupart des noms de jours wolof viennent de l'arabe."
+      },
+      {
+        "id": "wo-k5a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Saturday\" in Wolof?",
+        "questionFr": "Comment dit-on « Samedi » en wolof ?",
+        "correctAnswer": "Gaawu",
+        "options": [
+          "Altine",
+          "Àjjuma",
+          "Alxames",
+          "Gaawu"
+        ],
+        "explain": "\"Gaawu\" = Saturday.",
+        "explainFr": "« Gaawu » = Samedi."
+      },
+      {
+        "id": "wo-k5a2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thursday\" in Wolof?",
+        "questionFr": "Comment dit-on « Jeudi » en wolof ?",
+        "correctAnswer": "Alxames",
+        "options": [
+          "Altine",
+          "Àjjuma",
+          "Gaawu",
+          "Alxames"
+        ],
+        "explain": "\"Alxames\" = Thursday.",
+        "explainFr": "« Alxames » = Jeudi."
+      },
+      {
+        "id": "wo-k5a2-q17",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Wolof.",
+        "questionFr": "Écris « samedi » en wolof.",
+        "correctAnswer": "Gaawu"
+      },
+      {
+        "id": "wo-k5a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tuesday\" in Wolof?",
+        "questionFr": "Comment dit-on « Mardi » en wolof ?",
+        "correctAnswer": "Talaata",
+        "options": [
+          "Gaawu",
+          "Talaata",
+          "Dibéer",
+          "Àjjuma"
+        ],
+        "explain": "\"Talaata\" = Tuesday.",
+        "explainFr": "« Talaata » = Mardi."
+      },
+      {
+        "id": "wo-k5a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wednesday\" in Wolof?",
+        "questionFr": "Comment dit-on « Mercredi » en wolof ?",
+        "correctAnswer": "Àllarba",
+        "options": [
+          "Alxames",
+          "Àllarba",
+          "Talaata",
+          "Altine"
+        ],
+        "explain": "\"Àllarba\" = Wednesday.",
+        "explainFr": "« Àllarba » = Mercredi."
+      },
+      {
+        "id": "wo-k5a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Wolof?",
+        "questionFr": "Comment dit-on « Vendredi » en wolof ?",
+        "correctAnswer": "Àjjuma",
+        "options": [
+          "Talaata",
+          "Alxames",
+          "Àjjuma",
+          "Dibéer"
+        ],
+        "explain": "\"Àjjuma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Àjjuma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-3",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Yombal ko! Bargaining",
+    "titleFr": "Yombal ko ! Marchander",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a3-q1",
+        "type": "multiple-choice",
+        "question": "The malaan is 30 francs. You think it is too much. What do you say?",
+        "questionFr": "Le malaan coûte 30 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Bari na, yombal ko",
+        "options": [
+          "Bari na, yombal ko",
+          "May ma weccit bi",
+          "Rafet na",
+          "Jërëjëf"
+        ]
+      },
+      {
+        "id": "wo-k5a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yombal ko\" mean?",
+        "questionFr": "Que veut dire « Yombal ko » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "To pay",
+          "Add a little more",
+          "I cannot",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Payer",
+          "Ajoute un peu",
+          "Je ne peux pas",
+          "Baisse le prix"
+        ],
+        "explain": "\"Yombal ko\" = make it cheaper: you will hear it all day at Sàndaga.",
+        "explainFr": "« Yombal ko » = rends-le moins cher : on l'entend toute la journée à Sàndaga."
+      },
+      {
+        "id": "wo-k5a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yokkal tuuti\" mean?",
+        "questionFr": "Que veut dire « Yokkal tuuti » ?",
+        "correctAnswer": "Add a little more",
+        "options": [
+          "It is too much",
+          "It is a deal",
+          "Add a little more",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Ajoute un peu",
+        "optionsFr": [
+          "C'est trop",
+          "C'est d'accord",
+          "Ajoute un peu",
+          "Baisse le prix"
+        ],
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Déal na\" mean?",
+        "questionFr": "Que veut dire « Déal na » ?",
+        "correctAnswer": "It is a deal",
+        "options": [
+          "It is too much",
+          "It is a deal",
+          "Add a little more",
+          "To pay"
+        ],
+        "correctAnswerFr": "C'est d'accord",
+        "optionsFr": [
+          "C'est trop",
+          "C'est d'accord",
+          "Ajoute un peu",
+          "Payer"
+        ],
+        "explain": "\"Déal na\" = It is a deal.",
+        "explainFr": "« Déal na » = C'est d'accord."
+      },
+      {
+        "id": "wo-k5a3-q5",
+        "type": "multiple-choice",
+        "question": "The seller: \"Mënuma ko yombal.\" What does she mean?",
+        "questionFr": "La vendeuse : « Mënuma ko yombal. » Que veut-elle dire ?",
+        "correctAnswer": "I cannot lower it",
+        "options": [
+          "I cannot lower it",
+          "I will lower it",
+          "It is free",
+          "Come tomorrow"
+        ],
+        "correctAnswerFr": "Je ne peux pas baisser",
+        "optionsFr": [
+          "Je ne peux pas baisser",
+          "Je vais baisser",
+          "C'est gratuit",
+          "Reviens demain"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Mënuma ko yombal."
+        }
+      },
+      {
+        "id": "wo-k5a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mënuma\" mean?",
+        "questionFr": "Que veut dire « Mënuma » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Add a little more",
+          "I cannot",
+          "It is too much",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Ajoute un peu",
+          "Je ne peux pas",
+          "C'est trop",
+          "Baisse le prix"
+        ],
+        "explain": "\"Mënuma\" = I cannot.",
+        "explainFr": "« Mënuma » = Je ne peux pas."
+      },
+      {
+        "id": "wo-k5a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bari na\" mean?",
+        "questionFr": "Que veut dire « Bari na » ?",
+        "correctAnswer": "It is too much",
+        "options": [
+          "Add a little more",
+          "Lower the price",
+          "It is too much",
+          "It is a deal"
+        ],
+        "correctAnswerFr": "C'est trop",
+        "optionsFr": [
+          "Ajoute un peu",
+          "Baisse le prix",
+          "C'est trop",
+          "C'est d'accord"
+        ],
+        "explain": "\"Bari na\" = It is too much.",
+        "explainFr": "« Bari na » = C'est trop."
+      },
+      {
+        "id": "wo-k5a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fey\" mean?",
+        "questionFr": "Que veut dire « Fey » ?",
+        "correctAnswer": "To pay",
+        "options": [
+          "It is a deal",
+          "I cannot",
+          "Lower the price",
+          "To pay"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "C'est d'accord",
+          "Je ne peux pas",
+          "Baisse le prix",
+          "Payer"
+        ],
+        "explain": "\"Fey\" = To pay.",
+        "explainFr": "« Fey » = Payer."
+      },
+      {
+        "id": "wo-k5a3-q9",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Déal na, feyal fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Déal na, feyal fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Deal: thirty francs.",
+        "explainFr": "Marché conclu : trente francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Déal na, feyal fanweer.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5a3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Wolof?",
+        "questionFr": "Comment dit-on « Payer » en wolof ?",
+        "correctAnswer": "Fey",
+        "options": [
+          "Déal na",
+          "Bari na",
+          "Fey",
+          "Yokkal tuuti"
+        ],
+        "explain": "\"Fey\" = To pay.",
+        "explainFr": "« Fey » = Payer."
+      },
+      {
+        "id": "wo-k5a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Add a little more\" in Wolof",
+        "questionFr": "Écris « Ajoute un peu » en wolof",
+        "correctAnswer": "Yokkal tuuti",
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Lower the price\" in Wolof",
+        "questionFr": "Écris « Baisse le prix » en wolof",
+        "correctAnswer": "Yombal ko",
+        "explain": "\"Yombal ko\" = make it cheaper: you will hear it all day at Sàndaga.",
+        "explainFr": "« Yombal ko » = rends-le moins cher : on l'entend toute la journée à Sàndaga."
+      },
+      {
+        "id": "wo-k5a3-q13",
+        "type": "multiple-choice",
+        "question": "You buy a lot. You smile and ask for a little extra. What do you say?",
+        "questionFr": "Tu achètes beaucoup. Tu souris et demandes un petit plus. Que dis-tu ?",
+        "correctAnswer": "Yokkal tuuti",
+        "options": [
+          "Yokkal tuuti",
+          "Yombal ko",
+          "Mënuma",
+          "Jeex na"
+        ]
+      },
+      {
+        "id": "wo-k5a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is a deal\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est d'accord » en wolof ?",
+        "correctAnswer": "Déal na",
+        "options": [
+          "Bari na",
+          "Yombal ko",
+          "Déal na",
+          "Fey"
+        ],
+        "explain": "\"Déal na\" = It is a deal.",
+        "explainFr": "« Déal na » = C'est d'accord."
+      },
+      {
+        "id": "wo-k5a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est trop » en wolof ?",
+        "correctAnswer": "Bari na",
+        "options": [
+          "Bari na",
+          "Yokkal tuuti",
+          "Fey",
+          "Yombal ko"
+        ],
+        "explain": "\"Bari na\" = It is too much.",
+        "explainFr": "« Bari na » = C'est trop."
+      },
+      {
+        "id": "wo-k5a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en wolof ?",
+        "correctAnswer": "Mënuma",
+        "options": [
+          "Fey",
+          "Déal na",
+          "Mënuma",
+          "Yombal ko"
+        ],
+        "explain": "\"Mënuma\" = I cannot.",
+        "explainFr": "« Mënuma » = Je ne peux pas."
+      },
+      {
+        "id": "wo-k5a3-q17",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Lépp, juróom fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Lépp, juróom fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty francs in all.",
+        "explainFr": "Cinquante francs en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Lépp, juróom fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little more\" in Wolof?",
+        "questionFr": "Comment dit-on « Ajoute un peu » en wolof ?",
+        "correctAnswer": "Yokkal tuuti",
+        "options": [
+          "Bari na",
+          "Mënuma",
+          "Déal na",
+          "Yokkal tuuti"
+        ],
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Wolof?",
+        "questionFr": "Comment dit-on « Baisse le prix » en wolof ?",
+        "correctAnswer": "Yombal ko",
+        "options": [
+          "Fey",
+          "Yokkal tuuti",
+          "Déal na",
+          "Yombal ko"
+        ],
+        "explain": "\"Yombal ko\" = make it cheaper: you will hear it all day at Sàndaga.",
+        "explainFr": "« Yombal ko » = rends-le moins cher : on l'entend toute la journée à Sàndaga."
+      },
+      {
+        "id": "wo-k5a3-q20",
+        "type": "type-answer",
+        "question": "Type \"It is a deal\" in Wolof",
+        "questionFr": "Écris « C'est d'accord » en wolof",
+        "correctAnswer": "Déal na",
+        "explain": "\"Déal na\" = It is a deal.",
+        "explainFr": "« Déal na » = C'est d'accord."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-4",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Bopp, bët, loxo: the body",
+    "titleFr": "Bopp, bët, loxo : le corps",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Bopp\" mean?",
+        "questionFr": "Que veut dire « Bopp » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Leg, foot",
+          "Eye, eyes",
+          "Nose",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Jambe, pied",
+          "Œil, yeux",
+          "Nez",
+          "Tête"
+        ],
+        "explain": "\"Bopp\" = Head.",
+        "explainFr": "« Bopp » = Tête."
+      },
+      {
+        "id": "wo-k5a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bopp.\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bopp. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Laalal\" = touch; \"sa bopp\" = your head.",
+        "explainFr": "« Laalal » = touche ; « sa bopp » = ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bopp.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bët\" mean?",
+        "questionFr": "Que veut dire « Bët » ?",
+        "correctAnswer": "Eye, eyes",
+        "options": [
+          "Eye, eyes",
+          "Mouth",
+          "Hand, arm",
+          "Head"
+        ],
+        "correctAnswerFr": "Œil, yeux",
+        "optionsFr": [
+          "Œil, yeux",
+          "Bouche",
+          "Main, bras",
+          "Tête"
+        ],
+        "explain": "\"Bët\" = Eye, eyes.",
+        "explainFr": "« Bët » = Œil, yeux."
+      },
+      {
+        "id": "wo-k5a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bakkan\" mean?",
+        "questionFr": "Que veut dire « Bakkan » ?",
+        "correctAnswer": "Nose",
+        "options": [
+          "Nose",
+          "Eye, eyes",
+          "Ear",
+          "Head"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Nez",
+          "Œil, yeux",
+          "Oreille",
+          "Tête"
+        ],
+        "explain": "\"Bakkan\" = Nose.",
+        "explainFr": "« Bakkan » = Nez."
+      },
+      {
+        "id": "wo-k5a4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu says: \"Laalal sa bët.\"",
+        "questionFr": "Fais ce que dit Moodu : « Laalal sa bët. »",
+        "correctAnswer": "Eyes",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Yeux",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Bët\" = eye.",
+        "explainFr": "« Bët » = œil.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bët.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Gémmiñ\" mean?",
+        "questionFr": "Que veut dire « Gémmiñ » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Leg, foot",
+          "Nose",
+          "Mouth",
+          "Ear"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Jambe, pied",
+          "Nez",
+          "Bouche",
+          "Oreille"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      },
+      {
+        "id": "wo-k5a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nopp\" mean?",
+        "questionFr": "Que veut dire « Nopp » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Nose",
+          "Ear",
+          "Eye, eyes"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Oreille",
+          "Œil, yeux"
+        ],
+        "explain": "\"Nopp\" = Ear.",
+        "explainFr": "« Nopp » = Oreille."
+      },
+      {
+        "id": "wo-k5a4-q8",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bakkan.\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bakkan. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Bakkan\" = nose.",
+        "explainFr": "« Bakkan » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bakkan.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Loxo\" mean?",
+        "questionFr": "Que veut dire « Loxo » ?",
+        "correctAnswer": "Hand, arm",
+        "options": [
+          "Eye, eyes",
+          "Mouth",
+          "Hand, arm",
+          "Head"
+        ],
+        "correctAnswerFr": "Main, bras",
+        "optionsFr": [
+          "Œil, yeux",
+          "Bouche",
+          "Main, bras",
+          "Tête"
+        ],
+        "explain": "\"Loxo\" = Hand, arm.",
+        "explainFr": "« Loxo » = Main, bras."
+      },
+      {
+        "id": "wo-k5a4-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Tànk\" mean?",
+        "questionFr": "Que veut dire « Tànk » ?",
+        "correctAnswer": "Leg, foot",
+        "options": [
+          "Leg, foot",
+          "Eye, eyes",
+          "Ear",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Jambe, pied",
+        "optionsFr": [
+          "Jambe, pied",
+          "Œil, yeux",
+          "Oreille",
+          "Bouche"
+        ],
+        "explain": "\"Tànk\" = Leg, foot.",
+        "explainFr": "« Tànk » = Jambe, pied."
+      },
+      {
+        "id": "wo-k5a4-q11",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Laalal sa gémmiñ.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Laalal sa gémmiñ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Gémmiñ\" = mouth.",
+        "explainFr": "« Gémmiñ » = bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa gémmiñ.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ear\" in Wolof?",
+        "questionFr": "Comment dit-on « Oreille » en wolof ?",
+        "correctAnswer": "Nopp",
+        "options": [
+          "Loxo",
+          "Bët",
+          "Bopp",
+          "Nopp"
+        ],
+        "explain": "\"Nopp\" = Ear.",
+        "explainFr": "« Nopp » = Oreille."
+      },
+      {
+        "id": "wo-k5a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye, eyes\" in Wolof?",
+        "questionFr": "Comment dit-on « Œil, yeux » en wolof ?",
+        "correctAnswer": "Bët",
+        "options": [
+          "Tànk",
+          "Bët",
+          "Bakkan",
+          "Loxo"
+        ],
+        "explain": "\"Bët\" = Eye, eyes.",
+        "explainFr": "« Bët » = Œil, yeux."
+      },
+      {
+        "id": "wo-k5a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Moodu says: \"Laalal sa nopp.\"",
+        "questionFr": "Fais ce que dit Moodu : « Laalal sa nopp. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "\"Nopp\" = ear.",
+        "explainFr": "« Nopp » = oreille.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa nopp.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Wolof?",
+        "questionFr": "Comment dit-on « Main, bras » en wolof ?",
+        "correctAnswer": "Loxo",
+        "options": [
+          "Gémmiñ",
+          "Bakkan",
+          "Loxo",
+          "Nopp"
+        ],
+        "explain": "\"Loxo\" = Hand, arm.",
+        "explainFr": "« Loxo » = Main, bras."
+      },
+      {
+        "id": "wo-k5a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Wolof?",
+        "questionFr": "Comment dit-on « Bouche » en wolof ?",
+        "correctAnswer": "Gémmiñ",
+        "options": [
+          "Bakkan",
+          "Bët",
+          "Gémmiñ",
+          "Loxo"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      },
+      {
+        "id": "wo-k5a4-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Won ma sa loxo.\"",
+        "questionFr": "Fais ce que dit Awa : « Won ma sa loxo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Won ma\" = show me. Loxo = hand.",
+        "explainFr": "« Won ma » = montre-moi. Loxo = main.",
+        "act": {
+          "scene": "body",
+          "line": "Won ma sa loxo.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Wolof?",
+        "questionFr": "Comment dit-on « Nez » en wolof ?",
+        "correctAnswer": "Bakkan",
+        "options": [
+          "Tànk",
+          "Bakkan",
+          "Loxo",
+          "Gémmiñ"
+        ],
+        "explain": "\"Bakkan\" = Nose.",
+        "explainFr": "« Bakkan » = Nez."
+      },
+      {
+        "id": "wo-k5a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Wolof?",
+        "questionFr": "Comment dit-on « Tête » en wolof ?",
+        "correctAnswer": "Bopp",
+        "options": [
+          "Bët",
+          "Bopp",
+          "Tànk",
+          "Bakkan"
+        ],
+        "explain": "\"Bopp\" = Head.",
+        "explainFr": "« Bopp » = Tête."
+      },
+      {
+        "id": "wo-k5a4-q20",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Laalal sa tànk.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Laalal sa tànk. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "\"Tànk\" = leg and foot.",
+        "explainFr": "« Tànk » = jambe et pied.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa tànk.",
+          "npc": "elder"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-5",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the market chest",
+    "titleFr": "Révision : le coffre du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yombal ko\" mean?",
+        "questionFr": "Que veut dire « Yombal ko » ?",
+        "correctAnswer": "Lower the price",
+        "options": [
+          "To pay",
+          "Add a little more",
+          "I cannot",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Baisse le prix",
+        "optionsFr": [
+          "Payer",
+          "Ajoute un peu",
+          "Je ne peux pas",
+          "Baisse le prix"
+        ],
+        "explain": "\"Yombal ko\" = make it cheaper: you will hear it all day at Sàndaga.",
+        "explainFr": "« Yombal ko » = rends-le moins cher : on l'entend toute la journée à Sàndaga."
+      },
+      {
+        "id": "wo-k5a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Wolof?",
+        "questionFr": "Comment dit-on « Bouche » en wolof ?",
+        "correctAnswer": "Gémmiñ",
+        "options": [
+          "Bakkan",
+          "Bët",
+          "Gémmiñ",
+          "Loxo"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      },
+      {
+        "id": "wo-k5a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Marse Sàndaga\" mean?",
+        "questionFr": "Que veut dire « Marse Sàndaga » ?",
+        "correctAnswer": "Sandaga market",
+        "options": [
+          "Sandaga market",
+          "Buy",
+          "Bag",
+          "Customer, buyer"
+        ],
+        "correctAnswerFr": "Le marché Sandaga",
+        "optionsFr": [
+          "Le marché Sandaga",
+          "Achète",
+          "Sac",
+          "Client"
+        ],
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a5-q4",
+        "type": "multiple-choice",
+        "question": "Àjjuma is the day of the big midday prayer at the mosque. Which day is it?",
+        "questionFr": "Àjjuma est le jour de la grande prière de midi à la mosquée. Quel jour est-ce ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mercredi"
+        ],
+        "explain": "Altine, talaata, àllarba, alxames, àjjuma, gaawu, dibéer: Monday to Sunday.",
+        "explainFr": "Altine, talaata, àllarba, alxames, àjjuma, gaawu, dibéer : de lundi à dimanche."
+      },
+      {
+        "id": "wo-k5a5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fey\" mean?",
+        "questionFr": "Que veut dire « Fey » ?",
+        "correctAnswer": "To pay",
+        "options": [
+          "It is a deal",
+          "I cannot",
+          "Lower the price",
+          "To pay"
+        ],
+        "correctAnswerFr": "Payer",
+        "optionsFr": [
+          "C'est d'accord",
+          "Je ne peux pas",
+          "Baisse le prix",
+          "Payer"
+        ],
+        "explain": "\"Fey\" = To pay.",
+        "explainFr": "« Fey » = Payer."
+      },
+      {
+        "id": "wo-k5a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Wolof?",
+        "questionFr": "Comment dit-on « Boutique » en wolof ?",
+        "correctAnswer": "Bitig",
+        "options": [
+          "Jëndkat",
+          "Marse Sàndaga",
+          "Bitig",
+          "Jëndal"
+        ],
+        "explain": "\"Bitig\" = Shop.",
+        "explainFr": "« Bitig » = Boutique."
+      },
+      {
+        "id": "wo-k5a5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nopp\" mean?",
+        "questionFr": "Que veut dire « Nopp » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Nose",
+          "Ear",
+          "Eye, eyes"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Oreille",
+          "Œil, yeux"
+        ],
+        "explain": "\"Nopp\" = Ear.",
+        "explainFr": "« Nopp » = Oreille."
+      },
+      {
+        "id": "wo-k5a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mbuus bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mbuus bi. »",
+        "correctAnswer": "Give the bag",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le sac",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Mbuus\" = bag.",
+        "explainFr": "« Mbuus » = sac.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma mbuus bi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Àjjuma\" mean?",
+        "questionFr": "Que veut dire « Àjjuma » ?",
+        "correctAnswer": "Friday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Thursday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Vendredi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Jeudi",
+          "Samedi"
+        ],
+        "explain": "\"Àjjuma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Àjjuma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "wo-k5a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sandaga market\" in Wolof?",
+        "questionFr": "Comment dit-on « Le marché Sandaga » en wolof ?",
+        "correctAnswer": "Marse Sàndaga",
+        "options": [
+          "Jëndkat",
+          "Jëndal",
+          "Marse Sàndaga",
+          "Bitig"
+        ],
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Alxames\" mean?",
+        "questionFr": "Que veut dire « Alxames » ?",
+        "correctAnswer": "Thursday",
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Friday",
+          "Thursday"
+        ],
+        "correctAnswerFr": "Jeudi",
+        "optionsFr": [
+          "Mardi",
+          "Samedi",
+          "Vendredi",
+          "Jeudi"
+        ],
+        "explain": "\"Alxames\" = Thursday.",
+        "explainFr": "« Alxames » = Jeudi."
+      },
+      {
+        "id": "wo-k5a5-q12",
+        "type": "multiple-choice",
+        "question": "Wednesday comes after Tuesday. Which day?",
+        "questionFr": "Mercredi vient après mardi. Lequel ?",
+        "correctAnswer": "Àllarba",
+        "options": [
+          "Àllarba",
+          "Talaata",
+          "Gaawu",
+          "Dibéer"
+        ]
+      },
+      {
+        "id": "wo-k5a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Yokkal tuuti\" mean?",
+        "questionFr": "Que veut dire « Yokkal tuuti » ?",
+        "correctAnswer": "Add a little more",
+        "options": [
+          "It is too much",
+          "It is a deal",
+          "Add a little more",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Ajoute un peu",
+        "optionsFr": [
+          "C'est trop",
+          "C'est d'accord",
+          "Ajoute un peu",
+          "Baisse le prix"
+        ],
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bakkan.\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bakkan. »",
+        "correctAnswer": "Nose",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Nez",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "\"Bakkan\" = nose.",
+        "explainFr": "« Bakkan » = nez.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bakkan.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a5-q15",
+        "type": "type-answer",
+        "question": "Type \"Saturday\" in Wolof.",
+        "questionFr": "Écris « samedi » en wolof.",
+        "correctAnswer": "Gaawu"
+      },
+      {
+        "id": "wo-k5a5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wear, to put on\" in Wolof?",
+        "questionFr": "Comment dit-on « Porter, mettre » en wolof ?",
+        "correctAnswer": "Sol",
+        "options": [
+          "Jëndal",
+          "Sol",
+          "Mbuus",
+          "Bitig"
+        ],
+        "explain": "\"Sol\" = put on clothes: \"sol yére yu rafet\" = wear nice clothes.",
+        "explainFr": "« Sol » = mettre des habits : « sol yére yu rafet » = porter de beaux habits."
+      },
+      {
+        "id": "wo-k5a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en wolof ?",
+        "correctAnswer": "Mënuma",
+        "options": [
+          "Fey",
+          "Déal na",
+          "Mënuma",
+          "Yombal ko"
+        ],
+        "explain": "\"Mënuma\" = I cannot.",
+        "explainFr": "« Mënuma » = Je ne peux pas."
+      },
+      {
+        "id": "wo-k5a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Gémmiñ\" mean?",
+        "questionFr": "Que veut dire « Gémmiñ » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Leg, foot",
+          "Nose",
+          "Mouth",
+          "Ear"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Jambe, pied",
+          "Nez",
+          "Bouche",
+          "Oreille"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      },
+      {
+        "id": "wo-k5a5-q19",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Lépp, juróom fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Lépp, juróom fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "Fifty francs in all.",
+        "explainFr": "Cinquante francs en tout.",
+        "act": {
+          "scene": "shop",
+          "line": "Lépp, juróom fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5a5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eye, eyes\" in Wolof?",
+        "questionFr": "Comment dit-on « Œil, yeux » en wolof ?",
+        "correctAnswer": "Bët",
+        "options": [
+          "Tànk",
+          "Bët",
+          "Bakkan",
+          "Loxo"
+        ],
+        "explain": "\"Bët\" = Eye, eyes.",
+        "explainFr": "« Bët » = Œil, yeux."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-6",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A Saturday at Sàndaga",
+    "titleFr": "Un samedi à Sàndaga",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday morning: Awa says \"Nanu dem Sàndaga!\" What does she want?",
+        "questionFr": "Samedi matin : Awa dit « Nanu dem Sàndaga ! » Que veut-elle ?",
+        "correctAnswer": "To go to the big market",
+        "options": [
+          "To go to the big market",
+          "To sleep",
+          "To cook",
+          "To go to school"
+        ],
+        "correctAnswerFr": "Aller au grand marché",
+        "optionsFr": [
+          "Aller au grand marché",
+          "Dormir",
+          "Cuisiner",
+          "Aller à l'école"
+        ],
+        "explain": "\"Nanu dem\" = let us go.",
+        "explainFr": "« Nanu dem » = allons-y.",
+        "talk": {
+          "who": "ada",
+          "line": "Nanu dem Sàndaga!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k5a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is a deal\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est d'accord » en wolof ?",
+        "correctAnswer": "Déal na",
+        "options": [
+          "Bari na",
+          "Yombal ko",
+          "Déal na",
+          "Fey"
+        ],
+        "explain": "\"Déal na\" = It is a deal.",
+        "explainFr": "« Déal na » = C'est d'accord."
+      },
+      {
+        "id": "wo-k5a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"To pay\" in Wolof?",
+        "questionFr": "Comment dit-on « Payer » en wolof ?",
+        "correctAnswer": "Fey",
+        "options": [
+          "Déal na",
+          "Bari na",
+          "Fey",
+          "Yokkal tuuti"
+        ],
+        "explain": "\"Fey\" = To pay.",
+        "explainFr": "« Fey » = Payer."
+      },
+      {
+        "id": "wo-k5a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Su la neexee, may ma malaan bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Su la neexee, may ma malaan bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The malaan.",
+        "explainFr": "Le malaan.",
+        "act": {
+          "scene": "cloth",
+          "line": "Su la neexee, may ma malaan bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is too much\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est trop » en wolof ?",
+        "correctAnswer": "Bari na",
+        "options": [
+          "Bari na",
+          "Yokkal tuuti",
+          "Fey",
+          "Yombal ko"
+        ],
+        "explain": "\"Bari na\" = It is too much.",
+        "explainFr": "« Bari na » = C'est trop."
+      },
+      {
+        "id": "wo-k5a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jëndkat\" mean?",
+        "questionFr": "Que veut dire « Jëndkat » ?",
+        "correctAnswer": "Customer, buyer",
+        "options": [
+          "Customer, buyer",
+          "To wear, to put on",
+          "Bag",
+          "Shop"
+        ],
+        "correctAnswerFr": "Client",
+        "optionsFr": [
+          "Client",
+          "Porter, mettre",
+          "Sac",
+          "Boutique"
+        ],
+        "explain": "\"Jëndkat\" = customer (the one who buys); \"jaaykat\" = seller.",
+        "explainFr": "« Jëndkat » = client (celui qui achète) ; « jaaykat » = vendeur."
+      },
+      {
+        "id": "wo-k5a6-q7",
+        "type": "multiple-choice",
+        "question": "Too dear! What do you say?",
+        "questionFr": "Trop cher ! Que dis-tu ?",
+        "correctAnswer": "Bari na, yombal ko",
+        "options": [
+          "Bari na, yombal ko",
+          "May ma weccit bi",
+          "Mënuma",
+          "Nanu dem"
+        ]
+      },
+      {
+        "id": "wo-k5a6-q8",
+        "type": "type-answer",
+        "question": "Type \"Sandaga market\" in Wolof",
+        "questionFr": "Écris « Le marché Sandaga » en wolof",
+        "correctAnswer": "Marse Sàndaga",
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I cannot\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne peux pas » en wolof ?",
+        "correctAnswer": "Mënuma",
+        "options": [
+          "Fey",
+          "Déal na",
+          "Mënuma",
+          "Yombal ko"
+        ],
+        "explain": "\"Mënuma\" = I cannot.",
+        "explainFr": "« Mënuma » = Je ne peux pas."
+      },
+      {
+        "id": "wo-k5a6-q10",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Déal na, ñeent fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Déal na, ñeent fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Déal na, ñeent fukk.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head\" in Wolof?",
+        "questionFr": "Comment dit-on « Tête » en wolof ?",
+        "correctAnswer": "Bopp",
+        "options": [
+          "Bët",
+          "Bopp",
+          "Tànk",
+          "Bakkan"
+        ],
+        "explain": "\"Bopp\" = Head.",
+        "explainFr": "« Bopp » = Tête."
+      },
+      {
+        "id": "wo-k5a6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Bari na\" mean?",
+        "questionFr": "Que veut dire « Bari na » ?",
+        "correctAnswer": "It is too much",
+        "options": [
+          "Add a little more",
+          "Lower the price",
+          "It is too much",
+          "It is a deal"
+        ],
+        "correctAnswerFr": "C'est trop",
+        "optionsFr": [
+          "Ajoute un peu",
+          "Baisse le prix",
+          "C'est trop",
+          "C'est d'accord"
+        ],
+        "explain": "\"Bari na\" = It is too much.",
+        "explainFr": "« Bari na » = C'est trop."
+      },
+      {
+        "id": "wo-k5a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Nit ñi bari nañu! Won ma sa loxo.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Nit ñi bari nañu! Won ma sa loxo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Maam your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Maam pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Nit ñi bari nañu! Won ma sa loxo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shop\" in Wolof?",
+        "questionFr": "Comment dit-on « Boutique » en wolof ?",
+        "correctAnswer": "Bitig",
+        "options": [
+          "Jëndkat",
+          "Marse Sàndaga",
+          "Bitig",
+          "Jëndal"
+        ],
+        "explain": "\"Bitig\" = Shop.",
+        "explainFr": "« Bitig » = Boutique."
+      },
+      {
+        "id": "wo-k5a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Dibéer\" mean?",
+        "questionFr": "Que veut dire « Dibéer » ?",
+        "correctAnswer": "Sunday",
+        "options": [
+          "Friday",
+          "Sunday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Dimanche",
+        "optionsFr": [
+          "Vendredi",
+          "Dimanche",
+          "Lundi",
+          "Mardi"
+        ],
+        "explain": "\"Dibéer\" = Sunday.",
+        "explainFr": "« Dibéer » = Dimanche."
+      },
+      {
+        "id": "wo-k5a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa dàll yii.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa dàll yii. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the cap",
+          "Give the sandals",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le sac"
+        ],
+        "explain": "New shoes for Moodu.",
+        "explainFr": "Des chaussures pour Moodu.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa dàll yii.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5a6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little more\" in Wolof?",
+        "questionFr": "Comment dit-on « Ajoute un peu » en wolof ?",
+        "correctAnswer": "Yokkal tuuti",
+        "options": [
+          "Bari na",
+          "Mënuma",
+          "Déal na",
+          "Yokkal tuuti"
+        ],
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nose\" in Wolof?",
+        "questionFr": "Comment dit-on « Nez » en wolof ?",
+        "correctAnswer": "Bakkan",
+        "options": [
+          "Tànk",
+          "Bakkan",
+          "Loxo",
+          "Gémmiñ"
+        ],
+        "explain": "\"Bakkan\" = Nose.",
+        "explainFr": "« Bakkan » = Nez."
+      },
+      {
+        "id": "wo-k5a6-q19",
+        "type": "multiple-choice",
+        "question": "The malaan is 30 francs. You think it is too much. What do you say?",
+        "questionFr": "Le malaan coûte 30 francs. Tu trouves ça trop. Que dis-tu ?",
+        "correctAnswer": "Bari na, yombal ko",
+        "options": [
+          "Bari na, yombal ko",
+          "May ma weccit bi",
+          "Rafet na",
+          "Jërëjëf"
+        ]
+      },
+      {
+        "id": "wo-k5a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Mouth\" in Wolof?",
+        "questionFr": "Comment dit-on « Bouche » en wolof ?",
+        "correctAnswer": "Gémmiñ",
+        "options": [
+          "Bakkan",
+          "Bët",
+          "Gémmiñ",
+          "Loxo"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5a-7",
+    "stageId": "wolof-stage-5",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The market test",
+    "titleFr": "L'épreuve du marché",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5a7-q1",
+        "type": "multiple-choice",
+        "question": "The market test. A seller asks 50 francs for a shirt worth 30. Best answer?",
+        "questionFr": "L'épreuve du marché. Une vendeuse demande 50 francs pour une chemise qui en vaut 30. Meilleure réponse ?",
+        "correctAnswer": "Seer na, yombal ko tuuti",
+        "options": [
+          "Seer na, yombal ko tuuti",
+          "Déal na, may ma ko",
+          "Bëgguma simis",
+          "May ma weccit bi"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Juróom fukk!"
+        }
+      },
+      {
+        "id": "wo-k5a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Nopp\" mean?",
+        "questionFr": "Que veut dire « Nopp » ?",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Nose",
+          "Ear",
+          "Eye, eyes"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Nez",
+          "Oreille",
+          "Œil, yeux"
+        ],
+        "explain": "\"Nopp\" = Ear.",
+        "explainFr": "« Nopp » = Oreille."
+      },
+      {
+        "id": "wo-k5a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Buy\" in Wolof?",
+        "questionFr": "Comment dit-on « Achète » en wolof ?",
+        "correctAnswer": "Jëndal",
+        "options": [
+          "Jëndal",
+          "Sol",
+          "Marse Sàndaga",
+          "Bitig"
+        ],
+        "explain": "\"Jëndal\" = Buy.",
+        "explainFr": "« Jëndal » = Achète."
+      },
+      {
+        "id": "wo-k5a7-m3",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Nit ñi bari nañu! Won ma sa loxo.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Nit ñi bari nañu! Won ma sa loxo. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "Big crowd: give Maam your hand so you don't get lost.",
+        "explainFr": "Grande foule : donne la main à Maam pour ne pas te perdre.",
+        "act": {
+          "scene": "body",
+          "line": "Nit ñi bari nañu! Won ma sa loxo.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5a7-m4",
+        "type": "type-answer",
+        "question": "Type \"Add a little more\" in Wolof",
+        "questionFr": "Écris « Ajoute un peu » en wolof",
+        "correctAnswer": "Yokkal tuuti",
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hand, arm\" in Wolof?",
+        "questionFr": "Comment dit-on « Main, bras » en wolof ?",
+        "correctAnswer": "Loxo",
+        "options": [
+          "Gémmiñ",
+          "Bakkan",
+          "Loxo",
+          "Nopp"
+        ],
+        "explain": "\"Loxo\" = Hand, arm.",
+        "explainFr": "« Loxo » = Main, bras."
+      },
+      {
+        "id": "wo-k5a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Mënuma\" mean?",
+        "questionFr": "Que veut dire « Mënuma » ?",
+        "correctAnswer": "I cannot",
+        "options": [
+          "Add a little more",
+          "I cannot",
+          "It is too much",
+          "Lower the price"
+        ],
+        "correctAnswerFr": "Je ne peux pas",
+        "optionsFr": [
+          "Ajoute un peu",
+          "Je ne peux pas",
+          "C'est trop",
+          "Baisse le prix"
+        ],
+        "explain": "\"Mënuma\" = I cannot.",
+        "explainFr": "« Mënuma » = Je ne peux pas."
+      },
+      {
+        "id": "wo-k5a7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price\" in Wolof?",
+        "questionFr": "Comment dit-on « Baisse le prix » en wolof ?",
+        "correctAnswer": "Yombal ko",
+        "options": [
+          "Fey",
+          "Yokkal tuuti",
+          "Déal na",
+          "Yombal ko"
+        ],
+        "explain": "\"Yombal ko\" = make it cheaper: you will hear it all day at Sàndaga.",
+        "explainFr": "« Yombal ko » = rends-le moins cher : on l'entend toute la journée à Sàndaga."
+      },
+      {
+        "id": "wo-k5a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Sol\" mean?",
+        "questionFr": "Que veut dire « Sol » ?",
+        "correctAnswer": "To wear, to put on",
+        "options": [
+          "Customer, buyer",
+          "To wear, to put on",
+          "Bag",
+          "Shop"
+        ],
+        "correctAnswerFr": "Porter, mettre",
+        "optionsFr": [
+          "Client",
+          "Porter, mettre",
+          "Sac",
+          "Boutique"
+        ],
+        "explain": "\"Sol\" = put on clothes: \"sol yére yu rafet\" = wear nice clothes.",
+        "explainFr": "« Sol » = mettre des habits : « sol yére yu rafet » = porter de beaux habits."
+      },
+      {
+        "id": "wo-k5a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Àllarba\" mean?",
+        "questionFr": "Que veut dire « Àllarba » ?",
+        "correctAnswer": "Wednesday",
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Saturday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mercredi",
+        "optionsFr": [
+          "Mercredi",
+          "Jeudi",
+          "Samedi",
+          "Mardi"
+        ],
+        "explain": "\"Àllarba\" = Wednesday.",
+        "explainFr": "« Àllarba » = Mercredi."
+      },
+      {
+        "id": "wo-k5a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Customer, buyer\" in Wolof?",
+        "questionFr": "Comment dit-on « Client » en wolof ?",
+        "correctAnswer": "Jëndkat",
+        "options": [
+          "Bitig",
+          "Jëndkat",
+          "Sol",
+          "Marse Sàndaga"
+        ],
+        "explain": "\"Jëndkat\" = customer (the one who buys); \"jaaykat\" = seller.",
+        "explainFr": "« Jëndkat » = client (celui qui achète) ; « jaaykat » = vendeur."
+      },
+      {
+        "id": "wo-k5a7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Su la neexee, may ma malaan bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Su la neexee, may ma malaan bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The malaan.",
+        "explainFr": "Le malaan.",
+        "act": {
+          "scene": "cloth",
+          "line": "Su la neexee, may ma malaan bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Gémmiñ\" mean?",
+        "questionFr": "Que veut dire « Gémmiñ » ?",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Leg, foot",
+          "Nose",
+          "Mouth",
+          "Ear"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Jambe, pied",
+          "Nez",
+          "Bouche",
+          "Oreille"
+        ],
+        "explain": "\"Gémmiñ\" = Mouth.",
+        "explainFr": "« Gémmiñ » = Bouche."
+      },
+      {
+        "id": "wo-k5a7-m13",
+        "type": "type-answer",
+        "question": "Type \"Sandaga market\" in Wolof",
+        "questionFr": "Écris « Le marché Sandaga » en wolof",
+        "correctAnswer": "Marse Sàndaga",
+        "explain": "\"Marse Sàndaga\" = the big old market in the middle of Dakar: cloth, shoes, radios, everything.",
+        "explainFr": "« Marse Sàndaga » = le grand vieux marché au cœur de Dakar : tissus, chaussures, radios, tout."
+      },
+      {
+        "id": "wo-k5a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Friday\" in Wolof?",
+        "questionFr": "Comment dit-on « Vendredi » en wolof ?",
+        "correctAnswer": "Àjjuma",
+        "options": [
+          "Talaata",
+          "Alxames",
+          "Àjjuma",
+          "Dibéer"
+        ],
+        "explain": "\"Àjjuma\" = Friday: the day of the big midday prayer at the mosque.",
+        "explainFr": "« Àjjuma » = vendredi : le jour de la grande prière de midi à la mosquée."
+      },
+      {
+        "id": "wo-k5a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Gaawu\" mean?",
+        "questionFr": "Que veut dire « Gaawu » ?",
+        "correctAnswer": "Saturday",
+        "options": [
+          "Friday",
+          "Wednesday",
+          "Sunday",
+          "Saturday"
+        ],
+        "correctAnswerFr": "Samedi",
+        "optionsFr": [
+          "Vendredi",
+          "Mercredi",
+          "Dimanche",
+          "Samedi"
+        ],
+        "explain": "\"Gaawu\" = Saturday.",
+        "explainFr": "« Gaawu » = Samedi."
+      },
+      {
+        "id": "wo-k5a7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Add a little more\" in Wolof?",
+        "questionFr": "Comment dit-on « Ajoute un peu » en wolof ?",
+        "correctAnswer": "Yokkal tuuti",
+        "options": [
+          "Bari na",
+          "Mënuma",
+          "Déal na",
+          "Yokkal tuuti"
+        ],
+        "explain": "\"Yokk\" = add, increase: a good customer asks for a little extra.",
+        "explainFr": "« Yokk » = ajouter : un bon client demande un petit plus."
+      },
+      {
+        "id": "wo-k5a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Talaata\" mean?",
+        "questionFr": "Que veut dire « Talaata » ?",
+        "correctAnswer": "Tuesday",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "Saturday",
+          "Tuesday"
+        ],
+        "correctAnswerFr": "Mardi",
+        "optionsFr": [
+          "Mercredi",
+          "Vendredi",
+          "Samedi",
+          "Mardi"
+        ],
+        "explain": "\"Talaata\" = Tuesday.",
+        "explainFr": "« Talaata » = Mardi."
+      },
+      {
+        "id": "wo-k5a7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Bopp\" mean?",
+        "questionFr": "Que veut dire « Bopp » ?",
+        "correctAnswer": "Head",
+        "options": [
+          "Leg, foot",
+          "Eye, eyes",
+          "Nose",
+          "Head"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Jambe, pied",
+          "Œil, yeux",
+          "Nez",
+          "Tête"
+        ],
+        "explain": "\"Bopp\" = Head.",
+        "explainFr": "« Bopp » = Tête."
+      },
+      {
+        "id": "wo-k5a7-q20",
+        "type": "multiple-choice",
+        "question": "The seller laughs: \"Doomu marse nga!\" What are you?",
+        "questionFr": "La vendeuse rit : « Doomu marse nga ! » Que es-tu ?",
+        "correctAnswer": "A child of the market",
+        "options": [
+          "A child of the market",
+          "A stranger",
+          "A drummer",
+          "A teacher"
+        ],
+        "correctAnswerFr": "Un enfant du marché",
+        "optionsFr": [
+          "Un enfant du marché",
+          "Un étranger",
+          "Un tambourineur",
+          "Un enseignant"
+        ],
+        "explain": "\"Doomu marse\" = child of the market: your title for this stage!",
+        "explainFr": "« Doomu marse » = enfant du marché : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Doomu marse nga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-1",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Dama feebar: I am sick",
+    "titleFr": "Dama feebar : je suis malade",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b1-q1",
+        "type": "multiple-choice",
+        "question": "Moodu looks pale: \"Dama feebar.\" What is wrong?",
+        "questionFr": "Moodu est pâle : « Dama feebar. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "He is sick",
+        "options": [
+          "He is sick",
+          "He is hungry",
+          "He is happy",
+          "He is late"
+        ],
+        "correctAnswerFr": "Il est malade",
+        "optionsFr": [
+          "Il est malade",
+          "Il a faim",
+          "Il est content",
+          "Il est en retard"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Dama feebar..."
+        }
+      },
+      {
+        "id": "wo-k5b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dama feebar\" mean?",
+        "questionFr": "Que veut dire « Dama feebar » ?",
+        "correctAnswer": "I am sick",
+        "options": [
+          "I am sick",
+          "Illness, fever",
+          "Malaria",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je suis malade",
+        "optionsFr": [
+          "Je suis malade",
+          "Maladie, fièvre",
+          "Paludisme",
+          "Je vais bien"
+        ],
+        "explain": "\"Feebar\" = be sick, a fever: \"dama feebar\" = I am sick.",
+        "explainFr": "« Feebar » = être malade, la fièvre : « dama feebar » = je suis malade."
+      },
+      {
+        "id": "wo-k5b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Feebar\" mean?",
+        "questionFr": "Que veut dire « Feebar » ?",
+        "correctAnswer": "Illness, fever",
+        "options": [
+          "Illness, fever",
+          "Malaria",
+          "Body",
+          "I am sick"
+        ],
+        "correctAnswerFr": "Maladie, fièvre",
+        "optionsFr": [
+          "Maladie, fièvre",
+          "Paludisme",
+          "Corps",
+          "Je suis malade"
+        ],
+        "explain": "\"Feebar\" = Illness, fever.",
+        "explainFr": "« Feebar » = Maladie, fièvre."
+      },
+      {
+        "id": "wo-k5b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Sibbiru\" mean?",
+        "questionFr": "Que veut dire « Sibbiru » ?",
+        "correctAnswer": "Malaria",
+        "options": [
+          "I am well",
+          "Malaria",
+          "I am tired",
+          "Illness, fever"
+        ],
+        "correctAnswerFr": "Paludisme",
+        "optionsFr": [
+          "Je vais bien",
+          "Paludisme",
+          "Je suis fatigué",
+          "Maladie, fièvre"
+        ],
+        "explain": "\"Sibbiru\" = malaria: it comes with the mosquitoes of the rainy season.",
+        "explainFr": "« Sibbiru » = paludisme : il arrive avec les moustiques de l'hivernage."
+      },
+      {
+        "id": "wo-k5b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bopp. Ndax dafa tàng?\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bopp. Ndax dafa tàng? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean a fever, maybe sibbiru (malaria).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire de la fièvre, peut-être le sibbiru (paludisme).",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bopp. Ndax dafa tàng?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dama sonn\" mean?",
+        "questionFr": "Que veut dire « Dama sonn » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "I am well",
+          "Malaria"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Je vais bien",
+          "Paludisme"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k5b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Yaram\" mean?",
+        "questionFr": "Que veut dire « Yaram » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am tired",
+          "Malaria",
+          "Body",
+          "Illness, fever"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Paludisme",
+          "Corps",
+          "Maladie, fièvre"
+        ],
+        "explain": "\"Yaram\" = Body.",
+        "explainFr": "« Yaram » = Corps."
+      },
+      {
+        "id": "wo-k5b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wér naa\" mean?",
+        "questionFr": "Que veut dire « Wér naa » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am sick",
+          "Body",
+          "I am tired",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis malade",
+          "Corps",
+          "Je suis fatigué",
+          "Je vais bien"
+        ],
+        "explain": "\"Wér\" = be healthy, well.",
+        "explainFr": "« Wér » = être en bonne santé."
+      },
+      {
+        "id": "wo-k5b1-q9",
+        "type": "multiple-choice",
+        "question": "Awa asks \"Na nga def?\" You feel fine. What do you say?",
+        "questionFr": "Awa demande « Na nga def ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Wér naa",
+        "options": [
+          "Wér naa",
+          "Dama feebar",
+          "Dama sonn",
+          "Sibbiru"
+        ]
+      },
+      {
+        "id": "wo-k5b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Wolof?",
+        "questionFr": "Comment dit-on « Corps » en wolof ?",
+        "correctAnswer": "Yaram",
+        "options": [
+          "Feebar",
+          "Sibbiru",
+          "Wér naa",
+          "Yaram"
+        ],
+        "explain": "\"Yaram\" = Body.",
+        "explainFr": "« Yaram » = Corps."
+      },
+      {
+        "id": "wo-k5b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Illness, fever\" in Wolof",
+        "questionFr": "Écris « Maladie, fièvre » en wolof",
+        "correctAnswer": "Feebar",
+        "explain": "\"Feebar\" = Illness, fever.",
+        "explainFr": "« Feebar » = Maladie, fièvre."
+      },
+      {
+        "id": "wo-k5b1-q12",
+        "type": "type-answer",
+        "question": "Type \"Malaria\" in Wolof",
+        "questionFr": "Écris « Paludisme » en wolof",
+        "correctAnswer": "Sibbiru",
+        "explain": "\"Sibbiru\" = malaria: it comes with the mosquitoes of the rainy season.",
+        "explainFr": "« Sibbiru » = paludisme : il arrive avec les moustiques de l'hivernage."
+      },
+      {
+        "id": "wo-k5b1-q13",
+        "type": "multiple-choice",
+        "question": "\"Sibbiru\" comes with the mosquitoes of the rainy season. What is it?",
+        "questionFr": "« Sibbiru » arrive avec les moustiques de l'hivernage. Qu'est-ce que c'est ?",
+        "correctAnswer": "Malaria",
+        "options": [
+          "Malaria",
+          "A food",
+          "A dance",
+          "A cloth"
+        ],
+        "correctAnswerFr": "Le paludisme",
+        "optionsFr": [
+          "Le paludisme",
+          "Un plat",
+          "Une danse",
+          "Un tissu"
+        ]
+      },
+      {
+        "id": "wo-k5b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am sick\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis malade » en wolof ?",
+        "correctAnswer": "Dama feebar",
+        "options": [
+          "Feebar",
+          "Dama feebar",
+          "Dama sonn",
+          "Yaram"
+        ],
+        "explain": "\"Feebar\" = be sick, a fever: \"dama feebar\" = I am sick.",
+        "explainFr": "« Feebar » = être malade, la fièvre : « dama feebar » = je suis malade."
+      },
+      {
+        "id": "wo-k5b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en wolof ?",
+        "correctAnswer": "Dama sonn",
+        "options": [
+          "Wér naa",
+          "Dama feebar",
+          "Dama sonn",
+          "Yaram"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k5b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am well\" in Wolof?",
+        "questionFr": "Comment dit-on « Je vais bien » en wolof ?",
+        "correctAnswer": "Wér naa",
+        "options": [
+          "Sibbiru",
+          "Feebar",
+          "Dama sonn",
+          "Wér naa"
+        ],
+        "explain": "\"Wér\" = be healthy, well.",
+        "explainFr": "« Wér » = être en bonne santé."
+      },
+      {
+        "id": "wo-k5b1-q17",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Dama sonn"
+      },
+      {
+        "id": "wo-k5b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Illness, fever\" in Wolof?",
+        "questionFr": "Comment dit-on « Maladie, fièvre » en wolof ?",
+        "correctAnswer": "Feebar",
+        "options": [
+          "Feebar",
+          "Yaram",
+          "Sibbiru",
+          "Wér naa"
+        ],
+        "explain": "\"Feebar\" = Illness, fever.",
+        "explainFr": "« Feebar » = Maladie, fièvre."
+      },
+      {
+        "id": "wo-k5b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Malaria\" in Wolof?",
+        "questionFr": "Comment dit-on « Paludisme » en wolof ?",
+        "correctAnswer": "Sibbiru",
+        "options": [
+          "Sibbiru",
+          "Wér naa",
+          "Feebar",
+          "Dama sonn"
+        ],
+        "explain": "\"Sibbiru\" = malaria: it comes with the mosquitoes of the rainy season.",
+        "explainFr": "« Sibbiru » = paludisme : il arrive avec les moustiques de l'hivernage."
+      },
+      {
+        "id": "wo-k5b1-q20",
+        "type": "type-answer",
+        "question": "Type \"I am sick\" in Wolof",
+        "questionFr": "Écris « Je suis malade » en wolof",
+        "correctAnswer": "Dama feebar",
+        "explain": "\"Feebar\" = be sick, a fever: \"dama feebar\" = I am sick.",
+        "explainFr": "« Feebar » = être malade, la fièvre : « dama feebar » = je suis malade."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-2",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Fan moo lay metti? Where it hurts",
+    "titleFr": "Fan moo lay metti ? Où tu as mal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sama bopp dafa metti\" mean?",
+        "questionFr": "Que veut dire « Sama bopp dafa metti » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Pain",
+          "Where does it hurt?",
+          "I fell down",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Douleur",
+          "Où as-tu mal ?",
+          "Je suis tombé",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Metti\" = hurt, be painful: \"sama bopp dafa metti\" = my head hurts.",
+        "explainFr": "« Metti » = faire mal : « sama bopp dafa metti » = j'ai mal à la tête."
+      },
+      {
+        "id": "wo-k5b2-q2",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Ndax sa bopp dafa metti? Laalal ko.\"",
+        "questionFr": "Fais ce que dit Awa : « Ndax sa bopp dafa metti? Laalal ko. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Does your head hurt? Touch it.",
+        "explainFr": "Tu as mal à la tête ? Touche-la.",
+        "act": {
+          "scene": "body",
+          "line": "Ndax sa bopp dafa metti? Laalal ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sama biir dafa metti\" mean?",
+        "questionFr": "Que veut dire « Sama biir dafa metti » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "Belly",
+          "Where does it hurt?",
+          "Pain",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Ventre",
+          "Où as-tu mal ?",
+          "Douleur",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Sama biir dafa metti\" = My belly hurts.",
+        "explainFr": "« Sama biir dafa metti » = J'ai mal au ventre."
+      },
+      {
+        "id": "wo-k5b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Biir\" mean?",
+        "questionFr": "Que veut dire « Biir » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Where does it hurt?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Où as-tu mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Biir\" = Belly.",
+        "explainFr": "« Biir » = Ventre."
+      },
+      {
+        "id": "wo-k5b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Ndax sa biir dafa metti? Won ma ko.\"",
+        "questionFr": "Fais ce que dit Awa : « Ndax sa biir dafa metti? Won ma ko. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Biir\" = belly.",
+        "explainFr": "« Biir » = ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ndax sa biir dafa metti? Won ma ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fan moo lay metti?\" mean?",
+        "questionFr": "Que veut dire « Fan moo lay metti? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "I fell down",
+          "Where does it hurt?",
+          "Pain",
+          "Belly"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Je suis tombé",
+          "Où as-tu mal ?",
+          "Douleur",
+          "Ventre"
+        ],
+        "explain": "\"Fan moo lay metti?\" = Where does it hurt?",
+        "explainFr": "« Fan moo lay metti? » = Où as-tu mal ?"
+      },
+      {
+        "id": "wo-k5b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Metit\" mean?",
+        "questionFr": "Que veut dire « Metit » ?",
+        "correctAnswer": "Pain",
+        "options": [
+          "Belly",
+          "My belly hurts",
+          "My head hurts",
+          "Pain"
+        ],
+        "correctAnswerFr": "Douleur",
+        "optionsFr": [
+          "Ventre",
+          "J'ai mal au ventre",
+          "J'ai mal à la tête",
+          "Douleur"
+        ],
+        "explain": "\"Metit\" = Pain.",
+        "explainFr": "« Metit » = Douleur."
+      },
+      {
+        "id": "wo-k5b2-q8",
+        "type": "multiple-choice",
+        "question": "Do what Moodu says: \"Daanu nga! Ndax sa tànk dafa metti? Won ma ko.\"",
+        "questionFr": "Fais ce que dit Moodu : « Daanu nga! Ndax sa tànk dafa metti? Won ma ko. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Moodu fell: does your leg hurt?",
+        "explainFr": "Moodu est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Daanu nga! Ndax sa tànk dafa metti? Won ma ko.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5b2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Daanu naa\" mean?",
+        "questionFr": "Que veut dire « Daanu naa » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Where does it hurt?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Daanu naa\" = I fell down.",
+        "explainFr": "« Daanu naa » = Je suis tombé."
+      },
+      {
+        "id": "wo-k5b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I fell down\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis tombé » en wolof ?",
+        "correctAnswer": "Daanu naa",
+        "options": [
+          "Metit",
+          "Sama biir dafa metti",
+          "Biir",
+          "Daanu naa"
+        ],
+        "explain": "\"Daanu naa\" = I fell down.",
+        "explainFr": "« Daanu naa » = Je suis tombé."
+      },
+      {
+        "id": "wo-k5b2-q11",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Ndax sa nopp dafa metti? Laalal ko.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Ndax sa nopp dafa metti? Laalal ko. »",
+        "correctAnswer": "Ear",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Ear"
+        ],
+        "correctAnswerFr": "Oreille",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Oreille"
+        ],
+        "explain": "Earache?",
+        "explainFr": "Mal à l'oreille ?",
+        "act": {
+          "scene": "body",
+          "line": "Ndax sa nopp dafa metti? Laalal ko.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Wolof?",
+        "questionFr": "Comment dit-on « Douleur » en wolof ?",
+        "correctAnswer": "Metit",
+        "options": [
+          "Daanu naa",
+          "Sama biir dafa metti",
+          "Sama bopp dafa metti",
+          "Metit"
+        ],
+        "explain": "\"Metit\" = Pain.",
+        "explainFr": "« Metit » = Douleur."
+      },
+      {
+        "id": "wo-k5b2-q13",
+        "type": "type-answer",
+        "question": "Type \"Belly\" in Wolof",
+        "questionFr": "Écris « Ventre » en wolof",
+        "correctAnswer": "Biir",
+        "explain": "\"Biir\" = Belly.",
+        "explainFr": "« Biir » = Ventre."
+      },
+      {
+        "id": "wo-k5b2-q14",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Fan moo lay metti?\" What does she want?",
+        "questionFr": "Le médecin demande « Fan moo lay metti ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "wo-k5b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where does it hurt?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où as-tu mal ? » en wolof ?",
+        "correctAnswer": "Fan moo lay metti?",
+        "options": [
+          "Fan moo lay metti?",
+          "Sama biir dafa metti",
+          "Metit",
+          "Daanu naa"
+        ],
+        "explain": "\"Fan moo lay metti?\" = Where does it hurt?",
+        "explainFr": "« Fan moo lay metti? » = Où as-tu mal ?"
+      },
+      {
+        "id": "wo-k5b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en wolof ?",
+        "correctAnswer": "Sama biir dafa metti",
+        "options": [
+          "Daanu naa",
+          "Sama biir dafa metti",
+          "Metit",
+          "Biir"
+        ],
+        "explain": "\"Sama biir dafa metti\" = My belly hurts.",
+        "explainFr": "« Sama biir dafa metti » = J'ai mal au ventre."
+      },
+      {
+        "id": "wo-k5b2-q17",
+        "type": "type-answer",
+        "question": "Say your head hurts.",
+        "questionFr": "Dis que tu as mal à la tête.",
+        "correctAnswer": "Sama bopp dafa metti"
+      },
+      {
+        "id": "wo-k5b2-q18",
+        "type": "type-answer",
+        "question": "Type \"Pain\" in Wolof",
+        "questionFr": "Écris « Douleur » en wolof",
+        "correctAnswer": "Metit",
+        "explain": "\"Metit\" = Pain.",
+        "explainFr": "« Metit » = Douleur."
+      },
+      {
+        "id": "wo-k5b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"My head hurts\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai mal à la tête » en wolof ?",
+        "correctAnswer": "Sama bopp dafa metti",
+        "options": [
+          "Metit",
+          "Sama bopp dafa metti",
+          "Biir",
+          "Sama biir dafa metti"
+        ],
+        "explain": "\"Metti\" = hurt, be painful: \"sama bopp dafa metti\" = my head hurts.",
+        "explainFr": "« Metti » = faire mal : « sama bopp dafa metti » = j'ai mal à la tête."
+      },
+      {
+        "id": "wo-k5b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Wolof?",
+        "questionFr": "Comment dit-on « Ventre » en wolof ?",
+        "correctAnswer": "Biir",
+        "options": [
+          "Sama biir dafa metti",
+          "Metit",
+          "Biir",
+          "Daanu naa"
+        ],
+        "explain": "\"Biir\" = Belly.",
+        "explainFr": "« Biir » = Ventre."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-3",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Lopitaal: doctor and medicine",
+    "titleFr": "Lopitaal : médecin et médicament",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b3-q1",
+        "type": "multiple-choice",
+        "question": "You have a high fever. Where do you go?",
+        "questionFr": "Tu as une forte fièvre. Où vas-tu ?",
+        "correctAnswer": "Lopitaal",
+        "options": [
+          "Lopitaal",
+          "Marse",
+          "Lekkool",
+          "Waañ"
+        ]
+      },
+      {
+        "id": "wo-k5b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lopitaal\" mean?",
+        "questionFr": "Que veut dire « Lopitaal » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Hospital",
+          "Doctor",
+          "Sick person, patient",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Hôpital",
+          "Médecin",
+          "Malade, patient",
+          "Médicament"
+        ],
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      },
+      {
+        "id": "wo-k5b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Doktoor\" mean?",
+        "questionFr": "Que veut dire « Doktoor » ?",
+        "correctAnswer": "Doctor",
+        "options": [
+          "Doctor",
+          "Medicine",
+          "Sick person, patient",
+          "Take the medicine"
+        ],
+        "correctAnswerFr": "Médecin",
+        "optionsFr": [
+          "Médecin",
+          "Médicament",
+          "Malade, patient",
+          "Prends le médicament"
+        ],
+        "explain": "\"Doktoor\" = Doctor.",
+        "explainFr": "« Doktoor » = Médecin."
+      },
+      {
+        "id": "wo-k5b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Garab\" mean?",
+        "questionFr": "Que veut dire « Garab » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Sick person, patient",
+          "Hospital",
+          "Rest",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Malade, patient",
+          "Hôpital",
+          "Repose-toi",
+          "Médicament"
+        ],
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b3-q5",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Naanal garab bii ñetti yoon ci bés bi.\" What must you do?",
+        "questionFr": "Le médecin : « Naanal garab bii ñetti yoon ci bés bi. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Ñetti yoon\" = three times; \"ci bés bi\" = in the day.",
+        "explainFr": "« Ñetti yoon » = trois fois ; « ci bés bi » = dans la journée."
+      },
+      {
+        "id": "wo-k5b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Naanal garab bi\" mean?",
+        "questionFr": "Que veut dire « Naanal garab bi » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Doctor",
+          "Hospital",
+          "Take the medicine",
+          "Rest"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médecin",
+          "Hôpital",
+          "Prends le médicament",
+          "Repose-toi"
+        ],
+        "explain": "\"Naanal\" = drink: medicine is \"drunk\" in Wolof.",
+        "explainFr": "« Naanal » = bois : on « boit » un médicament en wolof."
+      },
+      {
+        "id": "wo-k5b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Noppalul\" mean?",
+        "questionFr": "Que veut dire « Noppalul » ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Hospital",
+          "Doctor",
+          "Sick person, patient"
+        ],
+        "correctAnswerFr": "Repose-toi",
+        "optionsFr": [
+          "Repose-toi",
+          "Hôpital",
+          "Médecin",
+          "Malade, patient"
+        ],
+        "explain": "\"Noppalul\" = Rest.",
+        "explainFr": "« Noppalul » = Repose-toi."
+      },
+      {
+        "id": "wo-k5b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Feebarkat\" mean?",
+        "questionFr": "Que veut dire « Feebarkat » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Rest",
+          "Sick person, patient",
+          "Doctor",
+          "Hospital"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Repose-toi",
+          "Malade, patient",
+          "Médecin",
+          "Hôpital"
+        ],
+        "explain": "\"Feebarkat\" = Sick person, patient.",
+        "explainFr": "« Feebarkat » = Malade, patient."
+      },
+      {
+        "id": "wo-k5b3-q9",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Garab bi, ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Garab bi, ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty francs.",
+        "explainFr": "Le médicament coûte vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Garab bi, ñaar fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5b3-q10",
+        "type": "type-answer",
+        "question": "Type \"Doctor\" in Wolof",
+        "questionFr": "Écris « Médecin » en wolof",
+        "correctAnswer": "Doktoor",
+        "explain": "\"Doktoor\" = Doctor.",
+        "explainFr": "« Doktoor » = Médecin."
+      },
+      {
+        "id": "wo-k5b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Wolof?",
+        "questionFr": "Comment dit-on « Hôpital » en wolof ?",
+        "correctAnswer": "Lopitaal",
+        "options": [
+          "Feebarkat",
+          "Naanal garab bi",
+          "Lopitaal",
+          "Doktoor"
+        ],
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      },
+      {
+        "id": "wo-k5b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rest\" in Wolof?",
+        "questionFr": "Comment dit-on « Repose-toi » en wolof ?",
+        "correctAnswer": "Noppalul",
+        "options": [
+          "Noppalul",
+          "Feebarkat",
+          "Lopitaal",
+          "Garab"
+        ],
+        "explain": "\"Noppalul\" = Rest.",
+        "explainFr": "« Noppalul » = Repose-toi."
+      },
+      {
+        "id": "wo-k5b3-q13",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Noppalul!\" What should you do?",
+        "questionFr": "Le médecin dit « Noppalul ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "wo-k5b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Wolof?",
+        "questionFr": "Comment dit-on « Malade, patient » en wolof ?",
+        "correctAnswer": "Feebarkat",
+        "options": [
+          "Lopitaal",
+          "Doktoor",
+          "Feebarkat",
+          "Naanal garab bi"
+        ],
+        "explain": "\"Feebarkat\" = Sick person, patient.",
+        "explainFr": "« Feebarkat » = Malade, patient."
+      },
+      {
+        "id": "wo-k5b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Wolof?",
+        "questionFr": "Comment dit-on « Médicament » en wolof ?",
+        "correctAnswer": "Garab",
+        "options": [
+          "Feebarkat",
+          "Garab",
+          "Doktoor",
+          "Lopitaal"
+        ],
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Wolof?",
+        "questionFr": "Comment dit-on « Médecin » en wolof ?",
+        "correctAnswer": "Doktoor",
+        "options": [
+          "Lopitaal",
+          "Noppalul",
+          "Doktoor",
+          "Feebarkat"
+        ],
+        "explain": "\"Doktoor\" = Doctor.",
+        "explainFr": "« Doktoor » = Médecin."
+      },
+      {
+        "id": "wo-k5b3-q17",
+        "type": "multiple-choice",
+        "question": "Who works at the lopitaal?",
+        "questionFr": "Qui travaille au lopitaal ?",
+        "correctAnswer": "Doktoor",
+        "options": [
+          "Doktoor",
+          "Jaaykat",
+          "Jàngalekat",
+          "Jëndkat"
+        ]
+      },
+      {
+        "id": "wo-k5b3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Take the medicine\" in Wolof?",
+        "questionFr": "Comment dit-on « Prends le médicament » en wolof ?",
+        "correctAnswer": "Naanal garab bi",
+        "options": [
+          "Naanal garab bi",
+          "Lopitaal",
+          "Feebarkat",
+          "Doktoor"
+        ],
+        "explain": "\"Naanal\" = drink: medicine is \"drunk\" in Wolof.",
+        "explainFr": "« Naanal » = bois : on « boit » un médicament en wolof."
+      },
+      {
+        "id": "wo-k5b3-q19",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Wolof",
+        "questionFr": "Écris « Médicament » en wolof",
+        "correctAnswer": "Garab",
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b3-q20",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Wolof",
+        "questionFr": "Écris « Hôpital » en wolof",
+        "correctAnswer": "Lopitaal",
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-4",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Yàlla na nga wér: get well",
+    "titleFr": "Yàlla na nga wér : bon rétablissement",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b4-q1",
+        "type": "multiple-choice",
+        "question": "Moodu is sick. What do you wish him?",
+        "questionFr": "Moodu est malade. Que lui souhaites-tu ?",
+        "correctAnswer": "Yàlla na nga wér",
+        "options": [
+          "Yàlla na nga wér",
+          "Jërëjëf lool",
+          "Def nga ko bu baax",
+          "Dem ak jàmm"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Dama feebar...",
+          "reply": "Jërëjëf!"
+        }
+      },
+      {
+        "id": "wo-k5b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na nga wér\" mean?",
+        "questionFr": "Que veut dire « Yàlla na nga wér » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "It hurts",
+          "Get well soon",
+          "Come and see me",
+          "I am better now"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Ça fait mal",
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je suis guéri"
+        ],
+        "explain": "\"Yàlla na nga wér\" = may God make you well: said to someone who is sick.",
+        "explainFr": "« Yàlla na nga wér » = que Dieu te guérisse : à quelqu'un de malade."
+      },
+      {
+        "id": "wo-k5b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Doole\" mean?",
+        "questionFr": "Que veut dire « Doole » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "I am better now",
+          "It hurts",
+          "Come and see me",
+          "Strength"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Je suis guéri",
+          "Ça fait mal",
+          "Viens me voir",
+          "Force"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dafa metti\" mean?",
+        "questionFr": "Que veut dire « Dafa metti » ?",
+        "correctAnswer": "It hurts",
+        "options": [
+          "Strength",
+          "Come and see me",
+          "Health",
+          "It hurts"
+        ],
+        "correctAnswerFr": "Ça fait mal",
+        "optionsFr": [
+          "Force",
+          "Viens me voir",
+          "Santé",
+          "Ça fait mal"
+        ],
+        "explain": "\"Dafa metti\" = It hurts.",
+        "explainFr": "« Dafa metti » = Ça fait mal."
+      },
+      {
+        "id": "wo-k5b4-q5",
+        "type": "multiple-choice",
+        "question": "Three days later Moodu smiles: \"Wér naa léegi!\" How is he?",
+        "questionFr": "Trois jours plus tard Moodu sourit : « Wér naa léegi ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "wo-k5b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Wér-gi-yaram\" mean?",
+        "questionFr": "Que veut dire « Wér-gi-yaram » ?",
+        "correctAnswer": "Health",
+        "options": [
+          "Get well soon",
+          "I am better now",
+          "It hurts",
+          "Health"
+        ],
+        "correctAnswerFr": "Santé",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Je suis guéri",
+          "Ça fait mal",
+          "Santé"
+        ],
+        "explain": "\"Wér-gi-yaram\" = the health of the body.",
+        "explainFr": "« Wér-gi-yaram » = la santé du corps."
+      },
+      {
+        "id": "wo-k5b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Wér naa léegi\" mean?",
+        "questionFr": "Que veut dire « Wér naa léegi » ?",
+        "correctAnswer": "I am better now",
+        "options": [
+          "Get well soon",
+          "I am better now",
+          "Come and see me",
+          "Health"
+        ],
+        "correctAnswerFr": "Je suis guéri",
+        "optionsFr": [
+          "Bon rétablissement",
+          "Je suis guéri",
+          "Viens me voir",
+          "Santé"
+        ],
+        "explain": "\"Wér naa léegi\" = I am better now.",
+        "explainFr": "« Wér naa léegi » = Je suis guéri."
+      },
+      {
+        "id": "wo-k5b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kaay seeti ma\" mean?",
+        "questionFr": "Que veut dire « Kaay seeti ma » ?",
+        "correctAnswer": "Come and see me",
+        "options": [
+          "I am better now",
+          "Strength",
+          "Get well soon",
+          "Come and see me"
+        ],
+        "correctAnswerFr": "Viens me voir",
+        "optionsFr": [
+          "Je suis guéri",
+          "Force",
+          "Bon rétablissement",
+          "Viens me voir"
+        ],
+        "explain": "\"Seeti\" = visit someone.",
+        "explainFr": "« Seeti » = rendre visite."
+      },
+      {
+        "id": "wo-k5b4-q9",
+        "type": "multiple-choice",
+        "question": "What is \"doole\"?",
+        "questionFr": "Qu'est-ce que « doole » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "wo-k5b4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Wolof?",
+        "questionFr": "Comment dit-on « Force » en wolof ?",
+        "correctAnswer": "Doole",
+        "options": [
+          "Dafa metti",
+          "Doole",
+          "Kaay seeti ma",
+          "Wér naa léegi"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b4-q11",
+        "type": "type-answer",
+        "question": "Type \"Health\" in Wolof",
+        "questionFr": "Écris « Santé » en wolof",
+        "correctAnswer": "Wér-gi-yaram",
+        "explain": "\"Wér-gi-yaram\" = the health of the body.",
+        "explainFr": "« Wér-gi-yaram » = la santé du corps."
+      },
+      {
+        "id": "wo-k5b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It hurts\" in Wolof?",
+        "questionFr": "Comment dit-on « Ça fait mal » en wolof ?",
+        "correctAnswer": "Dafa metti",
+        "options": [
+          "Doole",
+          "Yàlla na nga wér",
+          "Wér naa léegi",
+          "Dafa metti"
+        ],
+        "explain": "\"Dafa metti\" = It hurts.",
+        "explainFr": "« Dafa metti » = Ça fait mal."
+      },
+      {
+        "id": "wo-k5b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Won ma sa loxo, ma dimbali la.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Won ma sa loxo, ma dimbali la. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ma dimbali la\" = so I can help you.",
+        "explainFr": "« Ma dimbali la » = que je t'aide.",
+        "act": {
+          "scene": "body",
+          "line": "Won ma sa loxo, ma dimbali la.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens me voir » en wolof ?",
+        "correctAnswer": "Kaay seeti ma",
+        "options": [
+          "Kaay seeti ma",
+          "Dafa metti",
+          "Wér-gi-yaram",
+          "Doole"
+        ],
+        "explain": "\"Seeti\" = visit someone.",
+        "explainFr": "« Seeti » = rendre visite."
+      },
+      {
+        "id": "wo-k5b4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Health\" in Wolof?",
+        "questionFr": "Comment dit-on « Santé » en wolof ?",
+        "correctAnswer": "Wér-gi-yaram",
+        "options": [
+          "Wér-gi-yaram",
+          "Wér naa léegi",
+          "Yàlla na nga wér",
+          "Kaay seeti ma"
+        ],
+        "explain": "\"Wér-gi-yaram\" = the health of the body.",
+        "explainFr": "« Wér-gi-yaram » = la santé du corps."
+      },
+      {
+        "id": "wo-k5b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Wolof?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en wolof ?",
+        "correctAnswer": "Yàlla na nga wér",
+        "options": [
+          "Yàlla na nga wér",
+          "Kaay seeti ma",
+          "Doole",
+          "Dafa metti"
+        ],
+        "explain": "\"Yàlla na nga wér\" = may God make you well: said to someone who is sick.",
+        "explainFr": "« Yàlla na nga wér » = que Dieu te guérisse : à quelqu'un de malade."
+      },
+      {
+        "id": "wo-k5b4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a quick recovery.",
+        "questionFr": "Souhaite un bon rétablissement.",
+        "correctAnswer": "Yàlla na nga wér"
+      },
+      {
+        "id": "wo-k5b4-q18",
+        "type": "type-answer",
+        "question": "Type \"It hurts\" in Wolof",
+        "questionFr": "Écris « Ça fait mal » en wolof",
+        "correctAnswer": "Dafa metti",
+        "explain": "\"Dafa metti\" = It hurts.",
+        "explainFr": "« Dafa metti » = Ça fait mal."
+      },
+      {
+        "id": "wo-k5b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Wolof",
+        "questionFr": "Écris « Force » en wolof",
+        "correctAnswer": "Doole",
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am better now\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis guéri » en wolof ?",
+        "correctAnswer": "Wér naa léegi",
+        "options": [
+          "Wér-gi-yaram",
+          "Wér naa léegi",
+          "Yàlla na nga wér",
+          "Dafa metti"
+        ],
+        "explain": "\"Wér naa léegi\" = I am better now.",
+        "explainFr": "« Wér naa léegi » = Je suis guéri."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-5",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the health chest",
+    "titleFr": "Révision : le coffre de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Yaram\" mean?",
+        "questionFr": "Que veut dire « Yaram » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am tired",
+          "Malaria",
+          "Body",
+          "Illness, fever"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Paludisme",
+          "Corps",
+          "Maladie, fièvre"
+        ],
+        "explain": "\"Yaram\" = Body.",
+        "explainFr": "« Yaram » = Corps."
+      },
+      {
+        "id": "wo-k5b5-q2",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Won ma sa loxo, ma dimbali la.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Won ma sa loxo, ma dimbali la. »",
+        "correctAnswer": "Hand",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Hand"
+        ],
+        "correctAnswerFr": "Main",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Main"
+        ],
+        "explain": "\"Ma dimbali la\" = so I can help you.",
+        "explainFr": "« Ma dimbali la » = que je t'aide.",
+        "act": {
+          "scene": "body",
+          "line": "Won ma sa loxo, ma dimbali la.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5b5-q3",
+        "type": "multiple-choice",
+        "question": "Three days later Moodu smiles: \"Wér naa léegi!\" How is he?",
+        "questionFr": "Trois jours plus tard Moodu sourit : « Wér naa léegi ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "wo-k5b5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Garab\" mean?",
+        "questionFr": "Que veut dire « Garab » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Sick person, patient",
+          "Hospital",
+          "Rest",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Malade, patient",
+          "Hôpital",
+          "Repose-toi",
+          "Médicament"
+        ],
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b5-q5",
+        "type": "type-answer",
+        "question": "Type \"Health\" in Wolof",
+        "questionFr": "Écris « Santé » en wolof",
+        "correctAnswer": "Wér-gi-yaram",
+        "explain": "\"Wér-gi-yaram\" = the health of the body.",
+        "explainFr": "« Wér-gi-yaram » = la santé du corps."
+      },
+      {
+        "id": "wo-k5b5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bopp. Ndax dafa tàng?\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bopp. Ndax dafa tàng? »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Feel your head: is it hot? A hot body can mean a fever, maybe sibbiru (malaria).",
+        "explainFr": "Touche ta tête : est-elle chaude ? Un corps chaud peut vouloir dire de la fièvre, peut-être le sibbiru (paludisme).",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bopp. Ndax dafa tàng?",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Wolof?",
+        "questionFr": "Comment dit-on « Force » en wolof ?",
+        "correctAnswer": "Doole",
+        "options": [
+          "Dafa metti",
+          "Doole",
+          "Kaay seeti ma",
+          "Wér naa léegi"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Biir\" mean?",
+        "questionFr": "Que veut dire « Biir » ?",
+        "correctAnswer": "Belly",
+        "options": [
+          "My head hurts",
+          "Pain",
+          "Where does it hurt?",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "J'ai mal à la tête",
+          "Douleur",
+          "Où as-tu mal ?",
+          "Ventre"
+        ],
+        "explain": "\"Biir\" = Belly.",
+        "explainFr": "« Biir » = Ventre."
+      },
+      {
+        "id": "wo-k5b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dama sonn\" mean?",
+        "questionFr": "Que veut dire « Dama sonn » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am sick",
+          "I am well",
+          "Malaria"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Je suis malade",
+          "Je vais bien",
+          "Paludisme"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k5b5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Malaria\" in Wolof?",
+        "questionFr": "Comment dit-on « Paludisme » en wolof ?",
+        "correctAnswer": "Sibbiru",
+        "options": [
+          "Sibbiru",
+          "Wér naa",
+          "Feebar",
+          "Dama sonn"
+        ],
+        "explain": "\"Sibbiru\" = malaria: it comes with the mosquitoes of the rainy season.",
+        "explainFr": "« Sibbiru » = paludisme : il arrive avec les moustiques de l'hivernage."
+      },
+      {
+        "id": "wo-k5b5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Sama bopp dafa metti\" mean?",
+        "questionFr": "Que veut dire « Sama bopp dafa metti » ?",
+        "correctAnswer": "My head hurts",
+        "options": [
+          "Pain",
+          "Where does it hurt?",
+          "I fell down",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "J'ai mal à la tête",
+        "optionsFr": [
+          "Douleur",
+          "Où as-tu mal ?",
+          "Je suis tombé",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Metti\" = hurt, be painful: \"sama bopp dafa metti\" = my head hurts.",
+        "explainFr": "« Metti » = faire mal : « sama bopp dafa metti » = j'ai mal à la tête."
+      },
+      {
+        "id": "wo-k5b5-q12",
+        "type": "multiple-choice",
+        "question": "Awa asks \"Na nga def?\" You feel fine. What do you say?",
+        "questionFr": "Awa demande « Na nga def ? » Tu vas bien. Que dis-tu ?",
+        "correctAnswer": "Wér naa",
+        "options": [
+          "Wér naa",
+          "Dama feebar",
+          "Dama sonn",
+          "Sibbiru"
+        ]
+      },
+      {
+        "id": "wo-k5b5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Fan moo lay metti?\" mean?",
+        "questionFr": "Que veut dire « Fan moo lay metti? » ?",
+        "correctAnswer": "Where does it hurt?",
+        "options": [
+          "I fell down",
+          "Where does it hurt?",
+          "Pain",
+          "Belly"
+        ],
+        "correctAnswerFr": "Où as-tu mal ?",
+        "optionsFr": [
+          "Je suis tombé",
+          "Où as-tu mal ?",
+          "Douleur",
+          "Ventre"
+        ],
+        "explain": "\"Fan moo lay metti?\" = Where does it hurt?",
+        "explainFr": "« Fan moo lay metti? » = Où as-tu mal ?"
+      },
+      {
+        "id": "wo-k5b5-q14",
+        "type": "multiple-choice",
+        "question": "Do what Moodu says: \"Daanu nga! Ndax sa tànk dafa metti? Won ma ko.\"",
+        "questionFr": "Fais ce que dit Moodu : « Daanu nga! Ndax sa tànk dafa metti? Won ma ko. »",
+        "correctAnswer": "Leg and foot",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Leg and foot"
+        ],
+        "correctAnswerFr": "Jambe et pied",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Jambe et pied"
+        ],
+        "explain": "Moodu fell: does your leg hurt?",
+        "explainFr": "Moodu est tombé : ta jambe fait mal ?",
+        "act": {
+          "scene": "body",
+          "line": "Daanu nga! Ndax sa tànk dafa metti? Won ma ko.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k5b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Belly\" in Wolof?",
+        "questionFr": "Comment dit-on « Ventre » en wolof ?",
+        "correctAnswer": "Biir",
+        "options": [
+          "Sama biir dafa metti",
+          "Metit",
+          "Biir",
+          "Daanu naa"
+        ],
+        "explain": "\"Biir\" = Belly.",
+        "explainFr": "« Biir » = Ventre."
+      },
+      {
+        "id": "wo-k5b5-q16",
+        "type": "multiple-choice",
+        "question": "The doctor says \"Noppalul!\" What should you do?",
+        "questionFr": "Le médecin dit « Noppalul ! » Que dois-tu faire ?",
+        "correctAnswer": "Rest",
+        "options": [
+          "Rest",
+          "Run",
+          "Dance",
+          "Shop"
+        ],
+        "correctAnswerFr": "Te reposer",
+        "optionsFr": [
+          "Te reposer",
+          "Courir",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "wo-k5b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Strength\" in Wolof",
+        "questionFr": "Écris « Force » en wolof",
+        "correctAnswer": "Doole",
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b5-q18",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Garab bi, ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Garab bi, ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The medicine costs twenty francs.",
+        "explainFr": "Le médicament coûte vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Garab bi, ñaar fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Naanal garab bi\" mean?",
+        "questionFr": "Que veut dire « Naanal garab bi » ?",
+        "correctAnswer": "Take the medicine",
+        "options": [
+          "Doctor",
+          "Hospital",
+          "Take the medicine",
+          "Rest"
+        ],
+        "correctAnswerFr": "Prends le médicament",
+        "optionsFr": [
+          "Médecin",
+          "Hôpital",
+          "Prends le médicament",
+          "Repose-toi"
+        ],
+        "explain": "\"Naanal\" = drink: medicine is \"drunk\" in Wolof.",
+        "explainFr": "« Naanal » = bois : on « boit » un médicament en wolof."
+      },
+      {
+        "id": "wo-k5b5-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Naanal garab bii ñetti yoon ci bés bi.\" What must you do?",
+        "questionFr": "Le médecin : « Naanal garab bii ñetti yoon ci bés bi. » Que dois-tu faire ?",
+        "correctAnswer": "Take this medicine three times a day",
+        "options": [
+          "Take this medicine three times a day",
+          "Eat three times a day",
+          "Come back in three days",
+          "Sleep for three days"
+        ],
+        "correctAnswerFr": "Prendre ce médicament trois fois par jour",
+        "optionsFr": [
+          "Prendre ce médicament trois fois par jour",
+          "Manger trois fois par jour",
+          "Revenir dans trois jours",
+          "Dormir trois jours"
+        ],
+        "explain": "\"Ñetti yoon\" = three times; \"ci bés bi\" = in the day.",
+        "explainFr": "« Ñetti yoon » = trois fois ; « ci bés bi » = dans la journée."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-6",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the clinic",
+    "titleFr": "Une journée à la clinique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b6-q1",
+        "type": "multiple-choice",
+        "question": "Awa wakes up: \"Dama feebar, sama bopp dafa metti.\" What is wrong?",
+        "questionFr": "Awa se réveille : « Dama feebar, sama bopp dafa metti. » Qu'est-ce qui ne va pas ?",
+        "correctAnswer": "She is sick, her head hurts",
+        "options": [
+          "She is sick, her head hurts",
+          "She is hungry",
+          "She is happy",
+          "She is late"
+        ],
+        "correctAnswerFr": "Elle est malade, elle a mal à la tête",
+        "optionsFr": [
+          "Elle est malade, elle a mal à la tête",
+          "Elle a faim",
+          "Elle est contente",
+          "Elle est en retard"
+        ]
+      },
+      {
+        "id": "wo-k5b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en wolof ?",
+        "correctAnswer": "Dama sonn",
+        "options": [
+          "Wér naa",
+          "Dama feebar",
+          "Dama sonn",
+          "Yaram"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k5b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Doole\" mean?",
+        "questionFr": "Que veut dire « Doole » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "I am better now",
+          "It hurts",
+          "Come and see me",
+          "Strength"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Je suis guéri",
+          "Ça fait mal",
+          "Viens me voir",
+          "Force"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Laalal sa bopp.\"",
+        "questionFr": "Fais ce que dit Awa : « Laalal sa bopp. »",
+        "correctAnswer": "Head",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Tête",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Yaay checks: feel your head.",
+        "explainFr": "Yaay vérifie : touche ta tête.",
+        "act": {
+          "scene": "body",
+          "line": "Laalal sa bopp.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k5b6-q5",
+        "type": "type-answer",
+        "question": "Type \"Pain\" in Wolof",
+        "questionFr": "Écris « Douleur » en wolof",
+        "correctAnswer": "Metit",
+        "explain": "\"Metit\" = Pain.",
+        "explainFr": "« Metit » = Douleur."
+      },
+      {
+        "id": "wo-k5b6-q6",
+        "type": "type-answer",
+        "question": "Type \"Hospital\" in Wolof",
+        "questionFr": "Écris « Hôpital » en wolof",
+        "correctAnswer": "Lopitaal",
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      },
+      {
+        "id": "wo-k5b6-q7",
+        "type": "multiple-choice",
+        "question": "Hot head! Where do you take Awa?",
+        "questionFr": "Tête chaude ! Où emmènes-tu Awa ?",
+        "correctAnswer": "Lopitaal",
+        "options": [
+          "Lopitaal",
+          "Marse",
+          "Lekkool",
+          "Waañ"
+        ]
+      },
+      {
+        "id": "wo-k5b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na nga wér\" mean?",
+        "questionFr": "Que veut dire « Yàlla na nga wér » ?",
+        "correctAnswer": "Get well soon",
+        "options": [
+          "It hurts",
+          "Get well soon",
+          "Come and see me",
+          "I am better now"
+        ],
+        "correctAnswerFr": "Bon rétablissement",
+        "optionsFr": [
+          "Ça fait mal",
+          "Bon rétablissement",
+          "Viens me voir",
+          "Je suis guéri"
+        ],
+        "explain": "\"Yàlla na nga wér\" = may God make you well: said to someone who is sick.",
+        "explainFr": "« Yàlla na nga wér » = que Dieu te guérisse : à quelqu'un de malade."
+      },
+      {
+        "id": "wo-k5b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Doctor\" in Wolof?",
+        "questionFr": "Comment dit-on « Médecin » en wolof ?",
+        "correctAnswer": "Doktoor",
+        "options": [
+          "Lopitaal",
+          "Noppalul",
+          "Doktoor",
+          "Feebarkat"
+        ],
+        "explain": "\"Doktoor\" = Doctor.",
+        "explainFr": "« Doktoor » = Médecin."
+      },
+      {
+        "id": "wo-k5b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Fan moo lay metti? Won ma ko.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Fan moo lay metti? Won ma ko. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Fan moo lay metti? Won ma ko.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sick person, patient\" in Wolof?",
+        "questionFr": "Comment dit-on « Malade, patient » en wolof ?",
+        "correctAnswer": "Feebarkat",
+        "options": [
+          "Lopitaal",
+          "Doktoor",
+          "Feebarkat",
+          "Naanal garab bi"
+        ],
+        "explain": "\"Feebarkat\" = Sick person, patient.",
+        "explainFr": "« Feebarkat » = Malade, patient."
+      },
+      {
+        "id": "wo-k5b6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Daanu naa\" mean?",
+        "questionFr": "Que veut dire « Daanu naa » ?",
+        "correctAnswer": "I fell down",
+        "options": [
+          "My belly hurts",
+          "I fell down",
+          "Where does it hurt?",
+          "My head hurts"
+        ],
+        "correctAnswerFr": "Je suis tombé",
+        "optionsFr": [
+          "J'ai mal au ventre",
+          "Je suis tombé",
+          "Où as-tu mal ?",
+          "J'ai mal à la tête"
+        ],
+        "explain": "\"Daanu naa\" = I fell down.",
+        "explainFr": "« Daanu naa » = Je suis tombé."
+      },
+      {
+        "id": "wo-k5b6-q13",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Garab bi, fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Garab bi, fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Garab bi, fanweer.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Wér naa\" mean?",
+        "questionFr": "Que veut dire « Wér naa » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am sick",
+          "Body",
+          "I am tired",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis malade",
+          "Corps",
+          "Je suis fatigué",
+          "Je vais bien"
+        ],
+        "explain": "\"Wér\" = be healthy, well.",
+        "explainFr": "« Wér » = être en bonne santé."
+      },
+      {
+        "id": "wo-k5b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Strength\" in Wolof?",
+        "questionFr": "Comment dit-on « Force » en wolof ?",
+        "correctAnswer": "Doole",
+        "options": [
+          "Dafa metti",
+          "Doole",
+          "Kaay seeti ma",
+          "Wér naa léegi"
+        ],
+        "explain": "\"Doole\" = Strength.",
+        "explainFr": "« Doole » = Force."
+      },
+      {
+        "id": "wo-k5b6-q16",
+        "type": "multiple-choice",
+        "question": "You leave. What do you say to Awa?",
+        "questionFr": "Tu pars. Que dis-tu à Awa ?",
+        "correctAnswer": "Yàlla na nga wér",
+        "options": [
+          "Yàlla na nga wér",
+          "Jërëjëf lool",
+          "Yombal ko",
+          "Yokkal tuuti"
+        ]
+      },
+      {
+        "id": "wo-k5b6-q17",
+        "type": "type-answer",
+        "question": "Type \"Medicine\" in Wolof",
+        "questionFr": "Écris « Médicament » en wolof",
+        "correctAnswer": "Garab",
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Yaram\" mean?",
+        "questionFr": "Que veut dire « Yaram » ?",
+        "correctAnswer": "Body",
+        "options": [
+          "I am tired",
+          "Malaria",
+          "Body",
+          "Illness, fever"
+        ],
+        "correctAnswerFr": "Corps",
+        "optionsFr": [
+          "Je suis fatigué",
+          "Paludisme",
+          "Corps",
+          "Maladie, fièvre"
+        ],
+        "explain": "\"Yaram\" = Body.",
+        "explainFr": "« Yaram » = Corps."
+      },
+      {
+        "id": "wo-k5b6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Feebarkat\" mean?",
+        "questionFr": "Que veut dire « Feebarkat » ?",
+        "correctAnswer": "Sick person, patient",
+        "options": [
+          "Rest",
+          "Sick person, patient",
+          "Doctor",
+          "Hospital"
+        ],
+        "correctAnswerFr": "Malade, patient",
+        "optionsFr": [
+          "Repose-toi",
+          "Malade, patient",
+          "Médecin",
+          "Hôpital"
+        ],
+        "explain": "\"Feebarkat\" = Sick person, patient.",
+        "explainFr": "« Feebarkat » = Malade, patient."
+      },
+      {
+        "id": "wo-k5b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens me voir » en wolof ?",
+        "correctAnswer": "Kaay seeti ma",
+        "options": [
+          "Kaay seeti ma",
+          "Dafa metti",
+          "Wér-gi-yaram",
+          "Doole"
+        ],
+        "explain": "\"Seeti\" = visit someone.",
+        "explainFr": "« Seeti » = rendre visite."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5b-7",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The health test",
+    "titleFr": "L'épreuve de la santé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5b7-q1",
+        "type": "multiple-choice",
+        "question": "The health test. Your belly hurts. Tell the doctor.",
+        "questionFr": "L'épreuve de la santé. Tu as mal au ventre. Dis-le au médecin.",
+        "correctAnswer": "Sama biir dafa metti",
+        "options": [
+          "Sama biir dafa metti",
+          "Sama bopp dafa metti",
+          "Wér naa",
+          "Dama sonn"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Fan moo lay metti?"
+        }
+      },
+      {
+        "id": "wo-k5b7-m1",
+        "type": "multiple-choice",
+        "question": "The doctor asks \"Fan moo lay metti?\" What does she want?",
+        "questionFr": "Le médecin demande « Fan moo lay metti ? » Que veut-elle ?",
+        "correctAnswer": "Where it hurts",
+        "options": [
+          "Where it hurts",
+          "Your name",
+          "Your money",
+          "Your age"
+        ],
+        "correctAnswerFr": "Où tu as mal",
+        "optionsFr": [
+          "Où tu as mal",
+          "Ton nom",
+          "Ton argent",
+          "Ton âge"
+        ]
+      },
+      {
+        "id": "wo-k5b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Get well soon\" in Wolof?",
+        "questionFr": "Comment dit-on « Bon rétablissement » en wolof ?",
+        "correctAnswer": "Yàlla na nga wér",
+        "options": [
+          "Yàlla na nga wér",
+          "Kaay seeti ma",
+          "Doole",
+          "Dafa metti"
+        ],
+        "explain": "\"Yàlla na nga wér\" = may God make you well: said to someone who is sick.",
+        "explainFr": "« Yàlla na nga wér » = que Dieu te guérisse : à quelqu'un de malade."
+      },
+      {
+        "id": "wo-k5b7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Medicine\" in Wolof?",
+        "questionFr": "Comment dit-on « Médicament » en wolof ?",
+        "correctAnswer": "Garab",
+        "options": [
+          "Feebarkat",
+          "Garab",
+          "Doktoor",
+          "Lopitaal"
+        ],
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b7-m4",
+        "type": "type-answer",
+        "question": "Say you are tired.",
+        "questionFr": "Dis que tu es fatigué.",
+        "correctAnswer": "Dama sonn"
+      },
+      {
+        "id": "wo-k5b7-m5",
+        "type": "multiple-choice",
+        "question": "What is \"doole\"?",
+        "questionFr": "Qu'est-ce que « doole » ?",
+        "correctAnswer": "Strength",
+        "options": [
+          "Strength",
+          "Medicine",
+          "Pain",
+          "Doctor"
+        ],
+        "correctAnswerFr": "Force",
+        "optionsFr": [
+          "Force",
+          "Médicament",
+          "Douleur",
+          "Médecin"
+        ]
+      },
+      {
+        "id": "wo-k5b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Lopitaal\" mean?",
+        "questionFr": "Que veut dire « Lopitaal » ?",
+        "correctAnswer": "Hospital",
+        "options": [
+          "Hospital",
+          "Doctor",
+          "Sick person, patient",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Hôpital",
+        "optionsFr": [
+          "Hôpital",
+          "Médecin",
+          "Malade, patient",
+          "Médicament"
+        ],
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      },
+      {
+        "id": "wo-k5b7-m7",
+        "type": "type-answer",
+        "question": "Type \"Malaria\" in Wolof",
+        "questionFr": "Écris « Paludisme » en wolof",
+        "correctAnswer": "Sibbiru",
+        "explain": "\"Sibbiru\" = malaria: it comes with the mosquitoes of the rainy season.",
+        "explainFr": "« Sibbiru » = paludisme : il arrive avec les moustiques de l'hivernage."
+      },
+      {
+        "id": "wo-k5b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Wér naa\" mean?",
+        "questionFr": "Que veut dire « Wér naa » ?",
+        "correctAnswer": "I am well",
+        "options": [
+          "I am sick",
+          "Body",
+          "I am tired",
+          "I am well"
+        ],
+        "correctAnswerFr": "Je vais bien",
+        "optionsFr": [
+          "Je suis malade",
+          "Corps",
+          "Je suis fatigué",
+          "Je vais bien"
+        ],
+        "explain": "\"Wér\" = be healthy, well.",
+        "explainFr": "« Wér » = être en bonne santé."
+      },
+      {
+        "id": "wo-k5b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and see me\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens me voir » en wolof ?",
+        "correctAnswer": "Kaay seeti ma",
+        "options": [
+          "Kaay seeti ma",
+          "Dafa metti",
+          "Wér-gi-yaram",
+          "Doole"
+        ],
+        "explain": "\"Seeti\" = visit someone.",
+        "explainFr": "« Seeti » = rendre visite."
+      },
+      {
+        "id": "wo-k5b7-m10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Fan moo lay metti? Won ma ko.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Fan moo lay metti? Won ma ko. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "The doctor asks where it hurts: the belly.",
+        "explainFr": "Le médecin demande où ça fait mal : le ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Fan moo lay metti? Won ma ko.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k5b7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hospital\" in Wolof?",
+        "questionFr": "Comment dit-on « Hôpital » en wolof ?",
+        "correctAnswer": "Lopitaal",
+        "options": [
+          "Feebarkat",
+          "Naanal garab bi",
+          "Lopitaal",
+          "Doktoor"
+        ],
+        "explain": "\"Lopitaal\" = Hospital.",
+        "explainFr": "« Lopitaal » = Hôpital."
+      },
+      {
+        "id": "wo-k5b7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Body\" in Wolof?",
+        "questionFr": "Comment dit-on « Corps » en wolof ?",
+        "correctAnswer": "Yaram",
+        "options": [
+          "Feebar",
+          "Sibbiru",
+          "Wér naa",
+          "Yaram"
+        ],
+        "explain": "\"Yaram\" = Body.",
+        "explainFr": "« Yaram » = Corps."
+      },
+      {
+        "id": "wo-k5b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Sama biir dafa metti\" mean?",
+        "questionFr": "Que veut dire « Sama biir dafa metti » ?",
+        "correctAnswer": "My belly hurts",
+        "options": [
+          "Belly",
+          "Where does it hurt?",
+          "Pain",
+          "My belly hurts"
+        ],
+        "correctAnswerFr": "J'ai mal au ventre",
+        "optionsFr": [
+          "Ventre",
+          "Où as-tu mal ?",
+          "Douleur",
+          "J'ai mal au ventre"
+        ],
+        "explain": "\"Sama biir dafa metti\" = My belly hurts.",
+        "explainFr": "« Sama biir dafa metti » = J'ai mal au ventre."
+      },
+      {
+        "id": "wo-k5b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My belly hurts\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai mal au ventre » en wolof ?",
+        "correctAnswer": "Sama biir dafa metti",
+        "options": [
+          "Daanu naa",
+          "Sama biir dafa metti",
+          "Metit",
+          "Biir"
+        ],
+        "explain": "\"Sama biir dafa metti\" = My belly hurts.",
+        "explainFr": "« Sama biir dafa metti » = J'ai mal au ventre."
+      },
+      {
+        "id": "wo-k5b7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pain\" in Wolof?",
+        "questionFr": "Comment dit-on « Douleur » en wolof ?",
+        "correctAnswer": "Metit",
+        "options": [
+          "Daanu naa",
+          "Sama biir dafa metti",
+          "Sama bopp dafa metti",
+          "Metit"
+        ],
+        "explain": "\"Metit\" = Pain.",
+        "explainFr": "« Metit » = Douleur."
+      },
+      {
+        "id": "wo-k5b7-m16",
+        "type": "multiple-choice",
+        "question": "Three days later Moodu smiles: \"Wér naa léegi!\" How is he?",
+        "questionFr": "Trois jours plus tard Moodu sourit : « Wér naa léegi ! » Comment va-t-il ?",
+        "correctAnswer": "Better",
+        "options": [
+          "Better",
+          "Worse",
+          "Hungry",
+          "Lost"
+        ],
+        "correctAnswerFr": "Mieux",
+        "optionsFr": [
+          "Mieux",
+          "Plus mal",
+          "Il a faim",
+          "Perdu"
+        ]
+      },
+      {
+        "id": "wo-k5b7-m17",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Garab bi, fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Garab bi, fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Pay for the medicine.",
+        "explainFr": "Paie le médicament.",
+        "act": {
+          "scene": "shop",
+          "line": "Garab bi, fanweer.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Garab\" mean?",
+        "questionFr": "Que veut dire « Garab » ?",
+        "correctAnswer": "Medicine",
+        "options": [
+          "Sick person, patient",
+          "Hospital",
+          "Rest",
+          "Medicine"
+        ],
+        "correctAnswerFr": "Médicament",
+        "optionsFr": [
+          "Malade, patient",
+          "Hôpital",
+          "Repose-toi",
+          "Médicament"
+        ],
+        "explain": "\"Garab\" = tree, and medicine: the first medicines were leaves and roots.",
+        "explainFr": "« Garab » = arbre, et médicament : les premiers remèdes étaient des feuilles et des racines."
+      },
+      {
+        "id": "wo-k5b7-q20",
+        "type": "multiple-choice",
+        "question": "The doctor: \"Xam nga topptoo sa yaram!\" What does he say?",
+        "questionFr": "Le médecin : « Xam nga topptoo sa yaram ! » Que dit-il ?",
+        "correctAnswer": "You take good care of yourself!",
+        "options": [
+          "You take good care of yourself!",
+          "You are very sick!",
+          "Go to the market!",
+          "Buy a shirt!"
+        ],
+        "correctAnswerFr": "Tu prends bien soin de toi !",
+        "optionsFr": [
+          "Tu prends bien soin de toi !",
+          "Tu es très malade !",
+          "Va au marché !",
+          "Achète une chemise !"
+        ],
+        "explain": "\"Topptoo\" = take care of, \"sa yaram\" = your body.",
+        "explainFr": "« Topptoo » = prendre soin de, « sa yaram » = ton corps.",
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga topptoo sa yaram!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-1",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Kaar rapid, bis: getting around",
+    "titleFr": "Kaar rapid, bis : se déplacer",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c1-q1",
+        "type": "multiple-choice",
+        "question": "A blue-and-yellow minibus passes; a boy hangs off the back calling the stops. What is it?",
+        "questionFr": "Un minibus bleu et jaune passe ; un garçon accroché derrière crie les arrêts. Qu'est-ce que c'est ?",
+        "correctAnswer": "Kaar rapid",
+        "options": [
+          "Kaar rapid",
+          "Taksi",
+          "Oto",
+          "Tali"
+        ]
+      },
+      {
+        "id": "wo-k5c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kaar rapid\" mean?",
+        "questionFr": "Que veut dire « Kaar rapid » ?",
+        "correctAnswer": "Car rapide minibus",
+        "options": [
+          "Car rapide minibus",
+          "Taxi",
+          "Road, paved street",
+          "Bus"
+        ],
+        "correctAnswerFr": "Car rapide",
+        "optionsFr": [
+          "Car rapide",
+          "Taxi",
+          "Route, rue goudronnée",
+          "Bus"
+        ],
+        "explain": "\"Kaar rapid\" = the blue-and-yellow painted minibuses of Dakar; the apprentice hangs off the back door and calls the stops.",
+        "explainFr": "« Kaar rapid » = les minibus peints en bleu et jaune de Dakar ; l'apprenti, accroché à la porte arrière, crie les arrêts."
+      },
+      {
+        "id": "wo-k5c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Oto\" mean?",
+        "questionFr": "Que veut dire « Oto » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Car rapide minibus",
+          "Car",
+          "Bus",
+          "Taxi"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Car rapide",
+          "Voiture",
+          "Bus",
+          "Taxi"
+        ],
+        "explain": "\"Oto\" = Car.",
+        "explainFr": "« Oto » = Voiture."
+      },
+      {
+        "id": "wo-k5c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bis\" mean?",
+        "questionFr": "Que veut dire « Bis » ?",
+        "correctAnswer": "Bus",
+        "options": [
+          "Car",
+          "Car rapide minibus",
+          "Journey, to travel",
+          "Bus"
+        ],
+        "correctAnswerFr": "Bus",
+        "optionsFr": [
+          "Voiture",
+          "Car rapide",
+          "Voyage, voyager",
+          "Bus"
+        ],
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      },
+      {
+        "id": "wo-k5c1-q5",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Garaasu kaar rapid bi\" = the car rapide stop, on the right.",
+        "explainFr": "« Garaasu kaar rapid bi » = l'arrêt du car rapide, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Garaasu kaar rapid bi ngi ci ndeyjoor."
+        }
+      },
+      {
+        "id": "wo-k5c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Taksi\" mean?",
+        "questionFr": "Que veut dire « Taksi » ?",
+        "correctAnswer": "Taxi",
+        "options": [
+          "Car",
+          "Road, paved street",
+          "Journey, to travel",
+          "Taxi"
+        ],
+        "correctAnswerFr": "Taxi",
+        "optionsFr": [
+          "Voiture",
+          "Route, rue goudronnée",
+          "Voyage, voyager",
+          "Taxi"
+        ],
+        "explain": "\"Taksi\" = Taxi.",
+        "explainFr": "« Taksi » = Taxi."
+      },
+      {
+        "id": "wo-k5c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tali\" mean?",
+        "questionFr": "Que veut dire « Tali » ?",
+        "correctAnswer": "Road, paved street",
+        "options": [
+          "Journey, to travel",
+          "Car rapide minibus",
+          "Bus",
+          "Road, paved street"
+        ],
+        "correctAnswerFr": "Route, rue goudronnée",
+        "optionsFr": [
+          "Voyage, voyager",
+          "Car rapide",
+          "Bus",
+          "Route, rue goudronnée"
+        ],
+        "explain": "\"Tali\" = Road, paved street.",
+        "explainFr": "« Tali » = Route, rue goudronnée."
+      },
+      {
+        "id": "wo-k5c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tukki\" mean?",
+        "questionFr": "Que veut dire « Tukki » ?",
+        "correctAnswer": "Journey, to travel",
+        "options": [
+          "Journey, to travel",
+          "Car",
+          "Car rapide minibus",
+          "Taxi"
+        ],
+        "correctAnswerFr": "Voyage, voyager",
+        "optionsFr": [
+          "Voyage, voyager",
+          "Voiture",
+          "Car rapide",
+          "Taxi"
+        ],
+        "explain": "\"Tukki\" = Journey, to travel.",
+        "explainFr": "« Tukki » = Voyage, voyager."
+      },
+      {
+        "id": "wo-k5c1-q9",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Bis",
+        "options": [
+          "Bis",
+          "Taksi",
+          "Tànk",
+          "Tali"
+        ]
+      },
+      {
+        "id": "wo-k5c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taxi\" in Wolof?",
+        "questionFr": "Comment dit-on « Taxi » en wolof ?",
+        "correctAnswer": "Taksi",
+        "options": [
+          "Kaar rapid",
+          "Bis",
+          "Oto",
+          "Taksi"
+        ],
+        "explain": "\"Taksi\" = Taxi.",
+        "explainFr": "« Taksi » = Taxi."
+      },
+      {
+        "id": "wo-k5c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, paved street\" in Wolof?",
+        "questionFr": "Comment dit-on « Route, rue goudronnée » en wolof ?",
+        "correctAnswer": "Tali",
+        "options": [
+          "Tali",
+          "Bis",
+          "Oto",
+          "Tukki"
+        ],
+        "explain": "\"Tali\" = Road, paved street.",
+        "explainFr": "« Tali » = Route, rue goudronnée."
+      },
+      {
+        "id": "wo-k5c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car rapide minibus\" in Wolof?",
+        "questionFr": "Comment dit-on « Car rapide » en wolof ?",
+        "correctAnswer": "Kaar rapid",
+        "options": [
+          "Tali",
+          "Tukki",
+          "Kaar rapid",
+          "Oto"
+        ],
+        "explain": "\"Kaar rapid\" = the blue-and-yellow painted minibuses of Dakar; the apprentice hangs off the back door and calls the stops.",
+        "explainFr": "« Kaar rapid » = les minibus peints en bleu et jaune de Dakar ; l'apprenti, accroché à la porte arrière, crie les arrêts."
+      },
+      {
+        "id": "wo-k5c1-q13",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Toppal tali bi\" = follow the road: go straight to the market.",
+        "explainFr": "« Toppal tali bi » = suis la route : tout droit jusqu'au marché.",
+        "place": {
+          "kind": "road",
+          "line": "Toppal tali bi, jubal ba marse."
+        }
+      },
+      {
+        "id": "wo-k5c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Wolof",
+        "questionFr": "Écris « Bus » en wolof",
+        "correctAnswer": "Bis",
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      },
+      {
+        "id": "wo-k5c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Wolof?",
+        "questionFr": "Comment dit-on « Bus » en wolof ?",
+        "correctAnswer": "Bis",
+        "options": [
+          "Kaar rapid",
+          "Tukki",
+          "Tali",
+          "Bis"
+        ],
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      },
+      {
+        "id": "wo-k5c1-q16",
+        "type": "type-answer",
+        "question": "Type \"Car\" in Wolof",
+        "questionFr": "Écris « Voiture » en wolof",
+        "correctAnswer": "Oto",
+        "explain": "\"Oto\" = Car.",
+        "explainFr": "« Oto » = Voiture."
+      },
+      {
+        "id": "wo-k5c1-q17",
+        "type": "multiple-choice",
+        "question": "\"Tukki\" means ...?",
+        "questionFr": "« Tukki » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "wo-k5c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car\" in Wolof?",
+        "questionFr": "Comment dit-on « Voiture » en wolof ?",
+        "correctAnswer": "Oto",
+        "options": [
+          "Taksi",
+          "Kaar rapid",
+          "Oto",
+          "Tukki"
+        ],
+        "explain": "\"Oto\" = Car.",
+        "explainFr": "« Oto » = Voiture."
+      },
+      {
+        "id": "wo-k5c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Car rapide minibus\" in Wolof",
+        "questionFr": "Écris « Car rapide » en wolof",
+        "correctAnswer": "Kaar rapid",
+        "explain": "\"Kaar rapid\" = the blue-and-yellow painted minibuses of Dakar; the apprentice hangs off the back door and calls the stops.",
+        "explainFr": "« Kaar rapid » = les minibus peints en bleu et jaune de Dakar ; l'apprenti, accroché à la porte arrière, crie les arrêts."
+      },
+      {
+        "id": "wo-k5c1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Journey, to travel\" in Wolof?",
+        "questionFr": "Comment dit-on « Voyage, voyager » en wolof ?",
+        "correctAnswer": "Tukki",
+        "options": [
+          "Bis",
+          "Oto",
+          "Kaar rapid",
+          "Tukki"
+        ],
+        "explain": "\"Tukki\" = Journey, to travel.",
+        "explainFr": "« Tukki » = Voyage, voyager."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-2",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Jege, sore: near and far",
+    "titleFr": "Jege, sore : près et loin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c2-q1",
+        "type": "multiple-choice",
+        "question": "Maam's house is two minutes away. Awa: \"Jege na, nanu dem ci tànk.\" What should you do?",
+        "questionFr": "La maison de Maam est à deux minutes. Awa : « Jege na, nanu dem ci tànk. » Que dois-tu faire ?",
+        "correctAnswer": "Walk, it is near",
+        "options": [
+          "Walk, it is near",
+          "Take a bus",
+          "Wait",
+          "Go home"
+        ],
+        "correctAnswerFr": "Marcher, c'est près",
+        "optionsFr": [
+          "Marcher, c'est près",
+          "Prendre un bus",
+          "Attendre",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "wo-k5c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jege\" mean?",
+        "questionFr": "Que veut dire « Jege » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Hurry",
+          "Slowly",
+          "Near",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Dépêche-toi",
+          "Doucement",
+          "Près",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sore lool\" mean?",
+        "questionFr": "Que veut dire « Sore lool » ?",
+        "correctAnswer": "Very far",
+        "options": [
+          "Near",
+          "Slowly",
+          "On foot",
+          "Very far"
+        ],
+        "correctAnswerFr": "Très loin",
+        "optionsFr": [
+          "Près",
+          "Doucement",
+          "À pied",
+          "Très loin"
+        ],
+        "explain": "\"Sore lool\" = Very far.",
+        "explainFr": "« Sore lool » = Très loin."
+      },
+      {
+        "id": "wo-k5c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ci tànk\" mean?",
+        "questionFr": "Que veut dire « Ci tànk » ?",
+        "correctAnswer": "On foot",
+        "options": [
+          "Near",
+          "Very far",
+          "On foot",
+          "Slowly"
+        ],
+        "correctAnswerFr": "À pied",
+        "optionsFr": [
+          "Près",
+          "Très loin",
+          "À pied",
+          "Doucement"
+        ],
+        "explain": "\"Dem ci tànk\" = go on foot.",
+        "explainFr": "« Dem ci tànk » = aller à pied."
+      },
+      {
+        "id": "wo-k5c2-q5",
+        "type": "multiple-choice",
+        "question": "Saint-Louis is far from Dakar. Which fits?",
+        "questionFr": "Saint-Louis est loin de Dakar. Lequel convient ?",
+        "correctAnswer": "Sore lool",
+        "options": [
+          "Sore lool",
+          "Jege",
+          "Ci tànk",
+          "Gaawal"
+        ]
+      },
+      {
+        "id": "wo-k5c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dina yàgg\" mean?",
+        "questionFr": "Que veut dire « Dina yàgg » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "It will take long",
+          "Very far",
+          "Near",
+          "On foot"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Ça va prendre du temps",
+          "Très loin",
+          "Près",
+          "À pied"
+        ],
+        "explain": "\"Dina yàgg\" = It will take long.",
+        "explainFr": "« Dina yàgg » = Ça va prendre du temps."
+      },
+      {
+        "id": "wo-k5c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Gaawal\" mean?",
+        "questionFr": "Que veut dire « Gaawal » ?",
+        "correctAnswer": "Hurry",
+        "options": [
+          "Near",
+          "Hurry",
+          "Very far",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Dépêche-toi",
+        "optionsFr": [
+          "Près",
+          "Dépêche-toi",
+          "Très loin",
+          "Doucement"
+        ],
+        "explain": "\"Gaawal\" = Hurry.",
+        "explainFr": "« Gaawal » = Dépêche-toi."
+      },
+      {
+        "id": "wo-k5c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk ndànk\" mean?",
+        "questionFr": "Que veut dire « Ndànk ndànk » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "On foot",
+          "Near",
+          "It will take long",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "À pied",
+          "Près",
+          "Ça va prendre du temps",
+          "Doucement"
+        ],
+        "explain": "\"Ndànk ndànk\" = Slowly.",
+        "explainFr": "« Ndànk ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k5c2-q9",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Near: go left on foot.",
+        "explainFr": "Près : à gauche, à pied.",
+        "place": {
+          "kind": "road",
+          "line": "Jege na. Demal ci càmmooñ ci tànk."
+        }
+      },
+      {
+        "id": "wo-k5c2-q10",
+        "type": "type-answer",
+        "question": "Type \"Very far\" in Wolof",
+        "questionFr": "Écris « Très loin » en wolof",
+        "correctAnswer": "Sore lool",
+        "explain": "\"Sore lool\" = Very far.",
+        "explainFr": "« Sore lool » = Très loin."
+      },
+      {
+        "id": "wo-k5c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Wolof?",
+        "questionFr": "Comment dit-on « À pied » en wolof ?",
+        "correctAnswer": "Ci tànk",
+        "options": [
+          "Ci tànk",
+          "Jege",
+          "Gaawal",
+          "Ndànk ndànk"
+        ],
+        "explain": "\"Dem ci tànk\" = go on foot.",
+        "explainFr": "« Dem ci tànk » = aller à pied."
+      },
+      {
+        "id": "wo-k5c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Near\" in Wolof?",
+        "questionFr": "Comment dit-on « Près » en wolof ?",
+        "correctAnswer": "Jege",
+        "options": [
+          "Dina yàgg",
+          "Ci tànk",
+          "Jege",
+          "Gaawal"
+        ],
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c2-q13",
+        "type": "multiple-choice",
+        "question": "The taxi goes too fast. What do you say?",
+        "questionFr": "Le taxi va trop vite. Que dis-tu ?",
+        "correctAnswer": "Ndànk ndànk!",
+        "options": [
+          "Ndànk ndànk!",
+          "Gaawal!",
+          "Dina yàgg",
+          "Ci tànk"
+        ]
+      },
+      {
+        "id": "wo-k5c2-q14",
+        "type": "type-answer",
+        "question": "Type \"On foot\" in Wolof",
+        "questionFr": "Écris « À pied » en wolof",
+        "correctAnswer": "Ci tànk",
+        "explain": "\"Dem ci tànk\" = go on foot.",
+        "explainFr": "« Dem ci tànk » = aller à pied."
+      },
+      {
+        "id": "wo-k5c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Wolof?",
+        "questionFr": "Comment dit-on « Très loin » en wolof ?",
+        "correctAnswer": "Sore lool",
+        "options": [
+          "Dina yàgg",
+          "Jege",
+          "Sore lool",
+          "Ndànk ndànk"
+        ],
+        "explain": "\"Sore lool\" = Very far.",
+        "explainFr": "« Sore lool » = Très loin."
+      },
+      {
+        "id": "wo-k5c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Wolof",
+        "questionFr": "Écris « Près » en wolof",
+        "correctAnswer": "Jege",
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c2-q17",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Danga réer? Dellul."
+        }
+      },
+      {
+        "id": "wo-k5c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk ndànk",
+        "options": [
+          "Jege",
+          "Ci tànk",
+          "Ndànk ndànk",
+          "Dina yàgg"
+        ],
+        "explain": "\"Ndànk ndànk\" = Slowly.",
+        "explainFr": "« Ndànk ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k5c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hurry\" in Wolof?",
+        "questionFr": "Comment dit-on « Dépêche-toi » en wolof ?",
+        "correctAnswer": "Gaawal",
+        "options": [
+          "Jege",
+          "Ndànk ndànk",
+          "Sore lool",
+          "Gaawal"
+        ],
+        "explain": "\"Gaawal\" = Hurry.",
+        "explainFr": "« Gaawal » = Dépêche-toi."
+      },
+      {
+        "id": "wo-k5c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"It will take long\" in Wolof?",
+        "questionFr": "Comment dit-on « Ça va prendre du temps » en wolof ?",
+        "correctAnswer": "Dina yàgg",
+        "options": [
+          "Dina yàgg",
+          "Ndànk ndànk",
+          "Ci tànk",
+          "Sore lool"
+        ],
+        "explain": "\"Dina yàgg\" = It will take long.",
+        "explainFr": "« Dina yàgg » = Ça va prendre du temps."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-3",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Taxawal fii! On the car rapide",
+    "titleFr": "Taxawal fii ! Dans le car rapide",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c3-q1",
+        "type": "multiple-choice",
+        "question": "The car rapide reaches your stop. What do you say?",
+        "questionFr": "Le car rapide arrive à ton arrêt. Que dis-tu ?",
+        "correctAnswer": "Maa ngi wàcc fii!",
+        "options": [
+          "Maa ngi wàcc fii!",
+          "Xaar ma!",
+          "Gaawal!",
+          "Ñibbisi nga?"
+        ]
+      },
+      {
+        "id": "wo-k5c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi wàcc fii\" mean?",
+        "questionFr": "Que veut dire « Maa ngi wàcc fii » ?",
+        "correctAnswer": "I am getting off here",
+        "options": [
+          "Here",
+          "Fare",
+          "Stop here",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Ici",
+          "Le prix du trajet",
+          "Arrête-toi ici",
+          "Je descends ici"
+        ],
+        "explain": "\"Wàcc\" = get down, get off: \"maa ngi wàcc fii\" = I am getting off here.",
+        "explainFr": "« Wàcc » = descendre : « maa ngi wàcc fii » = je descends ici."
+      },
+      {
+        "id": "wo-k5c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Taxawal fii\" mean?",
+        "questionFr": "Que veut dire « Taxawal fii » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Stop, station",
+          "Here",
+          "Wait for me",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrête-toi ici",
+        "optionsFr": [
+          "Arrêt, gare",
+          "Ici",
+          "Attends-moi",
+          "Arrête-toi ici"
+        ],
+        "explain": "\"Taxawal fii\" = Stop here.",
+        "explainFr": "« Taxawal fii » = Arrête-toi ici."
+      },
+      {
+        "id": "wo-k5c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Xaar ma\" mean?",
+        "questionFr": "Que veut dire « Xaar ma » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Fare",
+          "Stop, station",
+          "Here",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Arrêt, gare",
+          "Ici",
+          "Attends-moi"
+        ],
+        "explain": "\"Xaar ma\" = Wait for me.",
+        "explainFr": "« Xaar ma » = Attends-moi."
+      },
+      {
+        "id": "wo-k5c3-q5",
+        "type": "multiple-choice",
+        "question": "Moodu brought things for the shop and says: \"Njëgu yoon wi, fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Moodu a livré la boutique et dit : « Njëgu yoon wi, fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Njëgu yoon\" = the fare: ten francs.",
+        "explainFr": "« Njëgu yoon » = le prix du trajet : dix francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Njëgu yoon wi, fukk.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Njëgu yoon\" mean?",
+        "questionFr": "Que veut dire « Njëgu yoon » ?",
+        "correctAnswer": "Fare",
+        "options": [
+          "Stop, station",
+          "Stop here",
+          "Fare",
+          "Here"
+        ],
+        "correctAnswerFr": "Le prix du trajet",
+        "optionsFr": [
+          "Arrêt, gare",
+          "Arrête-toi ici",
+          "Le prix du trajet",
+          "Ici"
+        ],
+        "explain": "\"Njëgu yoon\" = the price of the road: the fare.",
+        "explainFr": "« Njëgu yoon » = le prix de la route : le prix du trajet."
+      },
+      {
+        "id": "wo-k5c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Garaas\" mean?",
+        "questionFr": "Que veut dire « Garaas » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "I am getting off here",
+          "Fare",
+          "Stop, station",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Je descends ici",
+          "Le prix du trajet",
+          "Arrêt, gare",
+          "Arrête-toi ici"
+        ],
+        "explain": "\"Garaas\" = Stop, station.",
+        "explainFr": "« Garaas » = Arrêt, gare."
+      },
+      {
+        "id": "wo-k5c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Fii\" mean?",
+        "questionFr": "Que veut dire « Fii » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Wait for me",
+          "Fare",
+          "Here",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Attends-moi",
+          "Le prix du trajet",
+          "Ici",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Fii\" = Here.",
+        "explainFr": "« Fii » = Ici."
+      },
+      {
+        "id": "wo-k5c3-q9",
+        "type": "multiple-choice",
+        "question": "You are running to the car rapide. What do you shout?",
+        "questionFr": "Tu cours vers le car rapide. Que cries-tu ?",
+        "correctAnswer": "Xaar ma!",
+        "options": [
+          "Xaar ma!",
+          "Maa ngi wàcc fii!",
+          "Taxawal fii!",
+          "Dina yàgg!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Gaawal! Kaar rapid bi ngi dem!"
+        }
+      },
+      {
+        "id": "wo-k5c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Wolof?",
+        "questionFr": "Comment dit-on « Attends-moi » en wolof ?",
+        "correctAnswer": "Xaar ma",
+        "options": [
+          "Xaar ma",
+          "Njëgu yoon",
+          "Maa ngi wàcc fii",
+          "Garaas"
+        ],
+        "explain": "\"Xaar ma\" = Wait for me.",
+        "explainFr": "« Xaar ma » = Attends-moi."
+      },
+      {
+        "id": "wo-k5c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Wait for me\" in Wolof",
+        "questionFr": "Écris « Attends-moi » en wolof",
+        "correctAnswer": "Xaar ma",
+        "explain": "\"Xaar ma\" = Wait for me.",
+        "explainFr": "« Xaar ma » = Attends-moi."
+      },
+      {
+        "id": "wo-k5c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Fare\" in Wolof",
+        "questionFr": "Écris « Le prix du trajet » en wolof",
+        "correctAnswer": "Njëgu yoon",
+        "explain": "\"Njëgu yoon\" = the price of the road: the fare.",
+        "explainFr": "« Njëgu yoon » = le prix de la route : le prix du trajet."
+      },
+      {
+        "id": "wo-k5c3-q13",
+        "type": "multiple-choice",
+        "question": "The taxi must stop at the gate. What do you say?",
+        "questionFr": "Le taxi doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Taxawal fii",
+        "options": [
+          "Taxawal fii",
+          "Jubal",
+          "Xaar ma",
+          "Gaawal"
+        ]
+      },
+      {
+        "id": "wo-k5c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am getting off here\" in Wolof?",
+        "questionFr": "Comment dit-on « Je descends ici » en wolof ?",
+        "correctAnswer": "Maa ngi wàcc fii",
+        "options": [
+          "Maa ngi wàcc fii",
+          "Garaas",
+          "Taxawal fii",
+          "Fii"
+        ],
+        "explain": "\"Wàcc\" = get down, get off: \"maa ngi wàcc fii\" = I am getting off here.",
+        "explainFr": "« Wàcc » = descendre : « maa ngi wàcc fii » = je descends ici."
+      },
+      {
+        "id": "wo-k5c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop here\" in Wolof?",
+        "questionFr": "Comment dit-on « Arrête-toi ici » en wolof ?",
+        "correctAnswer": "Taxawal fii",
+        "options": [
+          "Njëgu yoon",
+          "Maa ngi wàcc fii",
+          "Taxawal fii",
+          "Xaar ma"
+        ],
+        "explain": "\"Taxawal fii\" = Stop here.",
+        "explainFr": "« Taxawal fii » = Arrête-toi ici."
+      },
+      {
+        "id": "wo-k5c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stop, station\" in Wolof?",
+        "questionFr": "Comment dit-on « Arrêt, gare » en wolof ?",
+        "correctAnswer": "Garaas",
+        "options": [
+          "Taxawal fii",
+          "Xaar ma",
+          "Njëgu yoon",
+          "Garaas"
+        ],
+        "explain": "\"Garaas\" = Stop, station.",
+        "explainFr": "« Garaas » = Arrêt, gare."
+      },
+      {
+        "id": "wo-k5c3-q17",
+        "type": "multiple-choice",
+        "question": "Moodu brought things for the shop and says: \"Ñaar lanu, njëgu yoon wi ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Moodu a livré la boutique et dit : « Ñaar lanu, njëgu yoon wi ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ñaar lanu\" = we are two: twenty francs.",
+        "explainFr": "« Ñaar lanu » = nous sommes deux : vingt francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Ñaar lanu, njëgu yoon wi ñaar fukk.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fare\" in Wolof?",
+        "questionFr": "Comment dit-on « Le prix du trajet » en wolof ?",
+        "correctAnswer": "Njëgu yoon",
+        "options": [
+          "Fii",
+          "Njëgu yoon",
+          "Maa ngi wàcc fii",
+          "Xaar ma"
+        ],
+        "explain": "\"Njëgu yoon\" = the price of the road: the fare.",
+        "explainFr": "« Njëgu yoon » = le prix de la route : le prix du trajet."
+      },
+      {
+        "id": "wo-k5c3-q19",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Wolof",
+        "questionFr": "Écris « Arrête-toi ici » en wolof",
+        "correctAnswer": "Taxawal fii",
+        "explain": "\"Taxawal fii\" = Stop here.",
+        "explainFr": "« Taxawal fii » = Arrête-toi ici."
+      },
+      {
+        "id": "wo-k5c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Here\" in Wolof?",
+        "questionFr": "Comment dit-on « Ici » en wolof ?",
+        "correctAnswer": "Fii",
+        "options": [
+          "Fii",
+          "Garaas",
+          "Njëgu yoon",
+          "Maa ngi wàcc fii"
+        ],
+        "explain": "\"Fii\" = Here.",
+        "explainFr": "« Fii » = Ici."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-4",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Dem ak jàmm, ñibbisi nga? Leaving and arriving",
+    "titleFr": "Dem ak jàmm, ñibbisi nga ? Partir et arriver",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c4-q1",
+        "type": "multiple-choice",
+        "question": "Moodu leaves for Thiès. What do you say?",
+        "questionFr": "Moodu part pour Thiès. Que dis-tu ?",
+        "correctAnswer": "Dem ak jàmm",
+        "options": [
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ñibbisi naa",
+          "Taxawal fii"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Maa ngi dem Cees!",
+          "wave": true,
+          "reply": "Jërëjëf!"
+        }
+      },
+      {
+        "id": "wo-k5c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dem ak jàmm\" mean?",
+        "questionFr": "Que veut dire « Dem ak jàmm » ?",
+        "correctAnswer": "Go in peace, safe journey",
+        "options": [
+          "Town, city",
+          "Go in peace, safe journey",
+          "You are home?",
+          "I am home, I have arrived"
+        ],
+        "correctAnswerFr": "Va en paix, bon voyage",
+        "optionsFr": [
+          "Ville",
+          "Va en paix, bon voyage",
+          "Tu es rentré ?",
+          "Je suis rentré"
+        ],
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      },
+      {
+        "id": "wo-k5c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dalal ak jàmm\" mean?",
+        "questionFr": "Que veut dire « Dalal ak jàmm » ?",
+        "correctAnswer": "Welcome back",
+        "options": [
+          "I am home, I have arrived",
+          "Town, city",
+          "You are home?",
+          "Welcome back"
+        ],
+        "correctAnswerFr": "Bon retour",
+        "optionsFr": [
+          "Je suis rentré",
+          "Ville",
+          "Tu es rentré ?",
+          "Bon retour"
+        ],
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ñibbisi nga?\" mean?",
+        "questionFr": "Que veut dire « Ñibbisi nga? » ?",
+        "correctAnswer": "You are home?",
+        "options": [
+          "I am home, I have arrived",
+          "You are home?",
+          "Welcome back",
+          "Dakar"
+        ],
+        "correctAnswerFr": "Tu es rentré ?",
+        "optionsFr": [
+          "Je suis rentré",
+          "Tu es rentré ?",
+          "Bon retour",
+          "Dakar"
+        ],
+        "explain": "\"Ñibbisi nga?\" = you have come home? A warm welcome. Answer \"Waaw, ñibbisi naa\".",
+        "explainFr": "« Ñibbisi nga ? » = tu es rentré ? Un bon accueil. Réponds « Waaw, ñibbisi naa »."
+      },
+      {
+        "id": "wo-k5c4-q5",
+        "type": "multiple-choice",
+        "question": "Moodu comes back. Yaay says \"Ñibbisi nga?\" What does he answer?",
+        "questionFr": "Moodu revient. Yaay dit « Ñibbisi nga ? » Que répond-il ?",
+        "correctAnswer": "Waaw, ñibbisi naa",
+        "options": [
+          "Waaw, ñibbisi naa",
+          "Déedéet, maa ngi wàcc fii",
+          "Dem ak jàmm",
+          "Xaar ma"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ñibbisi nga?",
+          "wave": true,
+          "reply": "Waaw, ñibbisi naa!"
+        }
+      },
+      {
+        "id": "wo-k5c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ñibbisi naa\" mean?",
+        "questionFr": "Que veut dire « Ñibbisi naa » ?",
+        "correctAnswer": "I am home, I have arrived",
+        "options": [
+          "I am home, I have arrived",
+          "Town, city",
+          "Welcome back",
+          "Dakar"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Je suis rentré",
+          "Ville",
+          "Bon retour",
+          "Dakar"
+        ],
+        "explain": "\"Ñibbisi naa\" = I am home, I have arrived.",
+        "explainFr": "« Ñibbisi naa » = Je suis rentré."
+      },
+      {
+        "id": "wo-k5c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dëkk\" mean?",
+        "questionFr": "Que veut dire « Dëkk » ?",
+        "correctAnswer": "Town, city",
+        "options": [
+          "Town, city",
+          "Go in peace, safe journey",
+          "You are home?",
+          "Dakar"
+        ],
+        "correctAnswerFr": "Ville",
+        "optionsFr": [
+          "Ville",
+          "Va en paix, bon voyage",
+          "Tu es rentré ?",
+          "Dakar"
+        ],
+        "explain": "\"Dëkk\" = Town, city.",
+        "explainFr": "« Dëkk » = Ville."
+      },
+      {
+        "id": "wo-k5c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndakaaru\" mean?",
+        "questionFr": "Que veut dire « Ndakaaru » ?",
+        "correctAnswer": "Dakar",
+        "options": [
+          "You are home?",
+          "Dakar",
+          "Go in peace, safe journey",
+          "I am home, I have arrived"
+        ],
+        "correctAnswerFr": "Dakar",
+        "optionsFr": [
+          "Tu es rentré ?",
+          "Dakar",
+          "Va en paix, bon voyage",
+          "Je suis rentré"
+        ],
+        "explain": "\"Ndakaaru\" = Dakar in Wolof.",
+        "explainFr": "« Ndakaaru » = Dakar en wolof."
+      },
+      {
+        "id": "wo-k5c4-q9",
+        "type": "multiple-choice",
+        "question": "Ndakaaru is a big ...?",
+        "questionFr": "Ndakaaru est une grande ... ?",
+        "correctAnswer": "Dëkk",
+        "options": [
+          "Dëkk",
+          "Kër",
+          "Tali",
+          "Garaas"
+        ]
+      },
+      {
+        "id": "wo-k5c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Go in peace, safe journey\" in Wolof",
+        "questionFr": "Écris « Va en paix, bon voyage » en wolof",
+        "correctAnswer": "Dem ak jàmm",
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      },
+      {
+        "id": "wo-k5c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dakar\" in Wolof?",
+        "questionFr": "Comment dit-on « Dakar » en wolof ?",
+        "correctAnswer": "Ndakaaru",
+        "options": [
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ndakaaru",
+          "Dëkk"
+        ],
+        "explain": "\"Ndakaaru\" = Dakar in Wolof.",
+        "explainFr": "« Ndakaaru » = Dakar en wolof."
+      },
+      {
+        "id": "wo-k5c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"You are home?\" in Wolof?",
+        "questionFr": "Comment dit-on « Tu es rentré ? » en wolof ?",
+        "correctAnswer": "Ñibbisi nga?",
+        "options": [
+          "Dalal ak jàmm",
+          "Ñibbisi nga?",
+          "Ndakaaru",
+          "Ñibbisi naa"
+        ],
+        "explain": "\"Ñibbisi nga?\" = you have come home? A warm welcome. Answer \"Waaw, ñibbisi naa\".",
+        "explainFr": "« Ñibbisi nga ? » = tu es rentré ? Un bon accueil. Réponds « Waaw, ñibbisi naa »."
+      },
+      {
+        "id": "wo-k5c4-q13",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Yoonu dëkk bi, demal ci ndeyjoor."
+        }
+      },
+      {
+        "id": "wo-k5c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Wolof",
+        "questionFr": "Écris « Bon retour » en wolof",
+        "correctAnswer": "Dalal ak jàmm",
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Town, city\" in Wolof?",
+        "questionFr": "Comment dit-on « Ville » en wolof ?",
+        "correctAnswer": "Dëkk",
+        "options": [
+          "Ndakaaru",
+          "Ñibbisi naa",
+          "Dalal ak jàmm",
+          "Dëkk"
+        ],
+        "explain": "\"Dëkk\" = Town, city.",
+        "explainFr": "« Dëkk » = Ville."
+      },
+      {
+        "id": "wo-k5c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Welcome back\" in Wolof?",
+        "questionFr": "Comment dit-on « Bon retour » en wolof ?",
+        "correctAnswer": "Dalal ak jàmm",
+        "options": [
+          "Ñibbisi nga?",
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ñibbisi naa"
+        ],
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c4-q17",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Dem ak jàmm"
+      },
+      {
+        "id": "wo-k5c4-q18",
+        "type": "type-answer",
+        "question": "Type \"You are home?\" in Wolof",
+        "questionFr": "Écris « Tu es rentré ? » en wolof",
+        "correctAnswer": "Ñibbisi nga",
+        "explain": "\"Ñibbisi nga?\" = you have come home? A warm welcome. Answer \"Waaw, ñibbisi naa\".",
+        "explainFr": "« Ñibbisi nga ? » = tu es rentré ? Un bon accueil. Réponds « Waaw, ñibbisi naa »."
+      },
+      {
+        "id": "wo-k5c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am home, I have arrived\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis rentré » en wolof ?",
+        "correctAnswer": "Ñibbisi naa",
+        "options": [
+          "Ñibbisi naa",
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ndakaaru"
+        ],
+        "explain": "\"Ñibbisi naa\" = I am home, I have arrived.",
+        "explainFr": "« Ñibbisi naa » = Je suis rentré."
+      },
+      {
+        "id": "wo-k5c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go in peace, safe journey\" in Wolof?",
+        "questionFr": "Comment dit-on « Va en paix, bon voyage » en wolof ?",
+        "correctAnswer": "Dem ak jàmm",
+        "options": [
+          "Dalal ak jàmm",
+          "Ndakaaru",
+          "Ñibbisi naa",
+          "Dem ak jàmm"
+        ],
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-5",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the travel chest",
+    "titleFr": "Révision : le coffre du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Wolof?",
+        "questionFr": "Comment dit-on « À pied » en wolof ?",
+        "correctAnswer": "Ci tànk",
+        "options": [
+          "Ci tànk",
+          "Jege",
+          "Gaawal",
+          "Ndànk ndànk"
+        ],
+        "explain": "\"Dem ci tànk\" = go on foot.",
+        "explainFr": "« Dem ci tànk » = aller à pied."
+      },
+      {
+        "id": "wo-k5c5-q2",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "\"Garaasu kaar rapid bi\" = the car rapide stop, on the right.",
+        "explainFr": "« Garaasu kaar rapid bi » = l'arrêt du car rapide, à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Garaasu kaar rapid bi ngi ci ndeyjoor."
+        }
+      },
+      {
+        "id": "wo-k5c5-q3",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Bis",
+        "options": [
+          "Bis",
+          "Taksi",
+          "Tànk",
+          "Tali"
+        ]
+      },
+      {
+        "id": "wo-k5c5-q4",
+        "type": "type-answer",
+        "question": "Type \"Fare\" in Wolof",
+        "questionFr": "Écris « Le prix du trajet » en wolof",
+        "correctAnswer": "Njëgu yoon",
+        "explain": "\"Njëgu yoon\" = the price of the road: the fare.",
+        "explainFr": "« Njëgu yoon » = le prix de la route : le prix du trajet."
+      },
+      {
+        "id": "wo-k5c5-q5",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Dem ak jàmm"
+      },
+      {
+        "id": "wo-k5c5-q6",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go right",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à droite",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "The road to town: right.",
+        "explainFr": "La route de la ville : à droite.",
+        "place": {
+          "kind": "road",
+          "line": "Yoonu dëkk bi, demal ci ndeyjoor."
+        }
+      },
+      {
+        "id": "wo-k5c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dina yàgg\" mean?",
+        "questionFr": "Que veut dire « Dina yàgg » ?",
+        "correctAnswer": "It will take long",
+        "options": [
+          "It will take long",
+          "Very far",
+          "Near",
+          "On foot"
+        ],
+        "correctAnswerFr": "Ça va prendre du temps",
+        "optionsFr": [
+          "Ça va prendre du temps",
+          "Très loin",
+          "Près",
+          "À pied"
+        ],
+        "explain": "\"Dina yàgg\" = It will take long.",
+        "explainFr": "« Dina yàgg » = Ça va prendre du temps."
+      },
+      {
+        "id": "wo-k5c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Road, paved street\" in Wolof?",
+        "questionFr": "Comment dit-on « Route, rue goudronnée » en wolof ?",
+        "correctAnswer": "Tali",
+        "options": [
+          "Tali",
+          "Bis",
+          "Oto",
+          "Tukki"
+        ],
+        "explain": "\"Tali\" = Road, paved street.",
+        "explainFr": "« Tali » = Route, rue goudronnée."
+      },
+      {
+        "id": "wo-k5c5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi wàcc fii\" mean?",
+        "questionFr": "Que veut dire « Maa ngi wàcc fii » ?",
+        "correctAnswer": "I am getting off here",
+        "options": [
+          "Here",
+          "Fare",
+          "Stop here",
+          "I am getting off here"
+        ],
+        "correctAnswerFr": "Je descends ici",
+        "optionsFr": [
+          "Ici",
+          "Le prix du trajet",
+          "Arrête-toi ici",
+          "Je descends ici"
+        ],
+        "explain": "\"Wàcc\" = get down, get off: \"maa ngi wàcc fii\" = I am getting off here.",
+        "explainFr": "« Wàcc » = descendre : « maa ngi wàcc fii » = je descends ici."
+      },
+      {
+        "id": "wo-k5c5-q10",
+        "type": "multiple-choice",
+        "question": "The taxi must stop at the gate. What do you say?",
+        "questionFr": "Le taxi doit s'arrêter au portail. Que dis-tu ?",
+        "correctAnswer": "Taxawal fii",
+        "options": [
+          "Taxawal fii",
+          "Jubal",
+          "Xaar ma",
+          "Gaawal"
+        ]
+      },
+      {
+        "id": "wo-k5c5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Go in peace, safe journey\" in Wolof?",
+        "questionFr": "Comment dit-on « Va en paix, bon voyage » en wolof ?",
+        "correctAnswer": "Dem ak jàmm",
+        "options": [
+          "Dalal ak jàmm",
+          "Ndakaaru",
+          "Ñibbisi naa",
+          "Dem ak jàmm"
+        ],
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      },
+      {
+        "id": "wo-k5c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Very far\" in Wolof?",
+        "questionFr": "Comment dit-on « Très loin » en wolof ?",
+        "correctAnswer": "Sore lool",
+        "options": [
+          "Dina yàgg",
+          "Jege",
+          "Sore lool",
+          "Ndànk ndànk"
+        ],
+        "explain": "\"Sore lool\" = Very far.",
+        "explainFr": "« Sore lool » = Très loin."
+      },
+      {
+        "id": "wo-k5c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Xaar ma\" mean?",
+        "questionFr": "Que veut dire « Xaar ma » ?",
+        "correctAnswer": "Wait for me",
+        "options": [
+          "Fare",
+          "Stop, station",
+          "Here",
+          "Wait for me"
+        ],
+        "correctAnswerFr": "Attends-moi",
+        "optionsFr": [
+          "Le prix du trajet",
+          "Arrêt, gare",
+          "Ici",
+          "Attends-moi"
+        ],
+        "explain": "\"Xaar ma\" = Wait for me.",
+        "explainFr": "« Xaar ma » = Attends-moi."
+      },
+      {
+        "id": "wo-k5c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taxi\" in Wolof?",
+        "questionFr": "Comment dit-on « Taxi » en wolof ?",
+        "correctAnswer": "Taksi",
+        "options": [
+          "Kaar rapid",
+          "Bis",
+          "Oto",
+          "Taksi"
+        ],
+        "explain": "\"Taksi\" = Taxi.",
+        "explainFr": "« Taksi » = Taxi."
+      },
+      {
+        "id": "wo-k5c5-q15",
+        "type": "multiple-choice",
+        "question": "Moodu brought things for the shop and says: \"Njëgu yoon wi, fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Moodu a livré la boutique et dit : « Njëgu yoon wi, fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Njëgu yoon\" = the fare: ten francs.",
+        "explainFr": "« Njëgu yoon » = le prix du trajet : dix francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Njëgu yoon wi, fukk.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Wolof",
+        "questionFr": "Écris « Bon retour » en wolof",
+        "correctAnswer": "Dalal ak jàmm",
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dakar\" in Wolof?",
+        "questionFr": "Comment dit-on « Dakar » en wolof ?",
+        "correctAnswer": "Ndakaaru",
+        "options": [
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ndakaaru",
+          "Dëkk"
+        ],
+        "explain": "\"Ndakaaru\" = Dakar in Wolof.",
+        "explainFr": "« Ndakaaru » = Dakar en wolof."
+      },
+      {
+        "id": "wo-k5c5-q18",
+        "type": "type-answer",
+        "question": "Type \"Car rapide minibus\" in Wolof",
+        "questionFr": "Écris « Car rapide » en wolof",
+        "correctAnswer": "Kaar rapid",
+        "explain": "\"Kaar rapid\" = the blue-and-yellow painted minibuses of Dakar; the apprentice hangs off the back door and calls the stops.",
+        "explainFr": "« Kaar rapid » = les minibus peints en bleu et jaune de Dakar ; l'apprenti, accroché à la porte arrière, crie les arrêts."
+      },
+      {
+        "id": "wo-k5c5-q19",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Turn back",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Fais demi-tour",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Lost: turn back.",
+        "explainFr": "Perdu : fais demi-tour.",
+        "place": {
+          "kind": "road",
+          "line": "Danga réer? Dellul."
+        }
+      },
+      {
+        "id": "wo-k5c5-q20",
+        "type": "multiple-choice",
+        "question": "The taxi goes too fast. What do you say?",
+        "questionFr": "Le taxi va trop vite. Que dis-tu ?",
+        "correctAnswer": "Ndànk ndànk!",
+        "options": [
+          "Ndànk ndànk!",
+          "Gaawal!",
+          "Dina yàgg",
+          "Ci tànk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-6",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A trip to Sàndaga",
+    "titleFr": "Un voyage à Sàndaga",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c6-q1",
+        "type": "multiple-choice",
+        "question": "You go to Sàndaga by car rapide. The apprentice shouts the stops. Which car rapide?",
+        "questionFr": "Tu vas à Sàndaga en car rapide. L'apprenti crie les arrêts. Quel car rapide ?",
+        "correctAnswer": "The one shouting \"Sàndaga!\"",
+        "options": [
+          "The one shouting \"Sàndaga!\"",
+          "The one shouting \"Rufisque!\"",
+          "Any minibus",
+          "No minibus"
+        ],
+        "correctAnswerFr": "Celui qui crie « Sàndaga ! »",
+        "optionsFr": [
+          "Celui qui crie « Sàndaga ! »",
+          "Celui qui crie « Rufisque ! »",
+          "N'importe lequel",
+          "Aucun"
+        ]
+      },
+      {
+        "id": "wo-k5c6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Taksi\" mean?",
+        "questionFr": "Que veut dire « Taksi » ?",
+        "correctAnswer": "Taxi",
+        "options": [
+          "Car",
+          "Road, paved street",
+          "Journey, to travel",
+          "Taxi"
+        ],
+        "correctAnswerFr": "Taxi",
+        "optionsFr": [
+          "Voiture",
+          "Route, rue goudronnée",
+          "Voyage, voyager",
+          "Taxi"
+        ],
+        "explain": "\"Taksi\" = Taxi.",
+        "explainFr": "« Taksi » = Taxi."
+      },
+      {
+        "id": "wo-k5c6-q3",
+        "type": "multiple-choice",
+        "question": "The taxi goes too fast. What do you say?",
+        "questionFr": "Le taxi va trop vite. Que dis-tu ?",
+        "correctAnswer": "Ndànk ndànk!",
+        "options": [
+          "Ndànk ndànk!",
+          "Gaawal!",
+          "Dina yàgg",
+          "Ci tànk"
+        ]
+      },
+      {
+        "id": "wo-k5c6-q4",
+        "type": "multiple-choice",
+        "question": "Moodu brought things for the shop and says: \"Njëgu yoon wi, fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Moodu a livré la boutique et dit : « Njëgu yoon wi, fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "10",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "The fare.",
+        "explainFr": "Le prix du trajet.",
+        "act": {
+          "scene": "shop",
+          "line": "Njëgu yoon wi, fukk.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k5c6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Jege\" mean?",
+        "questionFr": "Que veut dire « Jege » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Hurry",
+          "Slowly",
+          "Near",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Dépêche-toi",
+          "Doucement",
+          "Près",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am getting off here\" in Wolof?",
+        "questionFr": "Comment dit-on « Je descends ici » en wolof ?",
+        "correctAnswer": "Maa ngi wàcc fii",
+        "options": [
+          "Maa ngi wàcc fii",
+          "Garaas",
+          "Taxawal fii",
+          "Fii"
+        ],
+        "explain": "\"Wàcc\" = get down, get off: \"maa ngi wàcc fii\" = I am getting off here.",
+        "explainFr": "« Wàcc » = descendre : « maa ngi wàcc fii » = je descends ici."
+      },
+      {
+        "id": "wo-k5c6-q7",
+        "type": "multiple-choice",
+        "question": "Your stop! You say:",
+        "questionFr": "Ton arrêt ! Tu dis :",
+        "correctAnswer": "Maa ngi wàcc fii!",
+        "options": [
+          "Maa ngi wàcc fii!",
+          "Xaar ma!",
+          "Dem ak jàmm!",
+          "Ñibbisi nga?"
+        ]
+      },
+      {
+        "id": "wo-k5c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Stop here\" in Wolof",
+        "questionFr": "Écris « Arrête-toi ici » en wolof",
+        "correctAnswer": "Taxawal fii",
+        "explain": "\"Taxawal fii\" = Stop here.",
+        "explainFr": "« Taxawal fii » = Arrête-toi ici."
+      },
+      {
+        "id": "wo-k5c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Go in peace, safe journey\" in Wolof",
+        "questionFr": "Écris « Va en paix, bon voyage » en wolof",
+        "correctAnswer": "Dem ak jàmm",
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      },
+      {
+        "id": "wo-k5c6-q10",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Marse bi? Jubal!"
+        }
+      },
+      {
+        "id": "wo-k5c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"On foot\" in Wolof?",
+        "questionFr": "Comment dit-on « À pied » en wolof ?",
+        "correctAnswer": "Ci tànk",
+        "options": [
+          "Ci tànk",
+          "Jege",
+          "Gaawal",
+          "Ndànk ndànk"
+        ],
+        "explain": "\"Dem ci tànk\" = go on foot.",
+        "explainFr": "« Dem ci tànk » = aller à pied."
+      },
+      {
+        "id": "wo-k5c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bus\" in Wolof?",
+        "questionFr": "Comment dit-on « Bus » en wolof ?",
+        "correctAnswer": "Bis",
+        "options": [
+          "Kaar rapid",
+          "Tukki",
+          "Tali",
+          "Bis"
+        ],
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      },
+      {
+        "id": "wo-k5c6-q13",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Dellul kër, demal ci càmmooñ."
+        }
+      },
+      {
+        "id": "wo-k5c6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk ndànk",
+        "options": [
+          "Jege",
+          "Ci tànk",
+          "Ndànk ndànk",
+          "Dina yàgg"
+        ],
+        "explain": "\"Ndànk ndànk\" = Slowly.",
+        "explainFr": "« Ndànk ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k5c6-q15",
+        "type": "type-answer",
+        "question": "Wish someone a safe journey.",
+        "questionFr": "Souhaite bon voyage.",
+        "correctAnswer": "Dem ak jàmm"
+      },
+      {
+        "id": "wo-k5c6-q16",
+        "type": "multiple-choice",
+        "question": "Yaay at the door: \"Ñibbisi nga?\"",
+        "questionFr": "Yaay à la porte : « Ñibbisi nga ? »",
+        "correctAnswer": "Waaw, ñibbisi naa",
+        "options": [
+          "Waaw, ñibbisi naa",
+          "Dem ak jàmm",
+          "Maa ngi wàcc fii",
+          "Gaawal"
+        ]
+      },
+      {
+        "id": "wo-k5c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Oto\" mean?",
+        "questionFr": "Que veut dire « Oto » ?",
+        "correctAnswer": "Car",
+        "options": [
+          "Car rapide minibus",
+          "Car",
+          "Bus",
+          "Taxi"
+        ],
+        "correctAnswerFr": "Voiture",
+        "optionsFr": [
+          "Car rapide",
+          "Voiture",
+          "Bus",
+          "Taxi"
+        ],
+        "explain": "\"Oto\" = Car.",
+        "explainFr": "« Oto » = Voiture."
+      },
+      {
+        "id": "wo-k5c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Wolof",
+        "questionFr": "Écris « Bon retour » en wolof",
+        "correctAnswer": "Dalal ak jàmm",
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Taxi\" in Wolof?",
+        "questionFr": "Comment dit-on « Taxi » en wolof ?",
+        "correctAnswer": "Taksi",
+        "options": [
+          "Kaar rapid",
+          "Bis",
+          "Oto",
+          "Taksi"
+        ],
+        "explain": "\"Taksi\" = Taxi.",
+        "explainFr": "« Taksi » = Taxi."
+      },
+      {
+        "id": "wo-k5c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Wolof",
+        "questionFr": "Écris « Bus » en wolof",
+        "correctAnswer": "Bis",
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      }
+    ]
+  },
+  {
+    "id": "wo-k5c-7",
+    "stageId": "wolof-stage-5",
+    "stage": 5,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The travel test",
+    "titleFr": "L'épreuve du voyage",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k5c7-q1",
+        "type": "multiple-choice",
+        "question": "The travel test. You want the car rapide to wait. What do you shout?",
+        "questionFr": "L'épreuve du voyage. Tu veux que le car rapide attende. Que cries-tu ?",
+        "correctAnswer": "Xaar ma!",
+        "options": [
+          "Xaar ma!",
+          "Maa ngi wàcc fii!",
+          "Dem ak jàmm!",
+          "Ndànk ndànk!"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Kaar rapid bi ngi dem!"
+        }
+      },
+      {
+        "id": "wo-k5c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wait for me\" in Wolof?",
+        "questionFr": "Comment dit-on « Attends-moi » en wolof ?",
+        "correctAnswer": "Xaar ma",
+        "options": [
+          "Xaar ma",
+          "Njëgu yoon",
+          "Maa ngi wàcc fii",
+          "Garaas"
+        ],
+        "explain": "\"Xaar ma\" = Wait for me.",
+        "explainFr": "« Xaar ma » = Attends-moi."
+      },
+      {
+        "id": "wo-k5c7-m2",
+        "type": "type-answer",
+        "question": "Type \"Bus\" in Wolof",
+        "questionFr": "Écris « Bus » en wolof",
+        "correctAnswer": "Bis",
+        "explain": "\"Bis\" = Bus.",
+        "explainFr": "« Bis » = Bus."
+      },
+      {
+        "id": "wo-k5c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Jege\" mean?",
+        "questionFr": "Que veut dire « Jege » ?",
+        "correctAnswer": "Near",
+        "options": [
+          "Hurry",
+          "Slowly",
+          "Near",
+          "It will take long"
+        ],
+        "correctAnswerFr": "Près",
+        "optionsFr": [
+          "Dépêche-toi",
+          "Doucement",
+          "Près",
+          "Ça va prendre du temps"
+        ],
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c7-m4",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go straight on",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va tout droit",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Straight to the market.",
+        "explainFr": "Tout droit vers le marché.",
+        "place": {
+          "kind": "road",
+          "line": "Marse bi? Jubal!"
+        }
+      },
+      {
+        "id": "wo-k5c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Fii\" mean?",
+        "questionFr": "Que veut dire « Fii » ?",
+        "correctAnswer": "Here",
+        "options": [
+          "Wait for me",
+          "Fare",
+          "Here",
+          "Stop, station"
+        ],
+        "correctAnswerFr": "Ici",
+        "optionsFr": [
+          "Attends-moi",
+          "Le prix du trajet",
+          "Ici",
+          "Arrêt, gare"
+        ],
+        "explain": "\"Fii\" = Here.",
+        "explainFr": "« Fii » = Ici."
+      },
+      {
+        "id": "wo-k5c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Taxawal fii\" mean?",
+        "questionFr": "Que veut dire « Taxawal fii » ?",
+        "correctAnswer": "Stop here",
+        "options": [
+          "Stop, station",
+          "Here",
+          "Wait for me",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrête-toi ici",
+        "optionsFr": [
+          "Arrêt, gare",
+          "Ici",
+          "Attends-moi",
+          "Arrête-toi ici"
+        ],
+        "explain": "\"Taxawal fii\" = Stop here.",
+        "explainFr": "« Taxawal fii » = Arrête-toi ici."
+      },
+      {
+        "id": "wo-k5c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dakar\" in Wolof?",
+        "questionFr": "Comment dit-on « Dakar » en wolof ?",
+        "correctAnswer": "Ndakaaru",
+        "options": [
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ndakaaru",
+          "Dëkk"
+        ],
+        "explain": "\"Ndakaaru\" = Dakar in Wolof.",
+        "explainFr": "« Ndakaaru » = Dakar en wolof."
+      },
+      {
+        "id": "wo-k5c7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Garaas\" mean?",
+        "questionFr": "Que veut dire « Garaas » ?",
+        "correctAnswer": "Stop, station",
+        "options": [
+          "I am getting off here",
+          "Fare",
+          "Stop, station",
+          "Stop here"
+        ],
+        "correctAnswerFr": "Arrêt, gare",
+        "optionsFr": [
+          "Je descends ici",
+          "Le prix du trajet",
+          "Arrêt, gare",
+          "Arrête-toi ici"
+        ],
+        "explain": "\"Garaas\" = Stop, station.",
+        "explainFr": "« Garaas » = Arrêt, gare."
+      },
+      {
+        "id": "wo-k5c7-m9",
+        "type": "type-answer",
+        "question": "Type \"Go in peace, safe journey\" in Wolof",
+        "questionFr": "Écris « Va en paix, bon voyage » en wolof",
+        "correctAnswer": "Dem ak jàmm",
+        "explain": "\"Dem ak jàmm\" = Go in peace, safe journey.",
+        "explainFr": "« Dem ak jàmm » = Va en paix, bon voyage."
+      },
+      {
+        "id": "wo-k5c7-m10",
+        "type": "multiple-choice",
+        "question": "The taxi goes too fast. What do you say?",
+        "questionFr": "Le taxi va trop vite. Que dis-tu ?",
+        "correctAnswer": "Ndànk ndànk!",
+        "options": [
+          "Ndànk ndànk!",
+          "Gaawal!",
+          "Dina yàgg",
+          "Ci tànk"
+        ]
+      },
+      {
+        "id": "wo-k5c7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am home, I have arrived\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis rentré » en wolof ?",
+        "correctAnswer": "Ñibbisi naa",
+        "options": [
+          "Ñibbisi naa",
+          "Dem ak jàmm",
+          "Dalal ak jàmm",
+          "Ndakaaru"
+        ],
+        "explain": "\"Ñibbisi naa\" = I am home, I have arrived.",
+        "explainFr": "« Ñibbisi naa » = Je suis rentré."
+      },
+      {
+        "id": "wo-k5c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Car rapide minibus\" in Wolof?",
+        "questionFr": "Comment dit-on « Car rapide » en wolof ?",
+        "correctAnswer": "Kaar rapid",
+        "options": [
+          "Tali",
+          "Tukki",
+          "Kaar rapid",
+          "Oto"
+        ],
+        "explain": "\"Kaar rapid\" = the blue-and-yellow painted minibuses of Dakar; the apprentice hangs off the back door and calls the stops.",
+        "explainFr": "« Kaar rapid » = les minibus peints en bleu et jaune de Dakar ; l'apprenti, accroché à la porte arrière, crie les arrêts."
+      },
+      {
+        "id": "wo-k5c7-m13",
+        "type": "type-answer",
+        "question": "Type \"Welcome back\" in Wolof",
+        "questionFr": "Écris « Bon retour » en wolof",
+        "correctAnswer": "Dalal ak jàmm",
+        "explain": "\"Dalal ak jàmm\" = Welcome back.",
+        "explainFr": "« Dalal ak jàmm » = Bon retour."
+      },
+      {
+        "id": "wo-k5c7-m14",
+        "type": "multiple-choice",
+        "question": "You travel to a far town with big bags. Which one takes long trips?",
+        "questionFr": "Tu pars pour une ville lointaine avec de gros sacs. Lequel fait les longs trajets ?",
+        "correctAnswer": "Bis",
+        "options": [
+          "Bis",
+          "Taksi",
+          "Tànk",
+          "Tali"
+        ]
+      },
+      {
+        "id": "wo-k5c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk ndànk",
+        "options": [
+          "Jege",
+          "Ci tànk",
+          "Ndànk ndànk",
+          "Dina yàgg"
+        ],
+        "explain": "\"Ndànk ndànk\" = Slowly.",
+        "explainFr": "« Ndànk ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k5c7-m16",
+        "type": "multiple-choice",
+        "question": "Show Moodu the way. Tap the road.",
+        "questionFr": "Montre le chemin à Moodu. Touche la route.",
+        "correctAnswer": "Go left",
+        "options": [
+          "Go right",
+          "Go left",
+          "Go straight on",
+          "Turn back"
+        ],
+        "correctAnswerFr": "Va à gauche",
+        "optionsFr": [
+          "Va à droite",
+          "Va à gauche",
+          "Va tout droit",
+          "Fais demi-tour"
+        ],
+        "explain": "Home: left.",
+        "explainFr": "La maison : à gauche.",
+        "place": {
+          "kind": "road",
+          "line": "Dellul kër, demal ci càmmooñ."
+        }
+      },
+      {
+        "id": "wo-k5c7-m17",
+        "type": "type-answer",
+        "question": "Type \"Near\" in Wolof",
+        "questionFr": "Écris « Près » en wolof",
+        "correctAnswer": "Jege",
+        "explain": "\"Jege\" = Near.",
+        "explainFr": "« Jege » = Près."
+      },
+      {
+        "id": "wo-k5c7-m18",
+        "type": "multiple-choice",
+        "question": "\"Tukki\" means ...?",
+        "questionFr": "« Tukki » veut dire ... ?",
+        "correctAnswer": "Journey",
+        "options": [
+          "Journey",
+          "Car",
+          "Road",
+          "Market"
+        ],
+        "correctAnswerFr": "Voyage",
+        "optionsFr": [
+          "Voyage",
+          "Voiture",
+          "Route",
+          "Marché"
+        ]
+      },
+      {
+        "id": "wo-k5c7-q20",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Xam nga yoon wi!\" What does he say?",
+        "questionFr": "Moodu : « Xam nga yoon wi ! » Que dit-il ?",
+        "correctAnswer": "You know the way!",
+        "options": [
+          "You know the way!",
+          "You are lost!",
+          "Pay the fare!",
+          "Go home!"
+        ],
+        "correctAnswerFr": "Tu connais le chemin !",
+        "optionsFr": [
+          "Tu connais le chemin !",
+          "Tu es perdu !",
+          "Paie le trajet !",
+          "Rentre !"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Xam nga yoon wi!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-5
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
