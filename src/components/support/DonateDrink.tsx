@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react';
 import { Ico } from '../ui/Ico';
 import './DonateDrink.css';
 
-export const DONATE_URL = '';
+export const DONATE_URL = 'https://buy.stripe.com/28E6oI3jm4tc1hgeUzdjO0b';
 export const DONATE_SUGGESTED = 5;
 export const DONATE_MAX = 1000;
 

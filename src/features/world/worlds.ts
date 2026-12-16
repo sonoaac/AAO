@@ -17,6 +17,7 @@ import zuluArt from './art/zulu.json';
 import twiArt from './art/twi.json';
 import lingalaArt from './art/lingala.json';
 import shonaArt from './art/shona.json';
+import chichewaArt from './art/chichewa.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -263,6 +264,21 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
       sections: [S('Cooking and Zimbabwean food', 'Cuisine et plats zimbabwéens'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
     { stageIndex: 6, localName: 'Rusununguko', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
       sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Shona names', 'Les prénoms shona'), S('Ngano: folk tales', 'Ngano : les contes')] },
+  ],  chichewa: [
+    { stageIndex: 0, localName: 'Pamudzi', name: 'The Village', nameFr: 'Le village',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Pabwalo pa Agogo', name: "Agogo's Bwalo", nameFr: "Le bwalo d'Agogo",
+      sections: [S("At Agogo's bwalo", 'Chez Agogo'), S('Questions and answers', 'Questions et réponses'), S('Miyambi: proverbs', 'Miyambi : les proverbes')] },
+    { stageIndex: 2, localName: 'Sukulu ndi msika', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Sitolo ya Mayi Phiri', name: "Mayi Phiri's Shop", nameFr: 'La boutique de Mayi Phiri',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Msika waukulu', name: 'The Big Market', nameFr: 'Le grand marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Khitchini ya Amayi', name: "Amayi's Kitchen", nameFr: "La cuisine d'Amayi",
+      sections: [S('Cooking and Malawian food', 'Cuisine et plats malawites'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Tsiku la Ufulu', name: 'Independence Day', nameFr: "La fête de l'Indépendance",
+      sections: [S('Music, dance and wishes', 'Musique, danse et vœux'), S('Chichewa names', 'Les prénoms chichewa'), S('Nthano: folk tales', 'Nthano : les contes')] },
   ],
 };
 
@@ -437,3 +453,26 @@ WORLDS.shona = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.shona.map((st, i) => ({ ...st, ...SN_HOSTS[i], roadIndex: 0 })),
 }, shonaArt as WorldArt);
+
+/** The Chichewa town map (12/15, art/blender/chichewa_village.py): a lakeshore village near Salima, one place per stage. Lines need native review. */
+const NY_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'ny-mudzi', kind: 'square', host: 'Chikondi, under the baobab', hostFr: 'Chikondi, sous le baobab',
+    line: 'Moni! Muli bwanji?', lineEn: 'Hello! How are you?', lineFr: 'Bonjour ! Comment allez-vous ?' },
+  { id: 'ny-bwalo', kind: 'obi', host: 'Agogo Banda at his bwalo', hostFr: 'Agogo Banda à son bwalo',
+    line: 'Takulandirani, mwana wanga.', lineEn: 'Welcome, my child.', lineFr: 'Bienvenue, mon enfant.' },
+  { id: 'ny-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Imirirani!', lineEn: 'Stand up!', lineFr: 'Levez-vous !' },
+  { id: 'ny-sitolo', kind: 'shop', host: 'Mayi Phiri, at her shop', hostFr: 'Mayi Phiri, à sa boutique',
+    line: 'Mukufuna chiyani?', lineEn: 'What do you want?', lineFr: 'Que voulez-vous ?' },
+  { id: 'ny-msika', kind: 'market', host: 'The sellers at the big market', hostFr: 'Les vendeuses du grand marché',
+    line: 'Ndi zingati?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'ny-kitchen', kind: 'kitchen', host: 'Amayi, cooking nsima', hostFr: 'Amayi, qui prépare la nsima',
+    line: 'Bwerani tidye!', lineEn: 'Come and eat!', lineFr: 'Venez manger !' },
+  { id: 'ny-festival', kind: 'festival', host: 'The whole village', hostFr: 'Tout le village',
+    line: 'Phwando labwino!', lineEn: 'Happy festival!', lineFr: 'Bonne fête !' },
+];
+WORLDS.chichewa = withArt({
+  languageId: 'chichewa', title: 'Your village', titleFr: 'Ton village',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.chichewa.map((st, i) => ({ ...st, ...NY_HOSTS[i], roadIndex: 0 })),
+}, chichewaArt as WorldArt);

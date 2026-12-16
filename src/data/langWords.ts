@@ -5,6 +5,7 @@ import { HAUSA_WORDS, HAUSA_PHRASES, HAUSA_ALSO, hausaBreakdown, hausaPhrase, ha
 import { SWAHILI_WORDS, SWAHILI_PHRASES, SWAHILI_ALSO, swahiliBreakdown, swahiliPhrase, swahiliFor, swahiliKey } from './swahiliWords';
 import { ZULU_WORDS, ZULU_PHRASES, ZULU_ALSO, zuluBreakdown, zuluPhrase, zuluFor, zuluKey } from './zuluWords';
 import { TWI_WORDS, TWI_PHRASES, TWI_ALSO, twiBreakdown, twiPhrase, twiFor, twiKey } from './twiWords';
+import { WOLOF_WORDS, WOLOF_PHRASES, WOLOF_ALSO, wolofBreakdown, wolofPhrase, wolofFor, wolofKey } from './wolofWords';
 import { CHICHEWA_WORDS, CHICHEWA_PHRASES, CHICHEWA_ALSO, chichewaBreakdown, chichewaPhrase, chichewaFor, chichewaKey } from './chichewaWords';
 import { SHONA_WORDS, SHONA_PHRASES, SHONA_ALSO, shonaBreakdown, shonaPhrase, shonaFor, shonaKey } from './shonaWords';
 import { LINGALA_WORDS, LINGALA_PHRASES, LINGALA_ALSO, lingalaBreakdown, lingalaPhrase, lingalaFor, lingalaKey } from './lingalaWords';
@@ -53,6 +54,9 @@ const LISTS: Record<string, LangWords> = {
            phrase: shonaPhrase, forEnglish: shonaFor, key: shonaKey, letters: /(?!)/ },
   chichewa: { id: 'chichewa', name: 'Chichewa', words: CHICHEWA_WORDS, phrases: CHICHEWA_PHRASES, also: CHICHEWA_ALSO, breakdown: chichewaBreakdown,
            phrase: chichewaPhrase, forEnglish: chichewaFor, key: chichewaKey, letters: /(?!)/ },
+  // Wolof (CLAD spelling): ë ñ ŋ mark Wolof text
+  wolof: { id: 'wolof', name: 'Wolof', words: WOLOF_WORDS, phrases: WOLOF_PHRASES, also: WOLOF_ALSO, breakdown: wolofBreakdown,
+           phrase: wolofPhrase, forEnglish: wolofFor, key: wolofKey, letters: /[ëñŋ]/i },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

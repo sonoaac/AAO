@@ -17685,10 +17685,10 @@
     "name": "Kondwani",
     "sprite": "talk/ugo",
     "poses": true,
-    "line": "Lero",
+    "line": "Tionana mawa!",
     "gloss": [
-     "Today",
-     "Aujourd'hui"
+     "See you tomorrow",
+     "À demain"
     ],
     "help": [
      "Kondwani needs your help",
@@ -19285,6 +19285,720 @@
     "gloss": [
      "Home village",
      "Le village natal"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "5-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kuphika",
+    "gloss": [
+     "To cook",
+     "Cuisiner"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ndili ndi njala!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Nsima",
+    "gloss": [
+     "Maize porridge",
+     "Bouillie de maïs"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Chakudya cham'mawa",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Pa tebulo",
+    "gloss": [
+     "On the table",
+     "Sur la table"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Nsima",
+    "gloss": [
+     "Maize porridge",
+     "Bouillie de maïs"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndatopa",
+    "gloss": [
+     "I am tired",
+     "Je suis fatigué"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "5-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Dzuka",
+    "gloss": [
+     "Wake up",
+     "Réveille-toi"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kusamba",
+    "gloss": [
+     "To wash, bathe",
+     "Se laver"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mwadya?",
+    "gloss": [
+     "Have you eaten?",
+     "Avez-vous mangé ?"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Gonani bwino",
+    "gloss": [
+     "Sleep well",
+     "Dormez bien"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Nyali",
+    "gloss": [
+     "Lamp, light",
+     "Lampe, lumière"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ndabwera kunyumba",
+    "gloss": [
+     "I am back home",
+     "Je suis rentré"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Usiku",
+    "gloss": [
+     "Night",
+     "Nuit"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "5-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Nyumba",
+    "gloss": [
+     "House",
+     "Maison"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mpando",
+    "gloss": [
+     "Chair",
+     "Chaise"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mphatso",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Mphaka",
+    "gloss": [
+     "Cat",
+     "Chat"
+    ],
+    "help": [
+     "Mphatso needs your help",
+     "Mphatso a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ili kuti?",
+    "gloss": [
+     "Where is it?",
+     "Où est-ce ?"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Ili pansi pa mpando",
+    "gloss": [
+     "It is under the chair",
+     "C'est sous la chaise"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ili mu dengu",
+    "gloss": [
+     "It is in the basket",
+     "C'est dans le panier"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Patsogolo",
+    "gloss": [
+     "In front",
+     "Devant"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "6-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ufulu",
+    "gloss": [
+     "Independence, freedom",
+     "Indépendance, liberté"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Mphatso",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Gule wamkulu",
+    "gloss": [
+     "The great dance",
+     "La grande danse"
+    ],
+    "help": [
+     "Mphatso needs your help",
+     "Mphatso a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Phwando labwino!",
+    "gloss": [
+     "Happy festival",
+     "Bonne fête"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Nsima ndi nyama",
+    "gloss": [
+     "Nsima with meat",
+     "Nsima avec de la viande"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Tiombe m'manja",
+    "gloss": [
+     "Let's clap",
+     "Applaudissons"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Phwando labwino!",
+    "gloss": [
+     "Happy festival",
+     "Bonne fête"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Mzere",
+    "gloss": [
+     "Line, row (of a parade)",
+     "Rang, file (du défilé)"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "6-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Kondwani",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kondwani",
+    "gloss": [
+     "Be glad (a name)",
+     "Réjouissez-vous (un prénom)"
+    ],
+    "help": [
+     "Kondwani needs your help",
+     "Kondwani a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mkulu",
+    "gloss": [
+     "Older sibling",
+     "Aîné(e)"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kupatsa dzina",
+    "gloss": [
+     "To give a name",
+     "Donner un nom"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Achibale anga",
+    "gloss": [
+     "My relatives",
+     "Mes proches"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Mapasa",
+    "gloss": [
+     "Twins",
+     "Jumeaux"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Mfunda",
+    "gloss": [
+     "Clan name",
+     "Nom de clan"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yamikani",
+    "gloss": [
+     "Give thanks, praise (a name)",
+     "Rendez grâce (un prénom)"
+    ],
+    "help": [
+     "Pass Agogo Banda's test",
+     "Réussis l'épreuve de Agogo Banda"
+    ]
+   }
+  ],
+  "6-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Padangokhala!",
+    "gloss": [
+     "Once upon a time",
+     "Il était une fois"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Chilala",
+    "gloss": [
+     "Drought",
+     "Sécheresse"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Chikondi",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Phunziro",
+    "gloss": [
+     "Lesson, moral",
+     "Leçon, morale"
+    ],
+    "help": [
+     "Chikondi needs your help",
+     "Chikondi a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Nthano yatha!",
+    "gloss": [
+     "The tale is finished",
+     "Le conte est fini"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Bokosi",
+    "sprite": "items/akpati",
+    "line": "Tili tonse",
+    "gloss": [
+     "The listeners' reply (we are all here)",
+     "La réponse du public (nous sommes tous là)"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndi yabwino",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Agogo Banda needs your help",
+     "Agogo Banda a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Agogo Banda",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ndi yabwino",
+    "gloss": [
+     "It is good",
+     "C'est bien"
     ],
     "help": [
      "Pass Agogo Banda's test",

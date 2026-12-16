@@ -5,7 +5,7 @@ import { IGBO_WORDS as IGBO_IG } from '../../data/igboWords';
 import { wordsOf } from '../../data/langWords';
 
 /** The word album's name in each language (native review). */
-export const ALBUM_NAME: Record<string, string> = { igbo: 'Akwụkwọ Okwu', yoruba: 'Ìwé Ọ̀rọ̀', hausa: 'Littafin Kalmomi', swahili: 'Kitabu cha Maneno', zulu: 'Incwadi Yamagama', twi: 'Nsɛmfua Nwoma', lingala: 'Buku ya Maloba', shona: 'Bhuku reMashoko', chichewa: 'Buku la Mawu' };
+export const ALBUM_NAME: Record<string, string> = { igbo: 'Akwụkwọ Okwu', yoruba: 'Ìwé Ọ̀rọ̀', hausa: 'Littafin Kalmomi', swahili: 'Kitabu cha Maneno', zulu: 'Incwadi Yamagama', twi: 'Nsɛmfua Nwoma', lingala: 'Buku ya Maloba', shona: 'Bhuku reMashoko', chichewa: 'Buku la Mawu', wolof: 'Téereb Baat' };
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
 import { claimQuest, QUEST_TEXT, stars, useGame } from './gameState';

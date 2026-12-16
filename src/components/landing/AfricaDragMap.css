@@ -322,3 +322,25 @@
   .adm--card .adm-zoom { opacity: 0; pointer-events: none; }
   .adm-zoom { transition: opacity 0.2s ease; }
 }
+
+/* ── Names / Flags switch (12/15): flags painted inside each country in the countries view ── */
+.adm-flags { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; transition: opacity 0.3s ease; }
+.adm-flags--off { opacity: 0; }
+.adm-flag-edge { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: round; }
+.adm-flip {
+  position: absolute; left: 50%; top: 14px; transform: translateX(-50%); z-index: 3;
+  display: flex; padding: 4px; gap: 4px; border-radius: 999px; background: #fff;
+  box-shadow: 0 4px 0 #e0218a, 0 8px 18px rgba(80, 10, 50, 0.2);
+}
+.adm-flip button {
+  min-width: 76px; min-height: 40px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent;
+  color: #d0187f; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+}
+.adm-flip button.on { background: #e0218a; color: #fff; }
+.adm--card .adm-flip { opacity: 0; pointer-events: none; }
+.adm-flip { transition: opacity 0.2s ease; }
+/* Phones: the switch sits bottom left, level with the zoom buttons, clear of the title */
+@media (max-width: 700px) {
+  .adm-flip { left: 12px; top: auto; bottom: 64px; transform: none; }
+  .adm-flip button { min-width: 64px; min-height: 44px; padding: 0 12px; font-size: 14px; }
+}

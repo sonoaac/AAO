@@ -9,6 +9,7 @@
 import { useEffect, useRef, useState } from 'react';
 import mapLayout from '@/features/world/art/africa.json';
 import { languages } from '@/data/languages';
+import { flagShapes } from './africaFlags';
 import './AfricaDragMap.css';
 
 interface Props {
@@ -63,6 +64,9 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const [picked, setPicked] = useState<string | null>(null);
   const [country, setCountry] = useState<string | null>(null);
   const [hint, setHint] = useState(true);
+  // Names / Flags switch (12/15): the countries view shows each country's flag instead of its name
+  const [flags, setFlags] = useState(() => localStorage.getItem('afroslang_map_flags') !== '0');   // flags by default (user 12/15)
+  const flipFlags = (on: boolean) => { setFlags(on); localStorage.setItem('afroslang_map_flags', on ? '1' : '0'); };
   const pos = useRef({ x: 0, y: 0 });
   const vel = useRef({ x: 0, y: 0 });
   const tapTimer = useRef(0);
@@ -328,6 +332,25 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
       >
         <div ref={layerRef} className="adm-layer" style={{ width: mapW, height: mapH }}>
           <img className="adm-img" src={LAYOUT.image} alt="" draggable={false} />
+          {flags && (
+            <svg className={`adm-flags${far ? '' : ' adm-flags--off'}`} viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                {Object.entries(LAYOUT.countries).map(([iso, c]) => <clipPath key={iso} id={`adm-cf-${iso}`}><path d={c.path} /></clipPath>)}
+              </defs>
+              {Object.entries(LAYOUT.countries).map(([iso, c]) => {
+                const [x0, y0, x1, y1] = c.box;
+                const k = Math.max((x1 - x0) / 30, ((y1 - y0) * ASPECT) / 20);          // cover the country's box, flag kept 3:2
+                const sx = k * 1000, sy = (k * 1000) / ASPECT;
+                const tx = ((x0 + x1) / 2) * 1000 - 15 * sx, ty = ((y0 + y1) / 2) * 1000 - 10 * sy;
+                return (
+                  <g key={iso} clipPath={`url(#adm-cf-${iso})`}>
+                    <g transform={`translate(${tx} ${ty}) scale(${sx} ${sy})`}>{flagShapes(iso)}</g>
+                  </g>
+                );
+              })}
+              {Object.entries(LAYOUT.countries).map(([iso, c]) => <path key={`b-${iso}`} d={c.path} className="adm-flag-edge" vectorEffect="non-scaling-stroke" />)}
+            </svg>
+          )}
           <svg className="adm-countries" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
             {Object.entries(LAYOUT.countries).map(([iso, c]) => (
               <path
@@ -339,7 +362,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
               />
             ))}
           </svg>
-          {far && Object.entries(LAYOUT.countries).map(([iso, c]) => (
+          {far && !flags && Object.entries(LAYOUT.countries).map(([iso, c]) => (
             c.size < labelMin || iso === 'ABV' ? null : (
               <span
                 key={`n-${iso}`}
@@ -381,6 +404,10 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         <button className="adm-back" onClick={showAll}>← All of Africa</button>
       )}
 
+      <div className="adm-flip" role="group" aria-label="Map look">
+        <button className={flags ? '' : 'on'} aria-pressed={!flags} onClick={() => flipFlags(false)}>Names</button>
+        <button className={flags ? 'on' : ''} aria-pressed={flags} onClick={() => flipFlags(true)}>Flags</button>
+      </div>
       <div className="adm-zoom" role="group" aria-label="Zoom">
         <button onClick={() => zoomBy(1.5)} disabled={atMax} aria-label="Zoom in">+</button>
         <button onClick={() => zoomBy(1 / 1.5)} disabled={atMin} aria-label="Zoom out">−</button>

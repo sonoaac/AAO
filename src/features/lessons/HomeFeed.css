@@ -223,8 +223,8 @@
 }
 
 .lp-topbar-logo {
-  width: 32px;
-  height: 32px;
+  width: auto;
+  height: 50px;
   object-fit: contain;
 }
 

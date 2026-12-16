@@ -16,6 +16,7 @@ import { twiLessons } from '../src/data/lessons/twi';
 import { lingalaLessons } from '../src/data/lessons/lingala';
 import { shonaLessons } from '../src/data/lessons/shona';
 import { chichewaLessons } from '../src/data/lessons/chichewa';
+import { wolofLessons } from '../src/data/lessons/wolof';
 import { wordsOf, type LangWords } from '../src/data/langWords';
 import { normalizeAnswer } from '../src/utils/answerCheck';
 import type { Exercise } from '../src/types';
@@ -31,6 +32,7 @@ const COURSES: [string, { id: string; exercises: Exercise[] }[]][] = [
   ['lingala', (lingalaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^ln-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['shona', (shonaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^sn-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
   ['chichewa', (chichewaLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^ny-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
+  ['wolof', (wolofLessons as { id: string; exercises: Exercise[] }[]).filter(l => /^wo-(lesson-\d|s1[bc]-|k\d)/.test(l.id))],
 ];
 type Level = 'ERROR' | 'WARN';
 const found: { level: Level; check: string; where: string; msg: string }[] = [];

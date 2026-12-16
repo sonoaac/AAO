@@ -337,7 +337,7 @@ export function LearningPath({
             {logoError ? (
               <span style={{ fontSize:'1.2rem' }}>🐦</span>
             ) : (
-              <img className="lp-topbar-logo" src="/Afroslang.png" alt="" onError={() => setLogoError(true)} />
+              <img className="lp-topbar-logo" src="/logo_glass.webp" alt="" onError={() => setLogoError(true)} />
             )}
             <div className="lp-topbar-lang">
               {currentLanguage?.flags?.[0] && <FlagIcon country={currentLanguage.flags[0]} size="sm" />}

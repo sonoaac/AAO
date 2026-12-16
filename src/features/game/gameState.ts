@@ -243,6 +243,15 @@ export const TITLES: Record<string, [string, string, string]> = {   // id: Igbo,
   ny_mwanawamsika: ['Mwana wa msika', 'Child of the market', 'Enfant du marché'],
   ny_wophika: ['Wophika', 'Cook', 'Cuisinier'],
   ny_katswiri: ['Katswiri wa Chichewa', 'Chichewa expert', 'Expert du chichewa'],
+  // Wolof (notes/wolof-plan.md; native review)
+  wo_gan: ['Gan', 'Guest', 'Invité'],
+  wo_doomugox: ['Doomu gox', 'Child of the neighbourhood', 'Enfant du quartier'],
+  wo_doomjubaax: ['Doom ju baax', 'Good child', 'Bon enfant'],
+  wo_ndongo: ['Ndongo', 'Pupil', 'Élève'],
+  wo_jaaykat: ['Jaaykat', 'Seller', 'Vendeur'],
+  wo_doomumarse: ['Doomu marse', 'Child of the market', 'Enfant du marché'],
+  wo_toggkat: ['Toggkat', 'Cook', 'Cuisinier'],
+  wo_xaran: ['Xarañ ci Wolof', 'Wolof expert', 'Expert du wolof'],
 };
 /** What the elder says when giving the title (shown on the lesson-complete screen). */
 export const TITLE_LINE: Record<string, [string, string, string]> = {
@@ -309,6 +318,13 @@ export const TITLE_LINE: Record<string, [string, string, string]> = {
   ny_mwanawamsika: ['Ndinu mwana wa msika!', 'You are a child of the market!', 'Tu es un enfant du marché !'],
   ny_wophika: ['Ndinu wophika!', 'You are a cook!', 'Tu es cuisinier !'],
   ny_katswiri: ['Tsopano ndinu katswiri wa Chichewa!', 'Now you are a Chichewa expert!', 'Te voilà expert du chichewa !'],
+  wo_doomugox: ['Léegi doomu gox nga!', 'Now you are a child of the neighbourhood!', 'Te voilà enfant du quartier !'],
+  wo_doomjubaax: ['Doom ju baax nga!', 'You are a good child!', 'Tu es un bon enfant !'],
+  wo_ndongo: ['Ndongo ju baax nga!', 'You are a good pupil!', 'Tu es un bon élève !'],
+  wo_jaaykat: ['Jaaykat nga!', 'You are a seller!', 'Tu es vendeur !'],
+  wo_doomumarse: ['Doomu marse nga!', 'You are a child of the market!', 'Tu es un enfant du marché !'],
+  wo_toggkat: ['Toggkat nga!', 'You are a cook!', 'Tu es cuisinier !'],
+  wo_xaran: ['Léegi xarañ nga ci wolof!', 'Now you are a Wolof expert!', 'Te voilà expert du wolof !'],
 };
 /** Each language's titles, lowest first (index 0 = the title everyone starts with). */
 const LADDERS: Record<string, string[]> = {
@@ -318,6 +334,7 @@ const LADDERS: Record<string, string[]> = {
   zulu: ['zu_isivakashi', 'zu_ilungu', 'zu_onenhlonipho', 'zu_umfundi', 'zu_umthengisi', 'zu_umthengi', 'zu_umpheki', 'zu_ingcweti'],
   twi: ['tw_ohoho', 'tw_kuromba', 'tw_onipapa', 'tw_sukuuni', 'tw_odwadini', 'tw_kejetiaba', 'tw_aduannoafo', 'tw_nimdefo'],
   chichewa: ['ny_mlendo', 'ny_mwanawamudzi', 'ny_mwanawabwino', 'ny_wophunzira', 'ny_wogulitsa', 'ny_mwanawamsika', 'ny_wophika', 'ny_katswiri'],
+  wolof: ['wo_gan', 'wo_doomugox', 'wo_doomjubaax', 'wo_ndongo', 'wo_jaaykat', 'wo_doomumarse', 'wo_toggkat', 'wo_xaran'],
   shona: ['sn_muenzi', 'sn_mwanawemusha', 'sn_mwanaakanaka', 'sn_mudzidzi', 'sn_mutengesi', 'sn_mwanawemusika', 'sn_mubiki', 'sn_nyanzvi'],
   lingala: ['ln_mopaya', 'ln_mwanamboka', 'ln_mwanamalamu', 'ln_moyekoli', 'ln_moteki', 'ln_mwanazando', 'ln_molambi', 'ln_nkolo'],
   swahili: ['sw_mgeni', 'sw_mwenyeji', 'sw_mwenyeadabu', 'sw_mwanafunzi', 'sw_mfanyabiashara', 'sw_mwenyejisoko', 'sw_mpishi', 'sw_bingwa'],
@@ -335,6 +352,7 @@ const LESSON_TITLES: Record<string, Record<string, string>> = {
   zulu: { 'zu-lesson-7': 'zu_ilungu', 'zu-k2a-7': 'zu_onenhlonipho', 'zu-k3a-7': 'zu_umfundi', 'zu-k4a-7': 'zu_umthengisi', 'zu-k5a-7': 'zu_umthengi', 'zu-k6a-7': 'zu_umpheki', 'zu-k7a-7': 'zu_ingcweti' },
   twi: { 'tw-lesson-7': 'tw_kuromba', 'tw-k2a-7': 'tw_onipapa', 'tw-k3a-7': 'tw_sukuuni', 'tw-k4a-7': 'tw_odwadini', 'tw-k5a-7': 'tw_kejetiaba', 'tw-k6a-7': 'tw_aduannoafo', 'tw-k7a-7': 'tw_nimdefo' },
   chichewa: { 'ny-lesson-7': 'ny_mwanawamudzi', 'ny-k2a-7': 'ny_mwanawabwino', 'ny-k3a-7': 'ny_wophunzira', 'ny-k4a-7': 'ny_wogulitsa', 'ny-k5a-7': 'ny_mwanawamsika', 'ny-k6a-7': 'ny_wophika', 'ny-k7a-7': 'ny_katswiri' },
+  wolof: { 'wo-lesson-7': 'wo_doomugox', 'wo-k2a-7': 'wo_doomjubaax', 'wo-k3a-7': 'wo_ndongo', 'wo-k4a-7': 'wo_jaaykat', 'wo-k5a-7': 'wo_doomumarse', 'wo-k6a-7': 'wo_toggkat', 'wo-k7a-7': 'wo_xaran' },
   shona: { 'sn-lesson-7': 'sn_mwanawemusha', 'sn-k2a-7': 'sn_mwanaakanaka', 'sn-k3a-7': 'sn_mudzidzi', 'sn-k4a-7': 'sn_mutengesi', 'sn-k5a-7': 'sn_mwanawemusika', 'sn-k6a-7': 'sn_mubiki', 'sn-k7a-7': 'sn_nyanzvi' },
   lingala: { 'ln-lesson-7': 'ln_mwanamboka', 'ln-k2a-7': 'ln_mwanamalamu', 'ln-k3a-7': 'ln_moyekoli', 'ln-k4a-7': 'ln_moteki', 'ln-k5a-7': 'ln_mwanazando', 'ln-k6a-7': 'ln_molambi', 'ln-k7a-7': 'ln_nkolo' },
   swahili: { 'sw-lesson-7': 'sw_mwenyeji', 'sw-k2a-7': 'sw_mwenyeadabu', 'sw-k3a-7': 'sw_mwanafunzi', 'sw-k4a-7': 'sw_mfanyabiashara', 'sw-k5a-7': 'sw_mwenyejisoko', 'sw-k6a-7': 'sw_mpishi', 'sw-k7a-7': 'sw_bingwa' },

@@ -26,8 +26,9 @@
 }
 .lp-logo {
   display: block;
-  width: 48px;
-  height: 48px;
+  width: auto;
+  height: 76px;
+  margin: -10px 0;   /* taller than the header row without making the header taller */
   object-fit: contain;
 }
 .lp-brand {
@@ -40,10 +41,34 @@
   paint-order: stroke fill;
   text-shadow: 1px 1px 0 #000, 2px 2px 0 #111, 3px 3px 0 #222;
 }
-.lp-brand em {
+/* Lockup (12/15): "54" leans on the glass, tucked behind its right edge; "LING" sits lower and to the right,
+   starting under the end of the 54, not straight under it. */
+.lp-header-left { position: relative; }
+.lp-logo { position: relative; z-index: 2; }
+.lp-brand {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  width: 3.9em;
+  height: 1.75em;
+  margin-left: -0.26em;            /* the 54 goes in behind the glass */
+  line-height: 1;
+}
+.lp-brand-54 {
+  position: absolute;
+  left: 0;
+  top: 0.14em;
+  font-size: 1.12em;
+  transform: rotate(-14deg);       /* leaning back on the glass */
+  transform-origin: 0% 100%;
+}
+.lp-brand-ling {
+  position: absolute;
+  left: 0.98em;                    /* starts under the 4, not under the 5 */
+  top: 0.86em;
   font-style: normal;
-  margin-left: 2px;
   color: #b00020;
+  transform: rotate(-3deg);
 }
 .lp-btn-header-cta {
   min-height: 44px;
@@ -64,7 +89,7 @@
 
 @media (max-width: 480px) {
   .lp-header { padding: 10px 12px; }
-  .lp-logo { width: 40px; height: 40px; }
+  .lp-logo { width: auto; height: 62px; margin: -8px 0; }
   .lp-brand { font-size: 1.5rem; -webkit-text-stroke-width: 2px; }
   .lp-btn-header-cta { padding: 8px 14px; font-size: 0.85rem; }
 }
