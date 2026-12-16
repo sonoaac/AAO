@@ -24192,6 +24192,7933 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-3
+  // >>> stage-4 (art/lessons/wolof_stage4.py)
+  {
+    "id": "wo-k4a-1",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Baay Samba's shop: what is for sale",
+    "titleFr": "La boutique de Baay Samba : ce qui est à vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Su la neexee, may ma saabu.\"",
+        "questionFr": "Fais ce que demande Awa : « Su la neexee, may ma saabu. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "\"Saabu\" = soap.",
+        "explainFr": "« Saabu » = savon.",
+        "act": {
+          "scene": "shop",
+          "line": "Su la neexee, may ma saabu.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Saabu\" mean?",
+        "questionFr": "Que veut dire « Saabu » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Egg, eggs",
+          "Soap",
+          "Bread",
+          "Seller"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Œuf, œufs",
+          "Savon",
+          "Pain",
+          "Vendeur"
+        ],
+        "explain": "\"Saabu\" = Soap.",
+        "explainFr": "« Saabu » = Savon."
+      },
+      {
+        "id": "wo-k4a1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mburu\" mean?",
+        "questionFr": "Que veut dire « Mburu » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"Mburu\" = bread: in Dakar, the long baguette eaten every morning.",
+        "explainFr": "« Mburu » = pain : à Dakar, la baguette de chaque matin."
+      },
+      {
+        "id": "wo-k4a1-q4",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mburu.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mburu. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Mburu\" = bread.",
+        "explainFr": "« Mburu » = pain.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma mburu.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Nen\" mean?",
+        "questionFr": "Que veut dire « Nen » ?",
+        "correctAnswer": "Egg, eggs",
+        "options": [
+          "Egg, eggs",
+          "Seller",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Œuf, œufs",
+        "optionsFr": [
+          "Œuf, œufs",
+          "Vendeur",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Nen\" = egg; \"nen yi\" = the eggs.",
+        "explainFr": "« Nen » = œuf ; « nen yi » = les œufs."
+      },
+      {
+        "id": "wo-k4a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Diw\" mean?",
+        "questionFr": "Que veut dire « Diw » ?",
+        "correctAnswer": "Oil",
+        "options": [
+          "Rice",
+          "Oil",
+          "Sugar",
+          "Bread"
+        ],
+        "correctAnswerFr": "Huile",
+        "optionsFr": [
+          "Riz",
+          "Huile",
+          "Sucre",
+          "Pain"
+        ],
+        "explain": "\"Diw\" = Oil.",
+        "explainFr": "« Diw » = Huile."
+      },
+      {
+        "id": "wo-k4a1-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Bëgg naa nen yi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Bëgg naa nen yi. »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Nen yi\" = the eggs.",
+        "explainFr": "« Nen yi » = les œufs.",
+        "act": {
+          "scene": "shop",
+          "line": "Bëgg naa nen yi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ceeb\" mean?",
+        "questionFr": "Que veut dire « Ceeb » ?",
+        "correctAnswer": "Rice",
+        "options": [
+          "Rice",
+          "Sugar",
+          "Seller",
+          "Bread"
+        ],
+        "correctAnswerFr": "Riz",
+        "optionsFr": [
+          "Riz",
+          "Sucre",
+          "Vendeur",
+          "Pain"
+        ],
+        "explain": "\"Ceeb\" = rice: the heart of ceebu jën, the national dish.",
+        "explainFr": "« Ceeb » = riz : le cœur du ceebu jën, le plat national."
+      },
+      {
+        "id": "wo-k4a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Suukar\" mean?",
+        "questionFr": "Que veut dire « Suukar » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Soap",
+          "Rice",
+          "Sugar",
+          "Egg, eggs"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Savon",
+          "Riz",
+          "Sucre",
+          "Œuf, œufs"
+        ],
+        "explain": "\"Suukar\" = Sugar.",
+        "explainFr": "« Suukar » = Sucre."
+      },
+      {
+        "id": "wo-k4a1-q10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma diw bi, sama doom.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma diw bi, sama doom. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Diw\" = oil.",
+        "explainFr": "« Diw » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma diw bi, sama doom.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a1-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jaaykat\" mean?",
+        "questionFr": "Que veut dire « Jaaykat » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Seller",
+          "Rice",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Vendeur",
+          "Riz",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Jaaykat\" = seller: jaay = sell, -kat = the one who does it.",
+        "explainFr": "« Jaaykat » = vendeur : jaay = vendre, -kat = celui qui le fait."
+      },
+      {
+        "id": "wo-k4a1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Wolof?",
+        "questionFr": "Comment dit-on « Huile » en wolof ?",
+        "correctAnswer": "Diw",
+        "options": [
+          "Ceeb",
+          "Nen",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Diw\" = Oil.",
+        "explainFr": "« Diw » = Huile."
+      },
+      {
+        "id": "wo-k4a1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Am nga ceeb? May ma ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Am nga ceeb? May ma ko. »",
+        "correctAnswer": "Give the rice",
+        "options": [
+          "Give the bread",
+          "Give the oil",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le riz",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne l'huile",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Am nga ceeb?\" = do you have rice? \"May ma ko\" = give it to me.",
+        "explainFr": "« Am nga ceeb ? » = tu as du riz ? « May ma ko » = donne-le-moi.",
+        "act": {
+          "scene": "shop",
+          "line": "Am nga ceeb? May ma ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Soap\" in Wolof?",
+        "questionFr": "Comment dit-on « Savon » en wolof ?",
+        "correctAnswer": "Saabu",
+        "options": [
+          "Saabu",
+          "Suukar",
+          "Ceeb",
+          "Mburu"
+        ],
+        "explain": "\"Saabu\" = Soap.",
+        "explainFr": "« Saabu » = Savon."
+      },
+      {
+        "id": "wo-k4a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Wolof?",
+        "questionFr": "Comment dit-on « Sucre » en wolof ?",
+        "correctAnswer": "Suukar",
+        "options": [
+          "Nen",
+          "Saabu",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Suukar\" = Sugar.",
+        "explainFr": "« Suukar » = Sucre."
+      },
+      {
+        "id": "wo-k4a1-q16",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma suukar tuuti.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma suukar tuuti. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Suukar\" = sugar, \"tuuti\" = a little.",
+        "explainFr": "« Suukar » = sucre, « tuuti » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma suukar tuuti.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg, eggs\" in Wolof?",
+        "questionFr": "Comment dit-on « Œuf, œufs » en wolof ?",
+        "correctAnswer": "Nen",
+        "options": [
+          "Nen",
+          "Jaaykat",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Nen\" = egg; \"nen yi\" = the eggs.",
+        "explainFr": "« Nen » = œuf ; « nen yi » = les œufs."
+      },
+      {
+        "id": "wo-k4a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Wolof?",
+        "questionFr": "Comment dit-on « Pain » en wolof ?",
+        "correctAnswer": "Mburu",
+        "options": [
+          "Diw",
+          "Ceeb",
+          "Nen",
+          "Mburu"
+        ],
+        "explain": "\"Mburu\" = bread: in Dakar, the long baguette eaten every morning.",
+        "explainFr": "« Mburu » = pain : à Dakar, la baguette de chaque matin."
+      },
+      {
+        "id": "wo-k4a1-q19",
+        "type": "multiple-choice",
+        "question": "Baay Samba says \"Jaaykat bu baax nga!\" What are you?",
+        "questionFr": "Baay Samba dit « Jaaykat bu baax nga ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "wo-k4a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice\" in Wolof?",
+        "questionFr": "Comment dit-on « Riz » en wolof ?",
+        "correctAnswer": "Ceeb",
+        "options": [
+          "Saabu",
+          "Nen",
+          "Ceeb",
+          "Mburu"
+        ],
+        "explain": "\"Ceeb\" = rice: the heart of ceebu jën, the national dish.",
+        "explainFr": "« Ceeb » = riz : le cœur du ceebu jën, le plat national."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-2",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Xonq, weex, ñuul: colours",
+    "titleFr": "Xonq, weex, ñuul : les couleurs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma kaas bu xonq bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma kaas bu xonq bi. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kaas bu xonq\" = the red glass: the colour comes after.",
+        "explainFr": "« Kaas bu xonq » = le verre rouge : la couleur vient après.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma kaas bu xonq bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Xonq\" mean?",
+        "questionFr": "Que veut dire « Xonq » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Black",
+          "Red",
+          "Yellow",
+          "Green"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Noir",
+          "Rouge",
+          "Jaune",
+          "Vert"
+        ],
+        "explain": "The colour comes after the thing with \"bu\": \"kaas bu xonq\" = a red glass.",
+        "explainFr": "La couleur vient après la chose avec « bu » : « kaas bu xonq » = un verre rouge."
+      },
+      {
+        "id": "wo-k4a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Weex\" mean?",
+        "questionFr": "Que veut dire « Weex » ?",
+        "correctAnswer": "White",
+        "options": [
+          "Red",
+          "Green",
+          "Glass, cup",
+          "White"
+        ],
+        "correctAnswerFr": "Blanc",
+        "optionsFr": [
+          "Rouge",
+          "Vert",
+          "Verre, tasse",
+          "Blanc"
+        ],
+        "explain": "\"Weex\" = White.",
+        "explainFr": "« Weex » = Blanc."
+      },
+      {
+        "id": "wo-k4a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Bëgg naa kaas bu weex bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Bëgg naa kaas bu weex bi. »",
+        "correctAnswer": "Give the white cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse blanche",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Weex\" = white.",
+        "explainFr": "« Weex » = blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Bëgg naa kaas bu weex bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ñuul\" mean?",
+        "questionFr": "Que veut dire « Ñuul » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Glass, cup",
+          "Green",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"Ñuul\" = Black.",
+        "explainFr": "« Ñuul » = Noir."
+      },
+      {
+        "id": "wo-k4a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mboq\" mean?",
+        "questionFr": "Que veut dire « Mboq » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "White",
+          "Red",
+          "Black",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Blanc",
+          "Rouge",
+          "Noir",
+          "Jaune"
+        ],
+        "explain": "\"Mboq\" = maize, and its colour: yellow.",
+        "explainFr": "« Mboq » = maïs, et sa couleur : jaune."
+      },
+      {
+        "id": "wo-k4a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Kaas bu ñuul bi, su la neexee.\"",
+        "questionFr": "Fais ce que demande Moodu : « Kaas bu ñuul bi, su la neexee. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Ñuul\" = black.",
+        "explainFr": "« Ñuul » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bu ñuul bi, su la neexee.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Wert\" mean?",
+        "questionFr": "Que veut dire « Wert » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Glass, cup",
+          "Green",
+          "Black",
+          "Red"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert",
+          "Noir",
+          "Rouge"
+        ],
+        "explain": "\"Wert\" = Green.",
+        "explainFr": "« Wert » = Vert."
+      },
+      {
+        "id": "wo-k4a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Kaas\" mean?",
+        "questionFr": "Que veut dire « Kaas » ?",
+        "correctAnswer": "Glass, cup",
+        "options": [
+          "White",
+          "Red",
+          "Glass, cup",
+          "Black"
+        ],
+        "correctAnswerFr": "Verre, tasse",
+        "optionsFr": [
+          "Blanc",
+          "Rouge",
+          "Verre, tasse",
+          "Noir"
+        ],
+        "explain": "\"Kaas\" = Glass, cup.",
+        "explainFr": "« Kaas » = Verre, tasse."
+      },
+      {
+        "id": "wo-k4a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma kaas bu mboq bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma kaas bu mboq bi. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Mboq\" = yellow.",
+        "explainFr": "« Mboq » = jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma kaas bu mboq bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a2-q11",
+        "type": "type-answer",
+        "question": "Type \"White\" in Wolof",
+        "questionFr": "Écris « Blanc » en wolof",
+        "correctAnswer": "Weex",
+        "explain": "\"Weex\" = White.",
+        "explainFr": "« Weex » = Blanc."
+      },
+      {
+        "id": "wo-k4a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Wolof?",
+        "questionFr": "Comment dit-on « Verre, tasse » en wolof ?",
+        "correctAnswer": "Kaas",
+        "options": [
+          "Ñuul",
+          "Mboq",
+          "Kaas",
+          "Wert"
+        ],
+        "explain": "\"Kaas\" = Glass, cup.",
+        "explainFr": "« Kaas » = Verre, tasse."
+      },
+      {
+        "id": "wo-k4a2-q13",
+        "type": "multiple-choice",
+        "question": "Senegal's flag has green, yellow and red stripes and a green star. Which word is yellow?",
+        "questionFr": "Le drapeau du Sénégal a des bandes verte, jaune et rouge et une étoile verte. Quel mot veut dire jaune ?",
+        "correctAnswer": "Mboq",
+        "options": [
+          "Mboq",
+          "Xonq",
+          "Wert",
+          "Ñuul"
+        ],
+        "explain": "The green star sits on the yellow stripe in the middle.",
+        "explainFr": "L'étoile verte est posée sur la bande jaune du milieu."
+      },
+      {
+        "id": "wo-k4a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Black\" in Wolof?",
+        "questionFr": "Comment dit-on « Noir » en wolof ?",
+        "correctAnswer": "Ñuul",
+        "options": [
+          "Mboq",
+          "Ñuul",
+          "Wert",
+          "Kaas"
+        ],
+        "explain": "\"Ñuul\" = Black.",
+        "explainFr": "« Ñuul » = Noir."
+      },
+      {
+        "id": "wo-k4a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Wolof?",
+        "questionFr": "Comment dit-on « Vert » en wolof ?",
+        "correctAnswer": "Wert",
+        "options": [
+          "Weex",
+          "Mboq",
+          "Ñuul",
+          "Wert"
+        ],
+        "explain": "\"Wert\" = Green.",
+        "explainFr": "« Wert » = Vert."
+      },
+      {
+        "id": "wo-k4a2-q16",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Kaas bu xonq bi, du bu weex bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Kaas bu xonq bi, du bu weex bi. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Du\" = not: the red one, not the white one.",
+        "explainFr": "« Du » = pas : le rouge, pas le blanc.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bu xonq bi, du bu weex bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yellow\" in Wolof?",
+        "questionFr": "Comment dit-on « Jaune » en wolof ?",
+        "correctAnswer": "Mboq",
+        "options": [
+          "Kaas",
+          "Mboq",
+          "Ñuul",
+          "Weex"
+        ],
+        "explain": "\"Mboq\" = maize, and its colour: yellow.",
+        "explainFr": "« Mboq » = maïs, et sa couleur : jaune."
+      },
+      {
+        "id": "wo-k4a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Red\" in Wolof?",
+        "questionFr": "Comment dit-on « Rouge » en wolof ?",
+        "correctAnswer": "Xonq",
+        "options": [
+          "Kaas",
+          "Ñuul",
+          "Xonq",
+          "Wert"
+        ],
+        "explain": "The colour comes after the thing with \"bu\": \"kaas bu xonq\" = a red glass.",
+        "explainFr": "La couleur vient après la chose avec « bu » : « kaas bu xonq » = un verre rouge."
+      },
+      {
+        "id": "wo-k4a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Wolof?",
+        "questionFr": "Comment dit-on « Blanc » en wolof ?",
+        "correctAnswer": "Weex",
+        "options": [
+          "Mboq",
+          "Xonq",
+          "Weex",
+          "Kaas"
+        ],
+        "explain": "\"Weex\" = White.",
+        "explainFr": "« Weex » = Blanc."
+      },
+      {
+        "id": "wo-k4a2-q20",
+        "type": "type-answer",
+        "question": "Type \"Red\" in Wolof",
+        "questionFr": "Écris « Rouge » en wolof",
+        "correctAnswer": "Xonq",
+        "explain": "The colour comes after the thing with \"bu\": \"kaas bu xonq\" = a red glass.",
+        "explainFr": "La couleur vient après la chose avec « bu » : « kaas bu xonq » = un verre rouge."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-3",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Feyal: paying in francs",
+    "titleFr": "Feyal : payer en francs",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Dërëm\" mean?",
+        "questionFr": "Que veut dire « Dërëm » ?",
+        "correctAnswer": "Five francs (counting unit)",
+        "options": [
+          "Five francs (counting unit)",
+          "Forty",
+          "Fifty",
+          "Thirty"
+        ],
+        "correctAnswerFr": "Cinq francs",
+        "optionsFr": [
+          "Cinq francs",
+          "Quarante",
+          "Cinquante",
+          "Trente"
+        ],
+        "explain": "\"Dërëm\" = 5 francs: market prices are often said in dërëm, so \"fukki dërëm\" = 10 x 5 = 50 F. Here we pay in plain francs.",
+        "explainFr": "« Dërëm » = 5 francs : au marché on dit souvent les prix en dërëm, donc « fukki dërëm » = 10 x 5 = 50 F. Ici on paie en francs."
+      },
+      {
+        "id": "wo-k4a3-q2",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Ñaar fukk\" = twenty: two 10 F pieces.",
+        "explainFr": "« Ñaar fukk » = vingt : deux pièces de 10 F.",
+        "act": {
+          "scene": "shop",
+          "line": "Ñaar fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fanweer\" mean?",
+        "questionFr": "Que veut dire « Fanweer » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay",
+          "Thirty",
+          "Fifty",
+          "Five francs (counting unit)"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Paie",
+          "Trente",
+          "Cinquante",
+          "Cinq francs"
+        ],
+        "explain": "\"Fanweer\" = Thirty.",
+        "explainFr": "« Fanweer » = Trente."
+      },
+      {
+        "id": "wo-k4a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ñeent fukk\" mean?",
+        "questionFr": "Que veut dire « Ñeent fukk » ?",
+        "correctAnswer": "Forty",
+        "options": [
+          "Change (money back)",
+          "Thirty",
+          "Pay",
+          "Forty"
+        ],
+        "correctAnswerFr": "Quarante",
+        "optionsFr": [
+          "La monnaie",
+          "Trente",
+          "Paie",
+          "Quarante"
+        ],
+        "explain": "\"Ñeent fukk\" = four tens: forty.",
+        "explainFr": "« Ñeent fukk » = quatre dizaines : quarante."
+      },
+      {
+        "id": "wo-k4a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom fukk\" mean?",
+        "questionFr": "Que veut dire « Juróom fukk » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Five francs (counting unit)",
+          "Change (money back)",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinq francs",
+          "La monnaie",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Juróom fukk\" = Fifty.",
+        "explainFr": "« Juróom fukk » = Cinquante."
+      },
+      {
+        "id": "wo-k4a3-q6",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Feyal fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Feyal fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Fanweer\" = thirty.",
+        "explainFr": "« Fanweer » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Feyal fanweer.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Feyal\" mean?",
+        "questionFr": "Que veut dire « Feyal » ?",
+        "correctAnswer": "Pay",
+        "options": [
+          "Pay",
+          "Change (money back)",
+          "Fifty",
+          "Five francs (counting unit)"
+        ],
+        "correctAnswerFr": "Paie",
+        "optionsFr": [
+          "Paie",
+          "La monnaie",
+          "Cinquante",
+          "Cinq francs"
+        ],
+        "explain": "\"Feyal\" = Pay.",
+        "explainFr": "« Feyal » = Paie."
+      },
+      {
+        "id": "wo-k4a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Weccit\" mean?",
+        "questionFr": "Que veut dire « Weccit » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Fifty",
+          "Pay",
+          "Forty",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "La monnaie",
+        "optionsFr": [
+          "Cinquante",
+          "Paie",
+          "Quarante",
+          "La monnaie"
+        ],
+        "explain": "\"Weccit\" = Change (money back).",
+        "explainFr": "« Weccit » = La monnaie."
+      },
+      {
+        "id": "wo-k4a3-q9",
+        "type": "type-answer",
+        "question": "Type \"Five francs (counting unit)\" in Wolof",
+        "questionFr": "Écris « Cinq francs » en wolof",
+        "correctAnswer": "Dërëm",
+        "explain": "\"Dërëm\" = 5 francs: market prices are often said in dërëm, so \"fukki dërëm\" = 10 x 5 = 50 F. Here we pay in plain francs.",
+        "explainFr": "« Dërëm » = 5 francs : au marché on dit souvent les prix en dërëm, donc « fukki dërëm » = 10 x 5 = 50 F. Ici on paie en francs."
+      },
+      {
+        "id": "wo-k4a3-q10",
+        "type": "multiple-choice",
+        "question": "Moodu brought things for the shop and says: \"Lépp, ñeent fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Moodu a livré la boutique et dit : « Lépp, ñeent fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "\"Lépp\" = everything, all together: forty.",
+        "explainFr": "« Lépp » = tout : quarante.",
+        "act": {
+          "scene": "shop",
+          "line": "Lépp, ñeent fukk.",
+          "npc": "ugo",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Wolof?",
+        "questionFr": "Comment dit-on « Paie » en wolof ?",
+        "correctAnswer": "Feyal",
+        "options": [
+          "Weccit",
+          "Feyal",
+          "Dërëm",
+          "Fanweer"
+        ],
+        "explain": "\"Feyal\" = Pay.",
+        "explainFr": "« Feyal » = Paie."
+      },
+      {
+        "id": "wo-k4a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirty\" in Wolof?",
+        "questionFr": "Comment dit-on « Trente » en wolof ?",
+        "correctAnswer": "Fanweer",
+        "options": [
+          "Dërëm",
+          "Ñeent fukk",
+          "Fanweer",
+          "Feyal"
+        ],
+        "explain": "\"Fanweer\" = Thirty.",
+        "explainFr": "« Fanweer » = Trente."
+      },
+      {
+        "id": "wo-k4a3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Wolof?",
+        "questionFr": "Comment dit-on « Quarante » en wolof ?",
+        "correctAnswer": "Ñeent fukk",
+        "options": [
+          "Dërëm",
+          "Feyal",
+          "Ñeent fukk",
+          "Juróom fukk"
+        ],
+        "explain": "\"Ñeent fukk\" = four tens: forty.",
+        "explainFr": "« Ñeent fukk » = quatre dizaines : quarante."
+      },
+      {
+        "id": "wo-k4a3-q14",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Juróom fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Juróom fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "50",
+        "options": [
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "explain": "\"Juróom fukk\" = five tens: fifty.",
+        "explainFr": "« Juróom fukk » = cinq dizaines : cinquante.",
+        "act": {
+          "scene": "shop",
+          "line": "Juróom fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Wolof?",
+        "questionFr": "Comment dit-on « La monnaie » en wolof ?",
+        "correctAnswer": "Weccit",
+        "options": [
+          "Feyal",
+          "Ñeent fukk",
+          "Dërëm",
+          "Weccit"
+        ],
+        "explain": "\"Weccit\" = Change (money back).",
+        "explainFr": "« Weccit » = La monnaie."
+      },
+      {
+        "id": "wo-k4a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Five francs (counting unit)\" in Wolof?",
+        "questionFr": "Comment dit-on « Cinq francs » en wolof ?",
+        "correctAnswer": "Dërëm",
+        "options": [
+          "Dërëm",
+          "Weccit",
+          "Feyal",
+          "Fanweer"
+        ],
+        "explain": "\"Dërëm\" = 5 francs: market prices are often said in dërëm, so \"fukki dërëm\" = 10 x 5 = 50 F. Here we pay in plain francs.",
+        "explainFr": "« Dërëm » = 5 francs : au marché on dit souvent les prix en dërëm, donc « fukki dërëm » = 10 x 5 = 50 F. Ici on paie en francs."
+      },
+      {
+        "id": "wo-k4a3-q17",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "May ma weccit bi",
+        "options": [
+          "May ma weccit bi",
+          "May ma saabu",
+          "Feyal",
+          "Ba beneen yoon"
+        ],
+        "explain": "\"Weccit\" = change (the money back).",
+        "explainFr": "« Weccit » = la monnaie."
+      },
+      {
+        "id": "wo-k4a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Wolof?",
+        "questionFr": "Comment dit-on « Cinquante » en wolof ?",
+        "correctAnswer": "Juróom fukk",
+        "options": [
+          "Dërëm",
+          "Feyal",
+          "Juróom fukk",
+          "Weccit"
+        ],
+        "explain": "\"Juróom fukk\" = Fifty.",
+        "explainFr": "« Juróom fukk » = Cinquante."
+      },
+      {
+        "id": "wo-k4a3-q19",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Wolof",
+        "questionFr": "Écris « Trente » en wolof",
+        "correctAnswer": "Fanweer",
+        "explain": "\"Fanweer\" = Thirty.",
+        "explainFr": "« Fanweer » = Trente."
+      },
+      {
+        "id": "wo-k4a3-q20",
+        "type": "type-answer",
+        "question": "Type \"Forty\" in Wolof",
+        "questionFr": "Écris « Quarante » en wolof",
+        "correctAnswer": "Ñeent fukk",
+        "explain": "\"Ñeent fukk\" = four tens: forty.",
+        "explainFr": "« Ñeent fukk » = quatre dizaines : quarante."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-4",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ci kow, ci biir, ci suuf: on, in, under",
+    "titleFr": "Ci kow, ci biir, ci suuf : sur, dans, sous",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Ci kow\" mean?",
+        "questionFr": "Que veut dire « Ci kow » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Bench",
+          "Under, below",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Banc",
+          "Sous",
+          "Pose",
+          "Sur"
+        ],
+        "explain": "\"Ci kow\" = On, on top of.",
+        "explainFr": "« Ci kow » = Sur."
+      },
+      {
+        "id": "wo-k4a4-q2",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal saabu bi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal saabu bi ci kow taabal bi. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "\"Ci kow taabal bi\" = on the table.",
+        "explainFr": "« Ci kow taabal bi » = sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal saabu bi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ci biir\" mean?",
+        "questionFr": "Que veut dire « Ci biir » ?",
+        "correctAnswer": "In, inside",
+        "options": [
+          "Put",
+          "Basket",
+          "Under, below",
+          "In, inside"
+        ],
+        "correctAnswerFr": "Dans",
+        "optionsFr": [
+          "Pose",
+          "Panier",
+          "Sous",
+          "Dans"
+        ],
+        "explain": "\"Ci biir\" = In, inside.",
+        "explainFr": "« Ci biir » = Dans."
+      },
+      {
+        "id": "wo-k4a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ci suuf\" mean?",
+        "questionFr": "Que veut dire « Ci suuf » ?",
+        "correctAnswer": "Under, below",
+        "options": [
+          "Under, below",
+          "Put",
+          "On, on top of",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Pose",
+          "Sur",
+          "Banc"
+        ],
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a4-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Tegal\" mean?",
+        "questionFr": "Que veut dire « Tegal » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Basket",
+          "Put",
+          "On, on top of",
+          "Under, below"
+        ],
+        "correctAnswerFr": "Pose",
+        "optionsFr": [
+          "Panier",
+          "Pose",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Tegal ... ci kow taabal bi\" = put on the table, \"ci biir pañe bi\" = in the basket, \"ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Tegal ... ci kow taabal bi » = pose sur la table, « ci biir pañe bi » = dans le panier, « ci suufu bank bi » = sous le banc."
+      },
+      {
+        "id": "wo-k4a4-q6",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal mburu bi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal mburu bi ci biir pañe bi. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "\"Ci biir pañe bi\" = in the basket.",
+        "explainFr": "« Ci biir pañe bi » = dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal mburu bi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Pañe\" mean?",
+        "questionFr": "Que veut dire « Pañe » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Basket",
+          "Bench",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Panier",
+          "Banc",
+          "Pose",
+          "Sur"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k4a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bank\" mean?",
+        "questionFr": "Que veut dire « Bank » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Under, below",
+          "Bench",
+          "In, inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Sous",
+          "Banc",
+          "Dans",
+          "Panier"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      },
+      {
+        "id": "wo-k4a4-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"In, inside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dans » en wolof ?",
+        "correctAnswer": "Ci biir",
+        "options": [
+          "Tegal",
+          "Ci kow",
+          "Pañe",
+          "Ci biir"
+        ],
+        "explain": "\"Ci biir\" = In, inside.",
+        "explainFr": "« Ci biir » = Dans."
+      },
+      {
+        "id": "wo-k4a4-q10",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Tegal diw bi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Tegal diw bi ci suufu bank bi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Ci suufu bank bi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal diw bi ci suufu bank bi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a4-q11",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Wolof",
+        "questionFr": "Écris « Dans » en wolof",
+        "correctAnswer": "Ci biir",
+        "explain": "\"Ci biir\" = In, inside.",
+        "explainFr": "« Ci biir » = Dans."
+      },
+      {
+        "id": "wo-k4a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Under, below\" in Wolof?",
+        "questionFr": "Comment dit-on « Sous » en wolof ?",
+        "correctAnswer": "Ci suuf",
+        "options": [
+          "Ci biir",
+          "Pañe",
+          "Bank",
+          "Ci suuf"
+        ],
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a4-q13",
+        "type": "type-answer",
+        "question": "Type \"On, on top of\" in Wolof",
+        "questionFr": "Écris « Sur » en wolof",
+        "correctAnswer": "Ci kow",
+        "explain": "\"Ci kow\" = On, on top of.",
+        "explainFr": "« Ci kow » = Sur."
+      },
+      {
+        "id": "wo-k4a4-q14",
+        "type": "multiple-choice",
+        "question": "Do what Moodu says: \"Tegal nen yi ci kow taabal bi, ndànk!\"",
+        "questionFr": "Fais ce que dit Moodu : « Tegal nen yi ci kow taabal bi, ndànk! »",
+        "correctAnswer": "Put the eggs on the table",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar on the table"
+        ],
+        "correctAnswerFr": "Mets les œufs sur la table",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre sur la table"
+        ],
+        "explain": "Eggs on the table: slowly!",
+        "explainFr": "Les œufs sur la table : doucement !",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal nen yi ci kow taabal bi, ndànk!",
+          "npc": "ugo",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Wolof?",
+        "questionFr": "Comment dit-on « Panier » en wolof ?",
+        "correctAnswer": "Pañe",
+        "options": [
+          "Ci suuf",
+          "Tegal",
+          "Pañe",
+          "Ci kow"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k4a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Wolof?",
+        "questionFr": "Comment dit-on « Pose » en wolof ?",
+        "correctAnswer": "Tegal",
+        "options": [
+          "Ci suuf",
+          "Ci kow",
+          "Ci biir",
+          "Tegal"
+        ],
+        "explain": "\"Tegal ... ci kow taabal bi\" = put on the table, \"ci biir pañe bi\" = in the basket, \"ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Tegal ... ci kow taabal bi » = pose sur la table, « ci biir pañe bi » = dans le panier, « ci suufu bank bi » = sous le banc."
+      },
+      {
+        "id": "wo-k4a4-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On, on top of\" in Wolof?",
+        "questionFr": "Comment dit-on « Sur » en wolof ?",
+        "correctAnswer": "Ci kow",
+        "options": [
+          "Ci biir",
+          "Ci suuf",
+          "Ci kow",
+          "Pañe"
+        ],
+        "explain": "\"Ci kow\" = On, on top of.",
+        "explainFr": "« Ci kow » = Sur."
+      },
+      {
+        "id": "wo-k4a4-q18",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal suukar bi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal suukar bi ci biir pañe bi. »",
+        "correctAnswer": "Put the sugar in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar in the basket.",
+        "explainFr": "Le sucre dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal suukar bi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a4-q19",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Wolof",
+        "questionFr": "Écris « Sous » en wolof",
+        "correctAnswer": "Ci suuf",
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Wolof?",
+        "questionFr": "Comment dit-on « Banc » en wolof ?",
+        "correctAnswer": "Bank",
+        "options": [
+          "Ci biir",
+          "Pañe",
+          "Bank",
+          "Ci kow"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-5",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the shop chest",
+    "titleFr": "Révision : le coffre de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Tegal diw bi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Tegal diw bi ci suufu bank bi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "\"Ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Ci suufu bank bi » = sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal diw bi ci suufu bank bi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a5-q2",
+        "type": "multiple-choice",
+        "question": "Baay Samba says \"Jaaykat bu baax nga!\" What are you?",
+        "questionFr": "Baay Samba dit « Jaaykat bu baax nga ! » Que es-tu ?",
+        "correctAnswer": "A good seller",
+        "options": [
+          "A good seller",
+          "A good cook",
+          "A teacher",
+          "A drummer"
+        ],
+        "correctAnswerFr": "Un bon vendeur",
+        "optionsFr": [
+          "Un bon vendeur",
+          "Un bon cuisinier",
+          "Un enseignant",
+          "Un tambourineur"
+        ]
+      },
+      {
+        "id": "wo-k4a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ci suuf\" mean?",
+        "questionFr": "Que veut dire « Ci suuf » ?",
+        "correctAnswer": "Under, below",
+        "options": [
+          "Under, below",
+          "Put",
+          "On, on top of",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Pose",
+          "Sur",
+          "Banc"
+        ],
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a5-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tegal\" mean?",
+        "questionFr": "Que veut dire « Tegal » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Basket",
+          "Put",
+          "On, on top of",
+          "Under, below"
+        ],
+        "correctAnswerFr": "Pose",
+        "optionsFr": [
+          "Panier",
+          "Pose",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Tegal ... ci kow taabal bi\" = put on the table, \"ci biir pañe bi\" = in the basket, \"ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Tegal ... ci kow taabal bi » = pose sur la table, « ci biir pañe bi » = dans le panier, « ci suufu bank bi » = sous le banc."
+      },
+      {
+        "id": "wo-k4a5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Kaas bu ñuul bi, su la neexee.\"",
+        "questionFr": "Fais ce que demande Moodu : « Kaas bu ñuul bi, su la neexee. »",
+        "correctAnswer": "Give the black cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse noire",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Ñuul\" = black.",
+        "explainFr": "« Ñuul » = noir.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bu ñuul bi, su la neexee.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Wolof?",
+        "questionFr": "Comment dit-on « Quarante » en wolof ?",
+        "correctAnswer": "Ñeent fukk",
+        "options": [
+          "Dërëm",
+          "Feyal",
+          "Ñeent fukk",
+          "Juróom fukk"
+        ],
+        "explain": "\"Ñeent fukk\" = four tens: forty.",
+        "explainFr": "« Ñeent fukk » = quatre dizaines : quarante."
+      },
+      {
+        "id": "wo-k4a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bread\" in Wolof?",
+        "questionFr": "Comment dit-on « Pain » en wolof ?",
+        "correctAnswer": "Mburu",
+        "options": [
+          "Diw",
+          "Ceeb",
+          "Nen",
+          "Mburu"
+        ],
+        "explain": "\"Mburu\" = bread: in Dakar, the long baguette eaten every morning.",
+        "explainFr": "« Mburu » = pain : à Dakar, la baguette de chaque matin."
+      },
+      {
+        "id": "wo-k4a5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Glass, cup\" in Wolof?",
+        "questionFr": "Comment dit-on « Verre, tasse » en wolof ?",
+        "correctAnswer": "Kaas",
+        "options": [
+          "Ñuul",
+          "Mboq",
+          "Kaas",
+          "Wert"
+        ],
+        "explain": "\"Kaas\" = Glass, cup.",
+        "explainFr": "« Kaas » = Verre, tasse."
+      },
+      {
+        "id": "wo-k4a5-q9",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma diw bi, sama doom.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma diw bi, sama doom. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "\"Diw\" = oil.",
+        "explainFr": "« Diw » = huile.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma diw bi, sama doom.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"White\" in Wolof?",
+        "questionFr": "Comment dit-on « Blanc » en wolof ?",
+        "correctAnswer": "Weex",
+        "options": [
+          "Mboq",
+          "Xonq",
+          "Weex",
+          "Kaas"
+        ],
+        "explain": "\"Weex\" = White.",
+        "explainFr": "« Weex » = Blanc."
+      },
+      {
+        "id": "wo-k4a5-q11",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Feyal fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Feyal fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "\"Fanweer\" = thirty.",
+        "explainFr": "« Fanweer » = trente.",
+        "act": {
+          "scene": "shop",
+          "line": "Feyal fanweer.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Nen\" mean?",
+        "questionFr": "Que veut dire « Nen » ?",
+        "correctAnswer": "Egg, eggs",
+        "options": [
+          "Egg, eggs",
+          "Seller",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Œuf, œufs",
+        "optionsFr": [
+          "Œuf, œufs",
+          "Vendeur",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Nen\" = egg; \"nen yi\" = the eggs.",
+        "explainFr": "« Nen » = œuf ; « nen yi » = les œufs."
+      },
+      {
+        "id": "wo-k4a5-q13",
+        "type": "type-answer",
+        "question": "Type \"In, inside\" in Wolof",
+        "questionFr": "Écris « Dans » en wolof",
+        "correctAnswer": "Ci biir",
+        "explain": "\"Ci biir\" = In, inside.",
+        "explainFr": "« Ci biir » = Dans."
+      },
+      {
+        "id": "wo-k4a5-q14",
+        "type": "multiple-choice",
+        "question": "You paid too much. What do you ask for?",
+        "questionFr": "Tu as trop payé. Que demandes-tu ?",
+        "correctAnswer": "May ma weccit bi",
+        "options": [
+          "May ma weccit bi",
+          "May ma saabu",
+          "Feyal",
+          "Ba beneen yoon"
+        ],
+        "explain": "\"Weccit\" = change (the money back).",
+        "explainFr": "« Weccit » = la monnaie."
+      },
+      {
+        "id": "wo-k4a5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Ci kow\" mean?",
+        "questionFr": "Que veut dire « Ci kow » ?",
+        "correctAnswer": "On, on top of",
+        "options": [
+          "Bench",
+          "Under, below",
+          "Put",
+          "On, on top of"
+        ],
+        "correctAnswerFr": "Sur",
+        "optionsFr": [
+          "Banc",
+          "Sous",
+          "Pose",
+          "Sur"
+        ],
+        "explain": "\"Ci kow\" = On, on top of.",
+        "explainFr": "« Ci kow » = Sur."
+      },
+      {
+        "id": "wo-k4a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Wert\" mean?",
+        "questionFr": "Que veut dire « Wert » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Glass, cup",
+          "Green",
+          "Black",
+          "Red"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert",
+          "Noir",
+          "Rouge"
+        ],
+        "explain": "\"Wert\" = Green.",
+        "explainFr": "« Wert » = Vert."
+      },
+      {
+        "id": "wo-k4a5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Saabu\" mean?",
+        "questionFr": "Que veut dire « Saabu » ?",
+        "correctAnswer": "Soap",
+        "options": [
+          "Egg, eggs",
+          "Soap",
+          "Bread",
+          "Seller"
+        ],
+        "correctAnswerFr": "Savon",
+        "optionsFr": [
+          "Œuf, œufs",
+          "Savon",
+          "Pain",
+          "Vendeur"
+        ],
+        "explain": "\"Saabu\" = Soap.",
+        "explainFr": "« Saabu » = Savon."
+      },
+      {
+        "id": "wo-k4a5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Weccit\" mean?",
+        "questionFr": "Que veut dire « Weccit » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Fifty",
+          "Pay",
+          "Forty",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "La monnaie",
+        "optionsFr": [
+          "Cinquante",
+          "Paie",
+          "Quarante",
+          "La monnaie"
+        ],
+        "explain": "\"Weccit\" = Change (money back).",
+        "explainFr": "« Weccit » = La monnaie."
+      },
+      {
+        "id": "wo-k4a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom fukk\" mean?",
+        "questionFr": "Que veut dire « Juróom fukk » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Five francs (counting unit)",
+          "Change (money back)",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinq francs",
+          "La monnaie",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Juróom fukk\" = Fifty.",
+        "explainFr": "« Juróom fukk » = Cinquante."
+      },
+      {
+        "id": "wo-k4a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Ñuul\" mean?",
+        "questionFr": "Que veut dire « Ñuul » ?",
+        "correctAnswer": "Black",
+        "options": [
+          "Glass, cup",
+          "Green",
+          "Black",
+          "White"
+        ],
+        "correctAnswerFr": "Noir",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert",
+          "Noir",
+          "Blanc"
+        ],
+        "explain": "\"Ñuul\" = Black.",
+        "explainFr": "« Ñuul » = Noir."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-6",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day at the shop",
+    "titleFr": "Une journée à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a6-q1",
+        "type": "multiple-choice",
+        "question": "Awa opens Baay Samba's shop: \"Salaam aleekum! Kaay dimbali ma.\" What does she want?",
+        "questionFr": "Awa ouvre la boutique de Baay Samba : « Salaam aleekum ! Kaay dimbali ma. » Que veut-elle ?",
+        "correctAnswer": "Help",
+        "options": [
+          "Help",
+          "Money",
+          "Water",
+          "A song"
+        ],
+        "correctAnswerFr": "De l'aide",
+        "optionsFr": [
+          "De l'aide",
+          "De l'argent",
+          "De l'eau",
+          "Une chanson"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Salaam aleekum! Kaay dimbali ma.",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k4a6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ci suuf\" mean?",
+        "questionFr": "Que veut dire « Ci suuf » ?",
+        "correctAnswer": "Under, below",
+        "options": [
+          "Under, below",
+          "Put",
+          "On, on top of",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Pose",
+          "Sur",
+          "Banc"
+        ],
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Jaaykat\" mean?",
+        "questionFr": "Que veut dire « Jaaykat » ?",
+        "correctAnswer": "Seller",
+        "options": [
+          "Seller",
+          "Rice",
+          "Oil",
+          "Bread"
+        ],
+        "correctAnswerFr": "Vendeur",
+        "optionsFr": [
+          "Vendeur",
+          "Riz",
+          "Huile",
+          "Pain"
+        ],
+        "explain": "\"Jaaykat\" = seller: jaay = sell, -kat = the one who does it.",
+        "explainFr": "« Jaaykat » = vendeur : jaay = vendre, -kat = celui qui le fait."
+      },
+      {
+        "id": "wo-k4a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mburu ak nen... mburu bi jëkk.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mburu ak nen... mburu bi jëkk. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Bread first (\"jëkk\" = come first).",
+        "explainFr": "Le pain d'abord (« jëkk » = passer en premier).",
+        "act": {
+          "scene": "shop",
+          "line": "May ma mburu ak nen... mburu bi jëkk.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fanweer\" mean?",
+        "questionFr": "Que veut dire « Fanweer » ?",
+        "correctAnswer": "Thirty",
+        "options": [
+          "Pay",
+          "Thirty",
+          "Fifty",
+          "Five francs (counting unit)"
+        ],
+        "correctAnswerFr": "Trente",
+        "optionsFr": [
+          "Paie",
+          "Trente",
+          "Cinquante",
+          "Cinq francs"
+        ],
+        "explain": "\"Fanweer\" = Thirty.",
+        "explainFr": "« Fanweer » = Trente."
+      },
+      {
+        "id": "wo-k4a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Change (money back)\" in Wolof?",
+        "questionFr": "Comment dit-on « La monnaie » en wolof ?",
+        "correctAnswer": "Weccit",
+        "options": [
+          "Feyal",
+          "Ñeent fukk",
+          "Dërëm",
+          "Weccit"
+        ],
+        "explain": "\"Weccit\" = Change (money back).",
+        "explainFr": "« Weccit » = La monnaie."
+      },
+      {
+        "id": "wo-k4a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Kaas bu mboq bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Kaas bu mboq bi. »",
+        "correctAnswer": "Give the yellow cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse jaune",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "The yellow glass.",
+        "explainFr": "Le verre jaune.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bu mboq bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifty\" in Wolof?",
+        "questionFr": "Comment dit-on « Cinquante » en wolof ?",
+        "correctAnswer": "Juróom fukk",
+        "options": [
+          "Dërëm",
+          "Feyal",
+          "Juróom fukk",
+          "Weccit"
+        ],
+        "explain": "\"Juróom fukk\" = Fifty.",
+        "explainFr": "« Juróom fukk » = Cinquante."
+      },
+      {
+        "id": "wo-k4a6-q9",
+        "type": "type-answer",
+        "question": "Type \"Thirty\" in Wolof",
+        "questionFr": "Écris « Trente » en wolof",
+        "correctAnswer": "Fanweer",
+        "explain": "\"Fanweer\" = Thirty.",
+        "explainFr": "« Fanweer » = Trente."
+      },
+      {
+        "id": "wo-k4a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal ceeb bi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal ceeb bi ci biir pañe bi. »",
+        "correctAnswer": "Put the rice in the basket",
+        "options": [
+          "Put the soap in the basket",
+          "Put the rice on the table",
+          "Put the rice in the basket",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets le riz dans le panier",
+        "optionsFr": [
+          "Mets le savon dans le panier",
+          "Mets le riz sur la table",
+          "Mets le riz dans le panier",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Rice in the basket.",
+        "explainFr": "Le riz dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal ceeb bi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4a6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Xonq\" mean?",
+        "questionFr": "Que veut dire « Xonq » ?",
+        "correctAnswer": "Red",
+        "options": [
+          "Black",
+          "Red",
+          "Yellow",
+          "Green"
+        ],
+        "correctAnswerFr": "Rouge",
+        "optionsFr": [
+          "Noir",
+          "Rouge",
+          "Jaune",
+          "Vert"
+        ],
+        "explain": "The colour comes after the thing with \"bu\": \"kaas bu xonq\" = a red glass.",
+        "explainFr": "La couleur vient après la chose avec « bu » : « kaas bu xonq » = un verre rouge."
+      },
+      {
+        "id": "wo-k4a6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Forty\" in Wolof?",
+        "questionFr": "Comment dit-on « Quarante » en wolof ?",
+        "correctAnswer": "Ñeent fukk",
+        "options": [
+          "Dërëm",
+          "Feyal",
+          "Ñeent fukk",
+          "Juróom fukk"
+        ],
+        "explain": "\"Ñeent fukk\" = four tens: forty.",
+        "explainFr": "« Ñeent fukk » = quatre dizaines : quarante."
+      },
+      {
+        "id": "wo-k4a6-q13",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty francs for the delivery.",
+        "explainFr": "Trente francs pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Fanweer.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Suukar\" mean?",
+        "questionFr": "Que veut dire « Suukar » ?",
+        "correctAnswer": "Sugar",
+        "options": [
+          "Soap",
+          "Rice",
+          "Sugar",
+          "Egg, eggs"
+        ],
+        "correctAnswerFr": "Sucre",
+        "optionsFr": [
+          "Savon",
+          "Riz",
+          "Sucre",
+          "Œuf, œufs"
+        ],
+        "explain": "\"Suukar\" = Sugar.",
+        "explainFr": "« Suukar » = Sucre."
+      },
+      {
+        "id": "wo-k4a6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Oil\" in Wolof?",
+        "questionFr": "Comment dit-on « Huile » en wolof ?",
+        "correctAnswer": "Diw",
+        "options": [
+          "Ceeb",
+          "Nen",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Diw\" = Oil.",
+        "explainFr": "« Diw » = Huile."
+      },
+      {
+        "id": "wo-k4a6-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma diw bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma diw bi. »",
+        "correctAnswer": "Give the oil",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the oil",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne l'huile",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le sucre"
+        ],
+        "explain": "Oil for the sauce.",
+        "explainFr": "De l'huile pour la sauce.",
+        "act": {
+          "scene": "shop",
+          "line": "May ma diw bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a6-q17",
+        "type": "multiple-choice",
+        "question": "Senegal's flag has green, yellow and red stripes and a green star. Which word is yellow?",
+        "questionFr": "Le drapeau du Sénégal a des bandes verte, jaune et rouge et une étoile verte. Quel mot veut dire jaune ?",
+        "correctAnswer": "Mboq",
+        "options": [
+          "Mboq",
+          "Xonq",
+          "Wert",
+          "Ñuul"
+        ],
+        "explain": "The green star sits on the yellow stripe in the middle.",
+        "explainFr": "L'étoile verte est posée sur la bande jaune du milieu."
+      },
+      {
+        "id": "wo-k4a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Mburu\" mean?",
+        "questionFr": "Que veut dire « Mburu » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"Mburu\" = bread: in Dakar, the long baguette eaten every morning.",
+        "explainFr": "« Mburu » = pain : à Dakar, la baguette de chaque matin."
+      },
+      {
+        "id": "wo-k4a6-q19",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ndab yi, nanu lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ndab yi, nanu lekk! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nanu lekk\" = let us eat: lunch at the shop.",
+        "explainFr": "« Nanu lekk » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ndab yi, nanu lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put\" in Wolof?",
+        "questionFr": "Comment dit-on « Pose » en wolof ?",
+        "correctAnswer": "Tegal",
+        "options": [
+          "Ci suuf",
+          "Ci kow",
+          "Ci biir",
+          "Tegal"
+        ],
+        "explain": "\"Tegal ... ci kow taabal bi\" = put on the table, \"ci biir pañe bi\" = in the basket, \"ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Tegal ... ci kow taabal bi » = pose sur la table, « ci biir pañe bi » = dans le panier, « ci suufu bank bi » = sous le banc."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4a-7",
+    "stageId": "wolof-stage-4",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The shop test",
+    "titleFr": "L'épreuve de la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4a7-q1",
+        "type": "multiple-choice",
+        "question": "The shop test. A woman wants the white glass and some soap. What does she say?",
+        "questionFr": "L'épreuve de la boutique. Une femme veut le verre blanc et du savon. Que dit-elle ?",
+        "correctAnswer": "May ma kaas bu weex bi ak saabu",
+        "options": [
+          "May ma kaas bu weex bi ak saabu",
+          "May ma kaas bu ñuul bi ak mburu",
+          "May ma ceeb ak diw",
+          "May ma nen yi"
+        ],
+        "explain": "\"Ak\" between two things = and: kaas bu weex bi AK saabu.",
+        "explainFr": "« Ak » entre deux choses = et : kaas bu weex bi AK saabu.",
+        "talk": {
+          "who": "ada",
+          "line": "Su la neexee..."
+        }
+      },
+      {
+        "id": "wo-k4a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ci suuf\" mean?",
+        "questionFr": "Que veut dire « Ci suuf » ?",
+        "correctAnswer": "Under, below",
+        "options": [
+          "Under, below",
+          "Put",
+          "On, on top of",
+          "Bench"
+        ],
+        "correctAnswerFr": "Sous",
+        "optionsFr": [
+          "Sous",
+          "Pose",
+          "Sur",
+          "Banc"
+        ],
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Five francs (counting unit)\" in Wolof",
+        "questionFr": "Écris « Cinq francs » en wolof",
+        "correctAnswer": "Dërëm",
+        "explain": "\"Dërëm\" = 5 francs: market prices are often said in dërëm, so \"fukki dërëm\" = 10 x 5 = 50 F. Here we pay in plain francs.",
+        "explainFr": "« Dërëm » = 5 francs : au marché on dit souvent les prix en dërëm, donc « fukki dërëm » = 10 x 5 = 50 F. Ici on paie en francs."
+      },
+      {
+        "id": "wo-k4a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Tegal\" mean?",
+        "questionFr": "Que veut dire « Tegal » ?",
+        "correctAnswer": "Put",
+        "options": [
+          "Basket",
+          "Put",
+          "On, on top of",
+          "Under, below"
+        ],
+        "correctAnswerFr": "Pose",
+        "optionsFr": [
+          "Panier",
+          "Pose",
+          "Sur",
+          "Sous"
+        ],
+        "explain": "\"Tegal ... ci kow taabal bi\" = put on the table, \"ci biir pañe bi\" = in the basket, \"ci suufu bank bi\" = under the bench.",
+        "explainFr": "« Tegal ... ci kow taabal bi » = pose sur la table, « ci biir pañe bi » = dans le panier, « ci suufu bank bi » = sous le banc."
+      },
+      {
+        "id": "wo-k4a7-m4",
+        "type": "multiple-choice",
+        "question": "Senegal's flag has green, yellow and red stripes and a green star. Which word is yellow?",
+        "questionFr": "Le drapeau du Sénégal a des bandes verte, jaune et rouge et une étoile verte. Quel mot veut dire jaune ?",
+        "correctAnswer": "Mboq",
+        "options": [
+          "Mboq",
+          "Xonq",
+          "Wert",
+          "Ñuul"
+        ],
+        "explain": "The green star sits on the yellow stripe in the middle.",
+        "explainFr": "L'étoile verte est posée sur la bande jaune du milieu."
+      },
+      {
+        "id": "wo-k4a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Green\" in Wolof?",
+        "questionFr": "Comment dit-on « Vert » en wolof ?",
+        "correctAnswer": "Wert",
+        "options": [
+          "Weex",
+          "Mboq",
+          "Ñuul",
+          "Wert"
+        ],
+        "explain": "\"Wert\" = Green.",
+        "explainFr": "« Wert » = Vert."
+      },
+      {
+        "id": "wo-k4a7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Mburu\" mean?",
+        "questionFr": "Que veut dire « Mburu » ?",
+        "correctAnswer": "Bread",
+        "options": [
+          "Soap",
+          "Bread",
+          "Rice",
+          "Oil"
+        ],
+        "correctAnswerFr": "Pain",
+        "optionsFr": [
+          "Savon",
+          "Pain",
+          "Riz",
+          "Huile"
+        ],
+        "explain": "\"Mburu\" = bread: in Dakar, the long baguette eaten every morning.",
+        "explainFr": "« Mburu » = pain : à Dakar, la baguette de chaque matin."
+      },
+      {
+        "id": "wo-k4a7-m7",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Fanweer.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Fanweer. » Paie en pièces de 10 F.",
+        "correctAnswer": "30",
+        "options": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "explain": "Thirty francs for the delivery.",
+        "explainFr": "Trente francs pour la livraison.",
+        "act": {
+          "scene": "shop",
+          "line": "Fanweer.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4a7-m8",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ndab yi, nanu lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ndab yi, nanu lekk! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Nanu lekk\" = let us eat: lunch at the shop.",
+        "explainFr": "« Nanu lekk » = mangeons : le déjeuner à la boutique.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ndab yi, nanu lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4a7-m9",
+        "type": "type-answer",
+        "question": "Type \"Under, below\" in Wolof",
+        "questionFr": "Écris « Sous » en wolof",
+        "correctAnswer": "Ci suuf",
+        "explain": "\"Suuf\" = the ground: \"ci suuf\" = down, under.",
+        "explainFr": "« Suuf » = le sol : « ci suuf » = en bas, sous."
+      },
+      {
+        "id": "wo-k4a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Bank\" mean?",
+        "questionFr": "Que veut dire « Bank » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Under, below",
+          "Bench",
+          "In, inside",
+          "Basket"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "Sous",
+          "Banc",
+          "Dans",
+          "Panier"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      },
+      {
+        "id": "wo-k4a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Nen\" mean?",
+        "questionFr": "Que veut dire « Nen » ?",
+        "correctAnswer": "Egg, eggs",
+        "options": [
+          "Egg, eggs",
+          "Seller",
+          "Sugar",
+          "Rice"
+        ],
+        "correctAnswerFr": "Œuf, œufs",
+        "optionsFr": [
+          "Œuf, œufs",
+          "Vendeur",
+          "Sucre",
+          "Riz"
+        ],
+        "explain": "\"Nen\" = egg; \"nen yi\" = the eggs.",
+        "explainFr": "« Nen » = œuf ; « nen yi » = les œufs."
+      },
+      {
+        "id": "wo-k4a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sugar\" in Wolof?",
+        "questionFr": "Comment dit-on « Sucre » en wolof ?",
+        "correctAnswer": "Suukar",
+        "options": [
+          "Nen",
+          "Saabu",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Suukar\" = Sugar.",
+        "explainFr": "« Suukar » = Sucre."
+      },
+      {
+        "id": "wo-k4a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Egg, eggs\" in Wolof?",
+        "questionFr": "Comment dit-on « Œuf, œufs » en wolof ?",
+        "correctAnswer": "Nen",
+        "options": [
+          "Nen",
+          "Jaaykat",
+          "Suukar",
+          "Diw"
+        ],
+        "explain": "\"Nen\" = egg; \"nen yi\" = the eggs.",
+        "explainFr": "« Nen » = œuf ; « nen yi » = les œufs."
+      },
+      {
+        "id": "wo-k4a7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom fukk\" mean?",
+        "questionFr": "Que veut dire « Juróom fukk » ?",
+        "correctAnswer": "Fifty",
+        "options": [
+          "Five francs (counting unit)",
+          "Change (money back)",
+          "Forty",
+          "Fifty"
+        ],
+        "correctAnswerFr": "Cinquante",
+        "optionsFr": [
+          "Cinq francs",
+          "La monnaie",
+          "Quarante",
+          "Cinquante"
+        ],
+        "explain": "\"Juróom fukk\" = Fifty.",
+        "explainFr": "« Juróom fukk » = Cinquante."
+      },
+      {
+        "id": "wo-k4a7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Weccit\" mean?",
+        "questionFr": "Que veut dire « Weccit » ?",
+        "correctAnswer": "Change (money back)",
+        "options": [
+          "Fifty",
+          "Pay",
+          "Forty",
+          "Change (money back)"
+        ],
+        "correctAnswerFr": "La monnaie",
+        "optionsFr": [
+          "Cinquante",
+          "Paie",
+          "Quarante",
+          "La monnaie"
+        ],
+        "explain": "\"Weccit\" = Change (money back).",
+        "explainFr": "« Weccit » = La monnaie."
+      },
+      {
+        "id": "wo-k4a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Mboq\" mean?",
+        "questionFr": "Que veut dire « Mboq » ?",
+        "correctAnswer": "Yellow",
+        "options": [
+          "White",
+          "Red",
+          "Black",
+          "Yellow"
+        ],
+        "correctAnswerFr": "Jaune",
+        "optionsFr": [
+          "Blanc",
+          "Rouge",
+          "Noir",
+          "Jaune"
+        ],
+        "explain": "\"Mboq\" = maize, and its colour: yellow.",
+        "explainFr": "« Mboq » = maïs, et sa couleur : jaune."
+      },
+      {
+        "id": "wo-k4a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Wert\" mean?",
+        "questionFr": "Que veut dire « Wert » ?",
+        "correctAnswer": "Green",
+        "options": [
+          "Glass, cup",
+          "Green",
+          "Black",
+          "Red"
+        ],
+        "correctAnswerFr": "Vert",
+        "optionsFr": [
+          "Verre, tasse",
+          "Vert",
+          "Noir",
+          "Rouge"
+        ],
+        "explain": "\"Wert\" = Green.",
+        "explainFr": "« Wert » = Vert."
+      },
+      {
+        "id": "wo-k4a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pay\" in Wolof?",
+        "questionFr": "Comment dit-on « Paie » en wolof ?",
+        "correctAnswer": "Feyal",
+        "options": [
+          "Weccit",
+          "Feyal",
+          "Dërëm",
+          "Fanweer"
+        ],
+        "explain": "\"Feyal\" = Pay.",
+        "explainFr": "« Feyal » = Paie."
+      },
+      {
+        "id": "wo-k4a7-q20",
+        "type": "multiple-choice",
+        "question": "Baay Samba: \"Jaaykat nga!\" What are you now?",
+        "questionFr": "Baay Samba : « Jaaykat nga ! » Que es-tu maintenant ?",
+        "correctAnswer": "A seller",
+        "options": [
+          "A seller",
+          "A teacher",
+          "A cook",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un vendeur",
+        "optionsFr": [
+          "Un vendeur",
+          "Un enseignant",
+          "Un cuisinier",
+          "Un invité"
+        ],
+        "explain": "\"Jaaykat\" = a seller: your title for this stage!",
+        "explainFr": "« Jaaykat » = un vendeur : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Def nga ko bu baax! Jaaykat nga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-1",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Bëgg naa, bëgguma: I want, I don't want",
+    "titleFr": "Bëgg naa, bëgguma : je veux, je ne veux pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b1-q1",
+        "type": "multiple-choice",
+        "question": "Awa asks a child \"Lan nga bëgg?\" What does she ask?",
+        "questionFr": "Awa demande à un enfant « Lan nga bëgg ? » Que demande-t-elle ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "Where do you live?",
+          "How old are you?",
+          "Who are you?"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Où habites-tu ?",
+          "Quel âge as-tu ?",
+          "Qui es-tu ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lan nga bëgg?",
+          "reply": "Bëgg naa mburu!"
+        }
+      },
+      {
+        "id": "wo-k4b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bëgg naa\" mean?",
+        "questionFr": "Que veut dire « Bëgg naa » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "What do you want?",
+          "I want",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Que veux-tu ?",
+          "Je veux",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Bëgg naa\" = I want.",
+        "explainFr": "« Bëgg naa » = Je veux."
+      },
+      {
+        "id": "wo-k4b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bëgguma\" mean?",
+        "questionFr": "Que veut dire « Bëgguma » ?",
+        "correctAnswer": "I don't want",
+        "options": [
+          "I don't want",
+          "What do you want?",
+          "A little",
+          "I want"
+        ],
+        "correctAnswerFr": "Je ne veux pas",
+        "optionsFr": [
+          "Je ne veux pas",
+          "Que veux-tu ?",
+          "Un peu",
+          "Je veux"
+        ],
+        "explain": "\"Bëgg naa\" = I want; \"bëgguma\" = I do not want (-uma again, as in xamuma).",
+        "explainFr": "« Bëgg naa » = je veux ; « bëgguma » = je ne veux pas (encore -uma, comme dans xamuma)."
+      },
+      {
+        "id": "wo-k4b1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lan nga bëgg?\" mean?",
+        "questionFr": "Que veut dire « Lan nga bëgg? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "A little",
+          "Others, some more"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Beaucoup",
+          "Un peu",
+          "D'autres"
+        ],
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      },
+      {
+        "id": "wo-k4b1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa suukar tuuti.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa suukar tuuti. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Tuuti\" = a little.",
+        "explainFr": "« Tuuti » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Bëgg naa suukar tuuti.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yeneen\" mean?",
+        "questionFr": "Que veut dire « Yeneen » ?",
+        "correctAnswer": "Others, some more",
+        "options": [
+          "I don't want",
+          "Others, some more",
+          "A little",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "D'autres",
+        "optionsFr": [
+          "Je ne veux pas",
+          "D'autres",
+          "Un peu",
+          "Beaucoup"
+        ],
+        "explain": "\"Yeneen\" = Others, some more.",
+        "explainFr": "« Yeneen » = D'autres."
+      },
+      {
+        "id": "wo-k4b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tuuti\" mean?",
+        "questionFr": "Que veut dire « Tuuti » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "A lot, many",
+          "What do you want?",
+          "I want",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Beaucoup",
+          "Que veux-tu ?",
+          "Je veux",
+          "Un peu"
+        ],
+        "explain": "\"Tuuti\" = A little.",
+        "explainFr": "« Tuuti » = Un peu."
+      },
+      {
+        "id": "wo-k4b1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Bari\" mean?",
+        "questionFr": "Que veut dire « Bari » ?",
+        "correctAnswer": "A lot, many",
+        "options": [
+          "Others, some more",
+          "I want",
+          "A lot, many",
+          "A little"
+        ],
+        "correctAnswerFr": "Beaucoup",
+        "optionsFr": [
+          "D'autres",
+          "Je veux",
+          "Beaucoup",
+          "Un peu"
+        ],
+        "explain": "\"Bari\" = A lot, many.",
+        "explainFr": "« Bari » = Beaucoup."
+      },
+      {
+        "id": "wo-k4b1-q9",
+        "type": "multiple-choice",
+        "question": "You are offered a very hot pepper sauce, but you do not want it. What do you say?",
+        "questionFr": "On te propose une sauce très pimentée, mais tu n'en veux pas. Que dis-tu ?",
+        "correctAnswer": "Déedéet, bëgguma, jërëjëf",
+        "options": [
+          "Déedéet, bëgguma, jërëjëf",
+          "Waaw, bëgg naa",
+          "May ma yeneen",
+          "Baal ma"
+        ],
+        "explain": "\"Bëgguma\" = I don't want; add \"jërëjëf\" to be kind.",
+        "explainFr": "« Bëgguma » = je ne veux pas ; ajoute « jërëjëf » pour être gentil."
+      },
+      {
+        "id": "wo-k4b1-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Wolof",
+        "questionFr": "Écris « Je ne veux pas » en wolof",
+        "correctAnswer": "Bëgguma",
+        "explain": "\"Bëgg naa\" = I want; \"bëgguma\" = I do not want (-uma again, as in xamuma).",
+        "explainFr": "« Bëgg naa » = je veux ; « bëgguma » = je ne veux pas (encore -uma, comme dans xamuma)."
+      },
+      {
+        "id": "wo-k4b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't want\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne veux pas » en wolof ?",
+        "correctAnswer": "Bëgguma",
+        "options": [
+          "Bari",
+          "Tuuti",
+          "Bëgguma",
+          "Bëgg naa"
+        ],
+        "explain": "\"Bëgg naa\" = I want; \"bëgguma\" = I do not want (-uma again, as in xamuma).",
+        "explainFr": "« Bëgg naa » = je veux ; « bëgguma » = je ne veux pas (encore -uma, comme dans xamuma)."
+      },
+      {
+        "id": "wo-k4b1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"A little\" in Wolof?",
+        "questionFr": "Comment dit-on « Un peu » en wolof ?",
+        "correctAnswer": "Tuuti",
+        "options": [
+          "Bëgg naa",
+          "Bëgguma",
+          "Lan nga bëgg?",
+          "Tuuti"
+        ],
+        "explain": "\"Tuuti\" = A little.",
+        "explainFr": "« Tuuti » = Un peu."
+      },
+      {
+        "id": "wo-k4b1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Bëgg naa nen yu bari!\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Bëgg naa nen yu bari! »",
+        "correctAnswer": "Give the eggs",
+        "options": [
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil",
+          "Give the rice"
+        ],
+        "correctAnswerFr": "Donne les œufs",
+        "optionsFr": [
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile",
+          "Donne le riz"
+        ],
+        "explain": "\"Yu bari\" = many (for nen yi).",
+        "explainFr": "« Yu bari » = beaucoup (pour nen yi).",
+        "act": {
+          "scene": "shop",
+          "line": "Bëgg naa nen yu bari!",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4b1-q14",
+        "type": "type-answer",
+        "question": "Type \"I want\" in Wolof",
+        "questionFr": "Écris « Je veux » en wolof",
+        "correctAnswer": "Bëgg naa",
+        "explain": "\"Bëgg naa\" = I want.",
+        "explainFr": "« Bëgg naa » = Je veux."
+      },
+      {
+        "id": "wo-k4b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Others, some more\" in Wolof?",
+        "questionFr": "Comment dit-on « D'autres » en wolof ?",
+        "correctAnswer": "Yeneen",
+        "options": [
+          "Bari",
+          "Tuuti",
+          "Bëgg naa",
+          "Yeneen"
+        ],
+        "explain": "\"Yeneen\" = Others, some more.",
+        "explainFr": "« Yeneen » = D'autres."
+      },
+      {
+        "id": "wo-k4b1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Wolof?",
+        "questionFr": "Comment dit-on « Je veux » en wolof ?",
+        "correctAnswer": "Bëgg naa",
+        "options": [
+          "Yeneen",
+          "Lan nga bëgg?",
+          "Bëgg naa",
+          "Bari"
+        ],
+        "explain": "\"Bëgg naa\" = I want.",
+        "explainFr": "« Bëgg naa » = Je veux."
+      },
+      {
+        "id": "wo-k4b1-q17",
+        "type": "type-answer",
+        "question": "Say you want rice.",
+        "questionFr": "Dis que tu veux du riz.",
+        "correctAnswer": "Bëgg naa ceeb"
+      },
+      {
+        "id": "wo-k4b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"A lot, many\" in Wolof?",
+        "questionFr": "Comment dit-on « Beaucoup » en wolof ?",
+        "correctAnswer": "Bari",
+        "options": [
+          "Bari",
+          "Yeneen",
+          "Tuuti",
+          "Bëgg naa"
+        ],
+        "explain": "\"Bari\" = A lot, many.",
+        "explainFr": "« Bari » = Beaucoup."
+      },
+      {
+        "id": "wo-k4b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"What do you want?\" in Wolof?",
+        "questionFr": "Comment dit-on « Que veux-tu ? » en wolof ?",
+        "correctAnswer": "Lan nga bëgg?",
+        "options": [
+          "Bëgg naa",
+          "Lan nga bëgg?",
+          "Tuuti",
+          "Yeneen"
+        ],
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      },
+      {
+        "id": "wo-k4b1-q20",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Wolof",
+        "questionFr": "Écris « Que veux-tu ? » en wolof",
+        "correctAnswer": "Lan nga bëgg",
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-2",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Am naa xaalis: having, buying, selling",
+    "titleFr": "Am naa xaalis : avoir, acheter, vendre",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b2-q1",
+        "type": "multiple-choice",
+        "question": "Moodu wants bread but says \"Amuma xaalis.\" What is his problem?",
+        "questionFr": "Moodu veut du pain mais dit « Amuma xaalis. » Quel est son problème ?",
+        "correctAnswer": "He has no money",
+        "options": [
+          "He has no money",
+          "He is not hungry",
+          "He is lost",
+          "He is tired"
+        ],
+        "correctAnswerFr": "Il n'a pas d'argent",
+        "optionsFr": [
+          "Il n'a pas d'argent",
+          "Il n'a pas faim",
+          "Il est perdu",
+          "Il est fatigué"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Amuma xaalis..."
+        }
+      },
+      {
+        "id": "wo-k4b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa xaalis\" mean?",
+        "questionFr": "Que veut dire « Am naa xaalis » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "I am buying",
+          "She, he sells",
+          "I have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "J'achète",
+          "Elle, il vend",
+          "J'ai de l'argent",
+          "Acheter"
+        ],
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      },
+      {
+        "id": "wo-k4b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amuma xaalis\" mean?",
+        "questionFr": "Que veut dire « Amuma xaalis » ?",
+        "correctAnswer": "I don't have money",
+        "options": [
+          "I am buying",
+          "I have money",
+          "I don't have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "Je n'ai pas d'argent",
+        "optionsFr": [
+          "J'achète",
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "Acheter"
+        ],
+        "explain": "\"Amuma xaalis\" = I don't have money.",
+        "explainFr": "« Amuma xaalis » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "wo-k4b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jënd\" mean?",
+        "questionFr": "Que veut dire « Jënd » ?",
+        "correctAnswer": "To buy",
+        "options": [
+          "I have money",
+          "She, he sells",
+          "I don't have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Elle, il vend",
+          "Je n'ai pas d'argent",
+          "Acheter"
+        ],
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b2-q5",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Jaay",
+        "options": [
+          "Jaay",
+          "Jënd",
+          "Fey",
+          "Teg"
+        ]
+      },
+      {
+        "id": "wo-k4b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Jaay\" mean?",
+        "questionFr": "Que veut dire « Jaay » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "I am buying",
+          "To buy",
+          "To sell",
+          "I don't have money"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "J'achète",
+          "Acheter",
+          "Vendre",
+          "Je n'ai pas d'argent"
+        ],
+        "explain": "\"Jënd\" = buy, \"jaay\" = sell.",
+        "explainFr": "« Jënd » = acheter, « jaay » = vendre."
+      },
+      {
+        "id": "wo-k4b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi jënd\" mean?",
+        "questionFr": "Que veut dire « Maa ngi jënd » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I have money",
+          "I don't have money",
+          "She, he sells",
+          "I am buying"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "Elle, il vend",
+          "J'achète"
+        ],
+        "explain": "\"Maa ngi jënd\" = I am buying.",
+        "explainFr": "« Maa ngi jënd » = J'achète."
+      },
+      {
+        "id": "wo-k4b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dafay jaay\" mean?",
+        "questionFr": "Que veut dire « Dafay jaay » ?",
+        "correctAnswer": "She, he sells",
+        "options": [
+          "To sell",
+          "She, he sells",
+          "I don't have money",
+          "I have money"
+        ],
+        "correctAnswerFr": "Elle, il vend",
+        "optionsFr": [
+          "Vendre",
+          "Elle, il vend",
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Dafay jaay\" = She, he sells.",
+        "explainFr": "« Dafay jaay » = Elle, il vend."
+      },
+      {
+        "id": "wo-k4b2-q9",
+        "type": "multiple-choice",
+        "question": "\"Baay Samba dafay jaay mburu.\" What does he do?",
+        "questionFr": "« Baay Samba dafay jaay mburu. » Que fait-il ?",
+        "correctAnswer": "He sells bread",
+        "options": [
+          "He sells bread",
+          "He buys bread",
+          "He eats bread",
+          "He bakes bread"
+        ],
+        "correctAnswerFr": "Il vend du pain",
+        "optionsFr": [
+          "Il vend du pain",
+          "Il achète du pain",
+          "Il mange du pain",
+          "Il fait du pain"
+        ]
+      },
+      {
+        "id": "wo-k4b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"She, he sells\" in Wolof?",
+        "questionFr": "Comment dit-on « Elle, il vend » en wolof ?",
+        "correctAnswer": "Dafay jaay",
+        "options": [
+          "Am naa xaalis",
+          "Jaay",
+          "Dafay jaay",
+          "Jënd"
+        ],
+        "explain": "\"Dafay jaay\" = She, he sells.",
+        "explainFr": "« Dafay jaay » = Elle, il vend."
+      },
+      {
+        "id": "wo-k4b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en wolof ?",
+        "correctAnswer": "Am naa xaalis",
+        "options": [
+          "Dafay jaay",
+          "Jaay",
+          "Amuma xaalis",
+          "Am naa xaalis"
+        ],
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      },
+      {
+        "id": "wo-k4b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Wolof?",
+        "questionFr": "Comment dit-on « J'achète » en wolof ?",
+        "correctAnswer": "Maa ngi jënd",
+        "options": [
+          "Maa ngi jënd",
+          "Am naa xaalis",
+          "Jënd",
+          "Amuma xaalis"
+        ],
+        "explain": "\"Maa ngi jënd\" = I am buying.",
+        "explainFr": "« Maa ngi jënd » = J'achète."
+      },
+      {
+        "id": "wo-k4b2-q13",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Am nga xaalis? Feyal ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Am nga xaalis? Feyal ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Am nga xaalis?\" = do you have money?",
+        "explainFr": "« Am nga xaalis ? » = tu as de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Am nga xaalis? Feyal ñaar fukk.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4b2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have money\" in Wolof?",
+        "questionFr": "Comment dit-on « Je n'ai pas d'argent » en wolof ?",
+        "correctAnswer": "Amuma xaalis",
+        "options": [
+          "Jënd",
+          "Am naa xaalis",
+          "Amuma xaalis",
+          "Jaay"
+        ],
+        "explain": "\"Amuma xaalis\" = I don't have money.",
+        "explainFr": "« Amuma xaalis » = Je n'ai pas d'argent."
+      },
+      {
+        "id": "wo-k4b2-q15",
+        "type": "type-answer",
+        "question": "Type \"I have money\" in Wolof",
+        "questionFr": "Écris « J'ai de l'argent » en wolof",
+        "correctAnswer": "Am naa xaalis",
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      },
+      {
+        "id": "wo-k4b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Wolof?",
+        "questionFr": "Comment dit-on « Acheter » en wolof ?",
+        "correctAnswer": "Jënd",
+        "options": [
+          "Dafay jaay",
+          "Maa ngi jënd",
+          "Jënd",
+          "Amuma xaalis"
+        ],
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b2-q17",
+        "type": "type-answer",
+        "question": "Say you have money.",
+        "questionFr": "Dis que tu as de l'argent.",
+        "correctAnswer": "Am naa xaalis"
+      },
+      {
+        "id": "wo-k4b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sell\" in Wolof?",
+        "questionFr": "Comment dit-on « Vendre » en wolof ?",
+        "correctAnswer": "Jaay",
+        "options": [
+          "Maa ngi jënd",
+          "Am naa xaalis",
+          "Jaay",
+          "Dafay jaay"
+        ],
+        "explain": "\"Jënd\" = buy, \"jaay\" = sell.",
+        "explainFr": "« Jënd » = acheter, « jaay » = vendre."
+      },
+      {
+        "id": "wo-k4b2-q19",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Wolof",
+        "questionFr": "Écris « Acheter » en wolof",
+        "correctAnswer": "Jënd",
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b2-q20",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Wolof",
+        "questionFr": "Écris « Je n'ai pas d'argent » en wolof",
+        "correctAnswer": "Amuma xaalis",
+        "explain": "\"Amuma xaalis\" = I don't have money.",
+        "explainFr": "« Amuma xaalis » = Je n'ai pas d'argent."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-3",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Am na, jeex na: there is, sold out",
+    "titleFr": "Am na, jeex na : il y en a, épuisé",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b3-q1",
+        "type": "multiple-choice",
+        "question": "Maam asks \"Am na nen?\" There are eggs. What do you answer?",
+        "questionFr": "Maam demande « Am na nen ? » Il y a des œufs. Que réponds-tu ?",
+        "correctAnswer": "Waaw, am na",
+        "options": [
+          "Waaw, am na",
+          "Déedéet, amul",
+          "Jeex na",
+          "Bëgguma"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Am na nen?"
+        }
+      },
+      {
+        "id": "wo-k4b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Am na\" mean?",
+        "questionFr": "Que veut dire « Am na » ?",
+        "correctAnswer": "There is some",
+        "options": [
+          "Come back",
+          "There is some",
+          "There is none",
+          "It is finished"
+        ],
+        "correctAnswerFr": "Il y en a",
+        "optionsFr": [
+          "Reviens",
+          "Il y en a",
+          "Il n'y en a pas",
+          "C'est fini"
+        ],
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Amul\" mean?",
+        "questionFr": "Que veut dire « Amul » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Come back tomorrow",
+          "It is finished",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Reviens demain",
+          "C'est fini",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jeex na\" mean?",
+        "questionFr": "Que veut dire « Jeex na » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "It is finished",
+          "Tomorrow",
+          "There is none",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "C'est fini",
+          "Demain",
+          "Il n'y en a pas",
+          "Reviens demain"
+        ],
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b3-q5",
+        "type": "multiple-choice",
+        "question": "All the bread is sold. What does Awa say?",
+        "questionFr": "Tout le pain est vendu. Que dit Awa ?",
+        "correctAnswer": "Mburu bi jeex na",
+        "options": [
+          "Mburu bi jeex na",
+          "Mburu am na",
+          "Bëgg naa mburu",
+          "Maa ngi jënd mburu"
+        ],
+        "explain": "\"Jeex na\" = it is finished, sold out.",
+        "explainFr": "« Jeex na » = c'est fini, épuisé."
+      },
+      {
+        "id": "wo-k4b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ëllëg\" mean?",
+        "questionFr": "Que veut dire « Ëllëg » ?",
+        "correctAnswer": "Tomorrow",
+        "options": [
+          "There is some",
+          "It is finished",
+          "Tomorrow",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "Demain",
+        "optionsFr": [
+          "Il y en a",
+          "C'est fini",
+          "Demain",
+          "Reviens demain"
+        ],
+        "explain": "\"Ëllëg\" = Tomorrow.",
+        "explainFr": "« Ëllëg » = Demain."
+      },
+      {
+        "id": "wo-k4b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Dellusil\" mean?",
+        "questionFr": "Que veut dire « Dellusil » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "Reviens demain",
+          "Demain",
+          "C'est fini",
+          "Reviens"
+        ],
+        "explain": "\"Dellusi\" = come back here: dellu = go back, -si = come and.",
+        "explainFr": "« Dellusi » = revenir ici : dellu = retourner, -si = venir."
+      },
+      {
+        "id": "wo-k4b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Dellusil ëllëg\" mean?",
+        "questionFr": "Que veut dire « Dellusil ëllëg » ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "There is some",
+          "There is none",
+          "Come back tomorrow",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens demain",
+        "optionsFr": [
+          "Il y en a",
+          "Il n'y en a pas",
+          "Reviens demain",
+          "Reviens"
+        ],
+        "explain": "\"Dellusil ëllëg\" = Come back tomorrow.",
+        "explainFr": "« Dellusil ëllëg » = Reviens demain."
+      },
+      {
+        "id": "wo-k4b3-q9",
+        "type": "multiple-choice",
+        "question": "\"Ceeb amul. Dellusil ëllëg.\" What should the customer do?",
+        "questionFr": "« Ceeb amul. Dellusil ëllëg. » Que doit faire le client ?",
+        "correctAnswer": "Come back tomorrow",
+        "options": [
+          "Come back tomorrow",
+          "Pay now",
+          "Take the rice",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Revenir demain",
+        "optionsFr": [
+          "Revenir demain",
+          "Payer maintenant",
+          "Prendre le riz",
+          "S'asseoir"
+        ]
+      },
+      {
+        "id": "wo-k4b3-q10",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Wolof",
+        "questionFr": "Écris « C'est fini » en wolof",
+        "correctAnswer": "Jeex na",
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Tomorrow\" in Wolof?",
+        "questionFr": "Comment dit-on « Demain » en wolof ?",
+        "correctAnswer": "Ëllëg",
+        "options": [
+          "Amul",
+          "Ëllëg",
+          "Am na",
+          "Dellusil ëllëg"
+        ],
+        "explain": "\"Ëllëg\" = Tomorrow.",
+        "explainFr": "« Ëllëg » = Demain."
+      },
+      {
+        "id": "wo-k4b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is finished\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est fini » en wolof ?",
+        "correctAnswer": "Jeex na",
+        "options": [
+          "Amul",
+          "Dellusil ëllëg",
+          "Jeex na",
+          "Am na"
+        ],
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Am na saabu? May ma benn.\"",
+        "questionFr": "Fais ce que demande Awa : « Am na saabu? May ma benn. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"benn\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« benn » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Am na saabu? May ma benn.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4b3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back tomorrow\" in Wolof?",
+        "questionFr": "Comment dit-on « Reviens demain » en wolof ?",
+        "correctAnswer": "Dellusil ëllëg",
+        "options": [
+          "Dellusil",
+          "Dellusil ëllëg",
+          "Jeex na",
+          "Amul"
+        ],
+        "explain": "\"Dellusil ëllëg\" = Come back tomorrow.",
+        "explainFr": "« Dellusil ëllëg » = Reviens demain."
+      },
+      {
+        "id": "wo-k4b3-q15",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Wolof",
+        "questionFr": "Écris « Il n'y en a pas » en wolof",
+        "correctAnswer": "Amul",
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Wolof?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en wolof ?",
+        "correctAnswer": "Amul",
+        "options": [
+          "Amul",
+          "Am na",
+          "Dellusil ëllëg",
+          "Ëllëg"
+        ],
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b3-q17",
+        "type": "type-answer",
+        "question": "Say \"it is finished\".",
+        "questionFr": "Dis « c'est fini ».",
+        "correctAnswer": "Jeex na"
+      },
+      {
+        "id": "wo-k4b3-q18",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Wolof",
+        "questionFr": "Écris « Il y en a » en wolof",
+        "correctAnswer": "Am na",
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come back\" in Wolof?",
+        "questionFr": "Comment dit-on « Reviens » en wolof ?",
+        "correctAnswer": "Dellusil",
+        "options": [
+          "Dellusil",
+          "Am na",
+          "Dellusil ëllëg",
+          "Ëllëg"
+        ],
+        "explain": "\"Dellusi\" = come back here: dellu = go back, -si = come and.",
+        "explainFr": "« Dellusi » = revenir ici : dellu = retourner, -si = venir."
+      },
+      {
+        "id": "wo-k4b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Wolof?",
+        "questionFr": "Comment dit-on « Il y en a » en wolof ?",
+        "correctAnswer": "Am na",
+        "options": [
+          "Am na",
+          "Amul",
+          "Jeex na",
+          "Dellusil"
+        ],
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-4",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Sama, sa: mine and yours",
+    "titleFr": "Sama, sa : à moi et à toi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b4-q1",
+        "type": "multiple-choice",
+        "question": "A bag is left in the shop. Awa asks \"Kan moo ko moom?\" What does she ask?",
+        "questionFr": "Un sac est oublié à la boutique. Awa demande « Kan moo ko moom ? » Que demande-t-elle ?",
+        "correctAnswer": "Whose is this?",
+        "options": [
+          "Whose is this?",
+          "What is this?",
+          "How much is this?",
+          "Where is this?"
+        ],
+        "correctAnswerFr": "À qui est-ce ?",
+        "optionsFr": [
+          "À qui est-ce ?",
+          "Qu'est-ce que c'est ?",
+          "Combien ça coûte ?",
+          "Où est-ce ?"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Saku bii, kan moo ko moom?",
+          "reply": "Sama saku la!"
+        }
+      },
+      {
+        "id": "wo-k4b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sama\" mean?",
+        "questionFr": "Que veut dire « Sama » ?",
+        "correctAnswer": "My, mine",
+        "options": [
+          "My bag",
+          "Own; him, her",
+          "Whose is it?",
+          "My, mine"
+        ],
+        "correctAnswerFr": "Mon, ma, à moi",
+        "optionsFr": [
+          "Mon sac",
+          "Posséder ; lui, elle",
+          "C'est à qui ?",
+          "Mon, ma, à moi"
+        ],
+        "explain": "\"Sama saku la\" = it is my bag: sama comes before the thing.",
+        "explainFr": "« Sama saku la » = c'est mon sac : sama vient avant la chose."
+      },
+      {
+        "id": "wo-k4b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Your",
+        "options": [
+          "Whose is it?",
+          "My, mine",
+          "Your",
+          "That"
+        ],
+        "correctAnswerFr": "Ton, ta",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Mon, ma, à moi",
+          "Ton, ta",
+          "Cela"
+        ],
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Kan moo ko moom?\" mean?",
+        "questionFr": "Que veut dire « Kan moo ko moom? » ?",
+        "correctAnswer": "Whose is it?",
+        "options": [
+          "That",
+          "Whose is it?",
+          "My bag",
+          "My, mine"
+        ],
+        "correctAnswerFr": "C'est à qui ?",
+        "optionsFr": [
+          "Cela",
+          "C'est à qui ?",
+          "Mon sac",
+          "Mon, ma, à moi"
+        ],
+        "explain": "\"Kan moo ko moom?\" = who owns it?",
+        "explainFr": "« Kan moo ko moom ? » = qui le possède ?"
+      },
+      {
+        "id": "wo-k4b4-q5",
+        "type": "multiple-choice",
+        "question": "The bag is yours. What do you say?",
+        "questionFr": "Le sac est à toi. Que dis-tu ?",
+        "correctAnswer": "Sama saku la",
+        "options": [
+          "Sama saku la",
+          "Sa saku la",
+          "Jeex na",
+          "Bëgguma"
+        ]
+      },
+      {
+        "id": "wo-k4b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Moom\" mean?",
+        "questionFr": "Que veut dire « Moom » ?",
+        "correctAnswer": "Own; him, her",
+        "options": [
+          "My, mine",
+          "Own; him, her",
+          "Your",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "Posséder ; lui, elle",
+        "optionsFr": [
+          "Mon, ma, à moi",
+          "Posséder ; lui, elle",
+          "Ton, ta",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Moom\" = Own; him, her.",
+        "explainFr": "« Moom » = Posséder ; lui, elle."
+      },
+      {
+        "id": "wo-k4b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Loolu\" mean?",
+        "questionFr": "Que veut dire « Loolu » ?",
+        "correctAnswer": "That",
+        "options": [
+          "That",
+          "My bag",
+          "My, mine",
+          "Your"
+        ],
+        "correctAnswerFr": "Cela",
+        "optionsFr": [
+          "Cela",
+          "Mon sac",
+          "Mon, ma, à moi",
+          "Ton, ta"
+        ],
+        "explain": "\"Loolu\" = That.",
+        "explainFr": "« Loolu » = Cela."
+      },
+      {
+        "id": "wo-k4b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sama saku\" mean?",
+        "questionFr": "Que veut dire « Sama saku » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "My bag",
+          "Your",
+          "Own; him, her",
+          "My, mine"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Mon sac",
+          "Ton, ta",
+          "Posséder ; lui, elle",
+          "Mon, ma, à moi"
+        ],
+        "explain": "\"Sama saku\" = My bag.",
+        "explainFr": "« Sama saku » = Mon sac."
+      },
+      {
+        "id": "wo-k4b4-q9",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Kaas bii, sama kaas la. May ma ko.\"",
+        "questionFr": "Fais ce que demande Moodu : « Kaas bii, sama kaas la. May ma ko. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kaas bii\" = this glass (the red one he points at); \"sama kaas\" = my glass.",
+        "explainFr": "« Kaas bii » = ce verre (le rouge) ; « sama kaas » = mon verre.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bii, sama kaas la. May ma ko.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4b4-q10",
+        "type": "type-answer",
+        "question": "Type \"My, mine\" in Wolof",
+        "questionFr": "Écris « Mon, ma, à moi » en wolof",
+        "correctAnswer": "Sama",
+        "explain": "\"Sama saku la\" = it is my bag: sama comes before the thing.",
+        "explainFr": "« Sama saku la » = c'est mon sac : sama vient avant la chose."
+      },
+      {
+        "id": "wo-k4b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Your\" in Wolof?",
+        "questionFr": "Comment dit-on « Ton, ta » en wolof ?",
+        "correctAnswer": "Sa",
+        "options": [
+          "Sa",
+          "Loolu",
+          "Sama saku",
+          "Sama"
+        ],
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Your\" in Wolof",
+        "questionFr": "Écris « Ton, ta » en wolof",
+        "correctAnswer": "Sa",
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b4-q13",
+        "type": "multiple-choice",
+        "question": "\"Mburu bii, sa mburu la.\" Whose bread?",
+        "questionFr": "« Mburu bii, sa mburu la. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Maam's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Maam"
+        ]
+      },
+      {
+        "id": "wo-k4b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"My, mine\" in Wolof?",
+        "questionFr": "Comment dit-on « Mon, ma, à moi » en wolof ?",
+        "correctAnswer": "Sama",
+        "options": [
+          "Kan moo ko moom?",
+          "Loolu",
+          "Sama",
+          "Sa"
+        ],
+        "explain": "\"Sama saku la\" = it is my bag: sama comes before the thing.",
+        "explainFr": "« Sama saku la » = c'est mon sac : sama vient avant la chose."
+      },
+      {
+        "id": "wo-k4b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Own; him, her\" in Wolof",
+        "questionFr": "Écris « Posséder ; lui, elle » en wolof",
+        "correctAnswer": "Moom",
+        "explain": "\"Moom\" = Own; him, her.",
+        "explainFr": "« Moom » = Posséder ; lui, elle."
+      },
+      {
+        "id": "wo-k4b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Own; him, her\" in Wolof?",
+        "questionFr": "Comment dit-on « Posséder ; lui, elle » en wolof ?",
+        "correctAnswer": "Moom",
+        "options": [
+          "Loolu",
+          "Moom",
+          "Sa",
+          "Sama saku"
+        ],
+        "explain": "\"Moom\" = Own; him, her.",
+        "explainFr": "« Moom » = Posséder ; lui, elle."
+      },
+      {
+        "id": "wo-k4b4-q17",
+        "type": "type-answer",
+        "question": "Say \"it is my bag\".",
+        "questionFr": "Dis « c'est mon sac ».",
+        "correctAnswer": "Sama saku la"
+      },
+      {
+        "id": "wo-k4b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"My bag\" in Wolof?",
+        "questionFr": "Comment dit-on « Mon sac » en wolof ?",
+        "correctAnswer": "Sama saku",
+        "options": [
+          "Sama",
+          "Moom",
+          "Sama saku",
+          "Loolu"
+        ],
+        "explain": "\"Sama saku\" = My bag.",
+        "explainFr": "« Sama saku » = Mon sac."
+      },
+      {
+        "id": "wo-k4b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"That\" in Wolof?",
+        "questionFr": "Comment dit-on « Cela » en wolof ?",
+        "correctAnswer": "Loolu",
+        "options": [
+          "Sama",
+          "Loolu",
+          "Kan moo ko moom?",
+          "Sama saku"
+        ],
+        "explain": "\"Loolu\" = That.",
+        "explainFr": "« Loolu » = Cela."
+      },
+      {
+        "id": "wo-k4b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en wolof ?",
+        "correctAnswer": "Kan moo ko moom?",
+        "options": [
+          "Moom",
+          "Sa",
+          "Sama saku",
+          "Kan moo ko moom?"
+        ],
+        "explain": "\"Kan moo ko moom?\" = who owns it?",
+        "explainFr": "« Kan moo ko moom ? » = qui le possède ?"
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-5",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the wants chest",
+    "titleFr": "Révision : le coffre des envies",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Sama saku\" mean?",
+        "questionFr": "Que veut dire « Sama saku » ?",
+        "correctAnswer": "My bag",
+        "options": [
+          "My bag",
+          "Your",
+          "Own; him, her",
+          "My, mine"
+        ],
+        "correctAnswerFr": "Mon sac",
+        "optionsFr": [
+          "Mon sac",
+          "Ton, ta",
+          "Posséder ; lui, elle",
+          "Mon, ma, à moi"
+        ],
+        "explain": "\"Sama saku\" = My bag.",
+        "explainFr": "« Sama saku » = Mon sac."
+      },
+      {
+        "id": "wo-k4b5-q2",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Wolof",
+        "questionFr": "Écris « Je ne veux pas » en wolof",
+        "correctAnswer": "Bëgguma",
+        "explain": "\"Bëgg naa\" = I want; \"bëgguma\" = I do not want (-uma again, as in xamuma).",
+        "explainFr": "« Bëgg naa » = je veux ; « bëgguma » = je ne veux pas (encore -uma, comme dans xamuma)."
+      },
+      {
+        "id": "wo-k4b5-q3",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Wolof",
+        "questionFr": "Écris « Que veux-tu ? » en wolof",
+        "correctAnswer": "Lan nga bëgg",
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      },
+      {
+        "id": "wo-k4b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Wolof?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en wolof ?",
+        "correctAnswer": "Amul",
+        "options": [
+          "Amul",
+          "Am na",
+          "Dellusil ëllëg",
+          "Ëllëg"
+        ],
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b5-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Kaas bii, sama kaas la. May ma ko.\"",
+        "questionFr": "Fais ce que demande Moodu : « Kaas bii, sama kaas la. May ma ko. »",
+        "correctAnswer": "Give the red cup",
+        "options": [
+          "Give the red cup",
+          "Give the white cup",
+          "Give the black cup",
+          "Give the yellow cup"
+        ],
+        "correctAnswerFr": "Donne la tasse rouge",
+        "optionsFr": [
+          "Donne la tasse rouge",
+          "Donne la tasse blanche",
+          "Donne la tasse noire",
+          "Donne la tasse jaune"
+        ],
+        "explain": "\"Kaas bii\" = this glass (the red one he points at); \"sama kaas\" = my glass.",
+        "explainFr": "« Kaas bii » = ce verre (le rouge) ; « sama kaas » = mon verre.",
+        "act": {
+          "scene": "shop",
+          "line": "Kaas bii, sama kaas la. May ma ko.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4b5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dafay jaay\" mean?",
+        "questionFr": "Que veut dire « Dafay jaay » ?",
+        "correctAnswer": "She, he sells",
+        "options": [
+          "To sell",
+          "She, he sells",
+          "I don't have money",
+          "I have money"
+        ],
+        "correctAnswerFr": "Elle, il vend",
+        "optionsFr": [
+          "Vendre",
+          "Elle, il vend",
+          "Je n'ai pas d'argent",
+          "J'ai de l'argent"
+        ],
+        "explain": "\"Dafay jaay\" = She, he sells.",
+        "explainFr": "« Dafay jaay » = Elle, il vend."
+      },
+      {
+        "id": "wo-k4b5-q7",
+        "type": "multiple-choice",
+        "question": "Awa brought things for the shop and says: \"Am nga xaalis? Feyal ñaar fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Awa a livré la boutique et dit : « Am nga xaalis? Feyal ñaar fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "20",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "explain": "\"Am nga xaalis?\" = do you have money?",
+        "explainFr": "« Am nga xaalis ? » = tu as de l'argent ?",
+        "act": {
+          "scene": "shop",
+          "line": "Am nga xaalis? Feyal ñaar fukk.",
+          "npc": "woman",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4b5-q8",
+        "type": "multiple-choice",
+        "question": "\"Mburu bii, sa mburu la.\" Whose bread?",
+        "questionFr": "« Mburu bii, sa mburu la. » À qui est le pain ?",
+        "correctAnswer": "Yours",
+        "options": [
+          "Yours",
+          "Mine",
+          "Nobody's",
+          "Maam's"
+        ],
+        "correctAnswerFr": "À toi",
+        "optionsFr": [
+          "À toi",
+          "À moi",
+          "À personne",
+          "À Maam"
+        ]
+      },
+      {
+        "id": "wo-k4b5-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Your",
+        "options": [
+          "Whose is it?",
+          "My, mine",
+          "Your",
+          "That"
+        ],
+        "correctAnswerFr": "Ton, ta",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Mon, ma, à moi",
+          "Ton, ta",
+          "Cela"
+        ],
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Lan nga bëgg?\" mean?",
+        "questionFr": "Que veut dire « Lan nga bëgg? » ?",
+        "correctAnswer": "What do you want?",
+        "options": [
+          "What do you want?",
+          "A lot, many",
+          "A little",
+          "Others, some more"
+        ],
+        "correctAnswerFr": "Que veux-tu ?",
+        "optionsFr": [
+          "Que veux-tu ?",
+          "Beaucoup",
+          "Un peu",
+          "D'autres"
+        ],
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      },
+      {
+        "id": "wo-k4b5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa suukar tuuti.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa suukar tuuti. »",
+        "correctAnswer": "Give the sugar",
+        "options": [
+          "Give the soap",
+          "Give the eggs",
+          "Give the rice",
+          "Give the sugar"
+        ],
+        "correctAnswerFr": "Donne le sucre",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne les œufs",
+          "Donne le riz",
+          "Donne le sucre"
+        ],
+        "explain": "\"Tuuti\" = a little.",
+        "explainFr": "« Tuuti » = un peu.",
+        "act": {
+          "scene": "shop",
+          "line": "Bëgg naa suukar tuuti.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4b5-q12",
+        "type": "type-answer",
+        "question": "Type \"My, mine\" in Wolof",
+        "questionFr": "Écris « Mon, ma, à moi » en wolof",
+        "correctAnswer": "Sama",
+        "explain": "\"Sama saku la\" = it is my bag: sama comes before the thing.",
+        "explainFr": "« Sama saku la » = c'est mon sac : sama vient avant la chose."
+      },
+      {
+        "id": "wo-k4b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Am na saabu? May ma benn.\"",
+        "questionFr": "Fais ce que demande Awa : « Am na saabu? May ma benn. »",
+        "correctAnswer": "Give the soap",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le savon",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "There is soap: give her one (\"benn\" = one).",
+        "explainFr": "Il y a du savon : donne-lui en un (« benn » = un).",
+        "act": {
+          "scene": "shop",
+          "line": "Am na saabu? May ma benn.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4b5-q14",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Wolof",
+        "questionFr": "Écris « C'est fini » en wolof",
+        "correctAnswer": "Jeex na",
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Others, some more\" in Wolof?",
+        "questionFr": "Comment dit-on « D'autres » en wolof ?",
+        "correctAnswer": "Yeneen",
+        "options": [
+          "Bari",
+          "Tuuti",
+          "Bëgg naa",
+          "Yeneen"
+        ],
+        "explain": "\"Yeneen\" = Others, some more.",
+        "explainFr": "« Yeneen » = D'autres."
+      },
+      {
+        "id": "wo-k4b5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Jeex na\" mean?",
+        "questionFr": "Que veut dire « Jeex na » ?",
+        "correctAnswer": "It is finished",
+        "options": [
+          "It is finished",
+          "Tomorrow",
+          "There is none",
+          "Come back tomorrow"
+        ],
+        "correctAnswerFr": "C'est fini",
+        "optionsFr": [
+          "C'est fini",
+          "Demain",
+          "Il n'y en a pas",
+          "Reviens demain"
+        ],
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Jënd\" mean?",
+        "questionFr": "Que veut dire « Jënd » ?",
+        "correctAnswer": "To buy",
+        "options": [
+          "I have money",
+          "She, he sells",
+          "I don't have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "Acheter",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Elle, il vend",
+          "Je n'ai pas d'argent",
+          "Acheter"
+        ],
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Wolof?",
+        "questionFr": "Comment dit-on « Il y en a » en wolof ?",
+        "correctAnswer": "Am na",
+        "options": [
+          "Am na",
+          "Amul",
+          "Jeex na",
+          "Dellusil"
+        ],
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b5-q19",
+        "type": "multiple-choice",
+        "question": "Which word means \"to sell\"?",
+        "questionFr": "Quel mot veut dire « vendre » ?",
+        "correctAnswer": "Jaay",
+        "options": [
+          "Jaay",
+          "Jënd",
+          "Fey",
+          "Teg"
+        ]
+      },
+      {
+        "id": "wo-k4b5-q20",
+        "type": "type-answer",
+        "question": "Type \"I don't have money\" in Wolof",
+        "questionFr": "Écris « Je n'ai pas d'argent » en wolof",
+        "correctAnswer": "Amuma xaalis",
+        "explain": "\"Amuma xaalis\" = I don't have money.",
+        "explainFr": "« Amuma xaalis » = Je n'ai pas d'argent."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-6",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A busy afternoon at the shop",
+    "titleFr": "Un après-midi chargé à la boutique",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b6-q1",
+        "type": "multiple-choice",
+        "question": "A child comes in: \"Bëgg naa mburu, waaye amuma xaalis.\" What does it mean?",
+        "questionFr": "Un enfant entre : « Bëgg naa mburu, waaye amuma xaalis. » Que veut-il dire ?",
+        "correctAnswer": "I want bread, but I have no money",
+        "options": [
+          "I want bread, but I have no money",
+          "I have bread and money",
+          "I sell bread",
+          "I do not want bread"
+        ],
+        "correctAnswerFr": "Je veux du pain, mais je n'ai pas d'argent",
+        "optionsFr": [
+          "Je veux du pain, mais je n'ai pas d'argent",
+          "J'ai du pain et de l'argent",
+          "Je vends du pain",
+          "Je ne veux pas de pain"
+        ],
+        "explain": "\"Waaye\" = but.",
+        "explainFr": "« Waaye » = mais."
+      },
+      {
+        "id": "wo-k4b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want\" in Wolof?",
+        "questionFr": "Comment dit-on « Je veux » en wolof ?",
+        "correctAnswer": "Bëgg naa",
+        "options": [
+          "Yeneen",
+          "Lan nga bëgg?",
+          "Bëgg naa",
+          "Bari"
+        ],
+        "explain": "\"Bëgg naa\" = I want.",
+        "explainFr": "« Bëgg naa » = Je veux."
+      },
+      {
+        "id": "wo-k4b6-q3",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Wolof",
+        "questionFr": "Écris « C'est fini » en wolof",
+        "correctAnswer": "Jeex na",
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal mburu bii, maye la.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal mburu bii, maye la. »",
+        "correctAnswer": "Give the bread",
+        "options": [
+          "Give the soap",
+          "Give the bread",
+          "Give the eggs",
+          "Give the oil"
+        ],
+        "correctAnswerFr": "Donne le pain",
+        "optionsFr": [
+          "Donne le savon",
+          "Donne le pain",
+          "Donne les œufs",
+          "Donne l'huile"
+        ],
+        "explain": "Awa gives it as a gift (\"maye la\" = it is a gift): hand him the bread.",
+        "explainFr": "Awa l'offre (« maye la » = c'est un cadeau) : donne-lui le pain.",
+        "act": {
+          "scene": "shop",
+          "line": "Jëlal mburu bii, maye la.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is none\" in Wolof?",
+        "questionFr": "Comment dit-on « Il n'y en a pas » en wolof ?",
+        "correctAnswer": "Amul",
+        "options": [
+          "Amul",
+          "Am na",
+          "Dellusil ëllëg",
+          "Ëllëg"
+        ],
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b6-q6",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Wolof",
+        "questionFr": "Écris « Il n'y en a pas » en wolof",
+        "correctAnswer": "Amul",
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b6-q7",
+        "type": "multiple-choice",
+        "question": "Maam asks for sugar. It is sold out. What do you say?",
+        "questionFr": "Maam demande du sucre. Il n'y en a plus. Que dis-tu ?",
+        "correctAnswer": "Suukar bi jeex na, Maam",
+        "options": [
+          "Suukar bi jeex na, Maam",
+          "Suukar am na, Maam",
+          "Bëgg naa suukar, Maam",
+          "Sama suukar la, Maam"
+        ]
+      },
+      {
+        "id": "wo-k4b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Amul\" mean?",
+        "questionFr": "Que veut dire « Amul » ?",
+        "correctAnswer": "There is none",
+        "options": [
+          "Come back tomorrow",
+          "It is finished",
+          "There is none",
+          "Tomorrow"
+        ],
+        "correctAnswerFr": "Il n'y en a pas",
+        "optionsFr": [
+          "Reviens demain",
+          "C'est fini",
+          "Il n'y en a pas",
+          "Demain"
+        ],
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Dellusil\" mean?",
+        "questionFr": "Que veut dire « Dellusil » ?",
+        "correctAnswer": "Come back",
+        "options": [
+          "Come back tomorrow",
+          "Tomorrow",
+          "It is finished",
+          "Come back"
+        ],
+        "correctAnswerFr": "Reviens",
+        "optionsFr": [
+          "Reviens demain",
+          "Demain",
+          "C'est fini",
+          "Reviens"
+        ],
+        "explain": "\"Dellusi\" = come back here: dellu = go back, -si = come and.",
+        "explainFr": "« Dellusi » = revenir ici : dellu = retourner, -si = venir."
+      },
+      {
+        "id": "wo-k4b6-q10",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Am nga xaalis? Ñeent fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Am nga xaalis? Ñeent fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Am nga xaalis? Ñeent fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Own; him, her\" in Wolof?",
+        "questionFr": "Comment dit-on « Posséder ; lui, elle » en wolof ?",
+        "correctAnswer": "Moom",
+        "options": [
+          "Loolu",
+          "Moom",
+          "Sa",
+          "Sama saku"
+        ],
+        "explain": "\"Moom\" = Own; him, her.",
+        "explainFr": "« Moom » = Posséder ; lui, elle."
+      },
+      {
+        "id": "wo-k4b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am buying\" in Wolof?",
+        "questionFr": "Comment dit-on « J'achète » en wolof ?",
+        "correctAnswer": "Maa ngi jënd",
+        "options": [
+          "Maa ngi jënd",
+          "Am naa xaalis",
+          "Jënd",
+          "Amuma xaalis"
+        ],
+        "explain": "\"Maa ngi jënd\" = I am buying.",
+        "explainFr": "« Maa ngi jënd » = J'achète."
+      },
+      {
+        "id": "wo-k4b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal saabu bi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal saabu bi ci suufu bank bi. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal saabu bi ci suufu bank bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Maa ngi jënd\" mean?",
+        "questionFr": "Que veut dire « Maa ngi jënd » ?",
+        "correctAnswer": "I am buying",
+        "options": [
+          "I have money",
+          "I don't have money",
+          "She, he sells",
+          "I am buying"
+        ],
+        "correctAnswerFr": "J'achète",
+        "optionsFr": [
+          "J'ai de l'argent",
+          "Je n'ai pas d'argent",
+          "Elle, il vend",
+          "J'achète"
+        ],
+        "explain": "\"Maa ngi jënd\" = I am buying.",
+        "explainFr": "« Maa ngi jënd » = J'achète."
+      },
+      {
+        "id": "wo-k4b6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Wolof?",
+        "questionFr": "Comment dit-on « Il y en a » en wolof ?",
+        "correctAnswer": "Am na",
+        "options": [
+          "Am na",
+          "Amul",
+          "Jeex na",
+          "Dellusil"
+        ],
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b6-q16",
+        "type": "multiple-choice",
+        "question": "Closing time. Awa: \"Tey jaay naa lu bari!\" How was the day?",
+        "questionFr": "La fermeture. Awa : « Tey jaay naa lu bari ! » Comment était la journée ?",
+        "correctAnswer": "She sold a lot",
+        "options": [
+          "She sold a lot",
+          "She bought a lot",
+          "She slept a lot",
+          "She sold nothing"
+        ],
+        "correctAnswerFr": "Elle a beaucoup vendu",
+        "optionsFr": [
+          "Elle a beaucoup vendu",
+          "Elle a beaucoup acheté",
+          "Elle a beaucoup dormi",
+          "Elle n'a rien vendu"
+        ]
+      },
+      {
+        "id": "wo-k4b6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Moom\" mean?",
+        "questionFr": "Que veut dire « Moom » ?",
+        "correctAnswer": "Own; him, her",
+        "options": [
+          "My, mine",
+          "Own; him, her",
+          "Your",
+          "Whose is it?"
+        ],
+        "correctAnswerFr": "Posséder ; lui, elle",
+        "optionsFr": [
+          "Mon, ma, à moi",
+          "Posséder ; lui, elle",
+          "Ton, ta",
+          "C'est à qui ?"
+        ],
+        "explain": "\"Moom\" = Own; him, her.",
+        "explainFr": "« Moom » = Posséder ; lui, elle."
+      },
+      {
+        "id": "wo-k4b6-q18",
+        "type": "type-answer",
+        "question": "Type \"I don't want\" in Wolof",
+        "questionFr": "Écris « Je ne veux pas » en wolof",
+        "correctAnswer": "Bëgguma",
+        "explain": "\"Bëgg naa\" = I want; \"bëgguma\" = I do not want (-uma again, as in xamuma).",
+        "explainFr": "« Bëgg naa » = je veux ; « bëgguma » = je ne veux pas (encore -uma, comme dans xamuma)."
+      },
+      {
+        "id": "wo-k4b6-q19",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Wolof",
+        "questionFr": "Écris « Il y en a » en wolof",
+        "correctAnswer": "Am na",
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa xaalis\" mean?",
+        "questionFr": "Que veut dire « Am naa xaalis » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "I am buying",
+          "She, he sells",
+          "I have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "J'achète",
+          "Elle, il vend",
+          "J'ai de l'argent",
+          "Acheter"
+        ],
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4b-7",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The trader test",
+    "titleFr": "L'épreuve du commerçant",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4b7-q1",
+        "type": "multiple-choice",
+        "question": "The trader test. A customer: \"Am na ceeb?\" There is none. Best answer?",
+        "questionFr": "L'épreuve du commerçant. Un client : « Am na ceeb ? » Il n'y en a pas. Meilleure réponse ?",
+        "correctAnswer": "Déedéet, amul. Dellusil ëllëg",
+        "options": [
+          "Déedéet, amul. Dellusil ëllëg",
+          "Waaw, am na",
+          "Bëgg naa ceeb",
+          "Sama ceeb la"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Am na ceeb?"
+        }
+      },
+      {
+        "id": "wo-k4b7-m1",
+        "type": "type-answer",
+        "question": "Type \"To buy\" in Wolof",
+        "questionFr": "Écris « Acheter » en wolof",
+        "correctAnswer": "Jënd",
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"My, mine\" in Wolof?",
+        "questionFr": "Comment dit-on « Mon, ma, à moi » en wolof ?",
+        "correctAnswer": "Sama",
+        "options": [
+          "Kan moo ko moom?",
+          "Loolu",
+          "Sama",
+          "Sa"
+        ],
+        "explain": "\"Sama saku la\" = it is my bag: sama comes before the thing.",
+        "explainFr": "« Sama saku la » = c'est mon sac : sama vient avant la chose."
+      },
+      {
+        "id": "wo-k4b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Yeneen\" mean?",
+        "questionFr": "Que veut dire « Yeneen » ?",
+        "correctAnswer": "Others, some more",
+        "options": [
+          "I don't want",
+          "Others, some more",
+          "A little",
+          "A lot, many"
+        ],
+        "correctAnswerFr": "D'autres",
+        "optionsFr": [
+          "Je ne veux pas",
+          "D'autres",
+          "Un peu",
+          "Beaucoup"
+        ],
+        "explain": "\"Yeneen\" = Others, some more.",
+        "explainFr": "« Yeneen » = D'autres."
+      },
+      {
+        "id": "wo-k4b7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Bëgg naa\" mean?",
+        "questionFr": "Que veut dire « Bëgg naa » ?",
+        "correctAnswer": "I want",
+        "options": [
+          "A little",
+          "What do you want?",
+          "I want",
+          "I don't want"
+        ],
+        "correctAnswerFr": "Je veux",
+        "optionsFr": [
+          "Un peu",
+          "Que veux-tu ?",
+          "Je veux",
+          "Je ne veux pas"
+        ],
+        "explain": "\"Bëgg naa\" = I want.",
+        "explainFr": "« Bëgg naa » = Je veux."
+      },
+      {
+        "id": "wo-k4b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Sa\" mean?",
+        "questionFr": "Que veut dire « Sa » ?",
+        "correctAnswer": "Your",
+        "options": [
+          "Whose is it?",
+          "My, mine",
+          "Your",
+          "That"
+        ],
+        "correctAnswerFr": "Ton, ta",
+        "optionsFr": [
+          "C'est à qui ?",
+          "Mon, ma, à moi",
+          "Ton, ta",
+          "Cela"
+        ],
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"To buy\" in Wolof?",
+        "questionFr": "Comment dit-on « Acheter » en wolof ?",
+        "correctAnswer": "Jënd",
+        "options": [
+          "Dafay jaay",
+          "Maa ngi jënd",
+          "Jënd",
+          "Amuma xaalis"
+        ],
+        "explain": "\"Jënd\" = To buy.",
+        "explainFr": "« Jënd » = Acheter."
+      },
+      {
+        "id": "wo-k4b7-m7",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye brought things for the shop and says: \"Am nga xaalis? Ñeent fukk.\" Pay in 10 F pieces.",
+        "questionFr": "Maam Ndiaye a livré la boutique et dit : « Am nga xaalis? Ñeent fukk. » Paie en pièces de 10 F.",
+        "correctAnswer": "40",
+        "options": [
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "explain": "Forty francs.",
+        "explainFr": "Quarante francs.",
+        "act": {
+          "scene": "shop",
+          "line": "Am nga xaalis? Ñeent fukk.",
+          "npc": "elder",
+          "count": "money",
+          "unit": 10
+        }
+      },
+      {
+        "id": "wo-k4b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa xaalis\" mean?",
+        "questionFr": "Que veut dire « Am naa xaalis » ?",
+        "correctAnswer": "I have money",
+        "options": [
+          "I am buying",
+          "She, he sells",
+          "I have money",
+          "To buy"
+        ],
+        "correctAnswerFr": "J'ai de l'argent",
+        "optionsFr": [
+          "J'achète",
+          "Elle, il vend",
+          "J'ai de l'argent",
+          "Acheter"
+        ],
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      },
+      {
+        "id": "wo-k4b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Your\" in Wolof?",
+        "questionFr": "Comment dit-on « Ton, ta » en wolof ?",
+        "correctAnswer": "Sa",
+        "options": [
+          "Sa",
+          "Loolu",
+          "Sama saku",
+          "Sama"
+        ],
+        "explain": "\"Sa\" = Your.",
+        "explainFr": "« Sa » = Ton, ta."
+      },
+      {
+        "id": "wo-k4b7-m10",
+        "type": "type-answer",
+        "question": "Type \"There is some\" in Wolof",
+        "questionFr": "Écris « Il y en a » en wolof",
+        "correctAnswer": "Am na",
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b7-m11",
+        "type": "type-answer",
+        "question": "Type \"There is none\" in Wolof",
+        "questionFr": "Écris « Il n'y en a pas » en wolof",
+        "correctAnswer": "Amul",
+        "explain": "\"Amul\" = there is none; you met it in \"Amul solo\" = it does not matter.",
+        "explainFr": "« Amul » = il n'y en a pas ; tu l'as vu dans « Amul solo » = ce n'est rien."
+      },
+      {
+        "id": "wo-k4b7-m12",
+        "type": "type-answer",
+        "question": "Type \"It is finished\" in Wolof",
+        "questionFr": "Écris « C'est fini » en wolof",
+        "correctAnswer": "Jeex na",
+        "explain": "\"Jeex na\" = It is finished.",
+        "explainFr": "« Jeex na » = C'est fini."
+      },
+      {
+        "id": "wo-k4b7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have money\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai de l'argent » en wolof ?",
+        "correctAnswer": "Am naa xaalis",
+        "options": [
+          "Dafay jaay",
+          "Jaay",
+          "Amuma xaalis",
+          "Am naa xaalis"
+        ],
+        "explain": "\"Am naa xaalis\" = I have money.",
+        "explainFr": "« Am naa xaalis » = J'ai de l'argent."
+      },
+      {
+        "id": "wo-k4b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"There is some\" in Wolof?",
+        "questionFr": "Comment dit-on « Il y en a » en wolof ?",
+        "correctAnswer": "Am na",
+        "options": [
+          "Am na",
+          "Amul",
+          "Jeex na",
+          "Dellusil"
+        ],
+        "explain": "\"Am na\" = There is some.",
+        "explainFr": "« Am na » = Il y en a."
+      },
+      {
+        "id": "wo-k4b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Tuuti\" mean?",
+        "questionFr": "Que veut dire « Tuuti » ?",
+        "correctAnswer": "A little",
+        "options": [
+          "A lot, many",
+          "What do you want?",
+          "I want",
+          "A little"
+        ],
+        "correctAnswerFr": "Un peu",
+        "optionsFr": [
+          "Beaucoup",
+          "Que veux-tu ?",
+          "Je veux",
+          "Un peu"
+        ],
+        "explain": "\"Tuuti\" = A little.",
+        "explainFr": "« Tuuti » = Un peu."
+      },
+      {
+        "id": "wo-k4b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Whose is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est à qui ? » en wolof ?",
+        "correctAnswer": "Kan moo ko moom?",
+        "options": [
+          "Moom",
+          "Sa",
+          "Sama saku",
+          "Kan moo ko moom?"
+        ],
+        "explain": "\"Kan moo ko moom?\" = who owns it?",
+        "explainFr": "« Kan moo ko moom ? » = qui le possède ?"
+      },
+      {
+        "id": "wo-k4b7-m17",
+        "type": "type-answer",
+        "question": "Type \"What do you want?\" in Wolof",
+        "questionFr": "Écris « Que veux-tu ? » en wolof",
+        "correctAnswer": "Lan nga bëgg",
+        "explain": "\"Lan nga bëgg?\" = What do you want?",
+        "explainFr": "« Lan nga bëgg? » = Que veux-tu ?"
+      },
+      {
+        "id": "wo-k4b7-m18",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal saabu bi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal saabu bi ci suufu bank bi. »",
+        "correctAnswer": "Put the soap under the bench",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread under the bench"
+        ],
+        "correctAnswerFr": "Mets le savon sous le banc",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sous le banc"
+        ],
+        "explain": "Soap under the bench.",
+        "explainFr": "Le savon sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal saabu bi ci suufu bank bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k4b7-q20",
+        "type": "multiple-choice",
+        "question": "Baay Samba: \"Xam nga jaay!\" What does he say?",
+        "questionFr": "Baay Samba : « Xam nga jaay ! » Que dit-il ?",
+        "correctAnswer": "You know how to sell!",
+        "options": [
+          "You know how to sell!",
+          "You are late!",
+          "Go home!",
+          "Buy bread!"
+        ],
+        "correctAnswerFr": "Tu sais vendre !",
+        "optionsFr": [
+          "Tu sais vendre !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète du pain !"
+        ],
+        "explain": "\"Xam nga\" = you know, \"jaay\" = sell.",
+        "explainFr": "« Xam nga » = tu sais, « jaay » = vendre.",
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga jaay!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-1",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Rëy, ndaw: big and small",
+    "titleFr": "Rëy, ndaw : grand et petit",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c1-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma malaan bu rëy bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma malaan bu rëy bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Malaan bu rëy\" = the big wrap cloth.",
+        "explainFr": "« Malaan bu rëy » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma malaan bu rëy bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Rëy\" mean?",
+        "questionFr": "Que veut dire « Rëy » ?",
+        "correctAnswer": "Big",
+        "options": [
+          "Small",
+          "Big",
+          "Shirt",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Grand",
+        "optionsFr": [
+          "Petit",
+          "Grand",
+          "Chemise",
+          "Vêtements"
+        ],
+        "explain": "\"Rëy\" = big: \"malaan bu rëy\" = a big wrap cloth.",
+        "explainFr": "« Rëy » = grand : « malaan bu rëy » = un grand pagne."
+      },
+      {
+        "id": "wo-k4c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaw\" mean?",
+        "questionFr": "Que veut dire « Ndaw » ?",
+        "correctAnswer": "Small",
+        "options": [
+          "Small",
+          "Big",
+          "Hat, cap",
+          "Wrap cloth"
+        ],
+        "correctAnswerFr": "Petit",
+        "optionsFr": [
+          "Petit",
+          "Grand",
+          "Chapeau, bonnet",
+          "Pagne"
+        ],
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Malaan\" mean?",
+        "questionFr": "Que veut dire « Malaan » ?",
+        "correctAnswer": "Wrap cloth",
+        "options": [
+          "Wrap cloth",
+          "Clothes",
+          "Hat, cap",
+          "Big"
+        ],
+        "correctAnswerFr": "Pagne",
+        "optionsFr": [
+          "Pagne",
+          "Vêtements",
+          "Chapeau, bonnet",
+          "Grand"
+        ],
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      },
+      {
+        "id": "wo-k4c1-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa mbaxana bu ndaw bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa mbaxana bu ndaw bi. »",
+        "correctAnswer": "Give the cap",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le bonnet",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "\"Mbaxana bu ndaw\" = the small cap.",
+        "explainFr": "« Mbaxana bu ndaw » = le petit bonnet.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa mbaxana bu ndaw bi.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yére\" mean?",
+        "questionFr": "Que veut dire « Yére » ?",
+        "correctAnswer": "Clothes",
+        "options": [
+          "Hat, cap",
+          "Wrap cloth",
+          "Shirt",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Vêtements",
+        "optionsFr": [
+          "Chapeau, bonnet",
+          "Pagne",
+          "Chemise",
+          "Vêtements"
+        ],
+        "explain": "\"Yére\" = Clothes.",
+        "explainFr": "« Yére » = Vêtements."
+      },
+      {
+        "id": "wo-k4c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Simis\" mean?",
+        "questionFr": "Que veut dire « Simis » ?",
+        "correctAnswer": "Shirt",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Wrap cloth",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Chemise",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Pagne",
+          "Vêtements"
+        ],
+        "explain": "\"Simis\" = Shirt.",
+        "explainFr": "« Simis » = Chemise."
+      },
+      {
+        "id": "wo-k4c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Mbaxana\" mean?",
+        "questionFr": "Que veut dire « Mbaxana » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Small",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Petit",
+          "Vêtements"
+        ],
+        "explain": "\"Mbaxana\" = Hat, cap.",
+        "explainFr": "« Mbaxana » = Chapeau, bonnet."
+      },
+      {
+        "id": "wo-k4c1-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth do women wrap and carry babies in?",
+        "questionFr": "Quel tissu les femmes nouent-elles pour porter les bébés ?",
+        "correctAnswer": "Malaan",
+        "options": [
+          "Malaan",
+          "Saabu",
+          "Mburu",
+          "Kaas"
+        ]
+      },
+      {
+        "id": "wo-k4c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrap cloth\" in Wolof?",
+        "questionFr": "Comment dit-on « Pagne » en wolof ?",
+        "correctAnswer": "Malaan",
+        "options": [
+          "Ndaw",
+          "Yére",
+          "Mbaxana",
+          "Malaan"
+        ],
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      },
+      {
+        "id": "wo-k4c1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Big\" in Wolof?",
+        "questionFr": "Comment dit-on « Grand » en wolof ?",
+        "correctAnswer": "Rëy",
+        "options": [
+          "Rëy",
+          "Mbaxana",
+          "Simis",
+          "Yére"
+        ],
+        "explain": "\"Rëy\" = big: \"malaan bu rëy\" = a big wrap cloth.",
+        "explainFr": "« Rëy » = grand : « malaan bu rëy » = un grand pagne."
+      },
+      {
+        "id": "wo-k4c1-q12",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Wolof",
+        "questionFr": "Écris « Grand » en wolof",
+        "correctAnswer": "Rëy",
+        "explain": "\"Rëy\" = big: \"malaan bu rëy\" = a big wrap cloth.",
+        "explainFr": "« Rëy » = grand : « malaan bu rëy » = un grand pagne."
+      },
+      {
+        "id": "wo-k4c1-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma simis bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma simis bi. »",
+        "correctAnswer": "Give the shirt",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne la chemise",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Simis\" = shirt.",
+        "explainFr": "« Simis » = chemise.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma simis bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Wolof?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en wolof ?",
+        "correctAnswer": "Mbaxana",
+        "options": [
+          "Rëy",
+          "Malaan",
+          "Yére",
+          "Mbaxana"
+        ],
+        "explain": "\"Mbaxana\" = Hat, cap.",
+        "explainFr": "« Mbaxana » = Chapeau, bonnet."
+      },
+      {
+        "id": "wo-k4c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Clothes\" in Wolof?",
+        "questionFr": "Comment dit-on « Vêtements » en wolof ?",
+        "correctAnswer": "Yére",
+        "options": [
+          "Yére",
+          "Malaan",
+          "Ndaw",
+          "Rëy"
+        ],
+        "explain": "\"Yére\" = Clothes.",
+        "explainFr": "« Yére » = Vêtements."
+      },
+      {
+        "id": "wo-k4c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Wolof?",
+        "questionFr": "Comment dit-on « Petit » en wolof ?",
+        "correctAnswer": "Ndaw",
+        "options": [
+          "Simis",
+          "Malaan",
+          "Ndaw",
+          "Mbaxana"
+        ],
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c1-q17",
+        "type": "multiple-choice",
+        "question": "Awa's malaan is very big. Which word fits?",
+        "questionFr": "Le malaan d'Awa est très grand. Quel mot convient ?",
+        "correctAnswer": "Rëy",
+        "options": [
+          "Rëy",
+          "Ndaw",
+          "Jeex na",
+          "Amul"
+        ]
+      },
+      {
+        "id": "wo-k4c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Wolof?",
+        "questionFr": "Comment dit-on « Chemise » en wolof ?",
+        "correctAnswer": "Simis",
+        "options": [
+          "Simis",
+          "Yére",
+          "Malaan",
+          "Mbaxana"
+        ],
+        "explain": "\"Simis\" = Shirt.",
+        "explainFr": "« Simis » = Chemise."
+      },
+      {
+        "id": "wo-k4c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Wolof",
+        "questionFr": "Écris « Petit » en wolof",
+        "correctAnswer": "Ndaw",
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Wrap cloth\" in Wolof",
+        "questionFr": "Écris « Pagne » en wolof",
+        "correctAnswer": "Malaan",
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-2",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Bees, màggat: new and old at the cloth stall",
+    "titleFr": "Bees, màggat : neuf et vieux au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Bëgg naa dàll yu bees.\"",
+        "questionFr": "Fais ce que demande Awa : « Bëgg naa dàll yu bees. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "\"Dàll yu bees\" = new shoes.",
+        "explainFr": "« Dàll yu bees » = des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa dàll yu bees.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bees\" mean?",
+        "questionFr": "Que veut dire « Bees » ?",
+        "correctAnswer": "New",
+        "options": [
+          "Head-tie",
+          "New",
+          "Old",
+          "Look"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Foulard",
+          "Neuf",
+          "Vieux",
+          "Regarde"
+        ],
+        "explain": "\"Bees\" = New.",
+        "explainFr": "« Bees » = Neuf."
+      },
+      {
+        "id": "wo-k4c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Màggat\" mean?",
+        "questionFr": "Que veut dire « Màggat » ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Beautiful",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Vieux",
+        "optionsFr": [
+          "Vieux",
+          "Neuf",
+          "Beau",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      },
+      {
+        "id": "wo-k4c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dàll\" mean?",
+        "questionFr": "Que veut dire « Dàll » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Head-tie",
+          "New",
+          "Beautiful"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Foulard",
+          "Neuf",
+          "Beau"
+        ],
+        "explain": "\"Dàll\" = Shoes, sandals.",
+        "explainFr": "« Dàll » = Chaussures, sandales."
+      },
+      {
+        "id": "wo-k4c2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma musóor bu rafet bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma musóor bu rafet bi. »",
+        "correctAnswer": "Give the head-tie",
+        "options": [
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals",
+          "Give the head-tie"
+        ],
+        "correctAnswerFr": "Donne le foulard",
+        "optionsFr": [
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales",
+          "Donne le foulard"
+        ],
+        "explain": "\"Musóor\" = head-tie; \"bu rafet\" = beautiful.",
+        "explainFr": "« Musóor » = foulard ; « bu rafet » = beau.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma musóor bu rafet bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4c2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Musóor\" mean?",
+        "questionFr": "Que veut dire « Musóor » ?",
+        "correctAnswer": "Head-tie",
+        "options": [
+          "Shoes, sandals",
+          "New",
+          "Head-tie",
+          "Look"
+        ],
+        "correctAnswerFr": "Foulard",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Neuf",
+          "Foulard",
+          "Regarde"
+        ],
+        "explain": "\"Musóor\" = Head-tie.",
+        "explainFr": "« Musóor » = Foulard."
+      },
+      {
+        "id": "wo-k4c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rafet\" mean?",
+        "questionFr": "Que veut dire « Rafet » ?",
+        "correctAnswer": "Beautiful",
+        "options": [
+          "Beautiful",
+          "New",
+          "Look",
+          "Head-tie"
+        ],
+        "correctAnswerFr": "Beau",
+        "optionsFr": [
+          "Beau",
+          "Neuf",
+          "Regarde",
+          "Foulard"
+        ],
+        "explain": "\"Rafet\" = Beautiful.",
+        "explainFr": "« Rafet » = Beau."
+      },
+      {
+        "id": "wo-k4c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Xoolal\" mean?",
+        "questionFr": "Que veut dire « Xoolal » ?",
+        "correctAnswer": "Look",
+        "options": [
+          "New",
+          "Shoes, sandals",
+          "Look",
+          "Beautiful"
+        ],
+        "correctAnswerFr": "Regarde",
+        "optionsFr": [
+          "Neuf",
+          "Chaussures, sandales",
+          "Regarde",
+          "Beau"
+        ],
+        "explain": "\"Xoolal\" = Look.",
+        "explainFr": "« Xoolal » = Regarde."
+      },
+      {
+        "id": "wo-k4c2-q9",
+        "type": "multiple-choice",
+        "question": "\"Sama dàll yi màggat nañu.\" What are her shoes like?",
+        "questionFr": "« Sama dàll yi màggat nañu. » Comment sont ses chaussures ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Red"
+        ],
+        "correctAnswerFr": "Vieilles",
+        "optionsFr": [
+          "Vieilles",
+          "Neuves",
+          "Grandes",
+          "Rouges"
+        ]
+      },
+      {
+        "id": "wo-k4c2-q10",
+        "type": "type-answer",
+        "question": "Type \"New\" in Wolof",
+        "questionFr": "Écris « Neuf » en wolof",
+        "correctAnswer": "Bees",
+        "explain": "\"Bees\" = New.",
+        "explainFr": "« Bees » = Neuf."
+      },
+      {
+        "id": "wo-k4c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Wolof?",
+        "questionFr": "Comment dit-on « Regarde » en wolof ?",
+        "correctAnswer": "Xoolal",
+        "options": [
+          "Màggat",
+          "Xoolal",
+          "Musóor",
+          "Bees"
+        ],
+        "explain": "\"Xoolal\" = Look.",
+        "explainFr": "« Xoolal » = Regarde."
+      },
+      {
+        "id": "wo-k4c2-q12",
+        "type": "type-answer",
+        "question": "Type \"Shoes, sandals\" in Wolof",
+        "questionFr": "Écris « Chaussures, sandales » en wolof",
+        "correctAnswer": "Dàll",
+        "explain": "\"Dàll\" = Shoes, sandals.",
+        "explainFr": "« Dàll » = Chaussures, sandales."
+      },
+      {
+        "id": "wo-k4c2-q13",
+        "type": "multiple-choice",
+        "question": "Awa holds up a malaan: \"Xoolal! Rafet na!\" What does she say?",
+        "questionFr": "Awa montre un malaan : « Xoolal ! Rafet na ! » Que dit-elle ?",
+        "correctAnswer": "Look! It is beautiful!",
+        "options": [
+          "Look! It is beautiful!",
+          "Look! It is old!",
+          "Buy it now!",
+          "It is finished!"
+        ],
+        "correctAnswerFr": "Regarde ! C'est beau !",
+        "optionsFr": [
+          "Regarde ! C'est beau !",
+          "Regarde ! C'est vieux !",
+          "Achète-le !",
+          "C'est fini !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Xoolal! Rafet na!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k4c2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beautiful\" in Wolof?",
+        "questionFr": "Comment dit-on « Beau » en wolof ?",
+        "correctAnswer": "Rafet",
+        "options": [
+          "Rafet",
+          "Xoolal",
+          "Musóor",
+          "Màggat"
+        ],
+        "explain": "\"Rafet\" = Beautiful.",
+        "explainFr": "« Rafet » = Beau."
+      },
+      {
+        "id": "wo-k4c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Wolof?",
+        "questionFr": "Comment dit-on « Neuf » en wolof ?",
+        "correctAnswer": "Bees",
+        "options": [
+          "Bees",
+          "Rafet",
+          "Xoolal",
+          "Dàll"
+        ],
+        "explain": "\"Bees\" = New.",
+        "explainFr": "« Bees » = Neuf."
+      },
+      {
+        "id": "wo-k4c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Wolof?",
+        "questionFr": "Comment dit-on « Foulard » en wolof ?",
+        "correctAnswer": "Musóor",
+        "options": [
+          "Musóor",
+          "Màggat",
+          "Xoolal",
+          "Rafet"
+        ],
+        "explain": "\"Musóor\" = Head-tie.",
+        "explainFr": "« Musóor » = Foulard."
+      },
+      {
+        "id": "wo-k4c2-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Jëlal xaalis bi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k4c2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shoes, sandals\" in Wolof?",
+        "questionFr": "Comment dit-on « Chaussures, sandales » en wolof ?",
+        "correctAnswer": "Dàll",
+        "options": [
+          "Bees",
+          "Dàll",
+          "Musóor",
+          "Xoolal"
+        ],
+        "explain": "\"Dàll\" = Shoes, sandals.",
+        "explainFr": "« Dàll » = Chaussures, sandales."
+      },
+      {
+        "id": "wo-k4c2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old\" in Wolof?",
+        "questionFr": "Comment dit-on « Vieux » en wolof ?",
+        "correctAnswer": "Màggat",
+        "options": [
+          "Bees",
+          "Màggat",
+          "Xoolal",
+          "Musóor"
+        ],
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      },
+      {
+        "id": "wo-k4c2-q20",
+        "type": "type-answer",
+        "question": "Type \"Old\" in Wolof",
+        "questionFr": "Écris « Vieux » en wolof",
+        "correctAnswer": "Màggat",
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-3",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Tàng, sedd: hot and cold",
+    "titleFr": "Tàng, sedd : chaud et froid",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c3-q1",
+        "type": "multiple-choice",
+        "question": "Moodu tastes the food too fast: \"Tàng na!\" What happened?",
+        "questionFr": "Moodu goûte le repas trop vite : « Tàng na ! » Que se passe-t-il ?",
+        "correctAnswer": "It is hot",
+        "options": [
+          "It is hot",
+          "It is cold",
+          "It is old",
+          "It is finished"
+        ],
+        "correctAnswerFr": "C'est chaud",
+        "optionsFr": [
+          "C'est chaud",
+          "C'est froid",
+          "C'est vieux",
+          "C'est fini"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Tàng na!"
+        }
+      },
+      {
+        "id": "wo-k4c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Tàng\" mean?",
+        "questionFr": "Que veut dire « Tàng » ?",
+        "correctAnswer": "Hot",
+        "options": [
+          "Cold water",
+          "Sauce",
+          "Hot",
+          "Heat, the hot season"
+        ],
+        "correctAnswerFr": "Chaud",
+        "optionsFr": [
+          "Eau froide",
+          "Sauce",
+          "Chaud",
+          "La chaleur"
+        ],
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sedd\" mean?",
+        "questionFr": "Que veut dire « Sedd » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Rice with fish",
+          "Hot",
+          "Cold",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Riz au poisson",
+          "Chaud",
+          "Froid",
+          "Eau froide"
+        ],
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Soos\" mean?",
+        "questionFr": "Que veut dire « Soos » ?",
+        "correctAnswer": "Sauce",
+        "options": [
+          "Sauce",
+          "Heat, the hot season",
+          "Hot",
+          "Cold"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Sauce",
+          "La chaleur",
+          "Chaud",
+          "Froid"
+        ],
+        "explain": "\"Soos\" = Sauce.",
+        "explainFr": "« Soos » = Sauce."
+      },
+      {
+        "id": "wo-k4c3-q5",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Soos bi sedd na. Indil ma matt.\"",
+        "questionFr": "Fais ce que demande Awa : « Soos bi sedd na. Indil ma matt. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "The sauce has gone cold (\"sedd na\"): bring firewood to warm it.",
+        "explainFr": "La sauce est froide (« sedd na ») : apporte du bois pour la chauffer.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Soos bi sedd na. Indil ma matt.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ceebu jën\" mean?",
+        "questionFr": "Que veut dire « Ceebu jën » ?",
+        "correctAnswer": "Rice with fish",
+        "options": [
+          "Heat, the hot season",
+          "Cold water",
+          "Hot",
+          "Rice with fish"
+        ],
+        "correctAnswerFr": "Riz au poisson",
+        "optionsFr": [
+          "La chaleur",
+          "Eau froide",
+          "Chaud",
+          "Riz au poisson"
+        ],
+        "explain": "\"Ceebu jën\" = rice of fish: the national dish of Senegal, red rice cooked in a fish and tomato sauce.",
+        "explainFr": "« Ceebu jën » = le riz au poisson : le plat national du Sénégal, du riz rouge cuit dans une sauce de poisson et de tomate."
+      },
+      {
+        "id": "wo-k4c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ndox mu sedd\" mean?",
+        "questionFr": "Que veut dire « Ndox mu sedd » ?",
+        "correctAnswer": "Cold water",
+        "options": [
+          "Sauce",
+          "Cold water",
+          "Rice with fish",
+          "Cold"
+        ],
+        "correctAnswerFr": "Eau froide",
+        "optionsFr": [
+          "Sauce",
+          "Eau froide",
+          "Riz au poisson",
+          "Froid"
+        ],
+        "explain": "\"Ndox mu sedd\" = Cold water.",
+        "explainFr": "« Ndox mu sedd » = Eau froide."
+      },
+      {
+        "id": "wo-k4c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tàngaay\" mean?",
+        "questionFr": "Que veut dire « Tàngaay » ?",
+        "correctAnswer": "Heat, the hot season",
+        "options": [
+          "Rice with fish",
+          "Heat, the hot season",
+          "Cold",
+          "Hot"
+        ],
+        "correctAnswerFr": "La chaleur",
+        "optionsFr": [
+          "Riz au poisson",
+          "La chaleur",
+          "Froid",
+          "Chaud"
+        ],
+        "explain": "\"Tàngaay\" = Heat, the hot season.",
+        "explainFr": "« Tàngaay » = La chaleur."
+      },
+      {
+        "id": "wo-k4c3-q9",
+        "type": "multiple-choice",
+        "question": "A hot day. What do you ask for?",
+        "questionFr": "Une journée chaude. Que demandes-tu ?",
+        "correctAnswer": "Ndox mu sedd",
+        "options": [
+          "Ndox mu sedd",
+          "Soos",
+          "Matt",
+          "Malaan bu rëy"
+        ]
+      },
+      {
+        "id": "wo-k4c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Wolof?",
+        "questionFr": "Comment dit-on « Chaud » en wolof ?",
+        "correctAnswer": "Tàng",
+        "options": [
+          "Ndox mu sedd",
+          "Ceebu jën",
+          "Tàngaay",
+          "Tàng"
+        ],
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c3-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Wolof?",
+        "questionFr": "Comment dit-on « Eau froide » en wolof ?",
+        "correctAnswer": "Ndox mu sedd",
+        "options": [
+          "Ndox mu sedd",
+          "Ceebu jën",
+          "Soos",
+          "Tàngaay"
+        ],
+        "explain": "\"Ndox mu sedd\" = Cold water.",
+        "explainFr": "« Ndox mu sedd » = Eau froide."
+      },
+      {
+        "id": "wo-k4c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heat, the hot season\" in Wolof?",
+        "questionFr": "Comment dit-on « La chaleur » en wolof ?",
+        "correctAnswer": "Tàngaay",
+        "options": [
+          "Sedd",
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Tàng"
+        ],
+        "explain": "\"Tàngaay\" = Heat, the hot season.",
+        "explainFr": "« Tàngaay » = La chaleur."
+      },
+      {
+        "id": "wo-k4c3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ceebu jën bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ceebu jën bi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the ceebu jën.",
+        "explainFr": "Apporte le ceebu jën.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ceebu jën bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Wolof",
+        "questionFr": "Écris « Froid » en wolof",
+        "correctAnswer": "Sedd",
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c3-q15",
+        "type": "type-answer",
+        "question": "Type \"Hot\" in Wolof",
+        "questionFr": "Écris « Chaud » en wolof",
+        "correctAnswer": "Tàng",
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice with fish\" in Wolof?",
+        "questionFr": "Comment dit-on « Riz au poisson » en wolof ?",
+        "correctAnswer": "Ceebu jën",
+        "options": [
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Ceebu jën",
+          "Soos"
+        ],
+        "explain": "\"Ceebu jën\" = rice of fish: the national dish of Senegal, red rice cooked in a fish and tomato sauce.",
+        "explainFr": "« Ceebu jën » = le riz au poisson : le plat national du Sénégal, du riz rouge cuit dans une sauce de poisson et de tomate."
+      },
+      {
+        "id": "wo-k4c3-q17",
+        "type": "type-answer",
+        "question": "Say \"cold\".",
+        "questionFr": "Dis « froid ».",
+        "correctAnswer": "Sedd"
+      },
+      {
+        "id": "wo-k4c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce\" in Wolof?",
+        "questionFr": "Comment dit-on « Sauce » en wolof ?",
+        "correctAnswer": "Soos",
+        "options": [
+          "Soos",
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Sedd"
+        ],
+        "explain": "\"Soos\" = Sauce.",
+        "explainFr": "« Soos » = Sauce."
+      },
+      {
+        "id": "wo-k4c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold\" in Wolof?",
+        "questionFr": "Comment dit-on « Froid » en wolof ?",
+        "correctAnswer": "Sedd",
+        "options": [
+          "Ndox mu sedd",
+          "Soos",
+          "Sedd",
+          "Tàng"
+        ],
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c3-q20",
+        "type": "type-answer",
+        "question": "Type \"Sauce\" in Wolof",
+        "questionFr": "Écris « Sauce » en wolof",
+        "correctAnswer": "Soos",
+        "explain": "\"Soos\" = Sauce.",
+        "explainFr": "« Soos » = Sauce."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-4",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Seer, yomb: dear, cheap, heavy, light",
+    "titleFr": "Seer, yomb : cher, pas cher, lourd, léger",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c4-q1",
+        "type": "multiple-choice",
+        "question": "The malaan is 5,000 francs. Awa gasps: \"Seer na!\" What does she mean?",
+        "questionFr": "Le malaan coûte 5 000 francs. Awa s'exclame : « Seer na ! » Que veut-elle dire ?",
+        "correctAnswer": "It is expensive",
+        "options": [
+          "It is expensive",
+          "It is cheap",
+          "It is heavy",
+          "It is beautiful"
+        ],
+        "correctAnswerFr": "C'est cher",
+        "optionsFr": [
+          "C'est cher",
+          "Ce n'est pas cher",
+          "C'est lourd",
+          "C'est beau"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Seer na!"
+        }
+      },
+      {
+        "id": "wo-k4c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Seer\" mean?",
+        "questionFr": "Que veut dire « Seer » ?",
+        "correctAnswer": "Expensive",
+        "options": [
+          "Price",
+          "Expensive",
+          "Light",
+          "Lower the price for me"
+        ],
+        "correctAnswerFr": "Cher",
+        "optionsFr": [
+          "Prix",
+          "Cher",
+          "Léger",
+          "Fais-moi un prix"
+        ],
+        "explain": "\"Seer\" = Expensive.",
+        "explainFr": "« Seer » = Cher."
+      },
+      {
+        "id": "wo-k4c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yomb\" mean?",
+        "questionFr": "Que veut dire « Yomb » ?",
+        "correctAnswer": "Cheap",
+        "options": [
+          "Light",
+          "Expensive",
+          "Cheap",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Pas cher",
+        "optionsFr": [
+          "Léger",
+          "Cher",
+          "Pas cher",
+          "Lourd"
+        ],
+        "explain": "\"Yomb\" = Cheap.",
+        "explainFr": "« Yomb » = Pas cher."
+      },
+      {
+        "id": "wo-k4c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yombal ma\" mean?",
+        "questionFr": "Que veut dire « Yombal ma » ?",
+        "correctAnswer": "Lower the price for me",
+        "options": [
+          "Light",
+          "Lower the price for me",
+          "Price",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Fais-moi un prix",
+        "optionsFr": [
+          "Léger",
+          "Fais-moi un prix",
+          "Prix",
+          "Lourd"
+        ],
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c4-q5",
+        "type": "multiple-choice",
+        "question": "Awa wants a lower price. What does she say?",
+        "questionFr": "Awa veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Yombal ma",
+        "options": [
+          "Yombal ma",
+          "Yomb na",
+          "May ma weccit bi",
+          "Rafet na"
+        ],
+        "explain": "\"Yombal ma\" = make it cheaper for me.",
+        "explainFr": "« Yombal ma » = fais-moi un prix."
+      },
+      {
+        "id": "wo-k4c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Diis\" mean?",
+        "questionFr": "Que veut dire « Diis » ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Expensive",
+          "Lower the price for me",
+          "Cheap",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Cher",
+          "Fais-moi un prix",
+          "Pas cher",
+          "Lourd"
+        ],
+        "explain": "\"Diis\" = Heavy.",
+        "explainFr": "« Diis » = Lourd."
+      },
+      {
+        "id": "wo-k4c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Woyof\" mean?",
+        "questionFr": "Que veut dire « Woyof » ?",
+        "correctAnswer": "Light",
+        "options": [
+          "Lower the price for me",
+          "Light",
+          "Cheap",
+          "Price"
+        ],
+        "correctAnswerFr": "Léger",
+        "optionsFr": [
+          "Fais-moi un prix",
+          "Léger",
+          "Pas cher",
+          "Prix"
+        ],
+        "explain": "\"Woyof\" = Light.",
+        "explainFr": "« Woyof » = Léger."
+      },
+      {
+        "id": "wo-k4c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Njëg\" mean?",
+        "questionFr": "Que veut dire « Njëg » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Heavy",
+          "Lower the price for me",
+          "Light",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Lourd",
+          "Fais-moi un prix",
+          "Léger",
+          "Prix"
+        ],
+        "explain": "\"Njëg\" = Price.",
+        "explainFr": "« Njëg » = Prix."
+      },
+      {
+        "id": "wo-k4c4-q9",
+        "type": "multiple-choice",
+        "question": "Moodu lifts the sack of rice: \"Diis na!\" How is it?",
+        "questionFr": "Moodu soulève le sac de riz : « Diis na ! » Comment est-il ?",
+        "correctAnswer": "Heavy",
+        "options": [
+          "Heavy",
+          "Light",
+          "Cheap",
+          "Cold"
+        ],
+        "correctAnswerFr": "Lourd",
+        "optionsFr": [
+          "Lourd",
+          "Léger",
+          "Pas cher",
+          "Froid"
+        ]
+      },
+      {
+        "id": "wo-k4c4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Wolof?",
+        "questionFr": "Comment dit-on « Lourd » en wolof ?",
+        "correctAnswer": "Diis",
+        "options": [
+          "Woyof",
+          "Njëg",
+          "Yombal ma",
+          "Diis"
+        ],
+        "explain": "\"Diis\" = Heavy.",
+        "explainFr": "« Diis » = Lourd."
+      },
+      {
+        "id": "wo-k4c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light\" in Wolof?",
+        "questionFr": "Comment dit-on « Léger » en wolof ?",
+        "correctAnswer": "Woyof",
+        "options": [
+          "Woyof",
+          "Njëg",
+          "Diis",
+          "Yomb"
+        ],
+        "explain": "\"Woyof\" = Light.",
+        "explainFr": "« Woyof » = Léger."
+      },
+      {
+        "id": "wo-k4c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive\" in Wolof?",
+        "questionFr": "Comment dit-on « Cher » en wolof ?",
+        "correctAnswer": "Seer",
+        "options": [
+          "Woyof",
+          "Yombal ma",
+          "Njëg",
+          "Seer"
+        ],
+        "explain": "\"Seer\" = Expensive.",
+        "explainFr": "« Seer » = Cher."
+      },
+      {
+        "id": "wo-k4c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Yomb na! May ma malaan bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Yomb na! May ma malaan bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Yomb na! May ma malaan bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4c4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Price\" in Wolof?",
+        "questionFr": "Comment dit-on « Prix » en wolof ?",
+        "correctAnswer": "Njëg",
+        "options": [
+          "Njëg",
+          "Diis",
+          "Yombal ma",
+          "Seer"
+        ],
+        "explain": "\"Njëg\" = Price.",
+        "explainFr": "« Njëg » = Prix."
+      },
+      {
+        "id": "wo-k4c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Cheap\" in Wolof",
+        "questionFr": "Écris « Pas cher » en wolof",
+        "correctAnswer": "Yomb",
+        "explain": "\"Yomb\" = Cheap.",
+        "explainFr": "« Yomb » = Pas cher."
+      },
+      {
+        "id": "wo-k4c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price for me\" in Wolof?",
+        "questionFr": "Comment dit-on « Fais-moi un prix » en wolof ?",
+        "correctAnswer": "Yombal ma",
+        "options": [
+          "Njëg",
+          "Yombal ma",
+          "Woyof",
+          "Diis"
+        ],
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c4-q17",
+        "type": "multiple-choice",
+        "question": "A feather is ... ?",
+        "questionFr": "Une plume est ... ?",
+        "correctAnswer": "Woyof",
+        "options": [
+          "Woyof",
+          "Diis",
+          "Seer",
+          "Tàng"
+        ]
+      },
+      {
+        "id": "wo-k4c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Expensive\" in Wolof",
+        "questionFr": "Écris « Cher » en wolof",
+        "correctAnswer": "Seer",
+        "explain": "\"Seer\" = Expensive.",
+        "explainFr": "« Seer » = Cher."
+      },
+      {
+        "id": "wo-k4c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap\" in Wolof?",
+        "questionFr": "Comment dit-on « Pas cher » en wolof ?",
+        "correctAnswer": "Yomb",
+        "options": [
+          "Diis",
+          "Yombal ma",
+          "Yomb",
+          "Njëg"
+        ],
+        "explain": "\"Yomb\" = Cheap.",
+        "explainFr": "« Yomb » = Pas cher."
+      },
+      {
+        "id": "wo-k4c4-q20",
+        "type": "type-answer",
+        "question": "Type \"Lower the price for me\" in Wolof",
+        "questionFr": "Écris « Fais-moi un prix » en wolof",
+        "correctAnswer": "Yombal ma",
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-5",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the describing chest",
+    "titleFr": "Révision : le coffre des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c5-q1",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Wolof",
+        "questionFr": "Écris « Petit » en wolof",
+        "correctAnswer": "Ndaw",
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c5-q2",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Wolof",
+        "questionFr": "Écris « Froid » en wolof",
+        "correctAnswer": "Sedd",
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c5-q3",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma malaan bu rëy bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma malaan bu rëy bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "\"Malaan bu rëy\" = the big wrap cloth.",
+        "explainFr": "« Malaan bu rëy » = le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma malaan bu rëy bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c5-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Sold: take the money.",
+        "explainFr": "Vendu : prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Jëlal xaalis bi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k4c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Expensive\" in Wolof?",
+        "questionFr": "Comment dit-on « Cher » en wolof ?",
+        "correctAnswer": "Seer",
+        "options": [
+          "Woyof",
+          "Yombal ma",
+          "Njëg",
+          "Seer"
+        ],
+        "explain": "\"Seer\" = Expensive.",
+        "explainFr": "« Seer » = Cher."
+      },
+      {
+        "id": "wo-k4c5-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Tàng\" mean?",
+        "questionFr": "Que veut dire « Tàng » ?",
+        "correctAnswer": "Hot",
+        "options": [
+          "Cold water",
+          "Sauce",
+          "Hot",
+          "Heat, the hot season"
+        ],
+        "correctAnswerFr": "Chaud",
+        "optionsFr": [
+          "Eau froide",
+          "Sauce",
+          "Chaud",
+          "La chaleur"
+        ],
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Màggat\" mean?",
+        "questionFr": "Que veut dire « Màggat » ?",
+        "correctAnswer": "Old",
+        "options": [
+          "Old",
+          "New",
+          "Beautiful",
+          "Shoes, sandals"
+        ],
+        "correctAnswerFr": "Vieux",
+        "optionsFr": [
+          "Vieux",
+          "Neuf",
+          "Beau",
+          "Chaussures, sandales"
+        ],
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      },
+      {
+        "id": "wo-k4c5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Yomb na! May ma malaan bi.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Yomb na! May ma malaan bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the sandals"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne les sandales"
+        ],
+        "explain": "A cheap price: he buys the cloth.",
+        "explainFr": "Un bon prix : il achète le pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "Yomb na! May ma malaan bi.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k4c5-q9",
+        "type": "multiple-choice",
+        "question": "Which cloth do women wrap and carry babies in?",
+        "questionFr": "Quel tissu les femmes nouent-elles pour porter les bébés ?",
+        "correctAnswer": "Malaan",
+        "options": [
+          "Malaan",
+          "Saabu",
+          "Mburu",
+          "Kaas"
+        ]
+      },
+      {
+        "id": "wo-k4c5-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cold water\" in Wolof?",
+        "questionFr": "Comment dit-on « Eau froide » en wolof ?",
+        "correctAnswer": "Ndox mu sedd",
+        "options": [
+          "Ndox mu sedd",
+          "Ceebu jën",
+          "Soos",
+          "Tàngaay"
+        ],
+        "explain": "\"Ndox mu sedd\" = Cold water.",
+        "explainFr": "« Ndox mu sedd » = Eau froide."
+      },
+      {
+        "id": "wo-k4c5-q11",
+        "type": "type-answer",
+        "question": "Type \"Expensive\" in Wolof",
+        "questionFr": "Écris « Cher » en wolof",
+        "correctAnswer": "Seer",
+        "explain": "\"Seer\" = Expensive.",
+        "explainFr": "« Seer » = Cher."
+      },
+      {
+        "id": "wo-k4c5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Dàll\" mean?",
+        "questionFr": "Que veut dire « Dàll » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Head-tie",
+          "New",
+          "Beautiful"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Foulard",
+          "Neuf",
+          "Beau"
+        ],
+        "explain": "\"Dàll\" = Shoes, sandals.",
+        "explainFr": "« Dàll » = Chaussures, sandales."
+      },
+      {
+        "id": "wo-k4c5-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Head-tie\" in Wolof?",
+        "questionFr": "Comment dit-on « Foulard » en wolof ?",
+        "correctAnswer": "Musóor",
+        "options": [
+          "Musóor",
+          "Màggat",
+          "Xoolal",
+          "Rafet"
+        ],
+        "explain": "\"Musóor\" = Head-tie.",
+        "explainFr": "« Musóor » = Foulard."
+      },
+      {
+        "id": "wo-k4c5-q14",
+        "type": "type-answer",
+        "question": "Type \"Old\" in Wolof",
+        "questionFr": "Écris « Vieux » en wolof",
+        "correctAnswer": "Màggat",
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      },
+      {
+        "id": "wo-k4c5-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Sedd\" mean?",
+        "questionFr": "Que veut dire « Sedd » ?",
+        "correctAnswer": "Cold",
+        "options": [
+          "Rice with fish",
+          "Hot",
+          "Cold",
+          "Cold water"
+        ],
+        "correctAnswerFr": "Froid",
+        "optionsFr": [
+          "Riz au poisson",
+          "Chaud",
+          "Froid",
+          "Eau froide"
+        ],
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c5-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ceebu jën bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ceebu jën bi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the ceebu jën.",
+        "explainFr": "Apporte le ceebu jën.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ceebu jën bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Shirt\" in Wolof?",
+        "questionFr": "Comment dit-on « Chemise » en wolof ?",
+        "correctAnswer": "Simis",
+        "options": [
+          "Simis",
+          "Yére",
+          "Malaan",
+          "Mbaxana"
+        ],
+        "explain": "\"Simis\" = Shirt.",
+        "explainFr": "« Simis » = Chemise."
+      },
+      {
+        "id": "wo-k4c5-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Njëg\" mean?",
+        "questionFr": "Que veut dire « Njëg » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Heavy",
+          "Lower the price for me",
+          "Light",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Lourd",
+          "Fais-moi un prix",
+          "Léger",
+          "Prix"
+        ],
+        "explain": "\"Njëg\" = Price.",
+        "explainFr": "« Njëg » = Prix."
+      },
+      {
+        "id": "wo-k4c5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Yomb\" mean?",
+        "questionFr": "Que veut dire « Yomb » ?",
+        "correctAnswer": "Cheap",
+        "options": [
+          "Light",
+          "Expensive",
+          "Cheap",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Pas cher",
+        "optionsFr": [
+          "Léger",
+          "Cher",
+          "Pas cher",
+          "Lourd"
+        ],
+        "explain": "\"Yomb\" = Cheap.",
+        "explainFr": "« Yomb » = Pas cher."
+      },
+      {
+        "id": "wo-k4c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hat, cap\" in Wolof?",
+        "questionFr": "Comment dit-on « Chapeau, bonnet » en wolof ?",
+        "correctAnswer": "Mbaxana",
+        "options": [
+          "Rëy",
+          "Malaan",
+          "Yére",
+          "Mbaxana"
+        ],
+        "explain": "\"Mbaxana\" = Hat, cap.",
+        "explainFr": "« Mbaxana » = Chapeau, bonnet."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-6",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Shopping at the cloth stall",
+    "titleFr": "Les courses au stand de tissus",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c6-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"May ma malaan bu rëy bi.\"",
+        "questionFr": "Fais ce que demande Awa : « May ma malaan bu rëy bi. »",
+        "correctAnswer": "Give the cloth",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the cap",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne le tissu",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne le bonnet",
+          "Donne le sac"
+        ],
+        "explain": "The big wrap cloth.",
+        "explainFr": "Le grand pagne.",
+        "act": {
+          "scene": "cloth",
+          "line": "May ma malaan bu rëy bi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Wolof?",
+        "questionFr": "Comment dit-on « Chaud » en wolof ?",
+        "correctAnswer": "Tàng",
+        "options": [
+          "Ndox mu sedd",
+          "Ceebu jën",
+          "Tàngaay",
+          "Tàng"
+        ],
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c6-q3",
+        "type": "type-answer",
+        "question": "Say \"cold\".",
+        "questionFr": "Dis « froid ».",
+        "correctAnswer": "Sedd"
+      },
+      {
+        "id": "wo-k4c6-q4",
+        "type": "multiple-choice",
+        "question": "Awa: \"Seer na. Yombal ma!\" What is she doing?",
+        "questionFr": "Awa : « Seer na. Yombal ma ! » Que fait-elle ?",
+        "correctAnswer": "Bargaining",
+        "options": [
+          "Bargaining",
+          "Singing",
+          "Cooking",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle marchande",
+        "optionsFr": [
+          "Elle marchande",
+          "Elle chante",
+          "Elle cuisine",
+          "Elle dort"
+        ]
+      },
+      {
+        "id": "wo-k4c6-q5",
+        "type": "type-answer",
+        "question": "Type \"Cold\" in Wolof",
+        "questionFr": "Écris « Froid » en wolof",
+        "correctAnswer": "Sedd",
+        "explain": "\"Sedd\" = Cold.",
+        "explainFr": "« Sedd » = Froid."
+      },
+      {
+        "id": "wo-k4c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Hot\" in Wolof",
+        "questionFr": "Écris « Chaud » en wolof",
+        "correctAnswer": "Tàng",
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa dàll yu bees.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa dàll yu bees. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa dàll yu bees.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4c6-q8",
+        "type": "type-answer",
+        "question": "Type \"Small\" in Wolof",
+        "questionFr": "Écris « Petit » en wolof",
+        "correctAnswer": "Ndaw",
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lower the price for me\" in Wolof?",
+        "questionFr": "Comment dit-on « Fais-moi un prix » en wolof ?",
+        "correctAnswer": "Yombal ma",
+        "options": [
+          "Njëg",
+          "Yombal ma",
+          "Woyof",
+          "Diis"
+        ],
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the cloth",
+          "Give the shirt",
+          "Give the sandals",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne la chemise",
+          "Donne les sandales",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "cloth",
+          "line": "Jëlal xaalis bi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k4c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Wolof?",
+        "questionFr": "Comment dit-on « Regarde » en wolof ?",
+        "correctAnswer": "Xoolal",
+        "options": [
+          "Màggat",
+          "Xoolal",
+          "Musóor",
+          "Bees"
+        ],
+        "explain": "\"Xoolal\" = Look.",
+        "explainFr": "« Xoolal » = Regarde."
+      },
+      {
+        "id": "wo-k4c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heat, the hot season\" in Wolof?",
+        "questionFr": "Comment dit-on « La chaleur » en wolof ?",
+        "correctAnswer": "Tàngaay",
+        "options": [
+          "Sedd",
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Tàng"
+        ],
+        "explain": "\"Tàngaay\" = Heat, the hot season.",
+        "explainFr": "« Tàngaay » = La chaleur."
+      },
+      {
+        "id": "wo-k4c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ndox mu sedd, tey tàng na.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ndox mu sedd, tey tàng na. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day (\"tey tàng na\"): bring cold water.",
+        "explainFr": "Une journée chaude (« tey tàng na ») : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ndox mu sedd, tey tàng na.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c6-q14",
+        "type": "type-answer",
+        "question": "Type \"Lower the price for me\" in Wolof",
+        "questionFr": "Écris « Fais-moi un prix » en wolof",
+        "correctAnswer": "Yombal ma",
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Njëg\" mean?",
+        "questionFr": "Que veut dire « Njëg » ?",
+        "correctAnswer": "Price",
+        "options": [
+          "Heavy",
+          "Lower the price for me",
+          "Light",
+          "Price"
+        ],
+        "correctAnswerFr": "Prix",
+        "optionsFr": [
+          "Lourd",
+          "Fais-moi un prix",
+          "Léger",
+          "Prix"
+        ],
+        "explain": "\"Njëg\" = Price.",
+        "explainFr": "« Njëg » = Prix."
+      },
+      {
+        "id": "wo-k4c6-q16",
+        "type": "multiple-choice",
+        "question": "The sack of rice \"diis na\". Who helps Moodu carry it?",
+        "questionFr": "Le sac de riz « diis na ». Qui aide Moodu à le porter ?",
+        "correctAnswer": "You",
+        "options": [
+          "You",
+          "Nobody",
+          "The goat",
+          "The wind"
+        ],
+        "correctAnswerFr": "Toi",
+        "optionsFr": [
+          "Toi",
+          "Personne",
+          "La chèvre",
+          "Le vent"
+        ]
+      },
+      {
+        "id": "wo-k4c6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Yombal ma\" mean?",
+        "questionFr": "Que veut dire « Yombal ma » ?",
+        "correctAnswer": "Lower the price for me",
+        "options": [
+          "Light",
+          "Lower the price for me",
+          "Price",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Fais-moi un prix",
+        "optionsFr": [
+          "Léger",
+          "Fais-moi un prix",
+          "Prix",
+          "Lourd"
+        ],
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c6-q18",
+        "type": "type-answer",
+        "question": "Type \"Wrap cloth\" in Wolof",
+        "questionFr": "Écris « Pagne » en wolof",
+        "correctAnswer": "Malaan",
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      },
+      {
+        "id": "wo-k4c6-q19",
+        "type": "multiple-choice",
+        "question": "Which cloth do women wrap and carry babies in?",
+        "questionFr": "Quel tissu les femmes nouent-elles pour porter les bébés ?",
+        "correctAnswer": "Malaan",
+        "options": [
+          "Malaan",
+          "Saabu",
+          "Mburu",
+          "Kaas"
+        ]
+      },
+      {
+        "id": "wo-k4c6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wrap cloth\" in Wolof?",
+        "questionFr": "Comment dit-on « Pagne » en wolof ?",
+        "correctAnswer": "Malaan",
+        "options": [
+          "Ndaw",
+          "Yére",
+          "Mbaxana",
+          "Malaan"
+        ],
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      }
+    ]
+  },
+  {
+    "id": "wo-k4c-7",
+    "stageId": "wolof-stage-4",
+    "stage": 4,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The describing test",
+    "titleFr": "L'épreuve des descriptions",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k4c7-q1",
+        "type": "multiple-choice",
+        "question": "The describing test. A big, new, beautiful malaan. Which is right?",
+        "questionFr": "L'épreuve des descriptions. Un grand malaan neuf et beau. Lequel est juste ?",
+        "correctAnswer": "Malaan bu rëy, bu bees, bu rafet",
+        "options": [
+          "Malaan bu rëy, bu bees, bu rafet",
+          "Malaan bu ndaw, bu màggat",
+          "Malaan bu tàng",
+          "Malaan bu jeex"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Xoolal malaan bii!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k4c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cheap\" in Wolof?",
+        "questionFr": "Comment dit-on « Pas cher » en wolof ?",
+        "correctAnswer": "Yomb",
+        "options": [
+          "Diis",
+          "Yombal ma",
+          "Yomb",
+          "Njëg"
+        ],
+        "explain": "\"Yomb\" = Cheap.",
+        "explainFr": "« Yomb » = Pas cher."
+      },
+      {
+        "id": "wo-k4c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Soos\" mean?",
+        "questionFr": "Que veut dire « Soos » ?",
+        "correctAnswer": "Sauce",
+        "options": [
+          "Sauce",
+          "Heat, the hot season",
+          "Hot",
+          "Cold"
+        ],
+        "correctAnswerFr": "Sauce",
+        "optionsFr": [
+          "Sauce",
+          "La chaleur",
+          "Chaud",
+          "Froid"
+        ],
+        "explain": "\"Soos\" = Sauce.",
+        "explainFr": "« Soos » = Sauce."
+      },
+      {
+        "id": "wo-k4c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Mbaxana\" mean?",
+        "questionFr": "Que veut dire « Mbaxana » ?",
+        "correctAnswer": "Hat, cap",
+        "options": [
+          "Shirt",
+          "Hat, cap",
+          "Small",
+          "Clothes"
+        ],
+        "correctAnswerFr": "Chapeau, bonnet",
+        "optionsFr": [
+          "Chemise",
+          "Chapeau, bonnet",
+          "Petit",
+          "Vêtements"
+        ],
+        "explain": "\"Mbaxana\" = Hat, cap.",
+        "explainFr": "« Mbaxana » = Chapeau, bonnet."
+      },
+      {
+        "id": "wo-k4c7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Old\" in Wolof?",
+        "questionFr": "Comment dit-on « Vieux » en wolof ?",
+        "correctAnswer": "Màggat",
+        "options": [
+          "Bees",
+          "Màggat",
+          "Xoolal",
+          "Musóor"
+        ],
+        "explain": "\"Màggat\" = Old.",
+        "explainFr": "« Màggat » = Vieux."
+      },
+      {
+        "id": "wo-k4c7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Rice with fish\" in Wolof?",
+        "questionFr": "Comment dit-on « Riz au poisson » en wolof ?",
+        "correctAnswer": "Ceebu jën",
+        "options": [
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Ceebu jën",
+          "Soos"
+        ],
+        "explain": "\"Ceebu jën\" = rice of fish: the national dish of Senegal, red rice cooked in a fish and tomato sauce.",
+        "explainFr": "« Ceebu jën » = le riz au poisson : le plat national du Sénégal, du riz rouge cuit dans une sauce de poisson et de tomate."
+      },
+      {
+        "id": "wo-k4c7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Look\" in Wolof?",
+        "questionFr": "Comment dit-on « Regarde » en wolof ?",
+        "correctAnswer": "Xoolal",
+        "options": [
+          "Màggat",
+          "Xoolal",
+          "Musóor",
+          "Bees"
+        ],
+        "explain": "\"Xoolal\" = Look.",
+        "explainFr": "« Xoolal » = Regarde."
+      },
+      {
+        "id": "wo-k4c7-m7",
+        "type": "type-answer",
+        "question": "Type \"Wrap cloth\" in Wolof",
+        "questionFr": "Écris « Pagne » en wolof",
+        "correctAnswer": "Malaan",
+        "explain": "\"Malaan\" = the printed wrap women tie as a skirt, or to carry a baby on the back.",
+        "explainFr": "« Malaan » = le pagne imprimé noué en jupe, ou pour porter un bébé au dos."
+      },
+      {
+        "id": "wo-k4c7-m8",
+        "type": "type-answer",
+        "question": "Type \"Big\" in Wolof",
+        "questionFr": "Écris « Grand » en wolof",
+        "correctAnswer": "Rëy",
+        "explain": "\"Rëy\" = big: \"malaan bu rëy\" = a big wrap cloth.",
+        "explainFr": "« Rëy » = grand : « malaan bu rëy » = un grand pagne."
+      },
+      {
+        "id": "wo-k4c7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Bëgg naa dàll yu bees.\"",
+        "questionFr": "Fais ce que demande Moodu : « Bëgg naa dàll yu bees. »",
+        "correctAnswer": "Give the sandals",
+        "options": [
+          "Give the cloth",
+          "Give the sandals",
+          "Give the head-tie",
+          "Give the bag"
+        ],
+        "correctAnswerFr": "Donne les sandales",
+        "optionsFr": [
+          "Donne le tissu",
+          "Donne les sandales",
+          "Donne le foulard",
+          "Donne le sac"
+        ],
+        "explain": "New shoes.",
+        "explainFr": "Des chaussures neuves.",
+        "act": {
+          "scene": "cloth",
+          "line": "Bëgg naa dàll yu bees.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k4c7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Yombal ma\" mean?",
+        "questionFr": "Que veut dire « Yombal ma » ?",
+        "correctAnswer": "Lower the price for me",
+        "options": [
+          "Light",
+          "Lower the price for me",
+          "Price",
+          "Heavy"
+        ],
+        "correctAnswerFr": "Fais-moi un prix",
+        "optionsFr": [
+          "Léger",
+          "Fais-moi un prix",
+          "Prix",
+          "Lourd"
+        ],
+        "explain": "\"Yombal ma\" = make it cheap for me: what you say when you bargain.",
+        "explainFr": "« Yombal ma » = rends-le moins cher pour moi : ce qu'on dit en marchandant."
+      },
+      {
+        "id": "wo-k4c7-m11",
+        "type": "multiple-choice",
+        "question": "Awa wants a lower price. What does she say?",
+        "questionFr": "Awa veut un prix plus bas. Que dit-elle ?",
+        "correctAnswer": "Yombal ma",
+        "options": [
+          "Yombal ma",
+          "Yomb na",
+          "May ma weccit bi",
+          "Rafet na"
+        ],
+        "explain": "\"Yombal ma\" = make it cheaper for me.",
+        "explainFr": "« Yombal ma » = fais-moi un prix."
+      },
+      {
+        "id": "wo-k4c7-m12",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ndox mu sedd, tey tàng na.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ndox mu sedd, tey tàng na. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "A hot day (\"tey tàng na\"): bring cold water.",
+        "explainFr": "Une journée chaude (« tey tàng na ») : apporte de l'eau froide.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ndox mu sedd, tey tàng na.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k4c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sauce\" in Wolof?",
+        "questionFr": "Comment dit-on « Sauce » en wolof ?",
+        "correctAnswer": "Soos",
+        "options": [
+          "Soos",
+          "Ndox mu sedd",
+          "Tàngaay",
+          "Sedd"
+        ],
+        "explain": "\"Soos\" = Sauce.",
+        "explainFr": "« Soos » = Sauce."
+      },
+      {
+        "id": "wo-k4c7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot\" in Wolof?",
+        "questionFr": "Comment dit-on « Chaud » en wolof ?",
+        "correctAnswer": "Tàng",
+        "options": [
+          "Ndox mu sedd",
+          "Ceebu jën",
+          "Tàngaay",
+          "Tàng"
+        ],
+        "explain": "\"Tàng na\" = it is hot: \"ñam wi tàng na\" = the food is hot.",
+        "explainFr": "« Tàng na » = c'est chaud : « ñam wi tàng na » = le repas est chaud."
+      },
+      {
+        "id": "wo-k4c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Heavy\" in Wolof?",
+        "questionFr": "Comment dit-on « Lourd » en wolof ?",
+        "correctAnswer": "Diis",
+        "options": [
+          "Woyof",
+          "Njëg",
+          "Yombal ma",
+          "Diis"
+        ],
+        "explain": "\"Diis\" = Heavy.",
+        "explainFr": "« Diis » = Lourd."
+      },
+      {
+        "id": "wo-k4c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"New\" in Wolof?",
+        "questionFr": "Comment dit-on « Neuf » en wolof ?",
+        "correctAnswer": "Bees",
+        "options": [
+          "Bees",
+          "Rafet",
+          "Xoolal",
+          "Dàll"
+        ],
+        "explain": "\"Bees\" = New.",
+        "explainFr": "« Bees » = Neuf."
+      },
+      {
+        "id": "wo-k4c7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Small\" in Wolof?",
+        "questionFr": "Comment dit-on « Petit » en wolof ?",
+        "correctAnswer": "Ndaw",
+        "options": [
+          "Simis",
+          "Malaan",
+          "Ndaw",
+          "Mbaxana"
+        ],
+        "explain": "\"Ndaw\" = Small.",
+        "explainFr": "« Ndaw » = Petit."
+      },
+      {
+        "id": "wo-k4c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Dàll\" mean?",
+        "questionFr": "Que veut dire « Dàll » ?",
+        "correctAnswer": "Shoes, sandals",
+        "options": [
+          "Shoes, sandals",
+          "Head-tie",
+          "New",
+          "Beautiful"
+        ],
+        "correctAnswerFr": "Chaussures, sandales",
+        "optionsFr": [
+          "Chaussures, sandales",
+          "Foulard",
+          "Neuf",
+          "Beau"
+        ],
+        "explain": "\"Dàll\" = Shoes, sandals.",
+        "explainFr": "« Dàll » = Chaussures, sandales."
+      },
+      {
+        "id": "wo-k4c7-q20",
+        "type": "multiple-choice",
+        "question": "Baay Samba: \"Xam nga wax lépp!\" What does he say?",
+        "questionFr": "Baay Samba : « Xam nga wax lépp ! » Que dit-il ?",
+        "correctAnswer": "You can describe everything!",
+        "options": [
+          "You can describe everything!",
+          "You are late!",
+          "Go home!",
+          "Buy the cloth!"
+        ],
+        "correctAnswerFr": "Tu sais tout décrire !",
+        "optionsFr": [
+          "Tu sais tout décrire !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Achète le pagne !"
+        ],
+        "explain": "\"Xam nga wax\" = you know how to say, \"lépp\" = everything.",
+        "explainFr": "« Xam nga wax » = tu sais dire, « lépp » = tout.",
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga wax lépp!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-4
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {

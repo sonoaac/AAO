@@ -19,3 +19,7 @@ Endings on found roots: jógleen / toogleen / dégluleen / noppileen / ubbileen 
 xamuma (xam + -uma), lanu (la + -nu), téeméeri / fanweeri (téeméer, fanweer + -i before a thing), limu (lim, number).
 joxoñal: Kobès 1923 has the entry, but the scan reads it as "pOIION, v. t. indiquer, montrer avec le doigt" (right after the jox words).
 French loan kereyo (crayon) and Arabic loan araf (letter): native review.
+
+## Stage 4 (12/15): 66 of 69 found; the rest backed
+bëgguma = bëgg + -uma, suufu = suuf + -u (found roots). mbaxana: Kobès 1923 spells it "mbahana" ("tiens ton bonnet").
+mboq as a colour (yellow): the Peace Corps course (micro_IA41155169) drills it among the colours (wert, xonq, weex, bulo, ñuul).
