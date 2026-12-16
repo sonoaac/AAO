@@ -27,3 +27,7 @@ mboq as a colour (yellow): the Peace Corps course (micro_IA41155169) drills it a
 ## Stage 5 (12/15): 89 of 99 found; the rest backed
 Built forms of found roots: garaas+u, jënd+kat, mën+uma, njëg+u, jël+al, feebar+kat, la+nu, noppalu (found) + -l command, ñibbi (found) + -si (come home).
 Hospital: the course writes "lopitaal" (8 hits), so the lessons use lopitaal, not opitaal.
+
+## Stage 6 (12/16): 56 of 61 found; the rest backed
+Built forms of found roots: nelaw+al, jéem (found)+al, lekk + -agul (the "not yet" ending, found) -> lekkaguma / lekkaguloo, siis+u.
+sócc / sóccu (chewing stick, clean the teeth): found as "socc", "soccu" (accent left off in the scan).

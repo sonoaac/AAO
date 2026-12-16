@@ -39906,6 +39906,7718 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-5
+  // >>> stage-6 (art/lessons/wolof_stage6.py)
+  {
+    "id": "wo-k6a-1",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Nanu togg! Cooking with Yaay",
+    "titleFr": "Nanu togg ! Cuisiner avec Yaay",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a1-q1",
+        "type": "multiple-choice",
+        "question": "Awa is in Yaay's kitchen: \"Kaay, nanu togg!\" What does she say?",
+        "questionFr": "Awa est dans la cuisine de Yaay : « Kaay, nanu togg ! » Que dit-elle ?",
+        "correctAnswer": "Come, let's cook!",
+        "options": [
+          "Come, let's cook!",
+          "Come, let's go to school!",
+          "Come, let's dance!",
+          "Come, let's sleep!"
+        ],
+        "correctAnswerFr": "Viens, cuisinons !",
+        "optionsFr": [
+          "Viens, cuisinons !",
+          "Viens, allons à l'école !",
+          "Viens, dansons !",
+          "Viens, dormons !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Kaay, nanu togg!",
+          "wave": true,
+          "reply": "Waaw!"
+        }
+      },
+      {
+        "id": "wo-k6a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Togg\" mean?",
+        "questionFr": "Que veut dire « Togg » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "On the table",
+          "On the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Sur la table",
+          "Sur le feu",
+          "Remue"
+        ],
+        "explain": "\"Togg\" = cook; \"toggkat\" = a cook.",
+        "explainFr": "« Togg » = cuisiner ; « toggkat » = un cuisinier."
+      },
+      {
+        "id": "wo-k6a1-q3",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal matt ci safara si.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal matt ci safara si. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the firewood in the fire",
+          "Put the salt in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le bois dans le feu",
+          "Mets le sel dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "\"Tegal ... ci safara si\" = put on the fire.",
+        "explainFr": "« Tegal ... ci safara si » = mets sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal matt ci safara si.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ci safara si\" mean?",
+        "questionFr": "Que veut dire « Ci safara si » ?",
+        "correctAnswer": "On the fire",
+        "options": [
+          "Pot",
+          "On the fire",
+          "Pour",
+          "To cook"
+        ],
+        "correctAnswerFr": "Sur le feu",
+        "optionsFr": [
+          "Marmite",
+          "Sur le feu",
+          "Verse",
+          "Cuisiner"
+        ],
+        "explain": "\"Ci safara si\" = On the fire.",
+        "explainFr": "« Ci safara si » = Sur le feu."
+      },
+      {
+        "id": "wo-k6a1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Yëngal\" mean?",
+        "questionFr": "Que veut dire « Yëngal » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "To cook",
+          "Pour",
+          "Stir"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Sur la table",
+          "Cuisiner",
+          "Verse",
+          "Remue"
+        ],
+        "explain": "\"Yëngal\" = Stir.",
+        "explainFr": "« Yëngal » = Remue."
+      },
+      {
+        "id": "wo-k6a1-q6",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Sottil xorom ci cin li.\"",
+        "questionFr": "Fais ce que dit Awa : « Sottil xorom ci cin li. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the salt in the soup",
+          "Put the salt in the fire",
+          "Put the salt on the table",
+          "Put the pepper in the soup"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le sel dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le sel sur la table",
+          "Mets le piment dans la soupe"
+        ],
+        "explain": "\"Sottil ... ci cin li\" = pour into the pot.",
+        "explainFr": "« Sottil ... ci cin li » = verse dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Sottil xorom ci cin li.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Cin\" mean?",
+        "questionFr": "Que veut dire « Cin » ?",
+        "correctAnswer": "Pot",
+        "options": [
+          "On the table",
+          "Pot",
+          "Stir",
+          "On the fire"
+        ],
+        "correctAnswerFr": "Marmite",
+        "optionsFr": [
+          "Sur la table",
+          "Marmite",
+          "Remue",
+          "Sur le feu"
+        ],
+        "explain": "\"Cin\" = the cooking pot: ceebu jën is cooked in one big cin.",
+        "explainFr": "« Cin » = la marmite : le ceebu jën se cuit dans une grande cin."
+      },
+      {
+        "id": "wo-k6a1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Sottil\" mean?",
+        "questionFr": "Que veut dire « Sottil » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pour",
+          "To cook"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Verse",
+          "Cuisiner"
+        ],
+        "explain": "\"Sottil\" = Pour.",
+        "explainFr": "« Sottil » = Verse."
+      },
+      {
+        "id": "wo-k6a1-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal kaani ci cin li.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal kaani ci cin li. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the salt in the soup",
+          "Put the pepper in the soup",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le sel dans la soupe",
+          "Mets le piment dans la soupe",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Pepper into the pot (\"defal\" = put, do).",
+        "explainFr": "Le piment dans la marmite (« defal » = mets, fais).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Defal kaani ci cin li.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Ci kow taabal bi\" mean?",
+        "questionFr": "Que veut dire « Ci kow taabal bi » ?",
+        "correctAnswer": "On the table",
+        "options": [
+          "Pour",
+          "On the table",
+          "Stir",
+          "Pot"
+        ],
+        "correctAnswerFr": "Sur la table",
+        "optionsFr": [
+          "Verse",
+          "Sur la table",
+          "Remue",
+          "Marmite"
+        ],
+        "explain": "\"Ci kow taabal bi\" = On the table.",
+        "explainFr": "« Ci kow taabal bi » = Sur la table."
+      },
+      {
+        "id": "wo-k6a1-q11",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Wolof",
+        "questionFr": "Écris « Cuisiner » en wolof",
+        "correctAnswer": "Togg",
+        "explain": "\"Togg\" = cook; \"toggkat\" = a cook.",
+        "explainFr": "« Togg » = cuisiner ; « toggkat » = un cuisinier."
+      },
+      {
+        "id": "wo-k6a1-q12",
+        "type": "multiple-choice",
+        "question": "Yaay says \"Yëngal ceeb bi.\" What do you do?",
+        "questionFr": "Yaay dit « Yëngal ceeb bi. » Que fais-tu ?",
+        "correctAnswer": "Stir the rice",
+        "options": [
+          "Stir the rice",
+          "Drink the rice",
+          "Throw the rice",
+          "Sell the rice"
+        ],
+        "correctAnswerFr": "Remuer le riz",
+        "optionsFr": [
+          "Remuer le riz",
+          "Boire le riz",
+          "Jeter le riz",
+          "Vendre le riz"
+        ]
+      },
+      {
+        "id": "wo-k6a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Wolof?",
+        "questionFr": "Comment dit-on « Remue » en wolof ?",
+        "correctAnswer": "Yëngal",
+        "options": [
+          "Yëngal",
+          "Togg",
+          "Ci safara si",
+          "Cin"
+        ],
+        "explain": "\"Yëngal\" = Stir.",
+        "explainFr": "« Yëngal » = Remue."
+      },
+      {
+        "id": "wo-k6a1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Wolof?",
+        "questionFr": "Comment dit-on « Verse » en wolof ?",
+        "correctAnswer": "Sottil",
+        "options": [
+          "Ci safara si",
+          "Ci kow taabal bi",
+          "Cin",
+          "Sottil"
+        ],
+        "explain": "\"Sottil\" = Pour.",
+        "explainFr": "« Sottil » = Verse."
+      },
+      {
+        "id": "wo-k6a1-q15",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal ndab yi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal ndab yi ci kow taabal bi. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal ndab yi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Wolof?",
+        "questionFr": "Comment dit-on « Marmite » en wolof ?",
+        "correctAnswer": "Cin",
+        "options": [
+          "Cin",
+          "Ci kow taabal bi",
+          "Yëngal",
+          "Ci safara si"
+        ],
+        "explain": "\"Cin\" = the cooking pot: ceebu jën is cooked in one big cin.",
+        "explainFr": "« Cin » = la marmite : le ceebu jën se cuit dans une grande cin."
+      },
+      {
+        "id": "wo-k6a1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the fire\" in Wolof?",
+        "questionFr": "Comment dit-on « Sur le feu » en wolof ?",
+        "correctAnswer": "Ci safara si",
+        "options": [
+          "Togg",
+          "Sottil",
+          "Ci safara si",
+          "Ci kow taabal bi"
+        ],
+        "explain": "\"Ci safara si\" = On the fire.",
+        "explainFr": "« Ci safara si » = Sur le feu."
+      },
+      {
+        "id": "wo-k6a1-q18",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Ñett lanu. Indil ma ñetti ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Ñett lanu. Indil ma ñetti ndab. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three people, three plates (\"ñetti ndab\").",
+        "explainFr": "Trois personnes, trois assiettes (« ñetti ndab »).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñett lanu. Indil ma ñetti ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k6a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Wolof?",
+        "questionFr": "Comment dit-on « Sur la table » en wolof ?",
+        "correctAnswer": "Ci kow taabal bi",
+        "options": [
+          "Ci kow taabal bi",
+          "Ci safara si",
+          "Cin",
+          "Sottil"
+        ],
+        "explain": "\"Ci kow taabal bi\" = On the table.",
+        "explainFr": "« Ci kow taabal bi » = Sur la table."
+      },
+      {
+        "id": "wo-k6a1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To cook\" in Wolof?",
+        "questionFr": "Comment dit-on « Cuisiner » en wolof ?",
+        "correctAnswer": "Togg",
+        "options": [
+          "Yëngal",
+          "Ci safara si",
+          "Cin",
+          "Togg"
+        ],
+        "explain": "\"Togg\" = cook; \"toggkat\" = a cook.",
+        "explainFr": "« Togg » = cuisiner ; « toggkat » = un cuisinier."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-2",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Dama xiif: hungry, thirsty, full",
+    "titleFr": "Dama xiif : faim, soif, rassasié",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a2-q1",
+        "type": "multiple-choice",
+        "question": "Moodu holds his belly: \"Dama xiif!\" What does he need?",
+        "questionFr": "Moodu se tient le ventre : « Dama xiif ! » De quoi a-t-il besoin ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Food",
+          "Water",
+          "Sleep",
+          "Money"
+        ],
+        "correctAnswerFr": "De la nourriture",
+        "optionsFr": [
+          "De la nourriture",
+          "De l'eau",
+          "Dormir",
+          "De l'argent"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Dama xiif!"
+        }
+      },
+      {
+        "id": "wo-k6a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dama xiif\" mean?",
+        "questionFr": "Que veut dire « Dama xiif » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am thirsty",
+          "I am hungry",
+          "To eat",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai faim",
+          "Manger",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Dama mar\" mean?",
+        "questionFr": "Que veut dire « Dama mar » ?",
+        "correctAnswer": "I am thirsty",
+        "options": [
+          "I am thirsty",
+          "I am full",
+          "To eat",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai soif",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai assez mangé",
+          "Manger",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k6a2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Suur naa\" mean?",
+        "questionFr": "Que veut dire « Suur naa » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "To drink",
+          "I am tired",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Boire",
+          "Je suis fatigué",
+          "J'ai faim"
+        ],
+        "explain": "\"Suur\" = be full, satisfied.",
+        "explainFr": "« Suur » = être rassasié."
+      },
+      {
+        "id": "wo-k6a2-q5",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Dama mar. Indil ma ndox.\"",
+        "questionFr": "Fais ce que demande Moodu : « Dama mar. Indil ma ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = j'ai soif.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Dama mar. Indil ma ndox.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k6a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Dama sonn\" mean?",
+        "questionFr": "Que veut dire « Dama sonn » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am thirsty",
+          "I am full",
+          "To eat"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai soif",
+          "J'ai assez mangé",
+          "Manger"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k6a2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lekk\" mean?",
+        "questionFr": "Que veut dire « Lekk » ?",
+        "correctAnswer": "To eat",
+        "options": [
+          "To drink",
+          "I am tired",
+          "I am full",
+          "To eat"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Boire",
+          "Je suis fatigué",
+          "J'ai assez mangé",
+          "Manger"
+        ],
+        "explain": "\"Lekk\" = To eat.",
+        "explainFr": "« Lekk » = Manger."
+      },
+      {
+        "id": "wo-k6a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Naan\" mean?",
+        "questionFr": "Que veut dire « Naan » ?",
+        "correctAnswer": "To drink",
+        "options": [
+          "I am tired",
+          "I am hungry",
+          "I am thirsty",
+          "To drink"
+        ],
+        "correctAnswerFr": "Boire",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai faim",
+          "J'ai soif",
+          "Boire"
+        ],
+        "explain": "\"Naan\" = To drink.",
+        "explainFr": "« Naan » = Boire."
+      },
+      {
+        "id": "wo-k6a2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Ndax suur nga? Won ma sa biir.\"",
+        "questionFr": "Fais ce que dit Awa : « Ndax suur nga? Won ma sa biir. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Suur nga?\" = are you full? Show your belly.",
+        "explainFr": "« Suur nga ? » = tu as assez mangé ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ndax suur nga? Won ma sa biir.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am full\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai assez mangé » en wolof ?",
+        "correctAnswer": "Suur naa",
+        "options": [
+          "Suur naa",
+          "Dama sonn",
+          "Dama mar",
+          "Lekk"
+        ],
+        "explain": "\"Suur\" = be full, satisfied.",
+        "explainFr": "« Suur » = être rassasié."
+      },
+      {
+        "id": "wo-k6a2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai soif » en wolof ?",
+        "correctAnswer": "Dama mar",
+        "options": [
+          "Dama sonn",
+          "Dama mar",
+          "Naan",
+          "Suur naa"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k6a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To eat\" in Wolof?",
+        "questionFr": "Comment dit-on « Manger » en wolof ?",
+        "correctAnswer": "Lekk",
+        "options": [
+          "Dama mar",
+          "Lekk",
+          "Dama xiif",
+          "Suur naa"
+        ],
+        "explain": "\"Lekk\" = To eat.",
+        "explainFr": "« Lekk » = Manger."
+      },
+      {
+        "id": "wo-k6a2-q13",
+        "type": "multiple-choice",
+        "question": "Yaay offers more ceebu jën. You are full. What do you say?",
+        "questionFr": "Yaay propose encore du ceebu jën. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Déedéet, suur naa, jërëjëf",
+        "options": [
+          "Déedéet, suur naa, jërëjëf",
+          "Waaw, dama xiif",
+          "Dama mar",
+          "Dama sonn"
+        ]
+      },
+      {
+        "id": "wo-k6a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai faim » en wolof ?",
+        "correctAnswer": "Dama xiif",
+        "options": [
+          "Dama xiif",
+          "Naan",
+          "Dama mar",
+          "Lekk"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am tired\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis fatigué » en wolof ?",
+        "correctAnswer": "Dama sonn",
+        "options": [
+          "Naan",
+          "Lekk",
+          "Dama sonn",
+          "Suur naa"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k6a2-q16",
+        "type": "type-answer",
+        "question": "Type \"I am thirsty\" in Wolof",
+        "questionFr": "Écris « J'ai soif » en wolof",
+        "correctAnswer": "Dama mar",
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k6a2-q17",
+        "type": "type-answer",
+        "question": "Say you are hungry.",
+        "questionFr": "Dis que tu as faim.",
+        "correctAnswer": "Dama xiif"
+      },
+      {
+        "id": "wo-k6a2-q18",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Wolof",
+        "questionFr": "Écris « J'ai faim » en wolof",
+        "correctAnswer": "Dama xiif",
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Wolof?",
+        "questionFr": "Comment dit-on « Boire » en wolof ?",
+        "correctAnswer": "Naan",
+        "options": [
+          "Dama xiif",
+          "Dama sonn",
+          "Dama mar",
+          "Naan"
+        ],
+        "explain": "\"Naan\" = To drink.",
+        "explainFr": "« Naan » = Boire."
+      },
+      {
+        "id": "wo-k6a2-q20",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Wolof",
+        "questionFr": "Écris « J'ai assez mangé » en wolof",
+        "correctAnswer": "Suur naa",
+        "explain": "\"Suur\" = be full, satisfied.",
+        "explainFr": "« Suur » = être rassasié."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-3",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ceebu jën, yàssa, maafe: Senegalese food",
+    "titleFr": "Ceebu jën, yàssa, maafe : la cuisine du Sénégal",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a3-q1",
+        "type": "multiple-choice",
+        "question": "Yaay cooks fish and rice together in one big pot with vegetables. Which dish is it?",
+        "questionFr": "Yaay cuit le poisson et le riz ensemble dans une grande marmite avec des légumes. Quel plat ?",
+        "correctAnswer": "Ceebu jën",
+        "options": [
+          "Ceebu jën",
+          "Maafe",
+          "Ceere",
+          "Yàssa"
+        ],
+        "explain": "\"Ceebu jën\" = rice of fish: the national dish of Senegal.",
+        "explainFr": "« Ceebu jën » = riz au poisson : le plat national du Sénégal."
+      },
+      {
+        "id": "wo-k6a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yàssa\" mean?",
+        "questionFr": "Que veut dire « Yàssa » ?",
+        "correctAnswer": "Yassa",
+        "options": [
+          "Yassa",
+          "Meat",
+          "Millet couscous",
+          "Groundnut stew"
+        ],
+        "correctAnswerFr": "Yassa",
+        "optionsFr": [
+          "Yassa",
+          "Viande",
+          "Couscous de mil",
+          "Sauce d'arachide"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maafe\" mean?",
+        "questionFr": "Que veut dire « Maafe » ?",
+        "correctAnswer": "Groundnut stew",
+        "options": [
+          "Meat",
+          "Millet couscous",
+          "Groundnut stew",
+          "Onion"
+        ],
+        "correctAnswerFr": "Sauce d'arachide",
+        "optionsFr": [
+          "Viande",
+          "Couscous de mil",
+          "Sauce d'arachide",
+          "Oignon"
+        ],
+        "explain": "\"Maafe\" = meat in a thick groundnut sauce, eaten with rice.",
+        "explainFr": "« Maafe » = viande dans une épaisse sauce d'arachide, mangée avec du riz."
+      },
+      {
+        "id": "wo-k6a3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ceere\" mean?",
+        "questionFr": "Que veut dire « Ceere » ?",
+        "correctAnswer": "Millet couscous",
+        "options": [
+          "Meat",
+          "Yassa",
+          "Millet couscous",
+          "Groundnut stew"
+        ],
+        "correctAnswerFr": "Couscous de mil",
+        "optionsFr": [
+          "Viande",
+          "Yassa",
+          "Couscous de mil",
+          "Sauce d'arachide"
+        ],
+        "explain": "\"Ceere\" = Millet couscous.",
+        "explainFr": "« Ceere » = Couscous de mil."
+      },
+      {
+        "id": "wo-k6a3-q5",
+        "type": "multiple-choice",
+        "question": "Which is made with a thick groundnut sauce?",
+        "questionFr": "Lequel est fait d'une épaisse sauce d'arachide ?",
+        "correctAnswer": "Maafe",
+        "options": [
+          "Maafe",
+          "Yàssa",
+          "Ceere",
+          "Soble"
+        ]
+      },
+      {
+        "id": "wo-k6a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Yàpp\" mean?",
+        "questionFr": "Que veut dire « Yàpp » ?",
+        "correctAnswer": "Meat",
+        "options": [
+          "Chicken",
+          "Yassa",
+          "Meat",
+          "Onion"
+        ],
+        "correctAnswerFr": "Viande",
+        "optionsFr": [
+          "Poulet",
+          "Yassa",
+          "Viande",
+          "Oignon"
+        ],
+        "explain": "\"Yàpp\" = Meat.",
+        "explainFr": "« Yàpp » = Viande."
+      },
+      {
+        "id": "wo-k6a3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ginaar\" mean?",
+        "questionFr": "Que veut dire « Ginaar » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Meat",
+          "Groundnut stew",
+          "Onion",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Viande",
+          "Sauce d'arachide",
+          "Oignon",
+          "Poulet"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poulet."
+      },
+      {
+        "id": "wo-k6a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Soble\" mean?",
+        "questionFr": "Que veut dire « Soble » ?",
+        "correctAnswer": "Onion",
+        "options": [
+          "Millet couscous",
+          "Onion",
+          "Chicken",
+          "Meat"
+        ],
+        "correctAnswerFr": "Oignon",
+        "optionsFr": [
+          "Couscous de mil",
+          "Oignon",
+          "Poulet",
+          "Viande"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k6a3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma yàpp wi.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma yàpp wi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Yàpp\" = meat: bring the food.",
+        "explainFr": "« Yàpp » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma yàpp wi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a3-q10",
+        "type": "type-answer",
+        "question": "Type \"Yassa\" in Wolof",
+        "questionFr": "Écris « Yassa » en wolof",
+        "correctAnswer": "Yàssa",
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a3-q11",
+        "type": "type-answer",
+        "question": "Type \"Groundnut stew\" in Wolof",
+        "questionFr": "Écris « Sauce d'arachide » en wolof",
+        "correctAnswer": "Maafe",
+        "explain": "\"Maafe\" = meat in a thick groundnut sauce, eaten with rice.",
+        "explainFr": "« Maafe » = viande dans une épaisse sauce d'arachide, mangée avec du riz."
+      },
+      {
+        "id": "wo-k6a3-q12",
+        "type": "type-answer",
+        "question": "Type \"Millet couscous\" in Wolof",
+        "questionFr": "Écris « Couscous de mil » en wolof",
+        "correctAnswer": "Ceere",
+        "explain": "\"Ceere\" = Millet couscous.",
+        "explainFr": "« Ceere » = Couscous de mil."
+      },
+      {
+        "id": "wo-k6a3-q13",
+        "type": "multiple-choice",
+        "question": "Chicken with lots of onion and lemon. What is it?",
+        "questionFr": "Du poulet avec beaucoup d'oignon et de citron. Qu'est-ce que c'est ?",
+        "correctAnswer": "Yàssa",
+        "options": [
+          "Yàssa",
+          "Ceere",
+          "Maafe",
+          "Ceebu jën"
+        ]
+      },
+      {
+        "id": "wo-k6a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet couscous\" in Wolof?",
+        "questionFr": "Comment dit-on « Couscous de mil » en wolof ?",
+        "correctAnswer": "Ceere",
+        "options": [
+          "Ginaar",
+          "Ceere",
+          "Soble",
+          "Maafe"
+        ],
+        "explain": "\"Ceere\" = Millet couscous.",
+        "explainFr": "« Ceere » = Couscous de mil."
+      },
+      {
+        "id": "wo-k6a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viande » en wolof ?",
+        "correctAnswer": "Yàpp",
+        "options": [
+          "Soble",
+          "Maafe",
+          "Ginaar",
+          "Yàpp"
+        ],
+        "explain": "\"Yàpp\" = Meat.",
+        "explainFr": "« Yàpp » = Viande."
+      },
+      {
+        "id": "wo-k6a3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Wolof?",
+        "questionFr": "Comment dit-on « Poulet » en wolof ?",
+        "correctAnswer": "Ginaar",
+        "options": [
+          "Maafe",
+          "Yàpp",
+          "Soble",
+          "Ginaar"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poulet."
+      },
+      {
+        "id": "wo-k6a3-q17",
+        "type": "multiple-choice",
+        "question": "\"Ginaar\" is ...?",
+        "questionFr": "« Ginaar » est ... ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "wo-k6a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yassa\" in Wolof?",
+        "questionFr": "Comment dit-on « Yassa » en wolof ?",
+        "correctAnswer": "Yàssa",
+        "options": [
+          "Maafe",
+          "Yàpp",
+          "Yàssa",
+          "Ceere"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Onion\" in Wolof?",
+        "questionFr": "Comment dit-on « Oignon » en wolof ?",
+        "correctAnswer": "Soble",
+        "options": [
+          "Ginaar",
+          "Soble",
+          "Maafe",
+          "Ceere"
+        ],
+        "explain": "\"Soble\" = Onion.",
+        "explainFr": "« Soble » = Oignon."
+      },
+      {
+        "id": "wo-k6a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnut stew\" in Wolof?",
+        "questionFr": "Comment dit-on « Sauce d'arachide » en wolof ?",
+        "correctAnswer": "Maafe",
+        "options": [
+          "Ginaar",
+          "Yàpp",
+          "Maafe",
+          "Ceere"
+        ],
+        "explain": "\"Maafe\" = meat in a thick groundnut sauce, eaten with rice.",
+        "explainFr": "« Maafe » = viande dans une épaisse sauce d'arachide, mangée avec du riz."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-4",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Ndekki to reer: meals",
+    "titleFr": "Du ndekki au reer : les repas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a4-q1",
+        "type": "multiple-choice",
+        "question": "Early morning, Awa has coffee and bread. Which meal is it?",
+        "questionFr": "Tôt le matin, Awa prend du café et du pain. Quel repas ?",
+        "correctAnswer": "Ndekki",
+        "options": [
+          "Ndekki",
+          "Añ",
+          "Reer",
+          "Jërëjëf"
+        ]
+      },
+      {
+        "id": "wo-k6a4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ndekki\" mean?",
+        "questionFr": "Que veut dire « Ndekki » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner",
+          "Mangeons"
+        ],
+        "explain": "\"Ndekki\" = Breakfast.",
+        "explainFr": "« Ndekki » = Petit-déjeuner."
+      },
+      {
+        "id": "wo-k6a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Añ\" mean?",
+        "questionFr": "Que veut dire « Añ » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Lunch",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Reer\" mean?",
+        "questionFr": "Que veut dire « Reer » ?",
+        "correctAnswer": "Dinner",
+        "options": [
+          "Come and eat",
+          "Dinner",
+          "Let's eat",
+          "Breakfast"
+        ],
+        "correctAnswerFr": "Dîner",
+        "optionsFr": [
+          "Viens manger",
+          "Dîner",
+          "Mangeons",
+          "Petit-déjeuner"
+        ],
+        "explain": "\"Reer\" = Dinner.",
+        "explainFr": "« Reer » = Dîner."
+      },
+      {
+        "id": "wo-k6a4-q5",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Añ bi jot na! Juróom lanu.\" Give the right number.",
+        "questionFr": "Awa demande : « Añ bi jot na! Juróom lanu. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Lunch is ready! Five plates.",
+        "explainFr": "Le déjeuner est prêt ! Cinq assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Añ bi jot na! Juróom lanu.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k6a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kafe ak mburu\" mean?",
+        "questionFr": "Que veut dire « Kafe ak mburu » ?",
+        "correctAnswer": "Coffee and bread",
+        "options": [
+          "Coffee and bread",
+          "Dinner",
+          "Come and eat",
+          "Lunch"
+        ],
+        "correctAnswerFr": "Café et pain",
+        "optionsFr": [
+          "Café et pain",
+          "Dîner",
+          "Viens manger",
+          "Déjeuner"
+        ],
+        "explain": "\"Kafe ak mburu\" = coffee and bread: a common breakfast; café Touba is spiced with pepper (jaar).",
+        "explainFr": "« Kafe ak mburu » = café et pain : un petit-déjeuner courant ; le café Touba est épicé au poivre (jaar)."
+      },
+      {
+        "id": "wo-k6a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Nanu lekk\" mean?",
+        "questionFr": "Que veut dire « Nanu lekk » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Coffee and bread",
+          "Let's eat",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Café et pain",
+          "Mangeons",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Nanu lekk\" = Let's eat.",
+        "explainFr": "« Nanu lekk » = Mangeons."
+      },
+      {
+        "id": "wo-k6a4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Kaay lekk\" mean?",
+        "questionFr": "Que veut dire « Kaay lekk » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Lunch",
+          "Come and eat",
+          "Dinner",
+          "Coffee and bread"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Déjeuner",
+          "Viens manger",
+          "Dîner",
+          "Café et pain"
+        ],
+        "explain": "\"Kaay lekk\" = Come and eat.",
+        "explainFr": "« Kaay lekk » = Viens manger."
+      },
+      {
+        "id": "wo-k6a4-q9",
+        "type": "multiple-choice",
+        "question": "Someone walks past while you eat. Senegalese custom: what do you say?",
+        "questionFr": "Quelqu'un passe pendant que tu manges. La coutume au Sénégal : que dis-tu ?",
+        "correctAnswer": "Kaay lekk",
+        "options": [
+          "Kaay lekk",
+          "Demal kër",
+          "Suur naa",
+          "Dem ak jàmm"
+        ],
+        "explain": "You invite a passer-by to the bowl (\"kaay lekk\"); teraanga means there is always enough for a guest.",
+        "explainFr": "On invite un passant au bol (« kaay lekk ») ; la teraanga veut qu'il y ait toujours assez pour un invité."
+      },
+      {
+        "id": "wo-k6a4-q10",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Wolof",
+        "questionFr": "Écris « Déjeuner » en wolof",
+        "correctAnswer": "Añ",
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and eat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens manger » en wolof ?",
+        "correctAnswer": "Kaay lekk",
+        "options": [
+          "Reer",
+          "Ndekki",
+          "Añ",
+          "Kaay lekk"
+        ],
+        "explain": "\"Kaay lekk\" = Come and eat.",
+        "explainFr": "« Kaay lekk » = Viens manger."
+      },
+      {
+        "id": "wo-k6a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Coffee and bread\" in Wolof?",
+        "questionFr": "Comment dit-on « Café et pain » en wolof ?",
+        "correctAnswer": "Kafe ak mburu",
+        "options": [
+          "Nanu lekk",
+          "Añ",
+          "Kafe ak mburu",
+          "Kaay lekk"
+        ],
+        "explain": "\"Kafe ak mburu\" = coffee and bread: a common breakfast; café Touba is spiced with pepper (jaar).",
+        "explainFr": "« Kafe ak mburu » = café et pain : un petit-déjeuner courant ; le café Touba est épicé au poivre (jaar)."
+      },
+      {
+        "id": "wo-k6a4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Reer bi ñor na. Kaay lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Reer bi ñor na. Kaay lekk! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Reer bi ñor na. Kaay lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lunch\" in Wolof?",
+        "questionFr": "Comment dit-on « Déjeuner » en wolof ?",
+        "correctAnswer": "Añ",
+        "options": [
+          "Kaay lekk",
+          "Añ",
+          "Kafe ak mburu",
+          "Reer"
+        ],
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Breakfast\" in Wolof?",
+        "questionFr": "Comment dit-on « Petit-déjeuner » en wolof ?",
+        "correctAnswer": "Ndekki",
+        "options": [
+          "Kafe ak mburu",
+          "Reer",
+          "Ndekki",
+          "Nanu lekk"
+        ],
+        "explain": "\"Ndekki\" = Breakfast.",
+        "explainFr": "« Ndekki » = Petit-déjeuner."
+      },
+      {
+        "id": "wo-k6a4-q16",
+        "type": "type-answer",
+        "question": "Type \"Dinner\" in Wolof",
+        "questionFr": "Écris « Dîner » en wolof",
+        "correctAnswer": "Reer",
+        "explain": "\"Reer\" = Dinner.",
+        "explainFr": "« Reer » = Dîner."
+      },
+      {
+        "id": "wo-k6a4-q17",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Nanu lekk"
+      },
+      {
+        "id": "wo-k6a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Wolof?",
+        "questionFr": "Comment dit-on « Dîner » en wolof ?",
+        "correctAnswer": "Reer",
+        "options": [
+          "Reer",
+          "Kafe ak mburu",
+          "Kaay lekk",
+          "Nanu lekk"
+        ],
+        "explain": "\"Reer\" = Dinner.",
+        "explainFr": "« Reer » = Dîner."
+      },
+      {
+        "id": "wo-k6a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Wolof?",
+        "questionFr": "Comment dit-on « Mangeons » en wolof ?",
+        "correctAnswer": "Nanu lekk",
+        "options": [
+          "Añ",
+          "Reer",
+          "Nanu lekk",
+          "Kaay lekk"
+        ],
+        "explain": "\"Nanu lekk\" = Let's eat.",
+        "explainFr": "« Nanu lekk » = Mangeons."
+      },
+      {
+        "id": "wo-k6a4-q20",
+        "type": "type-answer",
+        "question": "Type \"Breakfast\" in Wolof",
+        "questionFr": "Écris « Petit-déjeuner » en wolof",
+        "correctAnswer": "Ndekki",
+        "explain": "\"Ndekki\" = Breakfast.",
+        "explainFr": "« Ndekki » = Petit-déjeuner."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-5",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the kitchen chest",
+    "titleFr": "Révision : le coffre de la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Dama xiif\" mean?",
+        "questionFr": "Que veut dire « Dama xiif » ?",
+        "correctAnswer": "I am hungry",
+        "options": [
+          "I am thirsty",
+          "I am hungry",
+          "To eat",
+          "I am tired"
+        ],
+        "correctAnswerFr": "J'ai faim",
+        "optionsFr": [
+          "J'ai soif",
+          "J'ai faim",
+          "Manger",
+          "Je suis fatigué"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Wolof?",
+        "questionFr": "Comment dit-on « Verse » en wolof ?",
+        "correctAnswer": "Sottil",
+        "options": [
+          "Ci safara si",
+          "Ci kow taabal bi",
+          "Cin",
+          "Sottil"
+        ],
+        "explain": "\"Sottil\" = Pour.",
+        "explainFr": "« Sottil » = Verse."
+      },
+      {
+        "id": "wo-k6a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Añ\" mean?",
+        "questionFr": "Que veut dire « Añ » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Lunch",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a5-q4",
+        "type": "multiple-choice",
+        "question": "Yaay offers more ceebu jën. You are full. What do you say?",
+        "questionFr": "Yaay propose encore du ceebu jën. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Déedéet, suur naa, jërëjëf",
+        "options": [
+          "Déedéet, suur naa, jërëjëf",
+          "Waaw, dama xiif",
+          "Dama mar",
+          "Dama sonn"
+        ]
+      },
+      {
+        "id": "wo-k6a5-q5",
+        "type": "type-answer",
+        "question": "Type \"Lunch\" in Wolof",
+        "questionFr": "Écris « Déjeuner » en wolof",
+        "correctAnswer": "Añ",
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a5-q6",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Ndax suur nga? Won ma sa biir.\"",
+        "questionFr": "Fais ce que dit Awa : « Ndax suur nga? Won ma sa biir. »",
+        "correctAnswer": "Belly",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Belly"
+        ],
+        "correctAnswerFr": "Ventre",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Ventre"
+        ],
+        "explain": "\"Suur nga?\" = are you full? Show your belly.",
+        "explainFr": "« Suur nga ? » = tu as assez mangé ? Montre ton ventre.",
+        "act": {
+          "scene": "body",
+          "line": "Ndax suur nga? Won ma sa biir.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Wolof?",
+        "questionFr": "Comment dit-on « Dîner » en wolof ?",
+        "correctAnswer": "Reer",
+        "options": [
+          "Reer",
+          "Kafe ak mburu",
+          "Kaay lekk",
+          "Nanu lekk"
+        ],
+        "explain": "\"Reer\" = Dinner.",
+        "explainFr": "« Reer » = Dîner."
+      },
+      {
+        "id": "wo-k6a5-q8",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal ndab yi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal ndab yi ci kow taabal bi. »",
+        "correctAnswer": "Put the plates on the table",
+        "options": [
+          "Put the salt on the table",
+          "Put the pepper on the table",
+          "Put the plates in the fire",
+          "Put the plates on the table"
+        ],
+        "correctAnswerFr": "Mets les assiettes sur la table",
+        "optionsFr": [
+          "Mets le sel sur la table",
+          "Mets le piment sur la table",
+          "Mets les assiettes dans le feu",
+          "Mets les assiettes sur la table"
+        ],
+        "explain": "Plates on the table.",
+        "explainFr": "Les assiettes sur la table.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal ndab yi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Groundnut stew\" in Wolof?",
+        "questionFr": "Comment dit-on « Sauce d'arachide » en wolof ?",
+        "correctAnswer": "Maafe",
+        "options": [
+          "Ginaar",
+          "Yàpp",
+          "Maafe",
+          "Ceere"
+        ],
+        "explain": "\"Maafe\" = meat in a thick groundnut sauce, eaten with rice.",
+        "explainFr": "« Maafe » = viande dans une épaisse sauce d'arachide, mangée avec du riz."
+      },
+      {
+        "id": "wo-k6a5-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Reer bi ñor na. Kaay lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Reer bi ñor na. Kaay lekk! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner is ready: take it and sit.",
+        "explainFr": "Le dîner est prêt : prends et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Reer bi ñor na. Kaay lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Wolof?",
+        "questionFr": "Comment dit-on « Remue » en wolof ?",
+        "correctAnswer": "Yëngal",
+        "options": [
+          "Yëngal",
+          "Togg",
+          "Ci safara si",
+          "Cin"
+        ],
+        "explain": "\"Yëngal\" = Stir.",
+        "explainFr": "« Yëngal » = Remue."
+      },
+      {
+        "id": "wo-k6a5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yassa\" in Wolof?",
+        "questionFr": "Comment dit-on « Yassa » en wolof ?",
+        "correctAnswer": "Yàssa",
+        "options": [
+          "Maafe",
+          "Yàpp",
+          "Yàssa",
+          "Ceere"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Yàssa\" mean?",
+        "questionFr": "Que veut dire « Yàssa » ?",
+        "correctAnswer": "Yassa",
+        "options": [
+          "Yassa",
+          "Meat",
+          "Millet couscous",
+          "Groundnut stew"
+        ],
+        "correctAnswerFr": "Yassa",
+        "optionsFr": [
+          "Yassa",
+          "Viande",
+          "Couscous de mil",
+          "Sauce d'arachide"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ginaar\" mean?",
+        "questionFr": "Que veut dire « Ginaar » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Meat",
+          "Groundnut stew",
+          "Onion",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Viande",
+          "Sauce d'arachide",
+          "Oignon",
+          "Poulet"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poulet."
+      },
+      {
+        "id": "wo-k6a5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Wolof?",
+        "questionFr": "Comment dit-on « Marmite » en wolof ?",
+        "correctAnswer": "Cin",
+        "options": [
+          "Cin",
+          "Ci kow taabal bi",
+          "Yëngal",
+          "Ci safara si"
+        ],
+        "explain": "\"Cin\" = the cooking pot: ceebu jën is cooked in one big cin.",
+        "explainFr": "« Cin » = la marmite : le ceebu jën se cuit dans une grande cin."
+      },
+      {
+        "id": "wo-k6a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Nanu lekk\" mean?",
+        "questionFr": "Que veut dire « Nanu lekk » ?",
+        "correctAnswer": "Let's eat",
+        "options": [
+          "Coffee and bread",
+          "Let's eat",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Mangeons",
+        "optionsFr": [
+          "Café et pain",
+          "Mangeons",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Nanu lekk\" = Let's eat.",
+        "explainFr": "« Nanu lekk » = Mangeons."
+      },
+      {
+        "id": "wo-k6a5-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am thirsty\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai soif » en wolof ?",
+        "correctAnswer": "Dama mar",
+        "options": [
+          "Dama sonn",
+          "Dama mar",
+          "Naan",
+          "Suur naa"
+        ],
+        "explain": "\"Dama mar\" = I am thirsty.",
+        "explainFr": "« Dama mar » = J'ai soif."
+      },
+      {
+        "id": "wo-k6a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma yàpp wi.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma yàpp wi. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Yàpp\" = meat: bring the food.",
+        "explainFr": "« Yàpp » = viande : apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma yàpp wi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a5-q19",
+        "type": "type-answer",
+        "question": "Type \"I am hungry\" in Wolof",
+        "questionFr": "Écris « J'ai faim » en wolof",
+        "correctAnswer": "Dama xiif",
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a5-q20",
+        "type": "type-answer",
+        "question": "Type \"To cook\" in Wolof",
+        "questionFr": "Écris « Cuisiner » en wolof",
+        "correctAnswer": "Togg",
+        "explain": "\"Togg\" = cook; \"toggkat\" = a cook.",
+        "explainFr": "« Togg » = cuisiner ; « toggkat » = un cuisinier."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-6",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Sunday family dinner",
+    "titleFr": "Le dîner du dimanche",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a6-q1",
+        "type": "multiple-choice",
+        "question": "Sunday: the whole family comes. Yaay: \"Tey dinanu togg ceebu jën!\" What will you cook?",
+        "questionFr": "Dimanche : toute la famille vient. Yaay : « Tey dinanu togg ceebu jën ! » Que cuisinez-vous ?",
+        "correctAnswer": "Rice with fish",
+        "options": [
+          "Rice with fish",
+          "Bread and coffee",
+          "Only meat",
+          "Millet couscous"
+        ],
+        "correctAnswerFr": "Du riz au poisson",
+        "optionsFr": [
+          "Du riz au poisson",
+          "Du pain et du café",
+          "Seulement de la viande",
+          "Du couscous de mil"
+        ]
+      },
+      {
+        "id": "wo-k6a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yassa\" in Wolof?",
+        "questionFr": "Comment dit-on « Yassa » en wolof ?",
+        "correctAnswer": "Yàssa",
+        "options": [
+          "Maafe",
+          "Yàpp",
+          "Yàssa",
+          "Ceere"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai faim » en wolof ?",
+        "correctAnswer": "Dama xiif",
+        "options": [
+          "Dama xiif",
+          "Naan",
+          "Dama mar",
+          "Lekk"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal matt ci safara si.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal matt ci safara si. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal matt ci safara si.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Let's eat\" in Wolof?",
+        "questionFr": "Comment dit-on « Mangeons » en wolof ?",
+        "correctAnswer": "Nanu lekk",
+        "options": [
+          "Añ",
+          "Reer",
+          "Nanu lekk",
+          "Kaay lekk"
+        ],
+        "explain": "\"Nanu lekk\" = Let's eat.",
+        "explainFr": "« Nanu lekk » = Mangeons."
+      },
+      {
+        "id": "wo-k6a6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Come and eat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viens manger » en wolof ?",
+        "correctAnswer": "Kaay lekk",
+        "options": [
+          "Reer",
+          "Ndekki",
+          "Añ",
+          "Kaay lekk"
+        ],
+        "explain": "\"Kaay lekk\" = Come and eat.",
+        "explainFr": "« Kaay lekk » = Viens manger."
+      },
+      {
+        "id": "wo-k6a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal kaani ci cin li.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal kaani ci cin li. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Defal kaani ci cin li.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Wolof?",
+        "questionFr": "Comment dit-on « Poulet » en wolof ?",
+        "correctAnswer": "Ginaar",
+        "options": [
+          "Maafe",
+          "Yàpp",
+          "Soble",
+          "Ginaar"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poulet."
+      },
+      {
+        "id": "wo-k6a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pour\" in Wolof?",
+        "questionFr": "Comment dit-on « Verse » en wolof ?",
+        "correctAnswer": "Sottil",
+        "options": [
+          "Ci safara si",
+          "Ci kow taabal bi",
+          "Cin",
+          "Sottil"
+        ],
+        "explain": "\"Sottil\" = Pour.",
+        "explainFr": "« Sottil » = Verse."
+      },
+      {
+        "id": "wo-k6a6-q10",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Juróom benn lanu. Indil ma juróom benn ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Juróom benn lanu. Indil ma juróom benn ndab. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "Six of us.",
+        "explainFr": "Nous sommes six.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Juróom benn lanu. Indil ma juróom benn ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k6a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet couscous\" in Wolof?",
+        "questionFr": "Comment dit-on « Couscous de mil » en wolof ?",
+        "correctAnswer": "Ceere",
+        "options": [
+          "Ginaar",
+          "Ceere",
+          "Soble",
+          "Maafe"
+        ],
+        "explain": "\"Ceere\" = Millet couscous.",
+        "explainFr": "« Ceere » = Couscous de mil."
+      },
+      {
+        "id": "wo-k6a6-q12",
+        "type": "type-answer",
+        "question": "Type \"I am full\" in Wolof",
+        "questionFr": "Écris « J'ai assez mangé » en wolof",
+        "correctAnswer": "Suur naa",
+        "explain": "\"Suur\" = be full, satisfied.",
+        "explainFr": "« Suur » = être rassasié."
+      },
+      {
+        "id": "wo-k6a6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Ñam wi ñor na. Indil ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Ñam wi ñor na. Indil ko. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "Bring the food.",
+        "explainFr": "Apporte le repas.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñam wi ñor na. Indil ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6a6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lekk\" mean?",
+        "questionFr": "Que veut dire « Lekk » ?",
+        "correctAnswer": "To eat",
+        "options": [
+          "To drink",
+          "I am tired",
+          "I am full",
+          "To eat"
+        ],
+        "correctAnswerFr": "Manger",
+        "optionsFr": [
+          "Boire",
+          "Je suis fatigué",
+          "J'ai assez mangé",
+          "Manger"
+        ],
+        "explain": "\"Lekk\" = To eat.",
+        "explainFr": "« Lekk » = Manger."
+      },
+      {
+        "id": "wo-k6a6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Suur naa\" mean?",
+        "questionFr": "Que veut dire « Suur naa » ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "To drink",
+          "I am tired",
+          "I am hungry"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "Boire",
+          "Je suis fatigué",
+          "J'ai faim"
+        ],
+        "explain": "\"Suur\" = be full, satisfied.",
+        "explainFr": "« Suur » = être rassasié."
+      },
+      {
+        "id": "wo-k6a6-q16",
+        "type": "multiple-choice",
+        "question": "After the meal Maam says \"Suur naa!\" What does it mean?",
+        "questionFr": "Après le repas Maam dit « Suur naa ! » Que veut-il dire ?",
+        "correctAnswer": "I am full",
+        "options": [
+          "I am full",
+          "I am hungry",
+          "I am tired",
+          "I am sick"
+        ],
+        "correctAnswerFr": "J'ai assez mangé",
+        "optionsFr": [
+          "J'ai assez mangé",
+          "J'ai faim",
+          "Je suis fatigué",
+          "Je suis malade"
+        ]
+      },
+      {
+        "id": "wo-k6a6-q17",
+        "type": "multiple-choice",
+        "question": "What does \"Yàssa\" mean?",
+        "questionFr": "Que veut dire « Yàssa » ?",
+        "correctAnswer": "Yassa",
+        "options": [
+          "Yassa",
+          "Meat",
+          "Millet couscous",
+          "Groundnut stew"
+        ],
+        "correctAnswerFr": "Yassa",
+        "optionsFr": [
+          "Yassa",
+          "Viande",
+          "Couscous de mil",
+          "Sauce d'arachide"
+        ],
+        "explain": "\"Yàssa\" = chicken or fish cooked with lots of onion and lemon, from Casamance.",
+        "explainFr": "« Yàssa » = poulet ou poisson cuit avec beaucoup d'oignon et de citron, de Casamance."
+      },
+      {
+        "id": "wo-k6a6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Togg\" mean?",
+        "questionFr": "Que veut dire « Togg » ?",
+        "correctAnswer": "To cook",
+        "options": [
+          "To cook",
+          "On the table",
+          "On the fire",
+          "Stir"
+        ],
+        "correctAnswerFr": "Cuisiner",
+        "optionsFr": [
+          "Cuisiner",
+          "Sur la table",
+          "Sur le feu",
+          "Remue"
+        ],
+        "explain": "\"Togg\" = cook; \"toggkat\" = a cook.",
+        "explainFr": "« Togg » = cuisiner ; « toggkat » = un cuisinier."
+      },
+      {
+        "id": "wo-k6a6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Sottil\" mean?",
+        "questionFr": "Que veut dire « Sottil » ?",
+        "correctAnswer": "Pour",
+        "options": [
+          "Stir",
+          "On the table",
+          "Pour",
+          "To cook"
+        ],
+        "correctAnswerFr": "Verse",
+        "optionsFr": [
+          "Remue",
+          "Sur la table",
+          "Verse",
+          "Cuisiner"
+        ],
+        "explain": "\"Sottil\" = Pour.",
+        "explainFr": "« Sottil » = Verse."
+      },
+      {
+        "id": "wo-k6a6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dinner\" in Wolof?",
+        "questionFr": "Comment dit-on « Dîner » en wolof ?",
+        "correctAnswer": "Reer",
+        "options": [
+          "Reer",
+          "Kafe ak mburu",
+          "Kaay lekk",
+          "Nanu lekk"
+        ],
+        "explain": "\"Reer\" = Dinner.",
+        "explainFr": "« Reer » = Dîner."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6a-7",
+    "stageId": "wolof-stage-6",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "Yaay's cooking test",
+    "titleFr": "L'épreuve de cuisine de Yaay",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6a7-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Jéemal! Sottil xorom ci cin li.\"",
+        "questionFr": "Fais ce que dit Awa : « Jéemal! Sottil xorom ci cin li. »",
+        "correctAnswer": "Put the salt in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the soup",
+          "Put the salt on the table",
+          "Put the pepper in the fire"
+        ],
+        "correctAnswerFr": "Mets le sel dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans la soupe",
+          "Mets le sel sur la table",
+          "Mets le piment dans le feu"
+        ],
+        "explain": "Yaay's test (jéemal = try): salt into the pot.",
+        "explainFr": "L'épreuve de Yaay (jéemal = essaie) : le sel dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Jéemal! Sottil xorom ci cin li.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am hungry\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai faim » en wolof ?",
+        "correctAnswer": "Dama xiif",
+        "options": [
+          "Dama xiif",
+          "Naan",
+          "Dama mar",
+          "Lekk"
+        ],
+        "explain": "\"Dama xiif\" = I am hungry.",
+        "explainFr": "« Dama xiif » = J'ai faim."
+      },
+      {
+        "id": "wo-k6a7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Meat\" in Wolof?",
+        "questionFr": "Comment dit-on « Viande » en wolof ?",
+        "correctAnswer": "Yàpp",
+        "options": [
+          "Soble",
+          "Maafe",
+          "Ginaar",
+          "Yàpp"
+        ],
+        "explain": "\"Yàpp\" = Meat.",
+        "explainFr": "« Yàpp » = Viande."
+      },
+      {
+        "id": "wo-k6a7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Ndekki\" mean?",
+        "questionFr": "Que veut dire « Ndekki » ?",
+        "correctAnswer": "Breakfast",
+        "options": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Let's eat"
+        ],
+        "correctAnswerFr": "Petit-déjeuner",
+        "optionsFr": [
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner",
+          "Mangeons"
+        ],
+        "explain": "\"Ndekki\" = Breakfast.",
+        "explainFr": "« Ndekki » = Petit-déjeuner."
+      },
+      {
+        "id": "wo-k6a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Millet couscous\" in Wolof?",
+        "questionFr": "Comment dit-on « Couscous de mil » en wolof ?",
+        "correctAnswer": "Ceere",
+        "options": [
+          "Ginaar",
+          "Ceere",
+          "Soble",
+          "Maafe"
+        ],
+        "explain": "\"Ceere\" = Millet couscous.",
+        "explainFr": "« Ceere » = Couscous de mil."
+      },
+      {
+        "id": "wo-k6a7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pot\" in Wolof?",
+        "questionFr": "Comment dit-on « Marmite » en wolof ?",
+        "correctAnswer": "Cin",
+        "options": [
+          "Cin",
+          "Ci kow taabal bi",
+          "Yëngal",
+          "Ci safara si"
+        ],
+        "explain": "\"Cin\" = the cooking pot: ceebu jën is cooked in one big cin.",
+        "explainFr": "« Cin » = la marmite : le ceebu jën se cuit dans une grande cin."
+      },
+      {
+        "id": "wo-k6a7-m6",
+        "type": "multiple-choice",
+        "question": "Yaay offers more ceebu jën. You are full. What do you say?",
+        "questionFr": "Yaay propose encore du ceebu jën. Tu as assez mangé. Que dis-tu ?",
+        "correctAnswer": "Déedéet, suur naa, jërëjëf",
+        "options": [
+          "Déedéet, suur naa, jërëjëf",
+          "Waaw, dama xiif",
+          "Dama mar",
+          "Dama sonn"
+        ]
+      },
+      {
+        "id": "wo-k6a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Yëngal\" mean?",
+        "questionFr": "Que veut dire « Yëngal » ?",
+        "correctAnswer": "Stir",
+        "options": [
+          "On the table",
+          "To cook",
+          "Pour",
+          "Stir"
+        ],
+        "correctAnswerFr": "Remue",
+        "optionsFr": [
+          "Sur la table",
+          "Cuisiner",
+          "Verse",
+          "Remue"
+        ],
+        "explain": "\"Yëngal\" = Stir.",
+        "explainFr": "« Yëngal » = Remue."
+      },
+      {
+        "id": "wo-k6a7-m8",
+        "type": "multiple-choice",
+        "question": "How do you say \"On the table\" in Wolof?",
+        "questionFr": "Comment dit-on « Sur la table » en wolof ?",
+        "correctAnswer": "Ci kow taabal bi",
+        "options": [
+          "Ci kow taabal bi",
+          "Ci safara si",
+          "Cin",
+          "Sottil"
+        ],
+        "explain": "\"Ci kow taabal bi\" = On the table.",
+        "explainFr": "« Ci kow taabal bi » = Sur la table."
+      },
+      {
+        "id": "wo-k6a7-m9",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal matt ci safara si.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal matt ci safara si. »",
+        "correctAnswer": "Put the firewood in the fire",
+        "options": [
+          "Put the firewood in the fire",
+          "Put the firewood on the table",
+          "Put the pepper in the fire",
+          "Put the plates in the soup"
+        ],
+        "correctAnswerFr": "Mets le bois dans le feu",
+        "optionsFr": [
+          "Mets le bois dans le feu",
+          "Mets le bois sur la table",
+          "Mets le piment dans le feu",
+          "Mets les assiettes dans la soupe"
+        ],
+        "explain": "Wood on the fire.",
+        "explainFr": "Du bois sur le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Tegal matt ci safara si.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Añ\" mean?",
+        "questionFr": "Que veut dire « Añ » ?",
+        "correctAnswer": "Lunch",
+        "options": [
+          "Let's eat",
+          "Lunch",
+          "Breakfast",
+          "Dinner"
+        ],
+        "correctAnswerFr": "Déjeuner",
+        "optionsFr": [
+          "Mangeons",
+          "Déjeuner",
+          "Petit-déjeuner",
+          "Dîner"
+        ],
+        "explain": "\"Añ\" = the midday meal, the big meal of the day (often ceebu jën).",
+        "explainFr": "« Añ » = le repas de midi, le grand repas du jour (souvent le ceebu jën)."
+      },
+      {
+        "id": "wo-k6a7-m11",
+        "type": "multiple-choice",
+        "question": "What does \"Ginaar\" mean?",
+        "questionFr": "Que veut dire « Ginaar » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Meat",
+          "Groundnut stew",
+          "Onion",
+          "Chicken"
+        ],
+        "correctAnswerFr": "Poulet",
+        "optionsFr": [
+          "Viande",
+          "Sauce d'arachide",
+          "Oignon",
+          "Poulet"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poulet."
+      },
+      {
+        "id": "wo-k6a7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To drink\" in Wolof?",
+        "questionFr": "Comment dit-on « Boire » en wolof ?",
+        "correctAnswer": "Naan",
+        "options": [
+          "Dama xiif",
+          "Dama sonn",
+          "Dama mar",
+          "Naan"
+        ],
+        "explain": "\"Naan\" = To drink.",
+        "explainFr": "« Naan » = Boire."
+      },
+      {
+        "id": "wo-k6a7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Dama sonn\" mean?",
+        "questionFr": "Que veut dire « Dama sonn » ?",
+        "correctAnswer": "I am tired",
+        "options": [
+          "I am tired",
+          "I am thirsty",
+          "I am full",
+          "To eat"
+        ],
+        "correctAnswerFr": "Je suis fatigué",
+        "optionsFr": [
+          "Je suis fatigué",
+          "J'ai soif",
+          "J'ai assez mangé",
+          "Manger"
+        ],
+        "explain": "\"Dama sonn\" = I am tired.",
+        "explainFr": "« Dama sonn » = Je suis fatigué."
+      },
+      {
+        "id": "wo-k6a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stir\" in Wolof?",
+        "questionFr": "Comment dit-on « Remue » en wolof ?",
+        "correctAnswer": "Yëngal",
+        "options": [
+          "Yëngal",
+          "Togg",
+          "Ci safara si",
+          "Cin"
+        ],
+        "explain": "\"Yëngal\" = Stir.",
+        "explainFr": "« Yëngal » = Remue."
+      },
+      {
+        "id": "wo-k6a7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal kaani ci cin li.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal kaani ci cin li. »",
+        "correctAnswer": "Put the pepper in the soup",
+        "options": [
+          "Put the firewood in the soup",
+          "Put the salt in the fire",
+          "Put the pepper in the soup",
+          "Put the pepper on the table"
+        ],
+        "correctAnswerFr": "Mets le piment dans la soupe",
+        "optionsFr": [
+          "Mets le bois dans la soupe",
+          "Mets le sel dans le feu",
+          "Mets le piment dans la soupe",
+          "Mets le piment sur la table"
+        ],
+        "explain": "Pepper into the pot.",
+        "explainFr": "Le piment dans la marmite.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Defal kaani ci cin li.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6a7-m16",
+        "type": "type-answer",
+        "question": "Say \"let's eat\".",
+        "questionFr": "Dis « mangeons ».",
+        "correctAnswer": "Nanu lekk"
+      },
+      {
+        "id": "wo-k6a7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Kaay lekk\" mean?",
+        "questionFr": "Que veut dire « Kaay lekk » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Lunch",
+          "Come and eat",
+          "Dinner",
+          "Coffee and bread"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Déjeuner",
+          "Viens manger",
+          "Dîner",
+          "Café et pain"
+        ],
+        "explain": "\"Kaay lekk\" = Come and eat.",
+        "explainFr": "« Kaay lekk » = Viens manger."
+      },
+      {
+        "id": "wo-k6a7-m18",
+        "type": "multiple-choice",
+        "question": "\"Ginaar\" is ...?",
+        "questionFr": "« Ginaar » est ... ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Beans",
+          "Fish",
+          "Pepper"
+        ],
+        "correctAnswerFr": "Du poulet",
+        "optionsFr": [
+          "Du poulet",
+          "Des haricots",
+          "Du poisson",
+          "Du piment"
+        ]
+      },
+      {
+        "id": "wo-k6a7-q20",
+        "type": "multiple-choice",
+        "question": "Yaay tastes: \"Toggkat nga!\" What are you?",
+        "questionFr": "Yaay goûte : « Toggkat nga ! » Que es-tu ?",
+        "correctAnswer": "A cook",
+        "options": [
+          "A cook",
+          "A trader",
+          "A drummer",
+          "A guest"
+        ],
+        "correctAnswerFr": "Un cuisinier",
+        "optionsFr": [
+          "Un cuisinier",
+          "Un commerçant",
+          "Un tambourineur",
+          "Un invité"
+        ],
+        "explain": "\"Toggkat\" = a cook: your title for this stage!",
+        "explainFr": "« Toggkat » = un cuisinier : ton titre !",
+        "talk": {
+          "who": "ada",
+          "line": "Def nga ko bu baax! Toggkat nga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-1",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Yewwu! Bët set na: waking up",
+    "titleFr": "Yewwu ! Bët set na : le réveil",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b1-q1",
+        "type": "multiple-choice",
+        "question": "Yaay knocks: \"Awa, yewwu! Bët set na!\" What does she want?",
+        "questionFr": "Yaay frappe : « Awa, yewwu ! Bët set na ! » Que veut-elle ?",
+        "correctAnswer": "Awa to wake up",
+        "options": [
+          "Awa to wake up",
+          "Awa to sleep",
+          "Awa to cook",
+          "Awa to leave"
+        ],
+        "correctAnswerFr": "Qu'Awa se réveille",
+        "optionsFr": [
+          "Qu'Awa se réveille",
+          "Qu'Awa dorme",
+          "Qu'Awa cuisine",
+          "Qu'Awa parte"
+        ]
+      },
+      {
+        "id": "wo-k6b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Yewwu\" mean?",
+        "questionFr": "Que veut dire « Yewwu » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Wake up",
+          "Lamp, light",
+          "Door",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Se réveiller",
+        "optionsFr": [
+          "Se réveiller",
+          "Lampe, lumière",
+          "Porte",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bët set na\" mean?",
+        "questionFr": "Que veut dire « Bët set na » ?",
+        "correctAnswer": "It is daylight",
+        "options": [
+          "Turn off the lamp",
+          "Lamp, light",
+          "Open the door",
+          "It is daylight"
+        ],
+        "correctAnswerFr": "Il fait jour",
+        "optionsFr": [
+          "Éteins la lampe",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Il fait jour"
+        ],
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b1-q4",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is daylight: put out the lamp.",
+        "explainFr": "Il fait jour : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Bët set na. Feyal lampa bi."
+        }
+      },
+      {
+        "id": "wo-k6b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Lampa\" mean?",
+        "questionFr": "Que veut dire « Lampa » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Turn off the lamp",
+          "Lamp, light",
+          "Wake up",
+          "It is daylight"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Éteins la lampe",
+          "Lampe, lumière",
+          "Se réveiller",
+          "Il fait jour"
+        ],
+        "explain": "\"Lampa\" = Lamp, light.",
+        "explainFr": "« Lampa » = Lampe, lumière."
+      },
+      {
+        "id": "wo-k6b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Feyal lampa bi\" mean?",
+        "questionFr": "Que veut dire « Feyal lampa bi » ?",
+        "correctAnswer": "Turn off the lamp",
+        "options": [
+          "Open the door",
+          "Door",
+          "It is daylight",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Éteins la lampe",
+        "optionsFr": [
+          "Ouvre la porte",
+          "Porte",
+          "Il fait jour",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Feyal lampa bi\" = Turn off the lamp.",
+        "explainFr": "« Feyal lampa bi » = Éteins la lampe."
+      },
+      {
+        "id": "wo-k6b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ubbil bunt bi\" mean?",
+        "questionFr": "Que veut dire « Ubbil bunt bi » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Door",
+          "Lamp, light",
+          "Open the door",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Porte",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Ubbil bunt bi\" = Open the door.",
+        "explainFr": "« Ubbil bunt bi » = Ouvre la porte."
+      },
+      {
+        "id": "wo-k6b1-q8",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door for the morning air.",
+        "explainFr": "Ouvre la porte pour l'air du matin.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Su la neexee, ubbil bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Bunt\" mean?",
+        "questionFr": "Que veut dire « Bunt » ?",
+        "correctAnswer": "Door",
+        "options": [
+          "Wake up",
+          "It is daylight",
+          "Door",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Porte",
+        "optionsFr": [
+          "Se réveiller",
+          "Il fait jour",
+          "Porte",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Bunt\" = Door.",
+        "explainFr": "« Bunt » = Porte."
+      },
+      {
+        "id": "wo-k6b1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Wolof?",
+        "questionFr": "Comment dit-on « Se réveiller » en wolof ?",
+        "correctAnswer": "Yewwu",
+        "options": [
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Lampa",
+          "Bët set na"
+        ],
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b1-q11",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Wolof",
+        "questionFr": "Écris « Lampe, lumière » en wolof",
+        "correctAnswer": "Lampa",
+        "explain": "\"Lampa\" = Lamp, light.",
+        "explainFr": "« Lampa » = Lampe, lumière."
+      },
+      {
+        "id": "wo-k6b1-q12",
+        "type": "multiple-choice",
+        "question": "Awa greets Yaay in the morning. Which greeting?",
+        "questionFr": "Awa salue Yaay le matin. Quelle salutation ?",
+        "correctAnswer": "Jàmm nga fanaane, Yaay?",
+        "options": [
+          "Jàmm nga fanaane, Yaay?",
+          "Fanaanal jàmm, Yaay",
+          "Ba ëllëg, Yaay",
+          "Dem ak jàmm, Yaay"
+        ]
+      },
+      {
+        "id": "wo-k6b1-q13",
+        "type": "type-answer",
+        "question": "Type \"Wake up\" in Wolof",
+        "questionFr": "Écris « Se réveiller » en wolof",
+        "correctAnswer": "Yewwu",
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Wolof?",
+        "questionFr": "Comment dit-on « Porte » en wolof ?",
+        "correctAnswer": "Bunt",
+        "options": [
+          "Feyal lampa bi",
+          "Ubbil bunt bi",
+          "Bunt",
+          "Yewwu"
+        ],
+        "explain": "\"Bunt\" = Door.",
+        "explainFr": "« Bunt » = Porte."
+      },
+      {
+        "id": "wo-k6b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Open the door\" in Wolof?",
+        "questionFr": "Comment dit-on « Ouvre la porte » en wolof ?",
+        "correctAnswer": "Ubbil bunt bi",
+        "options": [
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Bunt",
+          "Feyal lampa bi"
+        ],
+        "explain": "\"Ubbil bunt bi\" = Open the door.",
+        "explainFr": "« Ubbil bunt bi » = Ouvre la porte."
+      },
+      {
+        "id": "wo-k6b1-q16",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Yewwu"
+      },
+      {
+        "id": "wo-k6b1-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is daylight\" in Wolof?",
+        "questionFr": "Comment dit-on « Il fait jour » en wolof ?",
+        "correctAnswer": "Bët set na",
+        "options": [
+          "Bët set na",
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Lampa"
+        ],
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b1-q18",
+        "type": "type-answer",
+        "question": "Type \"It is daylight\" in Wolof",
+        "questionFr": "Écris « Il fait jour » en wolof",
+        "correctAnswer": "Bët set na",
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lamp, light\" in Wolof?",
+        "questionFr": "Comment dit-on « Lampe, lumière » en wolof ?",
+        "correctAnswer": "Lampa",
+        "options": [
+          "Lampa",
+          "Ubbil bunt bi",
+          "Bët set na",
+          "Feyal lampa bi"
+        ],
+        "explain": "\"Lampa\" = Lamp, light.",
+        "explainFr": "« Lampa » = Lampe, lumière."
+      },
+      {
+        "id": "wo-k6b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the lamp\" in Wolof?",
+        "questionFr": "Comment dit-on « Éteins la lampe » en wolof ?",
+        "correctAnswer": "Feyal lampa bi",
+        "options": [
+          "Bunt",
+          "Feyal lampa bi",
+          "Yewwu",
+          "Bët set na"
+        ],
+        "explain": "\"Feyal lampa bi\" = Turn off the lamp.",
+        "explainFr": "« Feyal lampa bi » = Éteins la lampe."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-2",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Sangu, bale: morning chores",
+    "titleFr": "Sangu, bale : les corvées du matin",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b2-q1",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Moodu sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Moodu balaie la cour. Que fait-il ?",
+        "correctAnswer": "Mu ngi bale",
+        "options": [
+          "Mu ngi bale",
+          "Mu ngi sangu",
+          "Mu ngi lekk",
+          "Mu ngi nelaw"
+        ],
+        "explain": "\"Mu ngi bale\" = he is sweeping. Children sweep the yard (ëtt) before school.",
+        "explainFr": "« Mu ngi bale » = il balaie. Les enfants balaient la cour (ëtt) avant l'école."
+      },
+      {
+        "id": "wo-k6b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Sangu\" mean?",
+        "questionFr": "Que veut dire « Sangu » ?",
+        "correctAnswer": "To wash, bathe",
+        "options": [
+          "To fetch water",
+          "Put on, wear",
+          "To sweep",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Se laver",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Mets (un vêtement)",
+          "Balayer",
+          "Se laver"
+        ],
+        "explain": "\"Sangu\" = To wash, bathe.",
+        "explainFr": "« Sangu » = Se laver."
+      },
+      {
+        "id": "wo-k6b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Sóccu\" mean?",
+        "questionFr": "Que veut dire « Sóccu » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Brush your teeth",
+          "Work, chore",
+          "To fetch water",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Se brosser les dents",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Travail, corvée",
+          "Puiser de l'eau",
+          "Se laver"
+        ],
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Bale\" mean?",
+        "questionFr": "Que veut dire « Bale » ?",
+        "correctAnswer": "To sweep",
+        "options": [
+          "To sweep",
+          "Work, chore",
+          "To fetch water",
+          "Put on, wear"
+        ],
+        "correctAnswerFr": "Balayer",
+        "optionsFr": [
+          "Balayer",
+          "Travail, corvée",
+          "Puiser de l'eau",
+          "Mets (un vêtement)"
+        ],
+        "explain": "\"Bale\" = To sweep.",
+        "explainFr": "« Bale » = Balayer."
+      },
+      {
+        "id": "wo-k6b2-q5",
+        "type": "multiple-choice",
+        "question": "Yaay: \"Demal sangu!\" What should you do?",
+        "questionFr": "Yaay : « Demal sangu ! » Que dois-tu faire ?",
+        "correctAnswer": "Go and bathe",
+        "options": [
+          "Go and bathe",
+          "Go to sleep",
+          "Go to school",
+          "Go and eat"
+        ],
+        "correctAnswerFr": "Aller te laver",
+        "optionsFr": [
+          "Aller te laver",
+          "Aller dormir",
+          "Aller à l'école",
+          "Aller manger"
+        ]
+      },
+      {
+        "id": "wo-k6b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Solal\" mean?",
+        "questionFr": "Que veut dire « Solal » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To fetch water",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Puiser de l'eau",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Solal\" = Put on, wear.",
+        "explainFr": "« Solal » = Mets (un vêtement)."
+      },
+      {
+        "id": "wo-k6b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Root ndox\" mean?",
+        "questionFr": "Que veut dire « Root ndox » ?",
+        "correctAnswer": "To fetch water",
+        "options": [
+          "To fetch water",
+          "Brush your teeth",
+          "Put on, wear",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Se brosser les dents",
+          "Mets (un vêtement)",
+          "Travail, corvée"
+        ],
+        "explain": "\"Root ndox\" = To fetch water.",
+        "explainFr": "« Root ndox » = Puiser de l'eau."
+      },
+      {
+        "id": "wo-k6b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Liggéey\" mean?",
+        "questionFr": "Que veut dire « Liggéey » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To sweep",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Balayer",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      },
+      {
+        "id": "wo-k6b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Demal root ndox, indil ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Demal root ndox, indil ko. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Root ndox\" = fetch water: bring the water.",
+        "explainFr": "« Root ndox » = puiser de l'eau : apporte l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Demal root ndox, indil ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b2-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Wolof?",
+        "questionFr": "Comment dit-on « Balayer » en wolof ?",
+        "correctAnswer": "Bale",
+        "options": [
+          "Liggéey",
+          "Root ndox",
+          "Sangu",
+          "Bale"
+        ],
+        "explain": "\"Bale\" = To sweep.",
+        "explainFr": "« Bale » = Balayer."
+      },
+      {
+        "id": "wo-k6b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Wolof?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en wolof ?",
+        "correctAnswer": "Solal",
+        "options": [
+          "Bale",
+          "Sangu",
+          "Solal",
+          "Liggéey"
+        ],
+        "explain": "\"Solal\" = Put on, wear.",
+        "explainFr": "« Solal » = Mets (un vêtement)."
+      },
+      {
+        "id": "wo-k6b2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"To wash, bathe\" in Wolof?",
+        "questionFr": "Comment dit-on « Se laver » en wolof ?",
+        "correctAnswer": "Sangu",
+        "options": [
+          "Solal",
+          "Sangu",
+          "Liggéey",
+          "Bale"
+        ],
+        "explain": "\"Sangu\" = To wash, bathe.",
+        "explainFr": "« Sangu » = Se laver."
+      },
+      {
+        "id": "wo-k6b2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Sóccu nga? Won ma sa gémmiñ.\"",
+        "questionFr": "Fais ce que dit Awa : « Sóccu nga? Won ma sa gémmiñ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Sóccu nga? Won ma sa gémmiñ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Wolof",
+        "questionFr": "Écris « Se brosser les dents » en wolof",
+        "correctAnswer": "Sóccu",
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b2-q15",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Wolof",
+        "questionFr": "Écris « Se laver » en wolof",
+        "correctAnswer": "Sangu",
+        "explain": "\"Sangu\" = To wash, bathe.",
+        "explainFr": "« Sangu » = Se laver."
+      },
+      {
+        "id": "wo-k6b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"To fetch water\" in Wolof?",
+        "questionFr": "Comment dit-on « Puiser de l'eau » en wolof ?",
+        "correctAnswer": "Root ndox",
+        "options": [
+          "Root ndox",
+          "Sóccu",
+          "Solal",
+          "Liggéey"
+        ],
+        "explain": "\"Root ndox\" = To fetch water.",
+        "explainFr": "« Root ndox » = Puiser de l'eau."
+      },
+      {
+        "id": "wo-k6b2-q17",
+        "type": "multiple-choice",
+        "question": "Before school you put on your uniform. Which word?",
+        "questionFr": "Avant l'école tu mets ton uniforme. Quel mot ?",
+        "correctAnswer": "Solal",
+        "options": [
+          "Solal",
+          "Bale",
+          "Sangu",
+          "Lekk"
+        ]
+      },
+      {
+        "id": "wo-k6b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail, corvée » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Sóccu",
+          "Sangu",
+          "Liggéey",
+          "Root ndox"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      },
+      {
+        "id": "wo-k6b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Brush your teeth\" in Wolof?",
+        "questionFr": "Comment dit-on « Se brosser les dents » en wolof ?",
+        "correctAnswer": "Sóccu",
+        "options": [
+          "Solal",
+          "Sóccu",
+          "Liggéey",
+          "Sangu"
+        ],
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b2-q20",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Wolof",
+        "questionFr": "Écris « Balayer » en wolof",
+        "correctAnswer": "Bale",
+        "explain": "\"Bale\" = To sweep.",
+        "explainFr": "« Bale » = Balayer."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-3",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Lekk nga? After school",
+    "titleFr": "Lekk nga ? Après l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b3-q1",
+        "type": "multiple-choice",
+        "question": "Moodu comes home from school. Yaay asks \"Lekk nga?\" What does she want to know?",
+        "questionFr": "Moodu rentre de l'école. Yaay demande « Lekk nga ? » Que veut-elle savoir ?",
+        "correctAnswer": "If he has eaten",
+        "options": [
+          "If he has eaten",
+          "If he has slept",
+          "If he has money",
+          "If he is sick"
+        ],
+        "correctAnswerFr": "S'il a mangé",
+        "optionsFr": [
+          "S'il a mangé",
+          "S'il a dormi",
+          "S'il a de l'argent",
+          "S'il est malade"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Lekk nga?",
+          "reply": "Déedéet, lekkaguma!"
+        }
+      },
+      {
+        "id": "wo-k6b3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Lekk nga?\" mean?",
+        "questionFr": "Que veut dire « Lekk nga? » ?",
+        "correctAnswer": "Have you eaten?",
+        "options": [
+          "I have not eaten yet",
+          "I have eaten",
+          "Have you eaten?",
+          "Sleep"
+        ],
+        "correctAnswerFr": "As-tu mangé ?",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "J'ai mangé",
+          "As-tu mangé ?",
+          "Dormir"
+        ],
+        "explain": "\"Lekk nga?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Lekk nga ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "wo-k6b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Lekk naa\" mean?",
+        "questionFr": "Que veut dire « Lekk naa » ?",
+        "correctAnswer": "I have eaten",
+        "options": [
+          "Sleep",
+          "Have you eaten?",
+          "I am back home",
+          "I have eaten"
+        ],
+        "correctAnswerFr": "J'ai mangé",
+        "optionsFr": [
+          "Dormir",
+          "As-tu mangé ?",
+          "Je suis rentré",
+          "J'ai mangé"
+        ],
+        "explain": "\"Lekk naa\" = I have eaten.",
+        "explainFr": "« Lekk naa » = J'ai mangé."
+      },
+      {
+        "id": "wo-k6b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Lekkaguma\" mean?",
+        "questionFr": "Que veut dire « Lekkaguma » ?",
+        "correctAnswer": "I have not eaten yet",
+        "options": [
+          "I want to sleep",
+          "I have not eaten yet",
+          "I have eaten",
+          "Have you eaten?"
+        ],
+        "correctAnswerFr": "Je n'ai pas encore mangé",
+        "optionsFr": [
+          "Je veux dormir",
+          "Je n'ai pas encore mangé",
+          "J'ai mangé",
+          "As-tu mangé ?"
+        ],
+        "explain": "\"-aguma\" = I have not ... yet: lekk-aguma.",
+        "explainFr": "« -aguma » = je n'ai pas encore ... : lekk-aguma."
+      },
+      {
+        "id": "wo-k6b3-q5",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Waaw, lekk naa",
+        "options": [
+          "Waaw, lekk naa",
+          "Déedéet, lekkaguma",
+          "Dama sonn",
+          "Ñibbisi naa"
+        ]
+      },
+      {
+        "id": "wo-k6b3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ñibbisi naa\" mean?",
+        "questionFr": "Que veut dire « Ñibbisi naa » ?",
+        "correctAnswer": "I am back home",
+        "options": [
+          "Sleep",
+          "I have eaten",
+          "Have you eaten?",
+          "I am back home"
+        ],
+        "correctAnswerFr": "Je suis rentré",
+        "optionsFr": [
+          "Dormir",
+          "J'ai mangé",
+          "As-tu mangé ?",
+          "Je suis rentré"
+        ],
+        "explain": "\"Ñibbisi naa\" = I am back home.",
+        "explainFr": "« Ñibbisi naa » = Je suis rentré."
+      },
+      {
+        "id": "wo-k6b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bëgg naa nelaw\" mean?",
+        "questionFr": "Que veut dire « Bëgg naa nelaw » ?",
+        "correctAnswer": "I want to sleep",
+        "options": [
+          "Sleep",
+          "I have eaten",
+          "Have you eaten?",
+          "I want to sleep"
+        ],
+        "correctAnswerFr": "Je veux dormir",
+        "optionsFr": [
+          "Dormir",
+          "J'ai mangé",
+          "As-tu mangé ?",
+          "Je veux dormir"
+        ],
+        "explain": "\"Bëgg naa nelaw\" = I want to sleep.",
+        "explainFr": "« Bëgg naa nelaw » = Je veux dormir."
+      },
+      {
+        "id": "wo-k6b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Nelaw\" mean?",
+        "questionFr": "Que veut dire « Nelaw » ?",
+        "correctAnswer": "Sleep",
+        "options": [
+          "I have not eaten yet",
+          "Have you eaten?",
+          "I am back home",
+          "Sleep"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Je n'ai pas encore mangé",
+          "As-tu mangé ?",
+          "Je suis rentré",
+          "Dormir"
+        ],
+        "explain": "\"Nelaw\" = Sleep.",
+        "explainFr": "« Nelaw » = Dormir."
+      },
+      {
+        "id": "wo-k6b3-q9",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Lekkaguloo? Kaay lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Lekkaguloo? Kaay lekk! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lekkaguloo? Kaay lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Wolof?",
+        "questionFr": "Comment dit-on « Dormir » en wolof ?",
+        "correctAnswer": "Nelaw",
+        "options": [
+          "Bëgg naa nelaw",
+          "Lekk naa",
+          "Nelaw",
+          "Ñibbisi naa"
+        ],
+        "explain": "\"Nelaw\" = Sleep.",
+        "explainFr": "« Nelaw » = Dormir."
+      },
+      {
+        "id": "wo-k6b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I have eaten\" in Wolof",
+        "questionFr": "Écris « J'ai mangé » en wolof",
+        "correctAnswer": "Lekk naa",
+        "explain": "\"Lekk naa\" = I have eaten.",
+        "explainFr": "« Lekk naa » = J'ai mangé."
+      },
+      {
+        "id": "wo-k6b3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Wolof?",
+        "questionFr": "Comment dit-on « Je veux dormir » en wolof ?",
+        "correctAnswer": "Bëgg naa nelaw",
+        "options": [
+          "Lekk nga?",
+          "Bëgg naa nelaw",
+          "Nelaw",
+          "Lekk naa"
+        ],
+        "explain": "\"Bëgg naa nelaw\" = I want to sleep.",
+        "explainFr": "« Bëgg naa nelaw » = Je veux dormir."
+      },
+      {
+        "id": "wo-k6b3-q13",
+        "type": "multiple-choice",
+        "question": "Awa yawns: \"Dama sonn, bëgg naa nelaw.\" What does she want?",
+        "questionFr": "Awa bâille : « Dama sonn, bëgg naa nelaw. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "wo-k6b3-q14",
+        "type": "type-answer",
+        "question": "Type \"Have you eaten?\" in Wolof",
+        "questionFr": "Écris « As-tu mangé ? » en wolof",
+        "correctAnswer": "Lekk nga",
+        "explain": "\"Lekk nga?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Lekk nga ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "wo-k6b3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Wolof?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en wolof ?",
+        "correctAnswer": "Lekkaguma",
+        "options": [
+          "Lekkaguma",
+          "Lekk naa",
+          "Nelaw",
+          "Bëgg naa nelaw"
+        ],
+        "explain": "\"-aguma\" = I have not ... yet: lekk-aguma.",
+        "explainFr": "« -aguma » = je n'ai pas encore ... : lekk-aguma."
+      },
+      {
+        "id": "wo-k6b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am back home\" in Wolof?",
+        "questionFr": "Comment dit-on « Je suis rentré » en wolof ?",
+        "correctAnswer": "Ñibbisi naa",
+        "options": [
+          "Lekk naa",
+          "Lekkaguma",
+          "Ñibbisi naa",
+          "Lekk nga?"
+        ],
+        "explain": "\"Ñibbisi naa\" = I am back home.",
+        "explainFr": "« Ñibbisi naa » = Je suis rentré."
+      },
+      {
+        "id": "wo-k6b3-q17",
+        "type": "type-answer",
+        "question": "Say you have eaten.",
+        "questionFr": "Dis que tu as mangé.",
+        "correctAnswer": "Lekk naa"
+      },
+      {
+        "id": "wo-k6b3-q18",
+        "type": "type-answer",
+        "question": "Type \"I have not eaten yet\" in Wolof",
+        "questionFr": "Écris « Je n'ai pas encore mangé » en wolof",
+        "correctAnswer": "Lekkaguma",
+        "explain": "\"-aguma\" = I have not ... yet: lekk-aguma.",
+        "explainFr": "« -aguma » = je n'ai pas encore ... : lekk-aguma."
+      },
+      {
+        "id": "wo-k6b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Wolof?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en wolof ?",
+        "correctAnswer": "Lekk nga?",
+        "options": [
+          "Ñibbisi naa",
+          "Lekk naa",
+          "Lekk nga?",
+          "Bëgg naa nelaw"
+        ],
+        "explain": "\"Lekk nga?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Lekk nga ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "wo-k6b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai mangé » en wolof ?",
+        "correctAnswer": "Lekk naa",
+        "options": [
+          "Ñibbisi naa",
+          "Bëgg naa nelaw",
+          "Lekk naa",
+          "Lekk nga?"
+        ],
+        "explain": "\"Lekk naa\" = I have eaten.",
+        "explainFr": "« Lekk naa » = J'ai mangé."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-4",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Fanaanal jàmm: bedtime",
+    "titleFr": "Fanaanal jàmm : le coucher",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b4-q1",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Light the lantern",
+        "options": [
+          "Close the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Allumer la lanterne",
+        "optionsFr": [
+          "Fermer la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "It is night: light the lamp.",
+        "explainFr": "Il fait nuit : allume la lampe.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "off"
+          },
+          "line": "Guddi na. Taalal lampa bi."
+        }
+      },
+      {
+        "id": "wo-k6b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fanaanal jàmm\" mean?",
+        "questionFr": "Que veut dire « Fanaanal jàmm » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Night",
+          "See you tomorrow",
+          "Close the door",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Nuit",
+          "À demain",
+          "Ferme la porte",
+          "Dors bien"
+        ],
+        "explain": "\"Fanaanal jàmm\" = spend the night in peace; the answer is \"Yow itam\" = you too.",
+        "explainFr": "« Fanaanal jàmm » = passe la nuit en paix ; on répond « Yow itam » = toi aussi."
+      },
+      {
+        "id": "wo-k6b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Taalal lampa bi\" mean?",
+        "questionFr": "Que veut dire « Taalal lampa bi » ?",
+        "correctAnswer": "Light the lamp",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "Light the lamp",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Allume la lampe",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "Allume la lampe",
+          "Ferme la porte"
+        ],
+        "explain": "\"Taalal lampa bi\" = Light the lamp.",
+        "explainFr": "« Taalal lampa bi » = Allume la lampe."
+      },
+      {
+        "id": "wo-k6b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Tëjal bunt bi\" mean?",
+        "questionFr": "Que veut dire « Tëjal bunt bi » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Sleep well",
+          "Light the lamp",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Dors bien",
+          "Allume la lampe",
+          "À demain"
+        ],
+        "explain": "\"Tëjal bunt bi\" = Close the door.",
+        "explainFr": "« Tëjal bunt bi » = Ferme la porte."
+      },
+      {
+        "id": "wo-k6b4-q5",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Close the door for the night.",
+        "explainFr": "Ferme la porte pour la nuit.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Tëjal bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Guddi\" mean?",
+        "questionFr": "Que veut dire « Guddi » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "See you tomorrow",
+          "Close the door",
+          "Light the lamp",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "À demain",
+          "Ferme la porte",
+          "Allume la lampe",
+          "Nuit"
+        ],
+        "explain": "\"Guddi\" = Night.",
+        "explainFr": "« Guddi » = Nuit."
+      },
+      {
+        "id": "wo-k6b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ëllëg\" mean?",
+        "questionFr": "Que veut dire « Ba ëllëg » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Night",
+          "Sleep well",
+          "Light the lamp"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Nuit",
+          "Dors bien",
+          "Allume la lampe"
+        ],
+        "explain": "\"Ba ëllëg\" = See you tomorrow.",
+        "explainFr": "« Ba ëllëg » = À demain."
+      },
+      {
+        "id": "wo-k6b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Gént\" mean?",
+        "questionFr": "Que veut dire « Gént » ?",
+        "correctAnswer": "Dream",
+        "options": [
+          "Dream",
+          "See you tomorrow",
+          "Close the door",
+          "Night"
+        ],
+        "correctAnswerFr": "Rêve",
+        "optionsFr": [
+          "Rêve",
+          "À demain",
+          "Ferme la porte",
+          "Nuit"
+        ],
+        "explain": "\"Gént\" = Dream.",
+        "explainFr": "« Gént » = Rêve."
+      },
+      {
+        "id": "wo-k6b4-q9",
+        "type": "multiple-choice",
+        "question": "Yaay goes to bed. What do you say?",
+        "questionFr": "Yaay va se coucher. Que dis-tu ?",
+        "correctAnswer": "Fanaanal jàmm, Yaay",
+        "options": [
+          "Fanaanal jàmm, Yaay",
+          "Salaam aleekum, Yaay",
+          "Dem ak jàmm, Yaay",
+          "Def nga ko bu baax, Yaay"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Maa ngi dem nelaw.",
+          "reply": "Fanaanal jàmm!"
+        }
+      },
+      {
+        "id": "wo-k6b4-q10",
+        "type": "type-answer",
+        "question": "Type \"Sleep well\" in Wolof",
+        "questionFr": "Écris « Dors bien » en wolof",
+        "correctAnswer": "Fanaanal jàmm",
+        "explain": "\"Fanaanal jàmm\" = spend the night in peace; the answer is \"Yow itam\" = you too.",
+        "explainFr": "« Fanaanal jàmm » = passe la nuit en paix ; on répond « Yow itam » = toi aussi."
+      },
+      {
+        "id": "wo-k6b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Close the door\" in Wolof?",
+        "questionFr": "Comment dit-on « Ferme la porte » en wolof ?",
+        "correctAnswer": "Tëjal bunt bi",
+        "options": [
+          "Tëjal bunt bi",
+          "Guddi",
+          "Gént",
+          "Ba ëllëg"
+        ],
+        "explain": "\"Tëjal bunt bi\" = Close the door.",
+        "explainFr": "« Tëjal bunt bi » = Ferme la porte."
+      },
+      {
+        "id": "wo-k6b4-q12",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Wolof",
+        "questionFr": "Écris « Ferme la porte » en wolof",
+        "correctAnswer": "Tëjal bunt bi",
+        "explain": "\"Tëjal bunt bi\" = Close the door.",
+        "explainFr": "« Tëjal bunt bi » = Ferme la porte."
+      },
+      {
+        "id": "wo-k6b4-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Feyal lampa bi, nelawal."
+        }
+      },
+      {
+        "id": "wo-k6b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Wolof?",
+        "questionFr": "Comment dit-on « Nuit » en wolof ?",
+        "correctAnswer": "Guddi",
+        "options": [
+          "Ba ëllëg",
+          "Guddi",
+          "Fanaanal jàmm",
+          "Taalal lampa bi"
+        ],
+        "explain": "\"Guddi\" = Night.",
+        "explainFr": "« Guddi » = Nuit."
+      },
+      {
+        "id": "wo-k6b4-q15",
+        "type": "type-answer",
+        "question": "Type \"Light the lamp\" in Wolof",
+        "questionFr": "Écris « Allume la lampe » en wolof",
+        "correctAnswer": "Taalal lampa bi",
+        "explain": "\"Taalal lampa bi\" = Light the lamp.",
+        "explainFr": "« Taalal lampa bi » = Allume la lampe."
+      },
+      {
+        "id": "wo-k6b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"See you tomorrow\" in Wolof?",
+        "questionFr": "Comment dit-on « À demain » en wolof ?",
+        "correctAnswer": "Ba ëllëg",
+        "options": [
+          "Tëjal bunt bi",
+          "Ba ëllëg",
+          "Gént",
+          "Taalal lampa bi"
+        ],
+        "explain": "\"Ba ëllëg\" = See you tomorrow.",
+        "explainFr": "« Ba ëllëg » = À demain."
+      },
+      {
+        "id": "wo-k6b4-q17",
+        "type": "multiple-choice",
+        "question": "\"Ba ëllëg!\" means ...?",
+        "questionFr": "« Ba ëllëg ! » veut dire ... ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Good morning",
+          "Welcome",
+          "Well done"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Bonjour",
+          "Bienvenue",
+          "Bravo"
+        ]
+      },
+      {
+        "id": "wo-k6b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dream\" in Wolof?",
+        "questionFr": "Comment dit-on « Rêve » en wolof ?",
+        "correctAnswer": "Gént",
+        "options": [
+          "Fanaanal jàmm",
+          "Gént",
+          "Guddi",
+          "Taalal lampa bi"
+        ],
+        "explain": "\"Gént\" = Dream.",
+        "explainFr": "« Gént » = Rêve."
+      },
+      {
+        "id": "wo-k6b4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep well\" in Wolof?",
+        "questionFr": "Comment dit-on « Dors bien » en wolof ?",
+        "correctAnswer": "Fanaanal jàmm",
+        "options": [
+          "Fanaanal jàmm",
+          "Ba ëllëg",
+          "Guddi",
+          "Tëjal bunt bi"
+        ],
+        "explain": "\"Fanaanal jàmm\" = spend the night in peace; the answer is \"Yow itam\" = you too.",
+        "explainFr": "« Fanaanal jàmm » = passe la nuit en paix ; on répond « Yow itam » = toi aussi."
+      },
+      {
+        "id": "wo-k6b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Light the lamp\" in Wolof?",
+        "questionFr": "Comment dit-on « Allume la lampe » en wolof ?",
+        "correctAnswer": "Taalal lampa bi",
+        "options": [
+          "Tëjal bunt bi",
+          "Gént",
+          "Guddi",
+          "Taalal lampa bi"
+        ],
+        "explain": "\"Taalal lampa bi\" = Light the lamp.",
+        "explainFr": "« Taalal lampa bi » = Allume la lampe."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-5",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the routine chest",
+    "titleFr": "Révision : le coffre de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Wolof?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en wolof ?",
+        "correctAnswer": "Lekk nga?",
+        "options": [
+          "Ñibbisi naa",
+          "Lekk naa",
+          "Lekk nga?",
+          "Bëgg naa nelaw"
+        ],
+        "explain": "\"Lekk nga?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Lekk nga ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "wo-k6b5-q2",
+        "type": "type-answer",
+        "question": "Type \"To sweep\" in Wolof",
+        "questionFr": "Écris « Balayer » en wolof",
+        "correctAnswer": "Bale",
+        "explain": "\"Bale\" = To sweep.",
+        "explainFr": "« Bale » = Balayer."
+      },
+      {
+        "id": "wo-k6b5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fanaanal jàmm\" mean?",
+        "questionFr": "Que veut dire « Fanaanal jàmm » ?",
+        "correctAnswer": "Sleep well",
+        "options": [
+          "Night",
+          "See you tomorrow",
+          "Close the door",
+          "Sleep well"
+        ],
+        "correctAnswerFr": "Dors bien",
+        "optionsFr": [
+          "Nuit",
+          "À demain",
+          "Ferme la porte",
+          "Dors bien"
+        ],
+        "explain": "\"Fanaanal jàmm\" = spend the night in peace; the answer is \"Yow itam\" = you too.",
+        "explainFr": "« Fanaanal jàmm » = passe la nuit en paix ; on répond « Yow itam » = toi aussi."
+      },
+      {
+        "id": "wo-k6b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Wolof?",
+        "questionFr": "Comment dit-on « Se réveiller » en wolof ?",
+        "correctAnswer": "Yewwu",
+        "options": [
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Lampa",
+          "Bët set na"
+        ],
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b5-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Guddi\" mean?",
+        "questionFr": "Que veut dire « Guddi » ?",
+        "correctAnswer": "Night",
+        "options": [
+          "See you tomorrow",
+          "Close the door",
+          "Light the lamp",
+          "Night"
+        ],
+        "correctAnswerFr": "Nuit",
+        "optionsFr": [
+          "À demain",
+          "Ferme la porte",
+          "Allume la lampe",
+          "Nuit"
+        ],
+        "explain": "\"Guddi\" = Night.",
+        "explainFr": "« Guddi » = Nuit."
+      },
+      {
+        "id": "wo-k6b5-q6",
+        "type": "multiple-choice",
+        "question": "Yaay knocks: \"Awa, yewwu! Bët set na!\" What does she want?",
+        "questionFr": "Yaay frappe : « Awa, yewwu ! Bët set na ! » Que veut-elle ?",
+        "correctAnswer": "Awa to wake up",
+        "options": [
+          "Awa to wake up",
+          "Awa to sleep",
+          "Awa to cook",
+          "Awa to leave"
+        ],
+        "correctAnswerFr": "Qu'Awa se réveille",
+        "optionsFr": [
+          "Qu'Awa se réveille",
+          "Qu'Awa dorme",
+          "Qu'Awa cuisine",
+          "Qu'Awa parte"
+        ]
+      },
+      {
+        "id": "wo-k6b5-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ubbil bunt bi\" mean?",
+        "questionFr": "Que veut dire « Ubbil bunt bi » ?",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Door",
+          "Lamp, light",
+          "Open the door",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Ouvre la porte",
+        "optionsFr": [
+          "Porte",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Ubbil bunt bi\" = Open the door.",
+        "explainFr": "« Ubbil bunt bi » = Ouvre la porte."
+      },
+      {
+        "id": "wo-k6b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"I want to sleep\" in Wolof?",
+        "questionFr": "Comment dit-on « Je veux dormir » en wolof ?",
+        "correctAnswer": "Bëgg naa nelaw",
+        "options": [
+          "Lekk nga?",
+          "Bëgg naa nelaw",
+          "Nelaw",
+          "Lekk naa"
+        ],
+        "explain": "\"Bëgg naa nelaw\" = I want to sleep.",
+        "explainFr": "« Bëgg naa nelaw » = Je veux dormir."
+      },
+      {
+        "id": "wo-k6b5-q9",
+        "type": "type-answer",
+        "question": "Type \"Close the door\" in Wolof",
+        "questionFr": "Écris « Ferme la porte » en wolof",
+        "correctAnswer": "Tëjal bunt bi",
+        "explain": "\"Tëjal bunt bi\" = Close the door.",
+        "explainFr": "« Tëjal bunt bi » = Ferme la porte."
+      },
+      {
+        "id": "wo-k6b5-q10",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Lamp off and sleep.",
+        "explainFr": "Éteins la lampe et dors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Feyal lampa bi, nelawal."
+        }
+      },
+      {
+        "id": "wo-k6b5-q11",
+        "type": "type-answer",
+        "question": "Type \"Lamp, light\" in Wolof",
+        "questionFr": "Écris « Lampe, lumière » en wolof",
+        "correctAnswer": "Lampa",
+        "explain": "\"Lampa\" = Lamp, light.",
+        "explainFr": "« Lampa » = Lampe, lumière."
+      },
+      {
+        "id": "wo-k6b5-q12",
+        "type": "multiple-choice",
+        "question": "First thing in the morning, Moodu sweeps the yard. What is he doing?",
+        "questionFr": "Tôt le matin, Moodu balaie la cour. Que fait-il ?",
+        "correctAnswer": "Mu ngi bale",
+        "options": [
+          "Mu ngi bale",
+          "Mu ngi sangu",
+          "Mu ngi lekk",
+          "Mu ngi nelaw"
+        ],
+        "explain": "\"Mu ngi bale\" = he is sweeping. Children sweep the yard (ëtt) before school.",
+        "explainFr": "« Mu ngi bale » = il balaie. Les enfants balaient la cour (ëtt) avant l'école."
+      },
+      {
+        "id": "wo-k6b5-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "It is daylight: put out the lamp.",
+        "explainFr": "Il fait jour : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Bët set na. Feyal lampa bi."
+        }
+      },
+      {
+        "id": "wo-k6b5-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ëllëg\" mean?",
+        "questionFr": "Que veut dire « Ba ëllëg » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Night",
+          "Sleep well",
+          "Light the lamp"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Nuit",
+          "Dors bien",
+          "Allume la lampe"
+        ],
+        "explain": "\"Ba ëllëg\" = See you tomorrow.",
+        "explainFr": "« Ba ëllëg » = À demain."
+      },
+      {
+        "id": "wo-k6b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail, corvée » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Sóccu",
+          "Sangu",
+          "Liggéey",
+          "Root ndox"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      },
+      {
+        "id": "wo-k6b5-q16",
+        "type": "multiple-choice",
+        "question": "Awa yawns: \"Dama sonn, bëgg naa nelaw.\" What does she want?",
+        "questionFr": "Awa bâille : « Dama sonn, bëgg naa nelaw. » Que veut-elle ?",
+        "correctAnswer": "To sleep",
+        "options": [
+          "To sleep",
+          "To eat",
+          "To dance",
+          "To shop"
+        ],
+        "correctAnswerFr": "Dormir",
+        "optionsFr": [
+          "Dormir",
+          "Manger",
+          "Danser",
+          "Faire des courses"
+        ]
+      },
+      {
+        "id": "wo-k6b5-q17",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Sóccu nga? Won ma sa gémmiñ.\"",
+        "questionFr": "Fais ce que dit Awa : « Sóccu nga? Won ma sa gémmiñ. »",
+        "correctAnswer": "Mouth",
+        "options": [
+          "Head",
+          "Eyes",
+          "Nose",
+          "Mouth"
+        ],
+        "correctAnswerFr": "Bouche",
+        "optionsFr": [
+          "Tête",
+          "Yeux",
+          "Nez",
+          "Bouche"
+        ],
+        "explain": "Brushed? Show your mouth.",
+        "explainFr": "Brossé ? Montre ta bouche.",
+        "act": {
+          "scene": "body",
+          "line": "Sóccu nga? Won ma sa gémmiñ.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b5-q18",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Wolof",
+        "questionFr": "Écris « Se brosser les dents » en wolof",
+        "correctAnswer": "Sóccu",
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have eaten\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai mangé » en wolof ?",
+        "correctAnswer": "Lekk naa",
+        "options": [
+          "Ñibbisi naa",
+          "Bëgg naa nelaw",
+          "Lekk naa",
+          "Lekk nga?"
+        ],
+        "explain": "\"Lekk naa\" = I have eaten.",
+        "explainFr": "« Lekk naa » = J'ai mangé."
+      },
+      {
+        "id": "wo-k6b5-q20",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Lekkaguloo? Kaay lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Lekkaguloo? Kaay lekk! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Not eaten yet? Come and eat!",
+        "explainFr": "Pas encore mangé ? Viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Lekkaguloo? Kaay lekk!",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-6",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A day in Awa's house",
+    "titleFr": "Une journée chez Awa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b6-q1",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Put out the lantern",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Éteindre la lanterne",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Morning: lamp off.",
+        "explainFr": "Le matin : éteins la lampe.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Awa, yewwu! Feyal lampa bi."
+        }
+      },
+      {
+        "id": "wo-k6b6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is daylight\" in Wolof?",
+        "questionFr": "Comment dit-on « Il fait jour » en wolof ?",
+        "correctAnswer": "Bët set na",
+        "options": [
+          "Bët set na",
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Lampa"
+        ],
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b6-q3",
+        "type": "type-answer",
+        "question": "Say \"wake up\".",
+        "questionFr": "Dis « réveille-toi ».",
+        "correctAnswer": "Yewwu"
+      },
+      {
+        "id": "wo-k6b6-q4",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Ubbil bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6b6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Sóccu\" mean?",
+        "questionFr": "Que veut dire « Sóccu » ?",
+        "correctAnswer": "Brush your teeth",
+        "options": [
+          "Brush your teeth",
+          "Work, chore",
+          "To fetch water",
+          "To wash, bathe"
+        ],
+        "correctAnswerFr": "Se brosser les dents",
+        "optionsFr": [
+          "Se brosser les dents",
+          "Travail, corvée",
+          "Puiser de l'eau",
+          "Se laver"
+        ],
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Put on, wear\" in Wolof?",
+        "questionFr": "Comment dit-on « Mets (un vêtement) » en wolof ?",
+        "correctAnswer": "Solal",
+        "options": [
+          "Bale",
+          "Sangu",
+          "Solal",
+          "Liggéey"
+        ],
+        "explain": "\"Solal\" = Put on, wear.",
+        "explainFr": "« Solal » = Mets (un vêtement)."
+      },
+      {
+        "id": "wo-k6b6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Demal root ndox.\"",
+        "questionFr": "Fais ce que demande Awa : « Demal root ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Demal root ndox.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"To sweep\" in Wolof?",
+        "questionFr": "Comment dit-on « Balayer » en wolof ?",
+        "correctAnswer": "Bale",
+        "options": [
+          "Liggéey",
+          "Root ndox",
+          "Sangu",
+          "Bale"
+        ],
+        "explain": "\"Bale\" = To sweep.",
+        "explainFr": "« Bale » = Balayer."
+      },
+      {
+        "id": "wo-k6b6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Wake up\" in Wolof?",
+        "questionFr": "Comment dit-on « Se réveiller » en wolof ?",
+        "correctAnswer": "Yewwu",
+        "options": [
+          "Yewwu",
+          "Ubbil bunt bi",
+          "Lampa",
+          "Bët set na"
+        ],
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b6-q10",
+        "type": "multiple-choice",
+        "question": "After school: \"Lekk nga?\" You have not eaten. You say:",
+        "questionFr": "Après l'école : « Lekk nga ? » Tu n'as pas mangé. Tu dis :",
+        "correctAnswer": "Déedéet, lekkaguma",
+        "options": [
+          "Déedéet, lekkaguma",
+          "Waaw, lekk naa",
+          "Suur naa",
+          "Fanaanal jàmm"
+        ]
+      },
+      {
+        "id": "wo-k6b6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Door\" in Wolof?",
+        "questionFr": "Comment dit-on « Porte » en wolof ?",
+        "correctAnswer": "Bunt",
+        "options": [
+          "Feyal lampa bi",
+          "Ubbil bunt bi",
+          "Bunt",
+          "Yewwu"
+        ],
+        "explain": "\"Bunt\" = Door.",
+        "explainFr": "« Bunt » = Porte."
+      },
+      {
+        "id": "wo-k6b6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail, corvée » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Sóccu",
+          "Sangu",
+          "Liggéey",
+          "Root ndox"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      },
+      {
+        "id": "wo-k6b6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Kaay lekk!\"",
+        "questionFr": "Fais ce que demande Awa : « Kaay lekk! »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Come and eat.",
+        "explainFr": "Viens manger.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaay lekk!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Bët set na\" mean?",
+        "questionFr": "Que veut dire « Bët set na » ?",
+        "correctAnswer": "It is daylight",
+        "options": [
+          "Turn off the lamp",
+          "Lamp, light",
+          "Open the door",
+          "It is daylight"
+        ],
+        "correctAnswerFr": "Il fait jour",
+        "optionsFr": [
+          "Éteins la lampe",
+          "Lampe, lumière",
+          "Ouvre la porte",
+          "Il fait jour"
+        ],
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b6-q15",
+        "type": "multiple-choice",
+        "question": "What does \"Solal\" mean?",
+        "questionFr": "Que veut dire « Solal » ?",
+        "correctAnswer": "Put on, wear",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To fetch water",
+          "Brush your teeth"
+        ],
+        "correctAnswerFr": "Mets (un vêtement)",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Puiser de l'eau",
+          "Se brosser les dents"
+        ],
+        "explain": "\"Solal\" = Put on, wear.",
+        "explainFr": "« Solal » = Mets (un vêtement)."
+      },
+      {
+        "id": "wo-k6b6-q16",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Fermer la porte",
+        "optionsFr": [
+          "Fermer la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Night: close the door.",
+        "explainFr": "La nuit : ferme la porte.",
+        "scene": {
+          "start": {
+            "door": "open",
+            "lamp": "on"
+          },
+          "line": "Guddi na. Tëjal bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6b6-q17",
+        "type": "multiple-choice",
+        "question": "Awa greets Yaay in the morning. Which greeting?",
+        "questionFr": "Awa salue Yaay le matin. Quelle salutation ?",
+        "correctAnswer": "Jàmm nga fanaane, Yaay?",
+        "options": [
+          "Jàmm nga fanaane, Yaay?",
+          "Fanaanal jàmm, Yaay",
+          "Ba ëllëg, Yaay",
+          "Dem ak jàmm, Yaay"
+        ]
+      },
+      {
+        "id": "wo-k6b6-q18",
+        "type": "multiple-choice",
+        "question": "Yaay knocks: \"Awa, yewwu! Bët set na!\" What does she want?",
+        "questionFr": "Yaay frappe : « Awa, yewwu ! Bët set na ! » Que veut-elle ?",
+        "correctAnswer": "Awa to wake up",
+        "options": [
+          "Awa to wake up",
+          "Awa to sleep",
+          "Awa to cook",
+          "Awa to leave"
+        ],
+        "correctAnswerFr": "Qu'Awa se réveille",
+        "optionsFr": [
+          "Qu'Awa se réveille",
+          "Qu'Awa dorme",
+          "Qu'Awa cuisine",
+          "Qu'Awa parte"
+        ]
+      },
+      {
+        "id": "wo-k6b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Turn off the lamp\" in Wolof?",
+        "questionFr": "Comment dit-on « Éteins la lampe » en wolof ?",
+        "correctAnswer": "Feyal lampa bi",
+        "options": [
+          "Bunt",
+          "Feyal lampa bi",
+          "Yewwu",
+          "Bët set na"
+        ],
+        "explain": "\"Feyal lampa bi\" = Turn off the lamp.",
+        "explainFr": "« Feyal lampa bi » = Éteins la lampe."
+      },
+      {
+        "id": "wo-k6b6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Liggéey\" mean?",
+        "questionFr": "Que veut dire « Liggéey » ?",
+        "correctAnswer": "Work, chore",
+        "options": [
+          "Work, chore",
+          "Put on, wear",
+          "To sweep",
+          "To fetch water"
+        ],
+        "correctAnswerFr": "Travail, corvée",
+        "optionsFr": [
+          "Travail, corvée",
+          "Mets (un vêtement)",
+          "Balayer",
+          "Puiser de l'eau"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6b-7",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The routine test",
+    "titleFr": "L'épreuve de la routine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6b7-q1",
+        "type": "multiple-choice",
+        "question": "The routine test. Put the day in order: wake up, bathe, eat, sleep.",
+        "questionFr": "L'épreuve de la routine. Mets la journée dans l'ordre : réveil, toilette, repas, sommeil.",
+        "correctAnswer": "Yewwu, sangu, lekk, nelaw",
+        "options": [
+          "Yewwu, sangu, lekk, nelaw",
+          "Nelaw, lekk, sangu, yewwu",
+          "Lekk, nelaw, yewwu, sangu",
+          "Sangu, nelaw, yewwu, lekk"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Won ma sa bés."
+        }
+      },
+      {
+        "id": "wo-k6b7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have not eaten yet\" in Wolof?",
+        "questionFr": "Comment dit-on « Je n'ai pas encore mangé » en wolof ?",
+        "correctAnswer": "Lekkaguma",
+        "options": [
+          "Lekkaguma",
+          "Lekk naa",
+          "Nelaw",
+          "Bëgg naa nelaw"
+        ],
+        "explain": "\"-aguma\" = I have not ... yet: lekk-aguma.",
+        "explainFr": "« -aguma » = je n'ai pas encore ... : lekk-aguma."
+      },
+      {
+        "id": "wo-k6b7-m2",
+        "type": "multiple-choice",
+        "question": "Yaay knocks: \"Awa, yewwu! Bët set na!\" What does she want?",
+        "questionFr": "Yaay frappe : « Awa, yewwu ! Bët set na ! » Que veut-elle ?",
+        "correctAnswer": "Awa to wake up",
+        "options": [
+          "Awa to wake up",
+          "Awa to sleep",
+          "Awa to cook",
+          "Awa to leave"
+        ],
+        "correctAnswerFr": "Qu'Awa se réveille",
+        "optionsFr": [
+          "Qu'Awa se réveille",
+          "Qu'Awa dorme",
+          "Qu'Awa cuisine",
+          "Qu'Awa parte"
+        ]
+      },
+      {
+        "id": "wo-k6b7-m3",
+        "type": "type-answer",
+        "question": "Type \"It is daylight\" in Wolof",
+        "questionFr": "Écris « Il fait jour » en wolof",
+        "correctAnswer": "Bët set na",
+        "explain": "\"Bët set na\" = the eye is clear: it is light, morning has come.",
+        "explainFr": "« Bët set na » = l'œil est clair : il fait jour."
+      },
+      {
+        "id": "wo-k6b7-m4",
+        "type": "type-answer",
+        "question": "Type \"Brush your teeth\" in Wolof",
+        "questionFr": "Écris « Se brosser les dents » en wolof",
+        "correctAnswer": "Sóccu",
+        "explain": "\"Sóccu\" = clean your teeth with a sócc, the chewing stick many people still use.",
+        "explainFr": "« Sóccu » = se nettoyer les dents avec un sócc, le bâton à mâcher que beaucoup utilisent encore."
+      },
+      {
+        "id": "wo-k6b7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Taalal lampa bi\" mean?",
+        "questionFr": "Que veut dire « Taalal lampa bi » ?",
+        "correctAnswer": "Light the lamp",
+        "options": [
+          "Dream",
+          "Sleep well",
+          "Light the lamp",
+          "Close the door"
+        ],
+        "correctAnswerFr": "Allume la lampe",
+        "optionsFr": [
+          "Rêve",
+          "Dors bien",
+          "Allume la lampe",
+          "Ferme la porte"
+        ],
+        "explain": "\"Taalal lampa bi\" = Light the lamp.",
+        "explainFr": "« Taalal lampa bi » = Allume la lampe."
+      },
+      {
+        "id": "wo-k6b7-m6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Have you eaten?\" in Wolof?",
+        "questionFr": "Comment dit-on « As-tu mangé ? » en wolof ?",
+        "correctAnswer": "Lekk nga?",
+        "options": [
+          "Ñibbisi naa",
+          "Lekk naa",
+          "Lekk nga?",
+          "Bëgg naa nelaw"
+        ],
+        "explain": "\"Lekk nga?\" = have you eaten? An everyday sign of care.",
+        "explainFr": "« Lekk nga ? » = as-tu mangé ? Un signe d'attention."
+      },
+      {
+        "id": "wo-k6b7-m7",
+        "type": "multiple-choice",
+        "question": "You ate at school. What do you answer?",
+        "questionFr": "Tu as mangé à l'école. Que réponds-tu ?",
+        "correctAnswer": "Waaw, lekk naa",
+        "options": [
+          "Waaw, lekk naa",
+          "Déedéet, lekkaguma",
+          "Dama sonn",
+          "Ñibbisi naa"
+        ]
+      },
+      {
+        "id": "wo-k6b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Root ndox\" mean?",
+        "questionFr": "Que veut dire « Root ndox » ?",
+        "correctAnswer": "To fetch water",
+        "options": [
+          "To fetch water",
+          "Brush your teeth",
+          "Put on, wear",
+          "Work, chore"
+        ],
+        "correctAnswerFr": "Puiser de l'eau",
+        "optionsFr": [
+          "Puiser de l'eau",
+          "Se brosser les dents",
+          "Mets (un vêtement)",
+          "Travail, corvée"
+        ],
+        "explain": "\"Root ndox\" = To fetch water.",
+        "explainFr": "« Root ndox » = Puiser de l'eau."
+      },
+      {
+        "id": "wo-k6b7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Tëjal bunt bi\" mean?",
+        "questionFr": "Que veut dire « Tëjal bunt bi » ?",
+        "correctAnswer": "Close the door",
+        "options": [
+          "Close the door",
+          "Sleep well",
+          "Light the lamp",
+          "See you tomorrow"
+        ],
+        "correctAnswerFr": "Ferme la porte",
+        "optionsFr": [
+          "Ferme la porte",
+          "Dors bien",
+          "Allume la lampe",
+          "À demain"
+        ],
+        "explain": "\"Tëjal bunt bi\" = Close the door.",
+        "explainFr": "« Tëjal bunt bi » = Ferme la porte."
+      },
+      {
+        "id": "wo-k6b7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sleep\" in Wolof?",
+        "questionFr": "Comment dit-on « Dormir » en wolof ?",
+        "correctAnswer": "Nelaw",
+        "options": [
+          "Bëgg naa nelaw",
+          "Lekk naa",
+          "Nelaw",
+          "Ñibbisi naa"
+        ],
+        "explain": "\"Nelaw\" = Sleep.",
+        "explainFr": "« Nelaw » = Dormir."
+      },
+      {
+        "id": "wo-k6b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Demal root ndox.\"",
+        "questionFr": "Fais ce que demande Awa : « Demal root ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "Fetch water.",
+        "explainFr": "Va chercher de l'eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Demal root ndox.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k6b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ba ëllëg\" mean?",
+        "questionFr": "Que veut dire « Ba ëllëg » ?",
+        "correctAnswer": "See you tomorrow",
+        "options": [
+          "See you tomorrow",
+          "Night",
+          "Sleep well",
+          "Light the lamp"
+        ],
+        "correctAnswerFr": "À demain",
+        "optionsFr": [
+          "À demain",
+          "Nuit",
+          "Dors bien",
+          "Allume la lampe"
+        ],
+        "explain": "\"Ba ëllëg\" = See you tomorrow.",
+        "explainFr": "« Ba ëllëg » = À demain."
+      },
+      {
+        "id": "wo-k6b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Yewwu\" mean?",
+        "questionFr": "Que veut dire « Yewwu » ?",
+        "correctAnswer": "Wake up",
+        "options": [
+          "Wake up",
+          "Lamp, light",
+          "Door",
+          "Turn off the lamp"
+        ],
+        "correctAnswerFr": "Se réveiller",
+        "optionsFr": [
+          "Se réveiller",
+          "Lampe, lumière",
+          "Porte",
+          "Éteins la lampe"
+        ],
+        "explain": "\"Yewwu\" = Wake up.",
+        "explainFr": "« Yewwu » = Se réveiller."
+      },
+      {
+        "id": "wo-k6b7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Night\" in Wolof?",
+        "questionFr": "Comment dit-on « Nuit » en wolof ?",
+        "correctAnswer": "Guddi",
+        "options": [
+          "Ba ëllëg",
+          "Guddi",
+          "Fanaanal jàmm",
+          "Taalal lampa bi"
+        ],
+        "explain": "\"Guddi\" = Night.",
+        "explainFr": "« Guddi » = Nuit."
+      },
+      {
+        "id": "wo-k6b7-m15",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Light the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Allumer la lanterne"
+        ],
+        "explain": "Open the door.",
+        "explainFr": "Ouvre la porte.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "off"
+          },
+          "line": "Ubbil bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6b7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Lampa\" mean?",
+        "questionFr": "Que veut dire « Lampa » ?",
+        "correctAnswer": "Lamp, light",
+        "options": [
+          "Turn off the lamp",
+          "Lamp, light",
+          "Wake up",
+          "It is daylight"
+        ],
+        "correctAnswerFr": "Lampe, lumière",
+        "optionsFr": [
+          "Éteins la lampe",
+          "Lampe, lumière",
+          "Se réveiller",
+          "Il fait jour"
+        ],
+        "explain": "\"Lampa\" = Lamp, light.",
+        "explainFr": "« Lampa » = Lampe, lumière."
+      },
+      {
+        "id": "wo-k6b7-m17",
+        "type": "type-answer",
+        "question": "Type \"To wash, bathe\" in Wolof",
+        "questionFr": "Écris « Se laver » en wolof",
+        "correctAnswer": "Sangu",
+        "explain": "\"Sangu\" = To wash, bathe.",
+        "explainFr": "« Sangu » = Se laver."
+      },
+      {
+        "id": "wo-k6b7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Work, chore\" in Wolof?",
+        "questionFr": "Comment dit-on « Travail, corvée » en wolof ?",
+        "correctAnswer": "Liggéey",
+        "options": [
+          "Sóccu",
+          "Sangu",
+          "Liggéey",
+          "Root ndox"
+        ],
+        "explain": "\"Liggéey\" = Work, chore.",
+        "explainFr": "« Liggéey » = Travail, corvée."
+      },
+      {
+        "id": "wo-k6b7-q20",
+        "type": "multiple-choice",
+        "question": "Yaay: \"Xam nga def lépp bu baax!\" What does she say?",
+        "questionFr": "Yaay : « Xam nga def lépp bu baax ! » Que dit-elle ?",
+        "correctAnswer": "You do everything well!",
+        "options": [
+          "You do everything well!",
+          "You are dirty!",
+          "You are late!",
+          "Go to sleep!"
+        ],
+        "correctAnswerFr": "Tu fais tout bien !",
+        "optionsFr": [
+          "Tu fais tout bien !",
+          "Tu es sale !",
+          "Tu es en retard !",
+          "Va dormir !"
+        ],
+        "explain": "\"Xam nga def\" = you know how to do, \"lépp\" = everything.",
+        "explainFr": "« Xam nga def » = tu sais faire, « lépp » = tout.",
+        "talk": {
+          "who": "ada",
+          "line": "Xam nga def lépp bu baax!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-1",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Ci biir, biti: inside and outside",
+    "titleFr": "Ci biir, biti : dedans et dehors",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c1-q1",
+        "type": "multiple-choice",
+        "question": "The rooms of the family stand around one open courtyard. What is the courtyard called?",
+        "questionFr": "Les chambres de la famille entourent une cour ouverte. Comment se dit la cour ?",
+        "correctAnswer": "Ëtt",
+        "options": [
+          "Ëtt",
+          "Lal",
+          "Bunt",
+          "Lampa"
+        ]
+      },
+      {
+        "id": "wo-k6c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Kër\" mean?",
+        "questionFr": "Que veut dire « Kër » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Bed",
+          "House, home",
+          "Room, bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ci biir\" mean?",
+        "questionFr": "Que veut dire « Ci biir » ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Outside",
+          "Inside",
+          "House, home",
+          "Bed"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dehors",
+          "Dedans",
+          "Maison",
+          "Lit"
+        ],
+        "explain": "\"Ci biir\" = Inside.",
+        "explainFr": "« Ci biir » = Dedans."
+      },
+      {
+        "id": "wo-k6c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Biti\" mean?",
+        "questionFr": "Que veut dire « Biti » ?",
+        "correctAnswer": "Outside",
+        "options": [
+          "Inside",
+          "Outside",
+          "House, home",
+          "Bed"
+        ],
+        "correctAnswerFr": "Dehors",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Maison",
+          "Lit"
+        ],
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c1-q5",
+        "type": "multiple-choice",
+        "question": "It is raining. Yaay: \"Duggal ci biir!\" Where should you go?",
+        "questionFr": "Il pleut. Yaay : « Duggal ci biir ! » Où dois-tu aller ?",
+        "correctAnswer": "Inside",
+        "options": [
+          "Inside",
+          "Outside",
+          "To the market",
+          "To school"
+        ],
+        "correctAnswerFr": "Dedans",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Au marché",
+          "À l'école"
+        ]
+      },
+      {
+        "id": "wo-k6c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Ëtt\" mean?",
+        "questionFr": "Que veut dire « Ëtt » ?",
+        "correctAnswer": "Yard, courtyard",
+        "options": [
+          "Inside",
+          "Outside",
+          "Yard, courtyard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Cour",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Cour",
+          "Lit"
+        ],
+        "explain": "\"Ëtt\" = the courtyard in the middle of the family compound, where people eat, talk and drink attaaya.",
+        "explainFr": "« Ëtt » = la cour au milieu de la concession, où l'on mange, parle et boit l'attaaya."
+      },
+      {
+        "id": "wo-k6c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Néeg\" mean?",
+        "questionFr": "Que veut dire « Néeg » ?",
+        "correctAnswer": "Room, bedroom",
+        "options": [
+          "House, home",
+          "Room, bedroom",
+          "Yard, courtyard",
+          "Outside"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Maison",
+          "Chambre",
+          "Cour",
+          "Dehors"
+        ],
+        "explain": "\"Néeg\" = Room, bedroom.",
+        "explainFr": "« Néeg » = Chambre."
+      },
+      {
+        "id": "wo-k6c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Lal\" mean?",
+        "questionFr": "Que veut dire « Lal » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Inside",
+          "Bed",
+          "Yard, courtyard",
+          "Room, bedroom"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Cour",
+          "Chambre"
+        ],
+        "explain": "\"Lal\" = Bed.",
+        "explainFr": "« Lal » = Lit."
+      },
+      {
+        "id": "wo-k6c1-q9",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Biti",
+        "options": [
+          "Biti",
+          "Ci biir",
+          "Ci lal bi",
+          "Ci cin li"
+        ]
+      },
+      {
+        "id": "wo-k6c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Wolof?",
+        "questionFr": "Comment dit-on « Lit » en wolof ?",
+        "correctAnswer": "Lal",
+        "options": [
+          "Biti",
+          "Ëtt",
+          "Lal",
+          "Néeg"
+        ],
+        "explain": "\"Lal\" = Bed.",
+        "explainFr": "« Lal » = Lit."
+      },
+      {
+        "id": "wo-k6c1-q11",
+        "type": "type-answer",
+        "question": "Type \"House, home\" in Wolof",
+        "questionFr": "Écris « Maison » en wolof",
+        "correctAnswer": "Kër",
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dehors » en wolof ?",
+        "correctAnswer": "Biti",
+        "options": [
+          "Ci biir",
+          "Néeg",
+          "Lal",
+          "Biti"
+        ],
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c1-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Fo\" = to play: open the door and go out.",
+        "explainFr": "« Fo » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Demal fo biti. Ubbil bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6c1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, home\" in Wolof?",
+        "questionFr": "Comment dit-on « Maison » en wolof ?",
+        "correctAnswer": "Kër",
+        "options": [
+          "Néeg",
+          "Biti",
+          "Kër",
+          "Lal"
+        ],
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, courtyard\" in Wolof?",
+        "questionFr": "Comment dit-on « Cour » en wolof ?",
+        "correctAnswer": "Ëtt",
+        "options": [
+          "Biti",
+          "Ëtt",
+          "Lal",
+          "Ci biir"
+        ],
+        "explain": "\"Ëtt\" = the courtyard in the middle of the family compound, where people eat, talk and drink attaaya.",
+        "explainFr": "« Ëtt » = la cour au milieu de la concession, où l'on mange, parle et boit l'attaaya."
+      },
+      {
+        "id": "wo-k6c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dedans » en wolof ?",
+        "correctAnswer": "Ci biir",
+        "options": [
+          "Néeg",
+          "Ci biir",
+          "Ëtt",
+          "Kër"
+        ],
+        "explain": "\"Ci biir\" = Inside.",
+        "explainFr": "« Ci biir » = Dedans."
+      },
+      {
+        "id": "wo-k6c1-q17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Ci lal bi",
+        "options": [
+          "Ci lal bi",
+          "Ci cin li",
+          "Ci marse bi",
+          "Ci safara si"
+        ],
+        "explain": "\"Ci lal bi\" = on the bed.",
+        "explainFr": "« Ci lal bi » = sur le lit."
+      },
+      {
+        "id": "wo-k6c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Room, bedroom\" in Wolof?",
+        "questionFr": "Comment dit-on « Chambre » en wolof ?",
+        "correctAnswer": "Néeg",
+        "options": [
+          "Néeg",
+          "Biti",
+          "Ci biir",
+          "Lal"
+        ],
+        "explain": "\"Néeg\" = Room, bedroom.",
+        "explainFr": "« Néeg » = Chambre."
+      },
+      {
+        "id": "wo-k6c1-q19",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Wolof",
+        "questionFr": "Écris « Dehors » en wolof",
+        "correctAnswer": "Biti",
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Inside\" in Wolof",
+        "questionFr": "Écris « Dedans » en wolof",
+        "correctAnswer": "Ci biir",
+        "explain": "\"Ci biir\" = Inside.",
+        "explainFr": "« Ci biir » = Dedans."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-2",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Siis, taabal: furniture",
+    "titleFr": "Siis, taabal : les meubles",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Siis\" mean?",
+        "questionFr": "Que veut dire « Siis » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Grandfather's chair",
+          "Table",
+          "Chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "La chaise de Maam",
+          "Table",
+          "Chaise",
+          "Fenêtre"
+        ],
+        "explain": "\"Siis\" = Chair.",
+        "explainFr": "« Siis » = Chaise."
+      },
+      {
+        "id": "wo-k6c2-q2",
+        "type": "multiple-choice",
+        "question": "Maam comes in. The best chair is free. Who sits there?",
+        "questionFr": "Maam entre. La meilleure chaise est libre. Qui s'y assoit ?",
+        "correctAnswer": "Maam, the elder",
+        "options": [
+          "Maam, the elder",
+          "The youngest child",
+          "Nobody ever",
+          "The goat"
+        ],
+        "correctAnswerFr": "Maam, l'ancien",
+        "optionsFr": [
+          "Maam, l'ancien",
+          "Le plus jeune",
+          "Jamais personne",
+          "La chèvre"
+        ]
+      },
+      {
+        "id": "wo-k6c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Taabal\" mean?",
+        "questionFr": "Que veut dire « Taabal » ?",
+        "correctAnswer": "Table",
+        "options": [
+          "Bench",
+          "Table",
+          "Window",
+          "Grandfather's chair"
+        ],
+        "correctAnswerFr": "Table",
+        "optionsFr": [
+          "Banc",
+          "Table",
+          "Fenêtre",
+          "La chaise de Maam"
+        ],
+        "explain": "\"Taabal\" = Table.",
+        "explainFr": "« Taabal » = Table."
+      },
+      {
+        "id": "wo-k6c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Pañe\" mean?",
+        "questionFr": "Que veut dire « Pañe » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Table",
+          "Basket",
+          "Grandfather's chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "La chaise de Maam",
+          "Fenêtre"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Palanteer\" mean?",
+        "questionFr": "Que veut dire « Palanteer » ?",
+        "correctAnswer": "Window",
+        "options": [
+          "Table",
+          "Grandfather's chair",
+          "Basket",
+          "Window"
+        ],
+        "correctAnswerFr": "Fenêtre",
+        "optionsFr": [
+          "Table",
+          "La chaise de Maam",
+          "Panier",
+          "Fenêtre"
+        ],
+        "explain": "\"Palanteer\" = Window.",
+        "explainFr": "« Palanteer » = Fenêtre."
+      },
+      {
+        "id": "wo-k6c2-q6",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal saabu bi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal saabu bi ci kow taabal bi. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal saabu bi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Bank\" mean?",
+        "questionFr": "Que veut dire « Bank » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Grandfather's chair",
+          "Table",
+          "Bench",
+          "Window"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "La chaise de Maam",
+          "Table",
+          "Banc",
+          "Fenêtre"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      },
+      {
+        "id": "wo-k6c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Siisu Maam\" mean?",
+        "questionFr": "Que veut dire « Siisu Maam » ?",
+        "correctAnswer": "Grandfather's chair",
+        "options": [
+          "Chair",
+          "Window",
+          "Grandfather's chair",
+          "Bench"
+        ],
+        "correctAnswerFr": "La chaise de Maam",
+        "optionsFr": [
+          "Chaise",
+          "Fenêtre",
+          "La chaise de Maam",
+          "Banc"
+        ],
+        "explain": "\"Siisu Maam\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Siisu Maam » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "wo-k6c2-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Wolof?",
+        "questionFr": "Comment dit-on « La chaise de Maam » en wolof ?",
+        "correctAnswer": "Siisu Maam",
+        "options": [
+          "Pañe",
+          "Taabal",
+          "Bank",
+          "Siisu Maam"
+        ],
+        "explain": "\"Siisu Maam\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Siisu Maam » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "wo-k6c2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal mburu mi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal mburu mi ci biir pañe bi. »",
+        "correctAnswer": "Put the bread in the basket",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs in the basket"
+        ],
+        "correctAnswerFr": "Mets le pain dans le panier",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs dans le panier"
+        ],
+        "explain": "Bread in the basket.",
+        "explainFr": "Le pain dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Defal mburu mi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chair\" in Wolof?",
+        "questionFr": "Comment dit-on « Chaise » en wolof ?",
+        "correctAnswer": "Siis",
+        "options": [
+          "Siisu Maam",
+          "Bank",
+          "Siis",
+          "Palanteer"
+        ],
+        "explain": "\"Siis\" = Chair.",
+        "explainFr": "« Siis » = Chaise."
+      },
+      {
+        "id": "wo-k6c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Wolof?",
+        "questionFr": "Comment dit-on « Panier » en wolof ?",
+        "correctAnswer": "Pañe",
+        "options": [
+          "Palanteer",
+          "Bank",
+          "Siisu Maam",
+          "Pañe"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c2-q13",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Wolof",
+        "questionFr": "Écris « Chaise » en wolof",
+        "correctAnswer": "Siis",
+        "explain": "\"Siis\" = Chair.",
+        "explainFr": "« Siis » = Chaise."
+      },
+      {
+        "id": "wo-k6c2-q14",
+        "type": "multiple-choice",
+        "question": "Awa looks out at the rain. What does she open?",
+        "questionFr": "Awa regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Palanteer",
+        "options": [
+          "Palanteer",
+          "Cin",
+          "Lal",
+          "Siis"
+        ]
+      },
+      {
+        "id": "wo-k6c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table\" in Wolof?",
+        "questionFr": "Comment dit-on « Table » en wolof ?",
+        "correctAnswer": "Taabal",
+        "options": [
+          "Siis",
+          "Pañe",
+          "Taabal",
+          "Siisu Maam"
+        ],
+        "explain": "\"Taabal\" = Table.",
+        "explainFr": "« Taabal » = Table."
+      },
+      {
+        "id": "wo-k6c2-q16",
+        "type": "type-answer",
+        "question": "Type \"Table\" in Wolof",
+        "questionFr": "Écris « Table » en wolof",
+        "correctAnswer": "Taabal",
+        "explain": "\"Taabal\" = Table.",
+        "explainFr": "« Taabal » = Table."
+      },
+      {
+        "id": "wo-k6c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Window\" in Wolof?",
+        "questionFr": "Comment dit-on « Fenêtre » en wolof ?",
+        "correctAnswer": "Palanteer",
+        "options": [
+          "Palanteer",
+          "Pañe",
+          "Siisu Maam",
+          "Taabal"
+        ],
+        "explain": "\"Palanteer\" = Window.",
+        "explainFr": "« Palanteer » = Fenêtre."
+      },
+      {
+        "id": "wo-k6c2-q18",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye says: \"Tegal diw wi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Maam Ndiaye : « Tegal diw wi ci suufu bank bi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal diw wi ci suufu bank bi.",
+          "npc": "elder",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Wolof",
+        "questionFr": "Écris « Panier » en wolof",
+        "correctAnswer": "Pañe",
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bench\" in Wolof?",
+        "questionFr": "Comment dit-on « Banc » en wolof ?",
+        "correctAnswer": "Bank",
+        "options": [
+          "Siisu Maam",
+          "Palanteer",
+          "Bank",
+          "Taabal"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-3",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Bey, ginaar, lëg: animals",
+    "titleFr": "Bey, ginaar, lëg : les animaux",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c3-q1",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Bey",
+        "options": [
+          "Bey",
+          "Ginaar",
+          "Xaj",
+          "Muus"
+        ]
+      },
+      {
+        "id": "wo-k6c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bey\" mean?",
+        "questionFr": "Que veut dire « Bey » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Sheep",
+          "Dog",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Mouton",
+          "Chien",
+          "Chèvre"
+        ],
+        "explain": "\"Bey\" = Goat.",
+        "explainFr": "« Bey » = Chèvre."
+      },
+      {
+        "id": "wo-k6c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Ginaar\" mean?",
+        "questionFr": "Que veut dire « Ginaar » ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Hare",
+          "Dog"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Lièvre",
+          "Chien"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Xaj\" mean?",
+        "questionFr": "Que veut dire « Xaj » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Cat",
+          "Goat",
+          "Sheep",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Mouton",
+          "Chien"
+        ],
+        "explain": "\"Xaj\" = Dog.",
+        "explainFr": "« Xaj » = Chien."
+      },
+      {
+        "id": "wo-k6c3-q5",
+        "type": "multiple-choice",
+        "question": "The ginaar wakes everyone at dawn. What is it?",
+        "questionFr": "La ginaar réveille tout le monde à l'aube. Qu'est-ce que c'est ?",
+        "correctAnswer": "Chicken",
+        "options": [
+          "Chicken",
+          "Goat",
+          "Cat",
+          "Sheep"
+        ],
+        "correctAnswerFr": "Poule",
+        "optionsFr": [
+          "Poule",
+          "Chèvre",
+          "Chat",
+          "Mouton"
+        ]
+      },
+      {
+        "id": "wo-k6c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Muus\" mean?",
+        "questionFr": "Que veut dire « Muus » ?",
+        "correctAnswer": "Cat",
+        "options": [
+          "Hare",
+          "Sheep",
+          "Goat",
+          "Cat"
+        ],
+        "correctAnswerFr": "Chat",
+        "optionsFr": [
+          "Lièvre",
+          "Mouton",
+          "Chèvre",
+          "Chat"
+        ],
+        "explain": "\"Muus\" = Cat.",
+        "explainFr": "« Muus » = Chat."
+      },
+      {
+        "id": "wo-k6c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Lëg\" mean?",
+        "questionFr": "Que veut dire « Lëg » ?",
+        "correctAnswer": "Hare",
+        "options": [
+          "Hare",
+          "Chicken",
+          "Cat",
+          "Goat"
+        ],
+        "correctAnswerFr": "Lièvre",
+        "optionsFr": [
+          "Lièvre",
+          "Poule",
+          "Chat",
+          "Chèvre"
+        ],
+        "explain": "\"Lëg\" = hare: the clever trickster of Wolof tales, always outwitting Bukki the hyena.",
+        "explainFr": "« Lëg » = lièvre : le rusé des contes wolof, qui trompe toujours Bukki l'hyène."
+      },
+      {
+        "id": "wo-k6c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Xar\" mean?",
+        "questionFr": "Que veut dire « Xar » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Sheep",
+          "Cat",
+          "Hare",
+          "Dog"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Mouton",
+          "Chat",
+          "Lièvre",
+          "Chien"
+        ],
+        "explain": "\"Xar\" = sheep: families raise a ram for Tabaski.",
+        "explainFr": "« Xar » = mouton : les familles élèvent un bélier pour la Tabaski."
+      },
+      {
+        "id": "wo-k6c3-q9",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Wolof tales?",
+        "questionFr": "Quel animal est le héros rusé des contes wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Lëg",
+          "Xaj",
+          "Xar",
+          "Bey"
+        ]
+      },
+      {
+        "id": "wo-k6c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hare\" in Wolof?",
+        "questionFr": "Comment dit-on « Lièvre » en wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Bey",
+          "Lëg",
+          "Ginaar",
+          "Xar"
+        ],
+        "explain": "\"Lëg\" = hare: the clever trickster of Wolof tales, always outwitting Bukki the hyena.",
+        "explainFr": "« Lëg » = lièvre : le rusé des contes wolof, qui trompe toujours Bukki l'hyène."
+      },
+      {
+        "id": "wo-k6c3-q11",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Wolof",
+        "questionFr": "Écris « Chien » en wolof",
+        "correctAnswer": "Xaj",
+        "explain": "\"Xaj\" = Dog.",
+        "explainFr": "« Xaj » = Chien."
+      },
+      {
+        "id": "wo-k6c3-q12",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Wolof",
+        "questionFr": "Écris « Poule » en wolof",
+        "correctAnswer": "Ginaar",
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c3-q13",
+        "type": "multiple-choice",
+        "question": "The xaj guards the house. What is it?",
+        "questionFr": "Le xaj garde la maison. Qu'est-ce que c'est ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Dog",
+          "Cat",
+          "Hare",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chien",
+          "Chat",
+          "Lièvre",
+          "Chèvre"
+        ]
+      },
+      {
+        "id": "wo-k6c3-q14",
+        "type": "type-answer",
+        "question": "Type \"Goat\" in Wolof",
+        "questionFr": "Écris « Chèvre » en wolof",
+        "correctAnswer": "Bey",
+        "explain": "\"Bey\" = Goat.",
+        "explainFr": "« Bey » = Chèvre."
+      },
+      {
+        "id": "wo-k6c3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Wolof?",
+        "questionFr": "Comment dit-on « Poule » en wolof ?",
+        "correctAnswer": "Ginaar",
+        "options": [
+          "Xar",
+          "Xaj",
+          "Ginaar",
+          "Muus"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sheep\" in Wolof?",
+        "questionFr": "Comment dit-on « Mouton » en wolof ?",
+        "correctAnswer": "Xar",
+        "options": [
+          "Xaj",
+          "Muus",
+          "Bey",
+          "Xar"
+        ],
+        "explain": "\"Xar\" = sheep: families raise a ram for Tabaski.",
+        "explainFr": "« Xar » = mouton : les familles élèvent un bélier pour la Tabaski."
+      },
+      {
+        "id": "wo-k6c3-q17",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Wolof.",
+        "questionFr": "Écris « chat » en wolof.",
+        "correctAnswer": "Muus"
+      },
+      {
+        "id": "wo-k6c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Goat\" in Wolof?",
+        "questionFr": "Comment dit-on « Chèvre » en wolof ?",
+        "correctAnswer": "Bey",
+        "options": [
+          "Xaj",
+          "Lëg",
+          "Bey",
+          "Muus"
+        ],
+        "explain": "\"Bey\" = Goat.",
+        "explainFr": "« Bey » = Chèvre."
+      },
+      {
+        "id": "wo-k6c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Dog\" in Wolof?",
+        "questionFr": "Comment dit-on « Chien » en wolof ?",
+        "correctAnswer": "Xaj",
+        "options": [
+          "Xaj",
+          "Bey",
+          "Lëg",
+          "Ginaar"
+        ],
+        "explain": "\"Xaj\" = Dog.",
+        "explainFr": "« Xaj » = Chien."
+      },
+      {
+        "id": "wo-k6c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Wolof?",
+        "questionFr": "Comment dit-on « Chat » en wolof ?",
+        "correctAnswer": "Muus",
+        "options": [
+          "Muus",
+          "Lëg",
+          "Xar",
+          "Bey"
+        ],
+        "explain": "\"Muus\" = Cat.",
+        "explainFr": "« Muus » = Chat."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-4",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Fan la nekk? Where things are",
+    "titleFr": "Fan la nekk ? Où sont les choses",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c4-q1",
+        "type": "multiple-choice",
+        "question": "Yaay: \"Ana sama lampa?\" It is on the table. What do you say?",
+        "questionFr": "Yaay : « Ana sama lampa ? » Elle est sur la table. Que dis-tu ?",
+        "correctAnswer": "Mu ngi ci kow taabal bi",
+        "options": [
+          "Mu ngi ci kow taabal bi",
+          "Mu ngi ci biir pañe bi",
+          "Mu ngi ci suufu siis bi",
+          "Mu ngi sore"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Ana sama lampa?"
+        }
+      },
+      {
+        "id": "wo-k6c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fan la nekk?\" mean?",
+        "questionFr": "Que veut dire « Fan la nekk? » ?",
+        "correctAnswer": "Where is it?",
+        "options": [
+          "It is on the table",
+          "It is in the basket",
+          "It is under the chair",
+          "Where is it?"
+        ],
+        "correctAnswerFr": "Où est-ce ?",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est dans le panier",
+          "C'est sous la chaise",
+          "Où est-ce ?"
+        ],
+        "explain": "\"Fan la nekk?\" = where is it? \"Ana ...?\" also asks where someone or something is.",
+        "explainFr": "« Fan la nekk ? » = où est-ce ? « Ana ... ? » demande aussi où est quelqu'un ou quelque chose."
+      },
+      {
+        "id": "wo-k6c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Mu ngi ci kow taabal bi\" mean?",
+        "questionFr": "Que veut dire « Mu ngi ci kow taabal bi » ?",
+        "correctAnswer": "It is on the table",
+        "options": [
+          "It is in the basket",
+          "Where is it?",
+          "It is on the table",
+          "It is under the chair"
+        ],
+        "correctAnswerFr": "C'est sur la table",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Où est-ce ?",
+          "C'est sur la table",
+          "C'est sous la chaise"
+        ],
+        "explain": "\"Mu ngi ci kow taabal bi\" = It is on the table.",
+        "explainFr": "« Mu ngi ci kow taabal bi » = C'est sur la table."
+      },
+      {
+        "id": "wo-k6c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Mu ngi ci biir pañe bi\" mean?",
+        "questionFr": "Que veut dire « Mu ngi ci biir pañe bi » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is in the basket",
+          "In front",
+          "It is under the chair",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Devant",
+          "C'est sous la chaise",
+          "À côté"
+        ],
+        "explain": "\"Mu ngi ci biir pañe bi\" = It is in the basket.",
+        "explainFr": "« Mu ngi ci biir pañe bi » = C'est dans le panier."
+      },
+      {
+        "id": "wo-k6c4-q5",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal nen yi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal nen yi ci biir pañe bi. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Defal nen yi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mu ngi ci suufu siis bi\" mean?",
+        "questionFr": "Que veut dire « Mu ngi ci suufu siis bi » ?",
+        "correctAnswer": "It is under the chair",
+        "options": [
+          "It is on the table",
+          "It is in the basket",
+          "It is under the chair",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est sous la chaise",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est dans le panier",
+          "C'est sous la chaise",
+          "À côté"
+        ],
+        "explain": "\"Mu ngi ci suufu siis bi\" = It is under the chair.",
+        "explainFr": "« Mu ngi ci suufu siis bi » = C'est sous la chaise."
+      },
+      {
+        "id": "wo-k6c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ci wetu\" mean?",
+        "questionFr": "Que veut dire « Ci wetu » ?",
+        "correctAnswer": "Beside",
+        "options": [
+          "It is on the table",
+          "It is in the basket",
+          "Beside",
+          "In front"
+        ],
+        "correctAnswerFr": "À côté",
+        "optionsFr": [
+          "C'est sur la table",
+          "C'est dans le panier",
+          "À côté",
+          "Devant"
+        ],
+        "explain": "\"Ci wetu\" = Beside.",
+        "explainFr": "« Ci wetu » = À côté."
+      },
+      {
+        "id": "wo-k6c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ci kanam\" mean?",
+        "questionFr": "Que veut dire « Ci kanam » ?",
+        "correctAnswer": "In front",
+        "options": [
+          "In front",
+          "It is under the chair",
+          "It is in the basket",
+          "Beside"
+        ],
+        "correctAnswerFr": "Devant",
+        "optionsFr": [
+          "Devant",
+          "C'est sous la chaise",
+          "C'est dans le panier",
+          "À côté"
+        ],
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c4-q9",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Muus mi ngi nelaw ci suufu siis bi",
+        "options": [
+          "Muus mi ngi nelaw ci suufu siis bi",
+          "Muus mi ngi nelaw ci kow taabal bi",
+          "Muus mi ngi nelaw ci biir pañe bi",
+          "Muus mi ngi ci marse bi"
+        ]
+      },
+      {
+        "id": "wo-k6c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Wolof",
+        "questionFr": "Écris « Où est-ce ? » en wolof",
+        "correctAnswer": "Fan la nekk",
+        "explain": "\"Fan la nekk?\" = where is it? \"Ana ...?\" also asks where someone or something is.",
+        "explainFr": "« Fan la nekk ? » = où est-ce ? « Ana ... ? » demande aussi où est quelqu'un ou quelque chose."
+      },
+      {
+        "id": "wo-k6c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en wolof ?",
+        "correctAnswer": "Fan la nekk?",
+        "options": [
+          "Fan la nekk?",
+          "Mu ngi ci biir pañe bi",
+          "Ci wetu",
+          "Ci kanam"
+        ],
+        "explain": "\"Fan la nekk?\" = where is it? \"Ana ...?\" also asks where someone or something is.",
+        "explainFr": "« Fan la nekk ? » = où est-ce ? « Ana ... ? » demande aussi où est quelqu'un ou quelque chose."
+      },
+      {
+        "id": "wo-k6c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Wolof?",
+        "questionFr": "Comment dit-on « Devant » en wolof ?",
+        "correctAnswer": "Ci kanam",
+        "options": [
+          "Mu ngi ci suufu siis bi",
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal suukar bi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal suukar bi ci suufu bank bi. »",
+        "correctAnswer": "Put the sugar under the bench",
+        "options": [
+          "Put the soap under the bench",
+          "Put the sugar on the table",
+          "Put the sugar in the basket",
+          "Put the sugar under the bench"
+        ],
+        "correctAnswerFr": "Mets le sucre sous le banc",
+        "optionsFr": [
+          "Mets le savon sous le banc",
+          "Mets le sucre sur la table",
+          "Mets le sucre dans le panier",
+          "Mets le sucre sous le banc"
+        ],
+        "explain": "Sugar under the bench.",
+        "explainFr": "Le sucre sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal suukar bi ci suufu bank bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c4-q14",
+        "type": "type-answer",
+        "question": "Type \"In front\" in Wolof",
+        "questionFr": "Écris « Devant » en wolof",
+        "correctAnswer": "Ci kanam",
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c4-q15",
+        "type": "type-answer",
+        "question": "Type \"Beside\" in Wolof",
+        "questionFr": "Écris « À côté » en wolof",
+        "correctAnswer": "Ci wetu",
+        "explain": "\"Ci wetu\" = Beside.",
+        "explainFr": "« Ci wetu » = À côté."
+      },
+      {
+        "id": "wo-k6c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est sur la table » en wolof ?",
+        "correctAnswer": "Mu ngi ci kow taabal bi",
+        "options": [
+          "Fan la nekk?",
+          "Ci wetu",
+          "Mu ngi ci suufu siis bi",
+          "Mu ngi ci kow taabal bi"
+        ],
+        "explain": "\"Mu ngi ci kow taabal bi\" = It is on the table.",
+        "explainFr": "« Mu ngi ci kow taabal bi » = C'est sur la table."
+      },
+      {
+        "id": "wo-k6c4-q17",
+        "type": "multiple-choice",
+        "question": "Moodu stands beside Awa. Which word?",
+        "questionFr": "Moodu est debout à côté de Awa. Quel mot ?",
+        "correctAnswer": "Ci wetu",
+        "options": [
+          "Ci wetu",
+          "Ci kanam",
+          "Ci suuf",
+          "Ci biir"
+        ]
+      },
+      {
+        "id": "wo-k6c4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is under the chair\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est sous la chaise » en wolof ?",
+        "correctAnswer": "Mu ngi ci suufu siis bi",
+        "options": [
+          "Fan la nekk?",
+          "Mu ngi ci suufu siis bi",
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi"
+        ],
+        "explain": "\"Mu ngi ci suufu siis bi\" = It is under the chair.",
+        "explainFr": "« Mu ngi ci suufu siis bi » = C'est sous la chaise."
+      },
+      {
+        "id": "wo-k6c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is in the basket\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est dans le panier » en wolof ?",
+        "correctAnswer": "Mu ngi ci biir pañe bi",
+        "options": [
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Mu ngi ci biir pañe bi",
+          "Ci wetu"
+        ],
+        "explain": "\"Mu ngi ci biir pañe bi\" = It is in the basket.",
+        "explainFr": "« Mu ngi ci biir pañe bi » = C'est dans le panier."
+      },
+      {
+        "id": "wo-k6c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Wolof?",
+        "questionFr": "Comment dit-on « À côté » en wolof ?",
+        "correctAnswer": "Ci wetu",
+        "options": [
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Fan la nekk?",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci wetu\" = Beside.",
+        "explainFr": "« Ci wetu » = À côté."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-5",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the house chest",
+    "titleFr": "Révision : le coffre de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c5-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal saabu bi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal saabu bi ci kow taabal bi. »",
+        "correctAnswer": "Put the soap on the table",
+        "options": [
+          "Put the soap on the table",
+          "Put the soap in the basket",
+          "Put the soap under the bench",
+          "Put the bread on the table"
+        ],
+        "correctAnswerFr": "Mets le savon sur la table",
+        "optionsFr": [
+          "Mets le savon sur la table",
+          "Mets le savon dans le panier",
+          "Mets le savon sous le banc",
+          "Mets le pain sur la table"
+        ],
+        "explain": "Soap on the table.",
+        "explainFr": "Le savon sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal saabu bi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c5-q2",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Muus mi ngi nelaw ci suufu siis bi",
+        "options": [
+          "Muus mi ngi nelaw ci suufu siis bi",
+          "Muus mi ngi nelaw ci kow taabal bi",
+          "Muus mi ngi nelaw ci biir pañe bi",
+          "Muus mi ngi ci marse bi"
+        ]
+      },
+      {
+        "id": "wo-k6c5-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Wolof?",
+        "questionFr": "Comment dit-on « Poule » en wolof ?",
+        "correctAnswer": "Ginaar",
+        "options": [
+          "Xar",
+          "Xaj",
+          "Ginaar",
+          "Muus"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"It is on the table\" in Wolof?",
+        "questionFr": "Comment dit-on « C'est sur la table » en wolof ?",
+        "correctAnswer": "Mu ngi ci kow taabal bi",
+        "options": [
+          "Fan la nekk?",
+          "Ci wetu",
+          "Mu ngi ci suufu siis bi",
+          "Mu ngi ci kow taabal bi"
+        ],
+        "explain": "\"Mu ngi ci kow taabal bi\" = It is on the table.",
+        "explainFr": "« Mu ngi ci kow taabal bi » = C'est sur la table."
+      },
+      {
+        "id": "wo-k6c5-q5",
+        "type": "multiple-choice",
+        "question": "The children play ... (outside)",
+        "questionFr": "Les enfants jouent ... (dehors)",
+        "correctAnswer": "Biti",
+        "options": [
+          "Biti",
+          "Ci biir",
+          "Ci lal bi",
+          "Ci cin li"
+        ]
+      },
+      {
+        "id": "wo-k6c5-q6",
+        "type": "multiple-choice",
+        "question": "Which animal is the clever hero of Wolof tales?",
+        "questionFr": "Quel animal est le héros rusé des contes wolof ?",
+        "correctAnswer": "Lëg",
+        "options": [
+          "Lëg",
+          "Xaj",
+          "Xar",
+          "Bey"
+        ]
+      },
+      {
+        "id": "wo-k6c5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Defal nen yi ci biir pañe bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Defal nen yi ci biir pañe bi. »",
+        "correctAnswer": "Put the eggs in the basket",
+        "options": [
+          "Put the eggs on the table",
+          "Put the eggs in the basket",
+          "Put the eggs under the bench",
+          "Put the sugar in the basket"
+        ],
+        "correctAnswerFr": "Mets les œufs dans le panier",
+        "optionsFr": [
+          "Mets les œufs sur la table",
+          "Mets les œufs dans le panier",
+          "Mets les œufs sous le banc",
+          "Mets le sucre dans le panier"
+        ],
+        "explain": "Eggs in the basket.",
+        "explainFr": "Les œufs dans le panier.",
+        "act": {
+          "scene": "shop",
+          "line": "Defal nen yi ci biir pañe bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bed\" in Wolof?",
+        "questionFr": "Comment dit-on « Lit » en wolof ?",
+        "correctAnswer": "Lal",
+        "options": [
+          "Biti",
+          "Ëtt",
+          "Lal",
+          "Néeg"
+        ],
+        "explain": "\"Lal\" = Bed.",
+        "explainFr": "« Lal » = Lit."
+      },
+      {
+        "id": "wo-k6c5-q9",
+        "type": "type-answer",
+        "question": "Type \"Basket\" in Wolof",
+        "questionFr": "Écris « Panier » en wolof",
+        "correctAnswer": "Pañe",
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c5-q10",
+        "type": "multiple-choice",
+        "question": "Moodu stands beside Awa. Which word?",
+        "questionFr": "Moodu est debout à côté de Awa. Quel mot ?",
+        "correctAnswer": "Ci wetu",
+        "options": [
+          "Ci wetu",
+          "Ci kanam",
+          "Ci suuf",
+          "Ci biir"
+        ]
+      },
+      {
+        "id": "wo-k6c5-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Xaj\" mean?",
+        "questionFr": "Que veut dire « Xaj » ?",
+        "correctAnswer": "Dog",
+        "options": [
+          "Cat",
+          "Goat",
+          "Sheep",
+          "Dog"
+        ],
+        "correctAnswerFr": "Chien",
+        "optionsFr": [
+          "Chat",
+          "Chèvre",
+          "Mouton",
+          "Chien"
+        ],
+        "explain": "\"Xaj\" = Dog.",
+        "explainFr": "« Xaj » = Chien."
+      },
+      {
+        "id": "wo-k6c5-q12",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "\"Fo\" = to play: open the door and go out.",
+        "explainFr": "« Fo » = jouer : ouvre la porte et sors.",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Demal fo biti. Ubbil bunt bi."
+        }
+      },
+      {
+        "id": "wo-k6c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Pañe\" mean?",
+        "questionFr": "Que veut dire « Pañe » ?",
+        "correctAnswer": "Basket",
+        "options": [
+          "Table",
+          "Basket",
+          "Grandfather's chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Panier",
+        "optionsFr": [
+          "Table",
+          "Panier",
+          "La chaise de Maam",
+          "Fenêtre"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dehors » en wolof ?",
+        "correctAnswer": "Biti",
+        "options": [
+          "Ci biir",
+          "Néeg",
+          "Lal",
+          "Biti"
+        ],
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Wolof?",
+        "questionFr": "Comment dit-on « Panier » en wolof ?",
+        "correctAnswer": "Pañe",
+        "options": [
+          "Palanteer",
+          "Bank",
+          "Siisu Maam",
+          "Pañe"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Xar\" mean?",
+        "questionFr": "Que veut dire « Xar » ?",
+        "correctAnswer": "Sheep",
+        "options": [
+          "Sheep",
+          "Cat",
+          "Hare",
+          "Dog"
+        ],
+        "correctAnswerFr": "Mouton",
+        "optionsFr": [
+          "Mouton",
+          "Chat",
+          "Lièvre",
+          "Chien"
+        ],
+        "explain": "\"Xar\" = sheep: families raise a ram for Tabaski.",
+        "explainFr": "« Xar » = mouton : les familles élèvent un bélier pour la Tabaski."
+      },
+      {
+        "id": "wo-k6c5-q17",
+        "type": "type-answer",
+        "question": "Type \"Outside\" in Wolof",
+        "questionFr": "Écris « Dehors » en wolof",
+        "correctAnswer": "Biti",
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c5-q18",
+        "type": "type-answer",
+        "question": "Type \"cat\" in Wolof.",
+        "questionFr": "Écris « chat » en wolof.",
+        "correctAnswer": "Muus"
+      },
+      {
+        "id": "wo-k6c5-q19",
+        "type": "multiple-choice",
+        "question": "Awa looks out at the rain. What does she open?",
+        "questionFr": "Awa regarde la pluie dehors. Qu'ouvre-t-elle ?",
+        "correctAnswer": "Palanteer",
+        "options": [
+          "Palanteer",
+          "Cin",
+          "Lal",
+          "Siis"
+        ]
+      },
+      {
+        "id": "wo-k6c5-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Wolof?",
+        "questionFr": "Comment dit-on « À côté » en wolof ?",
+        "correctAnswer": "Ci wetu",
+        "options": [
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Fan la nekk?",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci wetu\" = Beside.",
+        "explainFr": "« Ci wetu » = À côté."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-6",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Saturday cleaning",
+    "titleFr": "Le ménage du samedi",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c6-q1",
+        "type": "multiple-choice",
+        "question": "Saturday cleaning! Yaay: \"Baleel ëtt bi.\" Where do you sweep?",
+        "questionFr": "Ménage du samedi ! Yaay : « Baleel ëtt bi. » Où balaies-tu ?",
+        "correctAnswer": "The yard",
+        "options": [
+          "The yard",
+          "The road",
+          "The market",
+          "The school"
+        ],
+        "correctAnswerFr": "La cour",
+        "optionsFr": [
+          "La cour",
+          "La route",
+          "Le marché",
+          "L'école"
+        ]
+      },
+      {
+        "id": "wo-k6c6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Where is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Où est-ce ? » en wolof ?",
+        "correctAnswer": "Fan la nekk?",
+        "options": [
+          "Fan la nekk?",
+          "Mu ngi ci biir pañe bi",
+          "Ci wetu",
+          "Ci kanam"
+        ],
+        "explain": "\"Fan la nekk?\" = where is it? \"Ana ...?\" also asks where someone or something is.",
+        "explainFr": "« Fan la nekk ? » = où est-ce ? « Ana ... ? » demande aussi où est quelqu'un ou quelque chose."
+      },
+      {
+        "id": "wo-k6c6-q3",
+        "type": "multiple-choice",
+        "question": "How do you say \"House, home\" in Wolof?",
+        "questionFr": "Comment dit-on « Maison » en wolof ?",
+        "correctAnswer": "Kër",
+        "options": [
+          "Néeg",
+          "Biti",
+          "Kër",
+          "Lal"
+        ],
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c6-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal mburu mi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal mburu mi ci kow taabal bi. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal mburu mi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Outside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dehors » en wolof ?",
+        "correctAnswer": "Biti",
+        "options": [
+          "Ci biir",
+          "Néeg",
+          "Lal",
+          "Biti"
+        ],
+        "explain": "\"Biti\" = Outside.",
+        "explainFr": "« Biti » = Dehors."
+      },
+      {
+        "id": "wo-k6c6-q6",
+        "type": "type-answer",
+        "question": "Type \"Chicken\" in Wolof",
+        "questionFr": "Écris « Poule » en wolof",
+        "correctAnswer": "Ginaar",
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c6-q7",
+        "type": "multiple-choice",
+        "question": "The goat came into the house! Where must it go?",
+        "questionFr": "La chèvre est entrée dans la maison ! Où doit-elle aller ?",
+        "correctAnswer": "Biti",
+        "options": [
+          "Biti",
+          "Ci biir",
+          "Ci lal bi",
+          "Ci cin li"
+        ]
+      },
+      {
+        "id": "wo-k6c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Beside\" in Wolof?",
+        "questionFr": "Comment dit-on « À côté » en wolof ?",
+        "correctAnswer": "Ci wetu",
+        "options": [
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Fan la nekk?",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci wetu\" = Beside.",
+        "explainFr": "« Ci wetu » = À côté."
+      },
+      {
+        "id": "wo-k6c6-q9",
+        "type": "type-answer",
+        "question": "Type \"Where is it?\" in Wolof",
+        "questionFr": "Écris « Où est-ce ? » en wolof",
+        "correctAnswer": "Fan la nekk",
+        "explain": "\"Fan la nekk?\" = where is it? \"Ana ...?\" also asks where someone or something is.",
+        "explainFr": "« Fan la nekk ? » = où est-ce ? « Ana ... ? » demande aussi où est quelqu'un ou quelque chose."
+      },
+      {
+        "id": "wo-k6c6-q10",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"génn\" = go out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« génn » = sortir).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ubbil bunt bi, bey bi génn."
+        }
+      },
+      {
+        "id": "wo-k6c6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kër\" mean?",
+        "questionFr": "Que veut dire « Kër » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Bed",
+          "House, home",
+          "Room, bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c6-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Basket\" in Wolof?",
+        "questionFr": "Comment dit-on « Panier » en wolof ?",
+        "correctAnswer": "Pañe",
+        "options": [
+          "Palanteer",
+          "Bank",
+          "Siisu Maam",
+          "Pañe"
+        ],
+        "explain": "\"Pañe\" = Basket.",
+        "explainFr": "« Pañe » = Panier."
+      },
+      {
+        "id": "wo-k6c6-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal diw wi ci suufu bank bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal diw wi ci suufu bank bi. »",
+        "correctAnswer": "Put the oil under the bench",
+        "options": [
+          "Put the oil on the table",
+          "Put the oil in the basket",
+          "Put the oil under the bench",
+          "Put the rice under the bench"
+        ],
+        "correctAnswerFr": "Mets l'huile sous le banc",
+        "optionsFr": [
+          "Mets l'huile sur la table",
+          "Mets l'huile dans le panier",
+          "Mets l'huile sous le banc",
+          "Mets le riz sous le banc"
+        ],
+        "explain": "Oil under the bench.",
+        "explainFr": "L'huile sous le banc.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal diw wi ci suufu bank bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Lal\" mean?",
+        "questionFr": "Que veut dire « Lal » ?",
+        "correctAnswer": "Bed",
+        "options": [
+          "Inside",
+          "Bed",
+          "Yard, courtyard",
+          "Room, bedroom"
+        ],
+        "correctAnswerFr": "Lit",
+        "optionsFr": [
+          "Dedans",
+          "Lit",
+          "Cour",
+          "Chambre"
+        ],
+        "explain": "\"Lal\" = Bed.",
+        "explainFr": "« Lal » = Lit."
+      },
+      {
+        "id": "wo-k6c6-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Wolof?",
+        "questionFr": "Comment dit-on « La chaise de Maam » en wolof ?",
+        "correctAnswer": "Siisu Maam",
+        "options": [
+          "Pañe",
+          "Taabal",
+          "Bank",
+          "Siisu Maam"
+        ],
+        "explain": "\"Siisu Maam\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Siisu Maam » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "wo-k6c6-q16",
+        "type": "multiple-choice",
+        "question": "Clean house! Yaay: \"Def nga ko bu baax!\" You answer:",
+        "questionFr": "Maison propre ! Yaay : « Def nga ko bu baax ! » Tu réponds :",
+        "correctAnswer": "Jërëjëf, Yaay",
+        "options": [
+          "Jërëjëf, Yaay",
+          "Def nga ko bu baax",
+          "Fanaanal jàmm",
+          "Suur naa"
+        ]
+      },
+      {
+        "id": "wo-k6c6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Wolof?",
+        "questionFr": "Comment dit-on « Devant » en wolof ?",
+        "correctAnswer": "Ci kanam",
+        "options": [
+          "Mu ngi ci suufu siis bi",
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c6-q18",
+        "type": "multiple-choice",
+        "question": "What does \"Ëtt\" mean?",
+        "questionFr": "Que veut dire « Ëtt » ?",
+        "correctAnswer": "Yard, courtyard",
+        "options": [
+          "Inside",
+          "Outside",
+          "Yard, courtyard",
+          "Bed"
+        ],
+        "correctAnswerFr": "Cour",
+        "optionsFr": [
+          "Dedans",
+          "Dehors",
+          "Cour",
+          "Lit"
+        ],
+        "explain": "\"Ëtt\" = the courtyard in the middle of the family compound, where people eat, talk and drink attaaya.",
+        "explainFr": "« Ëtt » = la cour au milieu de la concession, où l'on mange, parle et boit l'attaaya."
+      },
+      {
+        "id": "wo-k6c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Néeg\" mean?",
+        "questionFr": "Que veut dire « Néeg » ?",
+        "correctAnswer": "Room, bedroom",
+        "options": [
+          "House, home",
+          "Room, bedroom",
+          "Yard, courtyard",
+          "Outside"
+        ],
+        "correctAnswerFr": "Chambre",
+        "optionsFr": [
+          "Maison",
+          "Chambre",
+          "Cour",
+          "Dehors"
+        ],
+        "explain": "\"Néeg\" = Room, bedroom.",
+        "explainFr": "« Néeg » = Chambre."
+      },
+      {
+        "id": "wo-k6c6-q20",
+        "type": "type-answer",
+        "question": "Type \"Dog\" in Wolof",
+        "questionFr": "Écris « Chien » en wolof",
+        "correctAnswer": "Xaj",
+        "explain": "\"Xaj\" = Dog.",
+        "explainFr": "« Xaj » = Chien."
+      }
+    ]
+  },
+  {
+    "id": "wo-k6c-7",
+    "stageId": "wolof-stage-6",
+    "stage": 6,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The house test",
+    "titleFr": "L'épreuve de la maison",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k6c7-q1",
+        "type": "multiple-choice",
+        "question": "The house test. Yaay cannot find the salt. It is in the basket. Tell her.",
+        "questionFr": "L'épreuve de la maison. Yaay ne trouve pas le sel. Il est dans le panier. Dis-le-lui.",
+        "correctAnswer": "Mu ngi ci biir pañe bi",
+        "options": [
+          "Mu ngi ci biir pañe bi",
+          "Mu ngi ci kow taabal bi",
+          "Mu ngi ci suufu siis bi",
+          "Mu ngi biti"
+        ],
+        "explain": "\"Ana xorom bi?\" -> \"Mu ngi ci biir pañe bi\": \"mu ngi\" = it is (here).",
+        "explainFr": "« Ana xorom bi ? » -> « Mu ngi ci biir pañe bi » : « mu ngi » = il est (là).",
+        "talk": {
+          "who": "ada",
+          "line": "Ana xorom bi?"
+        }
+      },
+      {
+        "id": "wo-k6c7-m1",
+        "type": "type-answer",
+        "question": "Type \"In front\" in Wolof",
+        "questionFr": "Écris « Devant » en wolof",
+        "correctAnswer": "Ci kanam",
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Bank\" mean?",
+        "questionFr": "Que veut dire « Bank » ?",
+        "correctAnswer": "Bench",
+        "options": [
+          "Grandfather's chair",
+          "Table",
+          "Bench",
+          "Window"
+        ],
+        "correctAnswerFr": "Banc",
+        "optionsFr": [
+          "La chaise de Maam",
+          "Table",
+          "Banc",
+          "Fenêtre"
+        ],
+        "explain": "\"Bank\" = Bench.",
+        "explainFr": "« Bank » = Banc."
+      },
+      {
+        "id": "wo-k6c7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Chicken\" in Wolof?",
+        "questionFr": "Comment dit-on « Poule » en wolof ?",
+        "correctAnswer": "Ginaar",
+        "options": [
+          "Xar",
+          "Xaj",
+          "Ginaar",
+          "Muus"
+        ],
+        "explain": "\"Ginaar\" = Chicken.",
+        "explainFr": "« Ginaar » = Poule."
+      },
+      {
+        "id": "wo-k6c7-m4",
+        "type": "multiple-choice",
+        "question": "What does \"Mu ngi ci biir pañe bi\" mean?",
+        "questionFr": "Que veut dire « Mu ngi ci biir pañe bi » ?",
+        "correctAnswer": "It is in the basket",
+        "options": [
+          "It is in the basket",
+          "In front",
+          "It is under the chair",
+          "Beside"
+        ],
+        "correctAnswerFr": "C'est dans le panier",
+        "optionsFr": [
+          "C'est dans le panier",
+          "Devant",
+          "C'est sous la chaise",
+          "À côté"
+        ],
+        "explain": "\"Mu ngi ci biir pañe bi\" = It is in the basket.",
+        "explainFr": "« Mu ngi ci biir pañe bi » = C'est dans le panier."
+      },
+      {
+        "id": "wo-k6c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Bey\" mean?",
+        "questionFr": "Que veut dire « Bey » ?",
+        "correctAnswer": "Goat",
+        "options": [
+          "Chicken",
+          "Sheep",
+          "Dog",
+          "Goat"
+        ],
+        "correctAnswerFr": "Chèvre",
+        "optionsFr": [
+          "Poule",
+          "Mouton",
+          "Chien",
+          "Chèvre"
+        ],
+        "explain": "\"Bey\" = Goat.",
+        "explainFr": "« Bey » = Chèvre."
+      },
+      {
+        "id": "wo-k6c7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Siis\" mean?",
+        "questionFr": "Que veut dire « Siis » ?",
+        "correctAnswer": "Chair",
+        "options": [
+          "Grandfather's chair",
+          "Table",
+          "Chair",
+          "Window"
+        ],
+        "correctAnswerFr": "Chaise",
+        "optionsFr": [
+          "La chaise de Maam",
+          "Table",
+          "Chaise",
+          "Fenêtre"
+        ],
+        "explain": "\"Siis\" = Chair.",
+        "explainFr": "« Siis » = Chaise."
+      },
+      {
+        "id": "wo-k6c7-m7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Yard, courtyard\" in Wolof?",
+        "questionFr": "Comment dit-on « Cour » en wolof ?",
+        "correctAnswer": "Ëtt",
+        "options": [
+          "Biti",
+          "Ëtt",
+          "Lal",
+          "Ci biir"
+        ],
+        "explain": "\"Ëtt\" = the courtyard in the middle of the family compound, where people eat, talk and drink attaaya.",
+        "explainFr": "« Ëtt » = la cour au milieu de la concession, où l'on mange, parle et boit l'attaaya."
+      },
+      {
+        "id": "wo-k6c7-m8",
+        "type": "multiple-choice",
+        "question": "Awa asks you to do something. Tap it in her room.",
+        "questionFr": "Awa te demande quelque chose. Touche-le dans sa chambre.",
+        "correctAnswer": "Open the door",
+        "options": [
+          "Open the door",
+          "Put out the lantern"
+        ],
+        "correctAnswerFr": "Ouvrir la porte",
+        "optionsFr": [
+          "Ouvrir la porte",
+          "Éteindre la lanterne"
+        ],
+        "explain": "Open the door to let the goat out (\"génn\" = go out).",
+        "explainFr": "Ouvre la porte pour faire sortir la chèvre (« génn » = sortir).",
+        "scene": {
+          "start": {
+            "door": "closed",
+            "lamp": "on"
+          },
+          "line": "Ubbil bunt bi, bey bi génn."
+        }
+      },
+      {
+        "id": "wo-k6c7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"In front\" in Wolof?",
+        "questionFr": "Comment dit-on « Devant » en wolof ?",
+        "correctAnswer": "Ci kanam",
+        "options": [
+          "Mu ngi ci suufu siis bi",
+          "Ci kanam",
+          "Mu ngi ci kow taabal bi",
+          "Ci wetu"
+        ],
+        "explain": "\"Ci kanam\" = In front.",
+        "explainFr": "« Ci kanam » = Devant."
+      },
+      {
+        "id": "wo-k6c7-m10",
+        "type": "type-answer",
+        "question": "Type \"Chair\" in Wolof",
+        "questionFr": "Écris « Chaise » en wolof",
+        "correctAnswer": "Siis",
+        "explain": "\"Siis\" = Chair.",
+        "explainFr": "« Siis » = Chaise."
+      },
+      {
+        "id": "wo-k6c7-m11",
+        "type": "multiple-choice",
+        "question": "Which animal says \"meh\" in the yard?",
+        "questionFr": "Quel animal fait « mêê » dans la cour ?",
+        "correctAnswer": "Bey",
+        "options": [
+          "Bey",
+          "Ginaar",
+          "Xaj",
+          "Muus"
+        ]
+      },
+      {
+        "id": "wo-k6c7-m12",
+        "type": "multiple-choice",
+        "question": "The cat sleeps under the chair. Which is right?",
+        "questionFr": "Le chat dort sous la chaise. Lequel est juste ?",
+        "correctAnswer": "Muus mi ngi nelaw ci suufu siis bi",
+        "options": [
+          "Muus mi ngi nelaw ci suufu siis bi",
+          "Muus mi ngi nelaw ci kow taabal bi",
+          "Muus mi ngi nelaw ci biir pañe bi",
+          "Muus mi ngi ci marse bi"
+        ]
+      },
+      {
+        "id": "wo-k6c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Cat\" in Wolof?",
+        "questionFr": "Comment dit-on « Chat » en wolof ?",
+        "correctAnswer": "Muus",
+        "options": [
+          "Muus",
+          "Lëg",
+          "Xar",
+          "Bey"
+        ],
+        "explain": "\"Muus\" = Cat.",
+        "explainFr": "« Muus » = Chat."
+      },
+      {
+        "id": "wo-k6c7-m14",
+        "type": "multiple-choice",
+        "question": "Do what Awa says: \"Tegal mburu mi ci kow taabal bi.\"",
+        "questionFr": "Fais ce que dit Awa : « Tegal mburu mi ci kow taabal bi. »",
+        "correctAnswer": "Put the bread on the table",
+        "options": [
+          "Put the bread on the table",
+          "Put the bread in the basket",
+          "Put the bread under the bench",
+          "Put the eggs on the table"
+        ],
+        "correctAnswerFr": "Mets le pain sur la table",
+        "optionsFr": [
+          "Mets le pain sur la table",
+          "Mets le pain dans le panier",
+          "Mets le pain sous le banc",
+          "Mets les œufs sur la table"
+        ],
+        "explain": "Bread on the table.",
+        "explainFr": "Le pain sur la table.",
+        "act": {
+          "scene": "shop",
+          "line": "Tegal mburu mi ci kow taabal bi.",
+          "npc": "woman",
+          "put": true
+        }
+      },
+      {
+        "id": "wo-k6c7-m15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Inside\" in Wolof?",
+        "questionFr": "Comment dit-on « Dedans » en wolof ?",
+        "correctAnswer": "Ci biir",
+        "options": [
+          "Néeg",
+          "Ci biir",
+          "Ëtt",
+          "Kër"
+        ],
+        "explain": "\"Ci biir\" = Inside.",
+        "explainFr": "« Ci biir » = Dedans."
+      },
+      {
+        "id": "wo-k6c7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Grandfather's chair\" in Wolof?",
+        "questionFr": "Comment dit-on « La chaise de Maam » en wolof ?",
+        "correctAnswer": "Siisu Maam",
+        "options": [
+          "Pañe",
+          "Taabal",
+          "Bank",
+          "Siisu Maam"
+        ],
+        "explain": "\"Siisu Maam\" = the elder's chair: the best seat is kept for the oldest person.",
+        "explainFr": "« Siisu Maam » = la chaise de l'ancien : la meilleure place est pour le plus âgé."
+      },
+      {
+        "id": "wo-k6c7-m17",
+        "type": "multiple-choice",
+        "question": "Where do you sleep?",
+        "questionFr": "Où dors-tu ?",
+        "correctAnswer": "Ci lal bi",
+        "options": [
+          "Ci lal bi",
+          "Ci cin li",
+          "Ci marse bi",
+          "Ci safara si"
+        ],
+        "explain": "\"Ci lal bi\" = on the bed.",
+        "explainFr": "« Ci lal bi » = sur le lit."
+      },
+      {
+        "id": "wo-k6c7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Kër\" mean?",
+        "questionFr": "Que veut dire « Kër » ?",
+        "correctAnswer": "House, home",
+        "options": [
+          "Outside",
+          "Bed",
+          "House, home",
+          "Room, bedroom"
+        ],
+        "correctAnswerFr": "Maison",
+        "optionsFr": [
+          "Dehors",
+          "Lit",
+          "Maison",
+          "Chambre"
+        ],
+        "explain": "\"Kër\" = House, home.",
+        "explainFr": "« Kër » = Maison."
+      },
+      {
+        "id": "wo-k6c7-q20",
+        "type": "multiple-choice",
+        "question": "Yaay: \"Xam nga kër gi bu baax!\" What does she say?",
+        "questionFr": "Yaay : « Xam nga kër gi bu baax ! » Que dit-elle ?",
+        "correctAnswer": "You know this house well!",
+        "options": [
+          "You know this house well!",
+          "You are lost!",
+          "Go outside!",
+          "Feed the goat!"
+        ],
+        "correctAnswerFr": "Tu connais bien cette maison !",
+        "optionsFr": [
+          "Tu connais bien cette maison !",
+          "Tu es perdu !",
+          "Va dehors !",
+          "Nourris la chèvre !"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Xam nga kër gi bu baax!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-6
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
