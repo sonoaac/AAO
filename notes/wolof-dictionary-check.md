@@ -13,3 +13,9 @@ scratchpad wodict.py (the spec JSON of each stage). Words not found go to native
 Not found as written, all endings on found roots: ñëwaat (ñëw + -aat again), jëlal / feccal / jógal (imperative -al on jël, fecc, jóg),
 waxi (wax + -i "words of"), nittay (nit + -u + -ay), garabam (garab + -am "his"). Arabic loan bismillaay: native review.
 Proverbs (Benn loxo du tàccu, Ku laaj du réer, Ndànk ndànk mooy japp golo ci naay, Nit nittay garabam): every word found; the wording needs a native speaker.
+
+## Stage 3 (12/15): 66 of 81 found as written; every root found
+Endings on found roots: jógleen / toogleen / dégluleen / noppileen / ubbileen (-leen = all of you), waññil / fompal (-al/-il commands),
+xamuma (xam + -uma), lanu (la + -nu), téeméeri / fanweeri (téeméer, fanweer + -i before a thing), limu (lim, number).
+joxoñal: Kobès 1923 has the entry, but the scan reads it as "pOIION, v. t. indiquer, montrer avec le doigt" (right after the jox words).
+French loan kereyo (crayon) and Arabic loan araf (letter): native review.

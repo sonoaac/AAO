@@ -16139,6 +16139,8059 @@ export const wolofLessons: Lesson[] = [
     ]
   },
   // <<< stage-2
+  // >>> stage-3 (art/lessons/wolof_stage3.py)
+  {
+    "id": "wo-k3a-1",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Lekkool: at school",
+    "titleFr": "Lekkool : à l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a1-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Jógleen!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Jógleen! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Class starts: \"Jógleen!\" = stand up (all of you). Tap yourself.",
+        "explainFr": "La classe commence : « Jógleen ! » = levez-vous. Touche-toi.",
+        "act": {
+          "scene": "school",
+          "line": "Jógleen!"
+        }
+      },
+      {
+        "id": "wo-k3a1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jàngalekat\" mean?",
+        "questionFr": "Que veut dire « Jàngalekat » ?",
+        "correctAnswer": "Teacher",
+        "options": [
+          "Bag",
+          "Class, classroom",
+          "Pupil, student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "Enseignant(e)",
+        "optionsFr": [
+          "Sac",
+          "Classe",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Jàngalekat\" = teacher: jàng = learn, jàngal = teach, -kat = the one who does it.",
+        "explainFr": "« Jàngalekat » = enseignant : jàng = apprendre, jàngal = enseigner, -kat = celui qui le fait."
+      },
+      {
+        "id": "wo-k3a1-q3",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Salaam aleekum, jàngalekat",
+        "options": [
+          "Salaam aleekum, jàngalekat",
+          "Ba beneen yoon",
+          "Fanaanal jàmm",
+          "Déedéet"
+        ],
+        "explain": "The class stands and greets together; the teacher answers \"Maalekum salaam\".",
+        "explainFr": "La classe se lève et salue ensemble ; l'enseignant répond « Maalekum salaam »."
+      },
+      {
+        "id": "wo-k3a1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Ndongo\" mean?",
+        "questionFr": "Que veut dire « Ndongo » ?",
+        "correctAnswer": "Pupil, student",
+        "options": [
+          "Pupil, student",
+          "Teacher",
+          "Board",
+          "School"
+        ],
+        "correctAnswerFr": "Élève",
+        "optionsFr": [
+          "Élève",
+          "Enseignant(e)",
+          "Tableau",
+          "École"
+        ],
+        "explain": "\"Ndongo\" = Pupil, student.",
+        "explainFr": "« Ndongo » = Élève."
+      },
+      {
+        "id": "wo-k3a1-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Toogleen.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Toogleen. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "\"Toogleen\" = sit down (all of you). Tap your bench.",
+        "explainFr": "« Toogleen » = asseyez-vous. Touche ton banc.",
+        "act": {
+          "scene": "school",
+          "line": "Toogleen.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "wo-k3a1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Saku\" mean?",
+        "questionFr": "Que veut dire « Saku » ?",
+        "correctAnswer": "Bag",
+        "options": [
+          "Class, classroom",
+          "Board",
+          "Teacher",
+          "Bag"
+        ],
+        "correctAnswerFr": "Sac",
+        "optionsFr": [
+          "Classe",
+          "Tableau",
+          "Enseignant(e)",
+          "Sac"
+        ],
+        "explain": "\"Saku\" = Bag.",
+        "explainFr": "« Saku » = Sac."
+      },
+      {
+        "id": "wo-k3a1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "School",
+          "Board"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "École",
+          "Tableau"
+        ],
+        "explain": "\"Tablo\" comes from French \"tableau\": Wolof takes many school words from French.",
+        "explainFr": "« Tablo » vient du français « tableau » : le wolof prend beaucoup de mots d'école au français."
+      },
+      {
+        "id": "wo-k3a1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Jëlal sa saku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Jëlal sa saku. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Jëlal\" = take, \"sa saku\" = your bag.",
+        "explainFr": "« Jëlal » = prends, « sa saku » = ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Jëlal sa saku."
+        }
+      },
+      {
+        "id": "wo-k3a1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Téere\" mean?",
+        "questionFr": "Que veut dire « Téere » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Book",
+          "Teacher",
+          "Board"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Livre",
+          "Enseignant(e)",
+          "Tableau"
+        ],
+        "explain": "\"Téere\" = Book.",
+        "explainFr": "« Téere » = Livre."
+      },
+      {
+        "id": "wo-k3a1-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Klaas\" mean?",
+        "questionFr": "Que veut dire « Klaas » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Class, classroom",
+          "Board",
+          "Pupil, student",
+          "School"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Classe",
+          "Tableau",
+          "Élève",
+          "École"
+        ],
+        "explain": "\"Klaas\" = Class, classroom.",
+        "explainFr": "« Klaas » = Classe."
+      },
+      {
+        "id": "wo-k3a1-q11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Joxoñal tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Joxoñal tablo bi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "\"Joxoñ\" = point with the finger.",
+        "explainFr": "« Joxoñ » = montrer du doigt.",
+        "act": {
+          "scene": "school",
+          "line": "Joxoñal tablo bi."
+        }
+      },
+      {
+        "id": "wo-k3a1-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Lekkool\" mean?",
+        "questionFr": "Que veut dire « Lekkool » ?",
+        "correctAnswer": "School",
+        "options": [
+          "Bag",
+          "School",
+          "Pupil, student",
+          "Teacher"
+        ],
+        "correctAnswerFr": "École",
+        "optionsFr": [
+          "Sac",
+          "École",
+          "Élève",
+          "Enseignant(e)"
+        ],
+        "explain": "\"Lekkool\" = School.",
+        "explainFr": "« Lekkool » = École."
+      },
+      {
+        "id": "wo-k3a1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pupil, student\" in Wolof?",
+        "questionFr": "Comment dit-on « Élève » en wolof ?",
+        "correctAnswer": "Ndongo",
+        "options": [
+          "Lekkool",
+          "Klaas",
+          "Ndongo",
+          "Tablo"
+        ],
+        "explain": "\"Ndongo\" = Pupil, student.",
+        "explainFr": "« Ndongo » = Élève."
+      },
+      {
+        "id": "wo-k3a1-q14",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Fompal tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Fompal tablo bi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Fomp\" = wipe. Fetch the duster from the table.",
+        "explainFr": "« Fomp » = essuyer. Va chercher la brosse.",
+        "act": {
+          "scene": "school",
+          "line": "Fompal tablo bi."
+        }
+      },
+      {
+        "id": "wo-k3a1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Wolof?",
+        "questionFr": "Comment dit-on « Tableau » en wolof ?",
+        "correctAnswer": "Tablo",
+        "options": [
+          "Lekkool",
+          "Tablo",
+          "Téere",
+          "Klaas"
+        ],
+        "explain": "\"Tablo\" comes from French \"tableau\": Wolof takes many school words from French.",
+        "explainFr": "« Tablo » vient du français « tableau » : le wolof prend beaucoup de mots d'école au français."
+      },
+      {
+        "id": "wo-k3a1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Book\" in Wolof?",
+        "questionFr": "Comment dit-on « Livre » en wolof ?",
+        "correctAnswer": "Téere",
+        "options": [
+          "Lekkool",
+          "Ndongo",
+          "Saku",
+          "Téere"
+        ],
+        "explain": "\"Téere\" = Book.",
+        "explainFr": "« Téere » = Livre."
+      },
+      {
+        "id": "wo-k3a1-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bindal sa tur ci tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bindal sa tur ci tablo bi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bindal\" = write, \"sa tur\" = your name, \"ci tablo bi\" = on the board.",
+        "explainFr": "« Bindal » = écris, « sa tur » = ton nom, « ci tablo bi » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bindal sa tur ci tablo bi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "wo-k3a1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Wolof?",
+        "questionFr": "Comment dit-on « Sac » en wolof ?",
+        "correctAnswer": "Saku",
+        "options": [
+          "Ndongo",
+          "Saku",
+          "Lekkool",
+          "Téere"
+        ],
+        "explain": "\"Saku\" = Bag.",
+        "explainFr": "« Saku » = Sac."
+      },
+      {
+        "id": "wo-k3a1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Teacher\" in Wolof?",
+        "questionFr": "Comment dit-on « Enseignant(e) » en wolof ?",
+        "correctAnswer": "Jàngalekat",
+        "options": [
+          "Saku",
+          "Jàngalekat",
+          "Téere",
+          "Tablo"
+        ],
+        "explain": "\"Jàngalekat\" = teacher: jàng = learn, jàngal = teach, -kat = the one who does it.",
+        "explainFr": "« Jàngalekat » = enseignant : jàng = apprendre, jàngal = enseigner, -kat = celui qui le fait."
+      },
+      {
+        "id": "wo-k3a1-q20",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ubbil sa téere.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ubbil sa téere. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "\"Ubbil\" = open (like the door at home).",
+        "explainFr": "« Ubbil » = ouvre (comme la porte à la maison).",
+        "act": {
+          "scene": "school",
+          "line": "Ubbil sa téere."
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-2",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Awa's food stall",
+    "titleFr": "L'étal d'Awa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a2-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Su la neexee, may ma mboq.\"",
+        "questionFr": "Fais ce que demande Awa : « Su la neexee, may ma mboq. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"May ma mboq\" = give me maize.",
+        "explainFr": "« May ma mboq » = donne-moi du maïs.",
+        "act": {
+          "scene": "food",
+          "line": "Su la neexee, may ma mboq.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Mboq\" mean?",
+        "questionFr": "Que veut dire « Mboq » ?",
+        "correctAnswer": "Corn, maize",
+        "options": [
+          "Hot pepper",
+          "Corn, maize",
+          "How much is it?",
+          "Banana"
+        ],
+        "correctAnswerFr": "Maïs",
+        "optionsFr": [
+          "Piment",
+          "Maïs",
+          "Combien ça coûte ?",
+          "Banane"
+        ],
+        "explain": "\"Mboq\" = maize: roasted cobs are a street snack in Dakar.",
+        "explainFr": "« Mboq » = maïs : grillé, c'est un en-cas de rue à Dakar."
+      },
+      {
+        "id": "wo-k3a2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Kaani\" mean?",
+        "questionFr": "Que veut dire « Kaani » ?",
+        "correctAnswer": "Hot pepper",
+        "options": [
+          "To sell",
+          "How much is it?",
+          "Banana",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Vendre",
+          "Combien ça coûte ?",
+          "Banane",
+          "Piment"
+        ],
+        "explain": "\"Kaani\" = Hot pepper.",
+        "explainFr": "« Kaani » = Piment."
+      },
+      {
+        "id": "wo-k3a2-q4",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma kaani.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma kaani. »",
+        "correctAnswer": "Give the pepper",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne le piment",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Kaani\" = hot pepper.",
+        "explainFr": "« Kaani » = piment.",
+        "act": {
+          "scene": "food",
+          "line": "May ma kaani.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k3a2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Banaana\" mean?",
+        "questionFr": "Que veut dire « Banaana » ?",
+        "correctAnswer": "Banana",
+        "options": [
+          "Banana",
+          "How much is it?",
+          "Food",
+          "To sell"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Banane",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Vendre"
+        ],
+        "explain": "\"Banaana\" = Banana.",
+        "explainFr": "« Banaana » = Banane."
+      },
+      {
+        "id": "wo-k3a2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Xaalis\" mean?",
+        "questionFr": "Que veut dire « Xaalis » ?",
+        "correctAnswer": "Money",
+        "options": [
+          "Hot pepper",
+          "Food",
+          "Money",
+          "Corn, maize"
+        ],
+        "correctAnswerFr": "Argent",
+        "optionsFr": [
+          "Piment",
+          "Nourriture",
+          "Argent",
+          "Maïs"
+        ],
+        "explain": "\"Xaalis\" = Money.",
+        "explainFr": "« Xaalis » = Argent."
+      },
+      {
+        "id": "wo-k3a2-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"Bëgg naa banaana, su la neexee.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « Bëgg naa banaana, su la neexee. »",
+        "correctAnswer": "Give the plantain",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne la banane plantain",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "\"Bëgg naa\" = I want, \"banaana\" = banana.",
+        "explainFr": "« Bëgg naa » = je veux, « banaana » = banane.",
+        "act": {
+          "scene": "food",
+          "line": "Bëgg naa banaana, su la neexee.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k3a2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ñam\" mean?",
+        "questionFr": "Que veut dire « Ñam » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Banana",
+          "Food",
+          "Corn, maize",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Banane",
+          "Nourriture",
+          "Maïs",
+          "Piment"
+        ],
+        "explain": "\"Ñam\" = Food.",
+        "explainFr": "« Ñam » = Nourriture."
+      },
+      {
+        "id": "wo-k3a2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaata la?\" mean?",
+        "questionFr": "Que veut dire « Ñaata la? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Corn, maize",
+          "Food",
+          "Money"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Maïs",
+          "Nourriture",
+          "Argent"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a2-q10",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Awa : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Jëlal xaalis bi\" = take the money.",
+        "explainFr": "« Jëlal xaalis bi » = prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Jëlal xaalis bi.",
+          "npc": "woman",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k3a2-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jaay\" mean?",
+        "questionFr": "Que veut dire « Jaay » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "Corn, maize",
+          "Hot pepper",
+          "Money",
+          "To sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Maïs",
+          "Piment",
+          "Argent",
+          "Vendre"
+        ],
+        "explain": "\"Jaay\" = To sell.",
+        "explainFr": "« Jaay » = Vendre."
+      },
+      {
+        "id": "wo-k3a2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Banana\" in Wolof?",
+        "questionFr": "Comment dit-on « Banane » en wolof ?",
+        "correctAnswer": "Banaana",
+        "options": [
+          "Xaalis",
+          "Ñaata la?",
+          "Banaana",
+          "Mboq"
+        ],
+        "explain": "\"Banaana\" = Banana.",
+        "explainFr": "« Banaana » = Banane."
+      },
+      {
+        "id": "wo-k3a2-q13",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma ñambi bi, sama doom.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma ñambi bi, sama doom. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ñambi\" = cassava (the big root on the stall).",
+        "explainFr": "« Ñambi » = manioc (la grosse racine sur l'étal).",
+        "act": {
+          "scene": "food",
+          "line": "May ma ñambi bi, sama doom.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k3a2-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Corn, maize\" in Wolof?",
+        "questionFr": "Comment dit-on « Maïs » en wolof ?",
+        "correctAnswer": "Mboq",
+        "options": [
+          "Mboq",
+          "Banaana",
+          "Jaay",
+          "Xaalis"
+        ],
+        "explain": "\"Mboq\" = maize: roasted cobs are a street snack in Dakar.",
+        "explainFr": "« Mboq » = maïs : grillé, c'est un en-cas de rue à Dakar."
+      },
+      {
+        "id": "wo-k3a2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en wolof ?",
+        "correctAnswer": "Ñaata la?",
+        "options": [
+          "Ñam",
+          "Ñaata la?",
+          "Jaay",
+          "Mboq"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a2-q16",
+        "type": "multiple-choice",
+        "question": "A customer asks \"Ñaata la?\" What does she want to know?",
+        "questionFr": "Une cliente demande « Ñaata la ? » Que veut-elle savoir ?",
+        "correctAnswer": "The price",
+        "options": [
+          "The price",
+          "Your name",
+          "The time",
+          "The way home"
+        ],
+        "correctAnswerFr": "Le prix",
+        "optionsFr": [
+          "Le prix",
+          "Ton nom",
+          "L'heure",
+          "Le chemin de la maison"
+        ],
+        "explain": "\"Ñaata la?\" = how much is it? Senegal pays in CFA francs; people often count in dërëm (5 francs): \"téeméeri dërëm\" = 500 francs.",
+        "explainFr": "« Ñaata la ? » = combien ? Au Sénégal on paie en francs CFA ; on compte souvent en dërëm (5 francs) : « téeméeri dërëm » = 500 francs.",
+        "talk": {
+          "who": "ada",
+          "line": "Ñaata la?",
+          "reply": "Téeméeri dërëm!"
+        }
+      },
+      {
+        "id": "wo-k3a2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Wolof?",
+        "questionFr": "Comment dit-on « Nourriture » en wolof ?",
+        "correctAnswer": "Ñam",
+        "options": [
+          "Ñaata la?",
+          "Banaana",
+          "Ñam",
+          "Kaani"
+        ],
+        "explain": "\"Ñam\" = Food.",
+        "explainFr": "« Ñam » = Nourriture."
+      },
+      {
+        "id": "wo-k3a2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot pepper\" in Wolof?",
+        "questionFr": "Comment dit-on « Piment » en wolof ?",
+        "correctAnswer": "Kaani",
+        "options": [
+          "Ñam",
+          "Ñaata la?",
+          "Jaay",
+          "Kaani"
+        ],
+        "explain": "\"Kaani\" = Hot pepper.",
+        "explainFr": "« Kaani » = Piment."
+      },
+      {
+        "id": "wo-k3a2-q19",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Jërëjëf! Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « Jërëjëf! Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Last customer: take the money. Well done at the stall!",
+        "explainFr": "Dernier client : prends l'argent. Bravo à l'étal !",
+        "act": {
+          "scene": "food",
+          "line": "Jërëjëf! Jëlal xaalis bi.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k3a2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Money\" in Wolof?",
+        "questionFr": "Comment dit-on « Argent » en wolof ?",
+        "correctAnswer": "Xaalis",
+        "options": [
+          "Jaay",
+          "Ñam",
+          "Xaalis",
+          "Mboq"
+        ],
+        "explain": "\"Xaalis\" = Money.",
+        "explainFr": "« Xaalis » = Argent."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-3",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Waañ: in the kitchen",
+    "titleFr": "Waañ : dans la cuisine",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a3-q1",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma matt.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma matt. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "\"Matt\" = firewood, for the fire.",
+        "explainFr": "« Matt » = bois de chauffe, pour le feu.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma matt.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Matt\" mean?",
+        "questionFr": "Que veut dire « Matt » ?",
+        "correctAnswer": "Firewood",
+        "options": [
+          "Firewood",
+          "Fire",
+          "Salt",
+          "Plate, dish"
+        ],
+        "correctAnswerFr": "Bois de chauffe",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Feu",
+          "Sel",
+          "Assiette, plat"
+        ],
+        "explain": "\"Matt\" = Firewood.",
+        "explainFr": "« Matt » = Bois de chauffe."
+      },
+      {
+        "id": "wo-k3a3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xorom\" mean?",
+        "questionFr": "Que veut dire « Xorom » ?",
+        "correctAnswer": "Salt",
+        "options": [
+          "Kitchen",
+          "Come and eat",
+          "Salt",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Sel",
+        "optionsFr": [
+          "Cuisine",
+          "Viens manger",
+          "Sel",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Xorom\" = Salt.",
+        "explainFr": "« Xorom » = Sel."
+      },
+      {
+        "id": "wo-k3a3-q4",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma xorom.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma xorom. »",
+        "correctAnswer": "Bring the salt",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte le sel",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Xorom\" = salt.",
+        "explainFr": "« Xorom » = sel.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma xorom.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ndab\" mean?",
+        "questionFr": "Que veut dire « Ndab » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Firewood",
+          "The food is cooked",
+          "Come and eat",
+          "Plate, dish"
+        ],
+        "correctAnswerFr": "Assiette, plat",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Le repas est cuit",
+          "Viens manger",
+          "Assiette, plat"
+        ],
+        "explain": "\"Ndab\" = Plate, dish.",
+        "explainFr": "« Ndab » = Assiette, plat."
+      },
+      {
+        "id": "wo-k3a3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Waañ\" mean?",
+        "questionFr": "Que veut dire « Waañ » ?",
+        "correctAnswer": "Kitchen",
+        "options": [
+          "Salt",
+          "Plate, dish",
+          "Fire",
+          "Kitchen"
+        ],
+        "correctAnswerFr": "Cuisine",
+        "optionsFr": [
+          "Sel",
+          "Assiette, plat",
+          "Feu",
+          "Cuisine"
+        ],
+        "explain": "\"Waañ\" = Kitchen.",
+        "explainFr": "« Waañ » = Cuisine."
+      },
+      {
+        "id": "wo-k3a3-q7",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma kaani.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma kaani. »",
+        "correctAnswer": "Bring the pepper",
+        "options": [
+          "Bring the salt",
+          "Bring the pepper",
+          "Bring water",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Apporte le piment",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte le piment",
+          "Apporte de l'eau",
+          "Lève-toi"
+        ],
+        "explain": "\"Kaani\" = pepper: for the sauce.",
+        "explainFr": "« Kaani » = piment : pour la sauce.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma kaani.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Safara\" mean?",
+        "questionFr": "Que veut dire « Safara » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Fire",
+          "Salt",
+          "The food is cooked",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Feu",
+          "Sel",
+          "Le repas est cuit",
+          "Viens manger"
+        ],
+        "explain": "\"Safara\" = Fire.",
+        "explainFr": "« Safara » = Feu."
+      },
+      {
+        "id": "wo-k3a3-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ñam wi ñor na\" mean?",
+        "questionFr": "Que veut dire « Ñam wi ñor na » ?",
+        "correctAnswer": "The food is cooked",
+        "options": [
+          "Salt",
+          "Firewood",
+          "The food is cooked",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Le repas est cuit",
+        "optionsFr": [
+          "Sel",
+          "Bois de chauffe",
+          "Le repas est cuit",
+          "Viens manger"
+        ],
+        "explain": "\"Ñor na\" = it is cooked, it is ripe.",
+        "explainFr": "« Ñor na » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "wo-k3a3-q10",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Indil ma ndox.\"",
+        "questionFr": "Fais ce que demande Moodu : « Indil ma ndox. »",
+        "correctAnswer": "Bring water",
+        "options": [
+          "Bring the firewood",
+          "Bring water",
+          "Bring the plates",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Apporte de l'eau",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Assieds-toi"
+        ],
+        "explain": "\"Ndox\" = water.",
+        "explainFr": "« Ndox » = eau.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma ndox.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k3a3-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Kaay lekk\" mean?",
+        "questionFr": "Que veut dire « Kaay lekk » ?",
+        "correctAnswer": "Come and eat",
+        "options": [
+          "Salt",
+          "Come and eat",
+          "Plate, dish",
+          "The food is cooked"
+        ],
+        "correctAnswerFr": "Viens manger",
+        "optionsFr": [
+          "Sel",
+          "Viens manger",
+          "Assiette, plat",
+          "Le repas est cuit"
+        ],
+        "explain": "\"Kaay lekk\" = come, eat: the call to every meal, and you never refuse it twice.",
+        "explainFr": "« Kaay lekk » = viens manger : l'appel à chaque repas."
+      },
+      {
+        "id": "wo-k3a3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Wolof?",
+        "questionFr": "Comment dit-on « Cuisine » en wolof ?",
+        "correctAnswer": "Waañ",
+        "options": [
+          "Matt",
+          "Waañ",
+          "Ndab",
+          "Xorom"
+        ],
+        "explain": "\"Waañ\" = Kitchen.",
+        "explainFr": "« Waañ » = Cuisine."
+      },
+      {
+        "id": "wo-k3a3-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma ndab yi.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma ndab yi. »",
+        "correctAnswer": "Bring the plates",
+        "options": [
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte les assiettes",
+        "optionsFr": [
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ndab yi\" = the plates.",
+        "explainFr": "« Ndab yi » = les assiettes.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma ndab yi.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Wolof?",
+        "questionFr": "Comment dit-on « Feu » en wolof ?",
+        "correctAnswer": "Safara",
+        "options": [
+          "Ndab",
+          "Safara",
+          "Matt",
+          "Kaay lekk"
+        ],
+        "explain": "\"Safara\" = Fire.",
+        "explainFr": "« Safara » = Feu."
+      },
+      {
+        "id": "wo-k3a3-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Wolof?",
+        "questionFr": "Comment dit-on « Sel » en wolof ?",
+        "correctAnswer": "Xorom",
+        "options": [
+          "Ndab",
+          "Kaay lekk",
+          "Xorom",
+          "Waañ"
+        ],
+        "explain": "\"Xorom\" = Salt.",
+        "explainFr": "« Xorom » = Sel."
+      },
+      {
+        "id": "wo-k3a3-q16",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Ñam wi ñor na. Indil ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Ñam wi ñor na. Indil ko. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ñam wi ñor na\" = the food is cooked; \"indil ko\" = bring it.",
+        "explainFr": "« Ñam wi ñor na » = le repas est cuit ; « indil ko » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñam wi ñor na. Indil ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Wolof?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en wolof ?",
+        "correctAnswer": "Matt",
+        "options": [
+          "Xorom",
+          "Matt",
+          "Kaay lekk",
+          "Ndab"
+        ],
+        "explain": "\"Matt\" = Firewood.",
+        "explainFr": "« Matt » = Bois de chauffe."
+      },
+      {
+        "id": "wo-k3a3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Wolof?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en wolof ?",
+        "correctAnswer": "Ñam wi ñor na",
+        "options": [
+          "Safara",
+          "Ñam wi ñor na",
+          "Waañ",
+          "Xorom"
+        ],
+        "explain": "\"Ñor na\" = it is cooked, it is ripe.",
+        "explainFr": "« Ñor na » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "wo-k3a3-q19",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Kaay lekk! Jëlal, toogal.\"",
+        "questionFr": "Fais ce que demande Awa : « Kaay lekk! Jëlal, toogal. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "\"Kaay lekk\" = come and eat; \"jëlal, toogal\" = take it and sit.",
+        "explainFr": "« Kaay lekk » = viens manger ; « jëlal, toogal » = prends-le et assieds-toi.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaay lekk! Jëlal, toogal.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate, dish\" in Wolof?",
+        "questionFr": "Comment dit-on « Assiette, plat » en wolof ?",
+        "correctAnswer": "Ndab",
+        "options": [
+          "Ñam wi ñor na",
+          "Ndab",
+          "Matt",
+          "Kaay lekk"
+        ],
+        "explain": "\"Ndab\" = Plate, dish.",
+        "explainFr": "« Ndab » = Assiette, plat."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-4",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Waññ: counting to ten",
+    "titleFr": "Waññ : compter jusqu'à dix",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a4-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom benn\" mean?",
+        "questionFr": "Que veut dire « Juróom benn » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Nine",
+          "Seven",
+          "Count",
+          "Six"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Neuf",
+          "Sept",
+          "Compte",
+          "Six"
+        ],
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a4-q2",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma ñaari banaana.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma ñaari banaana. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ñaari banaana = two bananas. Six to nine are \"five and ...\": juróom benn = 6.",
+        "explainFr": "Ñaari banaana = deux bananes. De six à neuf on dit « cinq et ... » : juróom benn = 6.",
+        "act": {
+          "scene": "food",
+          "line": "May ma ñaari banaana.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñaar\" mean?",
+        "questionFr": "Que veut dire « Juróom ñaar » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Count",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Compte",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Juróom ñaar\" = Seven.",
+        "explainFr": "« Juróom ñaar » = Sept."
+      },
+      {
+        "id": "wo-k3a4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñett\" mean?",
+        "questionFr": "Que veut dire « Juróom ñett » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Seven",
+          "Six",
+          "Eight",
+          "Nine"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Sept",
+          "Six",
+          "Huit",
+          "Neuf"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3a4-q5",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Ñetti banaana, su la neexee.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Ñetti banaana, su la neexee. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "Ñetti banaana, su la neexee.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñeent\" mean?",
+        "questionFr": "Que veut dire « Juróom ñeent » ?",
+        "correctAnswer": "Nine",
+        "options": [
+          "Six",
+          "Eight",
+          "Seven",
+          "Nine"
+        ],
+        "correctAnswerFr": "Neuf",
+        "optionsFr": [
+          "Six",
+          "Huit",
+          "Sept",
+          "Neuf"
+        ],
+        "explain": "\"Juróom ñeent\" = Nine.",
+        "explainFr": "« Juróom ñeent » = Neuf."
+      },
+      {
+        "id": "wo-k3a4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk\" mean?",
+        "questionFr": "Que veut dire « Fukk » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Seven",
+          "Ten",
+          "Six",
+          "Count"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Sept",
+          "Dix",
+          "Six",
+          "Compte"
+        ],
+        "explain": "\"Fukk\" = Ten.",
+        "explainFr": "« Fukk » = Dix."
+      },
+      {
+        "id": "wo-k3a4-q8",
+        "type": "multiple-choice",
+        "question": "Moodu asks: \"Bëgg naa ñeenti banaana.\" Give the right number.",
+        "questionFr": "Moodu demande : « Bëgg naa ñeenti banaana. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Ñeent\" = four.",
+        "explainFr": "« Ñeent » = quatre.",
+        "act": {
+          "scene": "food",
+          "line": "Bëgg naa ñeenti banaana.",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a4-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Waññil\" mean?",
+        "questionFr": "Que veut dire « Waññil » ?",
+        "correctAnswer": "Count",
+        "options": [
+          "Count",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Compte",
+        "optionsFr": [
+          "Compte",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Waññ\" = count.",
+        "explainFr": "« Waññ » = compter."
+      },
+      {
+        "id": "wo-k3a4-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Six\" in Wolof?",
+        "questionFr": "Comment dit-on « Six » en wolof ?",
+        "correctAnswer": "Juróom benn",
+        "options": [
+          "Juróom ñaar",
+          "Juróom ñett",
+          "Juróom benn",
+          "Fukk"
+        ],
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a4-q11",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma juróomi ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma juróomi ndab. » Donne le bon nombre.",
+        "correctAnswer": "5",
+        "options": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "explain": "Five plates for the family dinner: juróomi ndab.",
+        "explainFr": "Cinq assiettes pour le dîner : juróomi ndab.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma juróomi ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k3a4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Wolof?",
+        "questionFr": "Comment dit-on « Neuf » en wolof ?",
+        "correctAnswer": "Juróom ñeent",
+        "options": [
+          "Juróom ñeent",
+          "Juróom ñett",
+          "Juróom ñaar",
+          "Juróom benn"
+        ],
+        "explain": "\"Juróom ñeent\" = Nine.",
+        "explainFr": "« Juróom ñeent » = Neuf."
+      },
+      {
+        "id": "wo-k3a4-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Wolof?",
+        "questionFr": "Comment dit-on « Huit » en wolof ?",
+        "correctAnswer": "Juróom ñett",
+        "options": [
+          "Fukk",
+          "Juróom ñeent",
+          "Juróom ñett",
+          "Juróom benn"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3a4-q14",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"May ma juróom benni banaana.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « May ma juróom benni banaana. » Donne le bon nombre.",
+        "correctAnswer": "6",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six.",
+        "act": {
+          "scene": "food",
+          "line": "May ma juróom benni banaana.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a4-q15",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Wolof",
+        "questionFr": "Écris « Six » en wolof",
+        "correctAnswer": "Juróom benn",
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix » en wolof ?",
+        "correctAnswer": "Fukk",
+        "options": [
+          "Juróom ñaar",
+          "Fukk",
+          "Waññil",
+          "Juróom ñett"
+        ],
+        "explain": "\"Fukk\" = Ten.",
+        "explainFr": "« Fukk » = Dix."
+      },
+      {
+        "id": "wo-k3a4-q17",
+        "type": "multiple-choice",
+        "question": "Moodu asks: \"Juróom ñaari banaana, sama doom!\" Give the right number.",
+        "questionFr": "Moodu demande : « Juróom ñaari banaana, sama doom! » Donne le bon nombre.",
+        "correctAnswer": "7",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "explain": "\"Juróom ñaar\" = five and two: seven.",
+        "explainFr": "« Juróom ñaar » = cinq et deux : sept.",
+        "act": {
+          "scene": "food",
+          "line": "Juróom ñaari banaana, sama doom!",
+          "npc": "ugo",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Count\" in Wolof?",
+        "questionFr": "Comment dit-on « Compte » en wolof ?",
+        "correctAnswer": "Waññil",
+        "options": [
+          "Juróom ñaar",
+          "Fukk",
+          "Juróom ñett",
+          "Waññil"
+        ],
+        "explain": "\"Waññ\" = count.",
+        "explainFr": "« Waññ » = compter."
+      },
+      {
+        "id": "wo-k3a4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seven\" in Wolof?",
+        "questionFr": "Comment dit-on « Sept » en wolof ?",
+        "correctAnswer": "Juróom ñaar",
+        "options": [
+          "Juróom ñeent",
+          "Juróom ñaar",
+          "Juróom ñett",
+          "Waññil"
+        ],
+        "explain": "\"Juróom ñaar\" = Seven.",
+        "explainFr": "« Juróom ñaar » = Sept."
+      },
+      {
+        "id": "wo-k3a4-q20",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Fukki banaana, su la neexee.\" Give the right number.",
+        "questionFr": "Awa demande : « Fukki banaana, su la neexee. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Fukk\" = ten. You can count to ten!",
+        "explainFr": "« Fukk » = dix. Tu sais compter jusqu'à dix !",
+        "act": {
+          "scene": "food",
+          "line": "Fukki banaana, su la neexee.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-5",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the school chest",
+    "titleFr": "Révision : le coffre de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a5-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Téere\" mean?",
+        "questionFr": "Que veut dire « Téere » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Book",
+          "Teacher",
+          "Board"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Livre",
+          "Enseignant(e)",
+          "Tableau"
+        ],
+        "explain": "\"Téere\" = Book.",
+        "explainFr": "« Téere » = Livre."
+      },
+      {
+        "id": "wo-k3a5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en wolof ?",
+        "correctAnswer": "Ñaata la?",
+        "options": [
+          "Ñam",
+          "Ñaata la?",
+          "Jaay",
+          "Mboq"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Safara\" mean?",
+        "questionFr": "Que veut dire « Safara » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Fire",
+          "Salt",
+          "The food is cooked",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Feu",
+          "Sel",
+          "Le repas est cuit",
+          "Viens manger"
+        ],
+        "explain": "\"Safara\" = Fire.",
+        "explainFr": "« Safara » = Feu."
+      },
+      {
+        "id": "wo-k3a5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Wolof?",
+        "questionFr": "Comment dit-on « Sel » en wolof ?",
+        "correctAnswer": "Xorom",
+        "options": [
+          "Ndab",
+          "Kaay lekk",
+          "Xorom",
+          "Waañ"
+        ],
+        "explain": "\"Xorom\" = Salt.",
+        "explainFr": "« Xorom » = Sel."
+      },
+      {
+        "id": "wo-k3a5-q5",
+        "type": "multiple-choice",
+        "question": "The class greets the teacher in the morning. What do they say?",
+        "questionFr": "La classe salue l'enseignant le matin. Que dit-elle ?",
+        "correctAnswer": "Salaam aleekum, jàngalekat",
+        "options": [
+          "Salaam aleekum, jàngalekat",
+          "Ba beneen yoon",
+          "Fanaanal jàmm",
+          "Déedéet"
+        ],
+        "explain": "The class stands and greets together; the teacher answers \"Maalekum salaam\".",
+        "explainFr": "La classe se lève et salue ensemble ; l'enseignant répond « Maalekum salaam »."
+      },
+      {
+        "id": "wo-k3a5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Wolof?",
+        "questionFr": "Comment dit-on « Huit » en wolof ?",
+        "correctAnswer": "Juróom ñett",
+        "options": [
+          "Fukk",
+          "Juróom ñeent",
+          "Juróom ñett",
+          "Juróom benn"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3a5-q7",
+        "type": "multiple-choice",
+        "question": "Do what Maam Ndiaye asks: \"May ma ñambi bi, sama doom.\"",
+        "questionFr": "Fais ce que demande Maam Ndiaye : « May ma ñambi bi, sama doom. »",
+        "correctAnswer": "Give the yam",
+        "options": [
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Donne l'igname",
+        "optionsFr": [
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "\"Ñambi\" = cassava (the big root on the stall).",
+        "explainFr": "« Ñambi » = manioc (la grosse racine sur l'étal).",
+        "act": {
+          "scene": "food",
+          "line": "May ma ñambi bi, sama doom.",
+          "npc": "elder"
+        }
+      },
+      {
+        "id": "wo-k3a5-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "School",
+          "Board"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "École",
+          "Tableau"
+        ],
+        "explain": "\"Tablo\" comes from French \"tableau\": Wolof takes many school words from French.",
+        "explainFr": "« Tablo » vient du français « tableau » : le wolof prend beaucoup de mots d'école au français."
+      },
+      {
+        "id": "wo-k3a5-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Food\" in Wolof?",
+        "questionFr": "Comment dit-on « Nourriture » en wolof ?",
+        "correctAnswer": "Ñam",
+        "options": [
+          "Ñaata la?",
+          "Banaana",
+          "Ñam",
+          "Kaani"
+        ],
+        "explain": "\"Ñam\" = Food.",
+        "explainFr": "« Ñam » = Nourriture."
+      },
+      {
+        "id": "wo-k3a5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñett\" mean?",
+        "questionFr": "Que veut dire « Juróom ñett » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Seven",
+          "Six",
+          "Eight",
+          "Nine"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Sept",
+          "Six",
+          "Huit",
+          "Neuf"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3a5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Plate, dish\" in Wolof?",
+        "questionFr": "Comment dit-on « Assiette, plat » en wolof ?",
+        "correctAnswer": "Ndab",
+        "options": [
+          "Ñam wi ñor na",
+          "Ndab",
+          "Matt",
+          "Kaay lekk"
+        ],
+        "explain": "\"Ndab\" = Plate, dish.",
+        "explainFr": "« Ndab » = Assiette, plat."
+      },
+      {
+        "id": "wo-k3a5-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaata la?\" mean?",
+        "questionFr": "Que veut dire « Ñaata la? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Corn, maize",
+          "Food",
+          "Money"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Maïs",
+          "Nourriture",
+          "Argent"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a5-q13",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma ñaari banaana.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma ñaari banaana. » Donne le bon nombre.",
+        "correctAnswer": "2",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "explain": "Ñaari banaana = two bananas. Six to nine are \"five and ...\": juróom benn = 6.",
+        "explainFr": "Ñaari banaana = deux bananes. De six à neuf on dit « cinq et ... » : juróom benn = 6.",
+        "act": {
+          "scene": "food",
+          "line": "May ma ñaari banaana.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a5-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Wolof?",
+        "questionFr": "Comment dit-on « Sac » en wolof ?",
+        "correctAnswer": "Saku",
+        "options": [
+          "Ndongo",
+          "Saku",
+          "Lekkool",
+          "Téere"
+        ],
+        "explain": "\"Saku\" = Bag.",
+        "explainFr": "« Saku » = Sac."
+      },
+      {
+        "id": "wo-k3a5-q15",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Ñam wi ñor na. Indil ko.\"",
+        "questionFr": "Fais ce que demande Awa : « Ñam wi ñor na. Indil ko. »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "\"Ñam wi ñor na\" = the food is cooked; \"indil ko\" = bring it.",
+        "explainFr": "« Ñam wi ñor na » = le repas est cuit ; « indil ko » = apporte-le.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñam wi ñor na. Indil ko.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a5-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Ndab\" mean?",
+        "questionFr": "Que veut dire « Ndab » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Firewood",
+          "The food is cooked",
+          "Come and eat",
+          "Plate, dish"
+        ],
+        "correctAnswerFr": "Assiette, plat",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Le repas est cuit",
+          "Viens manger",
+          "Assiette, plat"
+        ],
+        "explain": "\"Ndab\" = Plate, dish.",
+        "explainFr": "« Ndab » = Assiette, plat."
+      },
+      {
+        "id": "wo-k3a5-q17",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Wolof",
+        "questionFr": "Écris « Six » en wolof",
+        "correctAnswer": "Juróom benn",
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a5-q18",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bindal sa tur ci tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bindal sa tur ci tablo bi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bindal\" = write, \"sa tur\" = your name, \"ci tablo bi\" = on the board.",
+        "explainFr": "« Bindal » = écris, « sa tur » = ton nom, « ci tablo bi » = au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bindal sa tur ci tablo bi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "wo-k3a5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk\" mean?",
+        "questionFr": "Que veut dire « Fukk » ?",
+        "correctAnswer": "Ten",
+        "options": [
+          "Seven",
+          "Ten",
+          "Six",
+          "Count"
+        ],
+        "correctAnswerFr": "Dix",
+        "optionsFr": [
+          "Sept",
+          "Dix",
+          "Six",
+          "Compte"
+        ],
+        "explain": "\"Fukk\" = Ten.",
+        "explainFr": "« Fukk » = Dix."
+      },
+      {
+        "id": "wo-k3a5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Kaani\" mean?",
+        "questionFr": "Que veut dire « Kaani » ?",
+        "correctAnswer": "Hot pepper",
+        "options": [
+          "To sell",
+          "How much is it?",
+          "Banana",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Piment",
+        "optionsFr": [
+          "Vendre",
+          "Combien ça coûte ?",
+          "Banane",
+          "Piment"
+        ],
+        "explain": "\"Kaani\" = Hot pepper.",
+        "explainFr": "« Kaani » = Piment."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-6",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "School, stall and home: a full day",
+    "titleFr": "L'école, l'étal et la maison : une journée",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Jógleen! Salaam aleekum!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Jógleen! Salaam aleekum! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Morning at school: stand up for the teacher.",
+        "explainFr": "Le matin à l'école : lève-toi pour l'enseignant.",
+        "act": {
+          "scene": "school",
+          "line": "Jógleen! Salaam aleekum!"
+        }
+      },
+      {
+        "id": "wo-k3a6-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Salt\" in Wolof?",
+        "questionFr": "Comment dit-on « Sel » en wolof ?",
+        "correctAnswer": "Xorom",
+        "options": [
+          "Ndab",
+          "Kaay lekk",
+          "Xorom",
+          "Waañ"
+        ],
+        "explain": "\"Xorom\" = Salt.",
+        "explainFr": "« Xorom » = Sel."
+      },
+      {
+        "id": "wo-k3a6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Tablo\" mean?",
+        "questionFr": "Que veut dire « Tablo » ?",
+        "correctAnswer": "Board",
+        "options": [
+          "Class, classroom",
+          "Bag",
+          "School",
+          "Board"
+        ],
+        "correctAnswerFr": "Tableau",
+        "optionsFr": [
+          "Classe",
+          "Sac",
+          "École",
+          "Tableau"
+        ],
+        "explain": "\"Tablo\" comes from French \"tableau\": Wolof takes many school words from French.",
+        "explainFr": "« Tablo » vient du français « tableau » : le wolof prend beaucoup de mots d'école au français."
+      },
+      {
+        "id": "wo-k3a6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ubbil sa téere.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ubbil sa téere. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book.",
+        "explainFr": "Ouvre ton livre.",
+        "act": {
+          "scene": "school",
+          "line": "Ubbil sa téere."
+        }
+      },
+      {
+        "id": "wo-k3a6-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Ñam\" mean?",
+        "questionFr": "Que veut dire « Ñam » ?",
+        "correctAnswer": "Food",
+        "options": [
+          "Banana",
+          "Food",
+          "Corn, maize",
+          "Hot pepper"
+        ],
+        "correctAnswerFr": "Nourriture",
+        "optionsFr": [
+          "Banane",
+          "Nourriture",
+          "Maïs",
+          "Piment"
+        ],
+        "explain": "\"Ñam\" = Food.",
+        "explainFr": "« Ñam » = Nourriture."
+      },
+      {
+        "id": "wo-k3a6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñaar\" mean?",
+        "questionFr": "Que veut dire « Juróom ñaar » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Count",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Compte",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Juróom ñaar\" = Seven.",
+        "explainFr": "« Juróom ñaar » = Sept."
+      },
+      {
+        "id": "wo-k3a6-q7",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mboq.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mboq. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Awa's stall.",
+        "explainFr": "Après l'école, à l'étal d'Awa.",
+        "act": {
+          "scene": "food",
+          "line": "May ma mboq.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k3a6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Klaas\" mean?",
+        "questionFr": "Que veut dire « Klaas » ?",
+        "correctAnswer": "Class, classroom",
+        "options": [
+          "Class, classroom",
+          "Board",
+          "Pupil, student",
+          "School"
+        ],
+        "correctAnswerFr": "Classe",
+        "optionsFr": [
+          "Classe",
+          "Tableau",
+          "Élève",
+          "École"
+        ],
+        "explain": "\"Klaas\" = Class, classroom.",
+        "explainFr": "« Klaas » = Classe."
+      },
+      {
+        "id": "wo-k3a6-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"The food is cooked\" in Wolof?",
+        "questionFr": "Comment dit-on « Le repas est cuit » en wolof ?",
+        "correctAnswer": "Ñam wi ñor na",
+        "options": [
+          "Safara",
+          "Ñam wi ñor na",
+          "Waañ",
+          "Xorom"
+        ],
+        "explain": "\"Ñor na\" = it is cooked, it is ripe.",
+        "explainFr": "« Ñor na » = c'est cuit, c'est mûr."
+      },
+      {
+        "id": "wo-k3a6-q10",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Jëlal xaalis bi.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k3a6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"How much is it?\" in Wolof?",
+        "questionFr": "Comment dit-on « Combien ça coûte ? » en wolof ?",
+        "correctAnswer": "Ñaata la?",
+        "options": [
+          "Ñam",
+          "Ñaata la?",
+          "Jaay",
+          "Mboq"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a6-q12",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"May ma ñetti banaana.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « May ma ñetti banaana. » Donne le bon nombre.",
+        "correctAnswer": "3",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explain": "Three bananas.",
+        "explainFr": "Trois bananes.",
+        "act": {
+          "scene": "food",
+          "line": "May ma ñetti banaana.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3a6-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Safara\" mean?",
+        "questionFr": "Que veut dire « Safara » ?",
+        "correctAnswer": "Fire",
+        "options": [
+          "Fire",
+          "Salt",
+          "The food is cooked",
+          "Come and eat"
+        ],
+        "correctAnswerFr": "Feu",
+        "optionsFr": [
+          "Feu",
+          "Sel",
+          "Le repas est cuit",
+          "Viens manger"
+        ],
+        "explain": "\"Safara\" = Fire.",
+        "explainFr": "« Safara » = Feu."
+      },
+      {
+        "id": "wo-k3a6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix » en wolof ?",
+        "correctAnswer": "Fukk",
+        "options": [
+          "Juróom ñaar",
+          "Fukk",
+          "Waññil",
+          "Juróom ñett"
+        ],
+        "explain": "\"Fukk\" = Ten.",
+        "explainFr": "« Fukk » = Dix."
+      },
+      {
+        "id": "wo-k3a6-q15",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ma matt.\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ma matt. »",
+        "correctAnswer": "Bring the firewood",
+        "options": [
+          "Bring the firewood",
+          "Bring the salt",
+          "Bring water",
+          "Bring the plates"
+        ],
+        "correctAnswerFr": "Apporte le bois",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le sel",
+          "Apporte de l'eau",
+          "Apporte les assiettes"
+        ],
+        "explain": "Home: the fire needs firewood.",
+        "explainFr": "À la maison : le feu a besoin de bois.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma matt.",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3a6-q16",
+        "type": "multiple-choice",
+        "question": "What does \"Banaana\" mean?",
+        "questionFr": "Que veut dire « Banaana » ?",
+        "correctAnswer": "Banana",
+        "options": [
+          "Banana",
+          "How much is it?",
+          "Food",
+          "To sell"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Banane",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Vendre"
+        ],
+        "explain": "\"Banaana\" = Banana.",
+        "explainFr": "« Banaana » = Banane."
+      },
+      {
+        "id": "wo-k3a6-q17",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Ñeent lanu. Indil ma ñeenti ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Ñeent lanu. Indil ma ñeenti ndab. » Donne le bon nombre.",
+        "correctAnswer": "4",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explain": "\"Ñeent lanu\" = we are four.",
+        "explainFr": "« Ñeent lanu » = nous sommes quatre.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Ñeent lanu. Indil ma ñeenti ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k3a6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Wolof?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en wolof ?",
+        "correctAnswer": "Matt",
+        "options": [
+          "Xorom",
+          "Matt",
+          "Kaay lekk",
+          "Ndab"
+        ],
+        "explain": "\"Matt\" = Firewood.",
+        "explainFr": "« Matt » = Bois de chauffe."
+      },
+      {
+        "id": "wo-k3a6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nine\" in Wolof?",
+        "questionFr": "Comment dit-on « Neuf » en wolof ?",
+        "correctAnswer": "Juróom ñeent",
+        "options": [
+          "Juróom ñeent",
+          "Juróom ñett",
+          "Juróom ñaar",
+          "Juróom benn"
+        ],
+        "explain": "\"Juróom ñeent\" = Nine.",
+        "explainFr": "« Juróom ñeent » = Neuf."
+      },
+      {
+        "id": "wo-k3a6-q20",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Kaay lekk! Jëlal, toogal.\"",
+        "questionFr": "Fais ce que demande Awa : « Kaay lekk! Jëlal, toogal. »",
+        "correctAnswer": "Take the food and sit",
+        "options": [
+          "Bring water",
+          "Take the food and sit",
+          "Sit down",
+          "Stand up"
+        ],
+        "correctAnswerFr": "Prends la nourriture et assieds-toi",
+        "optionsFr": [
+          "Apporte de l'eau",
+          "Prends la nourriture et assieds-toi",
+          "Assieds-toi",
+          "Lève-toi"
+        ],
+        "explain": "Dinner: come and eat!",
+        "explainFr": "Le dîner : viens manger !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Kaay lekk! Jëlal, toogal.",
+          "npc": "woman"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k3a-7",
+    "stageId": "wolof-stage-3",
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The school test",
+    "titleFr": "L'épreuve de l'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3a7-q1",
+        "type": "multiple-choice",
+        "question": "The school test. The teacher: \"Waññil li ko dale benn ba fukk.\" What must you do?",
+        "questionFr": "L'épreuve de l'école. L'enseignant : « Waññil li ko dale benn ba fukk. » Que dois-tu faire ?",
+        "correctAnswer": "Count from one to ten",
+        "options": [
+          "Count from one to ten",
+          "Write your name",
+          "Go home",
+          "Sit down"
+        ],
+        "correctAnswerFr": "Compter de un à dix",
+        "optionsFr": [
+          "Compter de un à dix",
+          "Écrire ton nom",
+          "Rentrer",
+          "T'asseoir"
+        ],
+        "explain": "\"Waññil\" = count, \"dale ... ba\" = from ... to.",
+        "explainFr": "« Waññil » = compte, « dale ... ba » = de ... à.",
+        "talk": {
+          "who": "elder",
+          "line": "Waññil li ko dale benn ba fukk.",
+          "reply": "Baax na!"
+        }
+      },
+      {
+        "id": "wo-k3a7-m1",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaata la?\" mean?",
+        "questionFr": "Que veut dire « Ñaata la? » ?",
+        "correctAnswer": "How much is it?",
+        "options": [
+          "How much is it?",
+          "Corn, maize",
+          "Food",
+          "Money"
+        ],
+        "correctAnswerFr": "Combien ça coûte ?",
+        "optionsFr": [
+          "Combien ça coûte ?",
+          "Maïs",
+          "Nourriture",
+          "Argent"
+        ],
+        "explain": "\"Ñaata la?\" = it is how much?",
+        "explainFr": "« Ñaata la ? » = c'est combien ?"
+      },
+      {
+        "id": "wo-k3a7-m2",
+        "type": "type-answer",
+        "question": "Type \"Six\" in Wolof",
+        "questionFr": "Écris « Six » en wolof",
+        "correctAnswer": "Juróom benn",
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a7-m3",
+        "type": "multiple-choice",
+        "question": "How do you say \"Hot pepper\" in Wolof?",
+        "questionFr": "Comment dit-on « Piment » en wolof ?",
+        "correctAnswer": "Kaani",
+        "options": [
+          "Ñam",
+          "Ñaata la?",
+          "Jaay",
+          "Kaani"
+        ],
+        "explain": "\"Kaani\" = Hot pepper.",
+        "explainFr": "« Kaani » = Piment."
+      },
+      {
+        "id": "wo-k3a7-m4",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fire\" in Wolof?",
+        "questionFr": "Comment dit-on « Feu » en wolof ?",
+        "correctAnswer": "Safara",
+        "options": [
+          "Ndab",
+          "Safara",
+          "Matt",
+          "Kaay lekk"
+        ],
+        "explain": "\"Safara\" = Fire.",
+        "explainFr": "« Safara » = Feu."
+      },
+      {
+        "id": "wo-k3a7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Banaana\" mean?",
+        "questionFr": "Que veut dire « Banaana » ?",
+        "correctAnswer": "Banana",
+        "options": [
+          "Banana",
+          "How much is it?",
+          "Food",
+          "To sell"
+        ],
+        "correctAnswerFr": "Banane",
+        "optionsFr": [
+          "Banane",
+          "Combien ça coûte ?",
+          "Nourriture",
+          "Vendre"
+        ],
+        "explain": "\"Banaana\" = Banana.",
+        "explainFr": "« Banaana » = Banane."
+      },
+      {
+        "id": "wo-k3a7-m6",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"Jëlal xaalis bi.\"",
+        "questionFr": "Fais ce que demande Moodu : « Jëlal xaalis bi. »",
+        "correctAnswer": "Take the money",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the yam",
+          "Take the money"
+        ],
+        "correctAnswerFr": "Prends l'argent",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne l'igname",
+          "Prends l'argent"
+        ],
+        "explain": "Take the money.",
+        "explainFr": "Prends l'argent.",
+        "act": {
+          "scene": "food",
+          "line": "Jëlal xaalis bi.",
+          "npc": "ugo",
+          "start": {
+            "held": [
+              "money"
+            ]
+          }
+        }
+      },
+      {
+        "id": "wo-k3a7-m7",
+        "type": "multiple-choice",
+        "question": "What does \"Jaay\" mean?",
+        "questionFr": "Que veut dire « Jaay » ?",
+        "correctAnswer": "To sell",
+        "options": [
+          "Corn, maize",
+          "Hot pepper",
+          "Money",
+          "To sell"
+        ],
+        "correctAnswerFr": "Vendre",
+        "optionsFr": [
+          "Maïs",
+          "Piment",
+          "Argent",
+          "Vendre"
+        ],
+        "explain": "\"Jaay\" = To sell.",
+        "explainFr": "« Jaay » = Vendre."
+      },
+      {
+        "id": "wo-k3a7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Téere\" mean?",
+        "questionFr": "Que veut dire « Téere » ?",
+        "correctAnswer": "Book",
+        "options": [
+          "Class, classroom",
+          "Book",
+          "Teacher",
+          "Board"
+        ],
+        "correctAnswerFr": "Livre",
+        "optionsFr": [
+          "Classe",
+          "Livre",
+          "Enseignant(e)",
+          "Tableau"
+        ],
+        "explain": "\"Téere\" = Book.",
+        "explainFr": "« Téere » = Livre."
+      },
+      {
+        "id": "wo-k3a7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñaar\" mean?",
+        "questionFr": "Que veut dire « Juróom ñaar » ?",
+        "correctAnswer": "Seven",
+        "options": [
+          "Count",
+          "Ten",
+          "Six",
+          "Seven"
+        ],
+        "correctAnswerFr": "Sept",
+        "optionsFr": [
+          "Compte",
+          "Dix",
+          "Six",
+          "Sept"
+        ],
+        "explain": "\"Juróom ñaar\" = Seven.",
+        "explainFr": "« Juróom ñaar » = Sept."
+      },
+      {
+        "id": "wo-k3a7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Board\" in Wolof?",
+        "questionFr": "Comment dit-on « Tableau » en wolof ?",
+        "correctAnswer": "Tablo",
+        "options": [
+          "Lekkool",
+          "Tablo",
+          "Téere",
+          "Klaas"
+        ],
+        "explain": "\"Tablo\" comes from French \"tableau\": Wolof takes many school words from French.",
+        "explainFr": "« Tablo » vient du français « tableau » : le wolof prend beaucoup de mots d'école au français."
+      },
+      {
+        "id": "wo-k3a7-m11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Firewood\" in Wolof?",
+        "questionFr": "Comment dit-on « Bois de chauffe » en wolof ?",
+        "correctAnswer": "Matt",
+        "options": [
+          "Xorom",
+          "Matt",
+          "Kaay lekk",
+          "Ndab"
+        ],
+        "explain": "\"Matt\" = Firewood.",
+        "explainFr": "« Matt » = Bois de chauffe."
+      },
+      {
+        "id": "wo-k3a7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Ndab\" mean?",
+        "questionFr": "Que veut dire « Ndab » ?",
+        "correctAnswer": "Plate, dish",
+        "options": [
+          "Firewood",
+          "The food is cooked",
+          "Come and eat",
+          "Plate, dish"
+        ],
+        "correctAnswerFr": "Assiette, plat",
+        "optionsFr": [
+          "Bois de chauffe",
+          "Le repas est cuit",
+          "Viens manger",
+          "Assiette, plat"
+        ],
+        "explain": "\"Ndab\" = Plate, dish.",
+        "explainFr": "« Ndab » = Assiette, plat."
+      },
+      {
+        "id": "wo-k3a7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Kitchen\" in Wolof?",
+        "questionFr": "Comment dit-on « Cuisine » en wolof ?",
+        "correctAnswer": "Waañ",
+        "options": [
+          "Matt",
+          "Waañ",
+          "Ndab",
+          "Xorom"
+        ],
+        "explain": "\"Waañ\" = Kitchen.",
+        "explainFr": "« Waañ » = Cuisine."
+      },
+      {
+        "id": "wo-k3a7-m14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Bag\" in Wolof?",
+        "questionFr": "Comment dit-on « Sac » en wolof ?",
+        "correctAnswer": "Saku",
+        "options": [
+          "Ndongo",
+          "Saku",
+          "Lekkool",
+          "Téere"
+        ],
+        "explain": "\"Saku\" = Bag.",
+        "explainFr": "« Saku » = Sac."
+      },
+      {
+        "id": "wo-k3a7-m15",
+        "type": "multiple-choice",
+        "question": "Do what Moodu asks: \"May ma mboq.\"",
+        "questionFr": "Fais ce que demande Moodu : « May ma mboq. »",
+        "correctAnswer": "Give the corn",
+        "options": [
+          "Give the corn",
+          "Give the pepper",
+          "Give the plantain",
+          "Give the yam"
+        ],
+        "correctAnswerFr": "Donne le maïs",
+        "optionsFr": [
+          "Donne le maïs",
+          "Donne le piment",
+          "Donne la banane plantain",
+          "Donne l'igname"
+        ],
+        "explain": "After school, at Awa's stall.",
+        "explainFr": "Après l'école, à l'étal d'Awa.",
+        "act": {
+          "scene": "food",
+          "line": "May ma mboq.",
+          "npc": "ugo"
+        }
+      },
+      {
+        "id": "wo-k3a7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom benn\" mean?",
+        "questionFr": "Que veut dire « Juróom benn » ?",
+        "correctAnswer": "Six",
+        "options": [
+          "Nine",
+          "Seven",
+          "Count",
+          "Six"
+        ],
+        "correctAnswerFr": "Six",
+        "optionsFr": [
+          "Neuf",
+          "Sept",
+          "Compte",
+          "Six"
+        ],
+        "explain": "\"Juróom benn\" = five and one: six.",
+        "explainFr": "« Juróom benn » = cinq et un : six."
+      },
+      {
+        "id": "wo-k3a7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pupil, student\" in Wolof?",
+        "questionFr": "Comment dit-on « Élève » en wolof ?",
+        "correctAnswer": "Ndongo",
+        "options": [
+          "Lekkool",
+          "Klaas",
+          "Ndongo",
+          "Tablo"
+        ],
+        "explain": "\"Ndongo\" = Pupil, student.",
+        "explainFr": "« Ndongo » = Élève."
+      },
+      {
+        "id": "wo-k3a7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Ten\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix » en wolof ?",
+        "correctAnswer": "Fukk",
+        "options": [
+          "Juróom ñaar",
+          "Fukk",
+          "Waññil",
+          "Juróom ñett"
+        ],
+        "explain": "\"Fukk\" = Ten.",
+        "explainFr": "« Fukk » = Dix."
+      },
+      {
+        "id": "wo-k3a7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Ndongo bu baax nga!\" What are you?",
+        "questionFr": "L'enseignant : « Ndongo bu baax nga ! » Que es-tu ?",
+        "correctAnswer": "A good student",
+        "options": [
+          "A good student",
+          "A late student",
+          "A teacher",
+          "A trader"
+        ],
+        "correctAnswerFr": "Un bon élève",
+        "optionsFr": [
+          "Un bon élève",
+          "Un élève en retard",
+          "Un enseignant",
+          "Un commerçant"
+        ],
+        "explain": "\"Ndongo bu baax\" = a good student: your title for this stage!",
+        "explainFr": "« Ndongo bu baax » = un bon élève : ton titre !",
+        "talk": {
+          "who": "elder",
+          "line": "Ndongo bu baax nga!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-1",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Jàng, bind: read and write",
+    "titleFr": "Jàng, bind : lire et écrire",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b1-q1",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Jàngal téere bi.\" What must you do?",
+        "questionFr": "L'enseignant dit « Jàngal téere bi. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ],
+        "explain": "\"Jàngal\" here = read it (jàng + -al). The same word also means teach: listen to who says it.",
+        "explainFr": "« Jàngal » ici = lis-le (jàng + -al). Le même mot veut aussi dire enseigner : écoute qui le dit."
+      },
+      {
+        "id": "wo-k3b1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Jàng\" mean?",
+        "questionFr": "Que veut dire « Jàng » ?",
+        "correctAnswer": "To read, to learn",
+        "options": [
+          "To write",
+          "Letter (of the alphabet)",
+          "To read, to learn",
+          "Study, lesson"
+        ],
+        "correctAnswerFr": "Lire, apprendre",
+        "optionsFr": [
+          "Écrire",
+          "Lettre (de l'alphabet)",
+          "Lire, apprendre",
+          "Étude, leçon"
+        ],
+        "explain": "\"Jàng\" = read, and also learn, study.",
+        "explainFr": "« Jàng » = lire, et aussi apprendre, étudier."
+      },
+      {
+        "id": "wo-k3b1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Bind\" mean?",
+        "questionFr": "Que veut dire « Bind » ?",
+        "correctAnswer": "To write",
+        "options": [
+          "Pencil",
+          "To teach",
+          "To write",
+          "To read, to learn"
+        ],
+        "correctAnswerFr": "Écrire",
+        "optionsFr": [
+          "Crayon",
+          "Enseigner",
+          "Écrire",
+          "Lire, apprendre"
+        ],
+        "explain": "\"Bind\" = To write.",
+        "explainFr": "« Bind » = Écrire."
+      },
+      {
+        "id": "wo-k3b1-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Ubbil sa téere, jàngal.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Ubbil sa téere, jàngal. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Open your book and read.",
+        "explainFr": "Ouvre ton livre et lis.",
+        "act": {
+          "scene": "school",
+          "line": "Ubbil sa téere, jàngal."
+        }
+      },
+      {
+        "id": "wo-k3b1-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Jàngal\" mean?",
+        "questionFr": "Que veut dire « Jàngal » ?",
+        "correctAnswer": "To teach",
+        "options": [
+          "Letter (of the alphabet)",
+          "Pencil",
+          "To write",
+          "To teach"
+        ],
+        "correctAnswerFr": "Enseigner",
+        "optionsFr": [
+          "Lettre (de l'alphabet)",
+          "Crayon",
+          "Écrire",
+          "Enseigner"
+        ],
+        "explain": "\"Jàngal\" = To teach.",
+        "explainFr": "« Jàngal » = Enseigner."
+      },
+      {
+        "id": "wo-k3b1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Araf\" mean?",
+        "questionFr": "Que veut dire « Araf » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "To read, to learn",
+          "Letter (of the alphabet)",
+          "To teach",
+          "To write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)",
+          "Enseigner",
+          "Écrire"
+        ],
+        "explain": "\"Araf\" = Letter (of the alphabet).",
+        "explainFr": "« Araf » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "wo-k3b1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Kereyo\" mean?",
+        "questionFr": "Que veut dire « Kereyo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To write",
+          "Pencil",
+          "To read, to learn",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b1-q8",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bindal sa tur.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bindal sa tur. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bindal sa tur\" = write your name.",
+        "explainFr": "« Bindal sa tur » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Bindal sa tur.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "wo-k3b1-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Njàng\" mean?",
+        "questionFr": "Que veut dire « Njàng » ?",
+        "correctAnswer": "Study, lesson",
+        "options": [
+          "To read, to learn",
+          "To teach",
+          "To write",
+          "Study, lesson"
+        ],
+        "correctAnswerFr": "Étude, leçon",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Enseigner",
+          "Écrire",
+          "Étude, leçon"
+        ],
+        "explain": "\"Njàng\" = Study, lesson.",
+        "explainFr": "« Njàng » = Étude, leçon."
+      },
+      {
+        "id": "wo-k3b1-q10",
+        "type": "type-answer",
+        "question": "Type \"To read, to learn\" in Wolof",
+        "questionFr": "Écris « Lire, apprendre » en wolof",
+        "correctAnswer": "Jàng",
+        "explain": "\"Jàng\" = read, and also learn, study.",
+        "explainFr": "« Jàng » = lire, et aussi apprendre, étudier."
+      },
+      {
+        "id": "wo-k3b1-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"To teach\" in Wolof?",
+        "questionFr": "Comment dit-on « Enseigner » en wolof ?",
+        "correctAnswer": "Jàngal",
+        "options": [
+          "Araf",
+          "Jàng",
+          "Njàng",
+          "Jàngal"
+        ],
+        "explain": "\"Jàngal\" = To teach.",
+        "explainFr": "« Jàngal » = Enseigner."
+      },
+      {
+        "id": "wo-k3b1-q12",
+        "type": "multiple-choice",
+        "question": "Awa: \"Maa ngi jàng wolof.\" What is she doing?",
+        "questionFr": "Awa : « Maa ngi jàng wolof. » Que fait-elle ?",
+        "correctAnswer": "Learning Wolof",
+        "options": [
+          "Learning Wolof",
+          "Cooking",
+          "Selling maize",
+          "Sleeping"
+        ],
+        "correctAnswerFr": "Elle apprend le wolof",
+        "optionsFr": [
+          "Elle apprend le wolof",
+          "Elle cuisine",
+          "Elle vend du maïs",
+          "Elle dort"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Maa ngi jàng wolof!",
+          "wave": true
+        }
+      },
+      {
+        "id": "wo-k3b1-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read, to learn\" in Wolof?",
+        "questionFr": "Comment dit-on « Lire, apprendre » en wolof ?",
+        "correctAnswer": "Jàng",
+        "options": [
+          "Jàngal",
+          "Jàng",
+          "Bind",
+          "Araf"
+        ],
+        "explain": "\"Jàng\" = read, and also learn, study.",
+        "explainFr": "« Jàng » = lire, et aussi apprendre, étudier."
+      },
+      {
+        "id": "wo-k3b1-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"To write\" in Wolof?",
+        "questionFr": "Comment dit-on « Écrire » en wolof ?",
+        "correctAnswer": "Bind",
+        "options": [
+          "Jàng",
+          "Njàng",
+          "Kereyo",
+          "Bind"
+        ],
+        "explain": "\"Bind\" = To write.",
+        "explainFr": "« Bind » = Écrire."
+      },
+      {
+        "id": "wo-k3b1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Wolof?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en wolof ?",
+        "correctAnswer": "Araf",
+        "options": [
+          "Njàng",
+          "Bind",
+          "Araf",
+          "Jàng"
+        ],
+        "explain": "\"Araf\" = Letter (of the alphabet).",
+        "explainFr": "« Araf » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "wo-k3b1-q16",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Kereyo",
+          "Bal",
+          "Banaana",
+          "Matt"
+        ]
+      },
+      {
+        "id": "wo-k3b1-q17",
+        "type": "type-answer",
+        "question": "Type \"To teach\" in Wolof",
+        "questionFr": "Écris « Enseigner » en wolof",
+        "correctAnswer": "Jàngal",
+        "explain": "\"Jàngal\" = To teach.",
+        "explainFr": "« Jàngal » = Enseigner."
+      },
+      {
+        "id": "wo-k3b1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Wolof?",
+        "questionFr": "Comment dit-on « Crayon » en wolof ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Jàngal",
+          "Bind",
+          "Kereyo",
+          "Jàng"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b1-q19",
+        "type": "type-answer",
+        "question": "Type \"To write\" in Wolof",
+        "questionFr": "Écris « Écrire » en wolof",
+        "correctAnswer": "Bind",
+        "explain": "\"Bind\" = To write.",
+        "explainFr": "« Bind » = Écrire."
+      },
+      {
+        "id": "wo-k3b1-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Study, lesson\" in Wolof?",
+        "questionFr": "Comment dit-on « Étude, leçon » en wolof ?",
+        "correctAnswer": "Njàng",
+        "options": [
+          "Jàngal",
+          "Njàng",
+          "Kereyo",
+          "Araf"
+        ],
+        "explain": "\"Njàng\" = Study, lesson.",
+        "explainFr": "« Njàng » = Étude, leçon."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-2",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Dégluleen! Noppileen! Class commands",
+    "titleFr": "Dégluleen ! Noppileen ! Les ordres de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b2-q1",
+        "type": "multiple-choice",
+        "question": "The class is noisy. The teacher says \"Noppileen!\" What does he want?",
+        "questionFr": "La classe est bruyante. L'enseignant dit « Noppileen ! » Que veut-il ?",
+        "correctAnswer": "Silence",
+        "options": [
+          "Silence",
+          "Food",
+          "Music",
+          "A story"
+        ],
+        "correctAnswerFr": "Le silence",
+        "optionsFr": [
+          "Le silence",
+          "À manger",
+          "De la musique",
+          "Une histoire"
+        ]
+      },
+      {
+        "id": "wo-k3b2-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dégluleen\" mean?",
+        "questionFr": "Que veut dire « Dégluleen » ?",
+        "correctAnswer": "Listen (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Well done (to one)",
+          "Be quiet (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Écoutez",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Bravo (à un seul)",
+          "Taisez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"-leen\" at the end = all of you: déglul = listen, dégluleen = listen, everyone.",
+        "explainFr": "« -leen » à la fin = vous tous : déglul = écoute, dégluleen = écoutez."
+      },
+      {
+        "id": "wo-k3b2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Noppileen\" mean?",
+        "questionFr": "Que veut dire « Noppileen » ?",
+        "correctAnswer": "Be quiet (all of you)",
+        "options": [
+          "Sit down (all of you)",
+          "Listen (all of you)",
+          "Be quiet (all of you)",
+          "Stand up (all of you)"
+        ],
+        "correctAnswerFr": "Taisez-vous",
+        "optionsFr": [
+          "Asseyez-vous",
+          "Écoutez",
+          "Taisez-vous",
+          "Levez-vous"
+        ],
+        "explain": "\"Noppi\" = be silent.",
+        "explainFr": "« Noppi » = se taire."
+      },
+      {
+        "id": "wo-k3b2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Jógleen\" mean?",
+        "questionFr": "Que veut dire « Jógleen » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (to one)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (à un seul)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      },
+      {
+        "id": "wo-k3b2-q5",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Jógleen!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Jógleen! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Jógleen!"
+        }
+      },
+      {
+        "id": "wo-k3b2-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Toogleen\" mean?",
+        "questionFr": "Que veut dire « Toogleen » ?",
+        "correctAnswer": "Sit down (all of you)",
+        "options": [
+          "Be quiet (all of you)",
+          "Stand up (all of you)",
+          "Listen (all of you)",
+          "Sit down (all of you)"
+        ],
+        "correctAnswerFr": "Asseyez-vous",
+        "optionsFr": [
+          "Taisez-vous",
+          "Levez-vous",
+          "Écoutez",
+          "Asseyez-vous"
+        ],
+        "explain": "\"Toogleen\" = Sit down (all of you).",
+        "explainFr": "« Toogleen » = Asseyez-vous."
+      },
+      {
+        "id": "wo-k3b2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Def ngeen ko bu baax\" mean?",
+        "questionFr": "Que veut dire « Def ngeen ko bu baax » ?",
+        "correctAnswer": "Well done (all of you)",
+        "options": [
+          "Well done (to one)",
+          "Well done (all of you)",
+          "Stand up (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (à tous)",
+        "optionsFr": [
+          "Bravo (à un seul)",
+          "Bravo (à tous)",
+          "Levez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Def ngeen ko bu baax\" = you (all) did it well.",
+        "explainFr": "« Def ngeen ko bu baax » = vous l'avez bien fait."
+      },
+      {
+        "id": "wo-k3b2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Def nga ko bu baax\" mean?",
+        "questionFr": "Que veut dire « Def nga ko bu baax » ?",
+        "correctAnswer": "Well done (to one)",
+        "options": [
+          "Well done (all of you)",
+          "Stand up (all of you)",
+          "Be quiet (all of you)",
+          "Well done (to one)"
+        ],
+        "correctAnswerFr": "Bravo (à un seul)",
+        "optionsFr": [
+          "Bravo (à tous)",
+          "Levez-vous",
+          "Taisez-vous",
+          "Bravo (à un seul)"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done (to one).",
+        "explainFr": "« Def nga ko bu baax » = Bravo (à un seul)."
+      },
+      {
+        "id": "wo-k3b2-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Toogleen.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Toogleen. »",
+        "correctAnswer": "Sit down",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Assieds-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Efface le tableau"
+        ],
+        "explain": "Sit down, everyone.",
+        "explainFr": "Asseyez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Toogleen.",
+          "start": {
+            "seated": false
+          }
+        }
+      },
+      {
+        "id": "wo-k3b2-q10",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Wolof",
+        "questionFr": "Écris « Levez-vous » en wolof",
+        "correctAnswer": "Jógleen",
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      },
+      {
+        "id": "wo-k3b2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Écoutez » en wolof ?",
+        "correctAnswer": "Dégluleen",
+        "options": [
+          "Def ngeen ko bu baax",
+          "Def nga ko bu baax",
+          "Dégluleen",
+          "Jógleen"
+        ],
+        "explain": "\"-leen\" at the end = all of you: déglul = listen, dégluleen = listen, everyone.",
+        "explainFr": "« -leen » à la fin = vous tous : déglul = écoute, dégluleen = écoutez."
+      },
+      {
+        "id": "wo-k3b2-q12",
+        "type": "type-answer",
+        "question": "Type \"Listen (all of you)\" in Wolof",
+        "questionFr": "Écris « Écoutez » en wolof",
+        "correctAnswer": "Dégluleen",
+        "explain": "\"-leen\" at the end = all of you: déglul = listen, dégluleen = listen, everyone.",
+        "explainFr": "« -leen » à la fin = vous tous : déglul = écoute, dégluleen = écoutez."
+      },
+      {
+        "id": "wo-k3b2-q13",
+        "type": "multiple-choice",
+        "question": "You answer well. The teacher says \"Def nga ko bu baax!\" What do you answer?",
+        "questionFr": "Tu réponds bien. L'enseignant dit « Def nga ko bu baax ! » Que réponds-tu ?",
+        "correctAnswer": "Jërëjëf, jàngalekat",
+        "options": [
+          "Jërëjëf, jàngalekat",
+          "Def nga ko bu baax",
+          "Déedéet",
+          "Baal ma"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Def nga ko bu baax!",
+          "wave": true,
+          "reply": "Jërëjëf, jàngalekat!"
+        }
+      },
+      {
+        "id": "wo-k3b2-q14",
+        "type": "type-answer",
+        "question": "Type \"Be quiet (all of you)\" in Wolof",
+        "questionFr": "Écris « Taisez-vous » en wolof",
+        "correctAnswer": "Noppileen",
+        "explain": "\"Noppi\" = be silent.",
+        "explainFr": "« Noppi » = se taire."
+      },
+      {
+        "id": "wo-k3b2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (to one)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo (à un seul) » en wolof ?",
+        "correctAnswer": "Def nga ko bu baax",
+        "options": [
+          "Dégluleen",
+          "Def ngeen ko bu baax",
+          "Toogleen",
+          "Def nga ko bu baax"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done (to one).",
+        "explainFr": "« Def nga ko bu baax » = Bravo (à un seul)."
+      },
+      {
+        "id": "wo-k3b2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Taisez-vous » en wolof ?",
+        "correctAnswer": "Noppileen",
+        "options": [
+          "Def nga ko bu baax",
+          "Def ngeen ko bu baax",
+          "Noppileen",
+          "Toogleen"
+        ],
+        "explain": "\"Noppi\" = be silent.",
+        "explainFr": "« Noppi » = se taire."
+      },
+      {
+        "id": "wo-k3b2-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Dégluleen! Joxoñal tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Dégluleen! Joxoñal tablo bi. »",
+        "correctAnswer": "Point at the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Wipe the board"
+        ],
+        "correctAnswerFr": "Montre le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Efface le tableau"
+        ],
+        "explain": "Listen, and point at the board.",
+        "explainFr": "Écoutez, et montre le tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Dégluleen! Joxoñal tablo bi."
+        }
+      },
+      {
+        "id": "wo-k3b2-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo (à tous) » en wolof ?",
+        "correctAnswer": "Def ngeen ko bu baax",
+        "options": [
+          "Def nga ko bu baax",
+          "Noppileen",
+          "Jógleen",
+          "Def ngeen ko bu baax"
+        ],
+        "explain": "\"Def ngeen ko bu baax\" = you (all) did it well.",
+        "explainFr": "« Def ngeen ko bu baax » = vous l'avez bien fait."
+      },
+      {
+        "id": "wo-k3b2-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en wolof ?",
+        "correctAnswer": "Toogleen",
+        "options": [
+          "Toogleen",
+          "Def nga ko bu baax",
+          "Dégluleen",
+          "Noppileen"
+        ],
+        "explain": "\"Toogleen\" = Sit down (all of you).",
+        "explainFr": "« Toogleen » = Asseyez-vous."
+      },
+      {
+        "id": "wo-k3b2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Stand up (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Levez-vous » en wolof ?",
+        "correctAnswer": "Jógleen",
+        "options": [
+          "Dégluleen",
+          "Def nga ko bu baax",
+          "Toogleen",
+          "Jógleen"
+        ],
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-3",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Xamuma: when you do not know",
+    "titleFr": "Xamuma : quand tu ne sais pas",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b3-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Xamuma\" mean?",
+        "questionFr": "Que veut dire « Xamuma » ?",
+        "correctAnswer": "I don't know",
+        "options": [
+          "I have a question",
+          "I don't know",
+          "I don't understand",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Je ne sais pas",
+        "optionsFr": [
+          "J'ai une question",
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "Doucement"
+        ],
+        "explain": "\"Xam naa\" = I know; \"xamuma\" = I do not know (-uma at the end = I ... not).",
+        "explainFr": "« Xam naa » = je sais ; « xamuma » = je ne sais pas (-uma à la fin = je ne ... pas)."
+      },
+      {
+        "id": "wo-k3b3-q2",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Xamuma",
+        "options": [
+          "Xamuma",
+          "Xam naa",
+          "Def nga ko bu baax",
+          "Jërëjëf"
+        ]
+      },
+      {
+        "id": "wo-k3b3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Xam naa\" mean?",
+        "questionFr": "Que veut dire « Xam naa » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Slowly",
+          "I don't know",
+          "Say it again",
+          "I know"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Doucement",
+          "Je ne sais pas",
+          "Répète-le",
+          "Je sais"
+        ],
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Dégguma\" mean?",
+        "questionFr": "Que veut dire « Dégguma » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "I have a question",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Répète-le"
+        ],
+        "explain": "\"Dégg\" = hear, understand; \"dégguma\" = I do not understand.",
+        "explainFr": "« Dégg » = entendre, comprendre ; « dégguma » = je ne comprends pas."
+      },
+      {
+        "id": "wo-k3b3-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa laaj\" mean?",
+        "questionFr": "Que veut dire « Am naa laaj » ?",
+        "correctAnswer": "I have a question",
+        "options": [
+          "Say it again",
+          "I don't understand",
+          "I have a question",
+          "I know"
+        ],
+        "correctAnswerFr": "J'ai une question",
+        "optionsFr": [
+          "Répète-le",
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Je sais"
+        ],
+        "explain": "\"Laaj\" = ask, and a question.",
+        "explainFr": "« Laaj » = demander, et une question."
+      },
+      {
+        "id": "wo-k3b3-q6",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Jàngalekat, am naa laaj",
+        "options": [
+          "Jàngalekat, am naa laaj",
+          "Jàngalekat, ba beneen yoon",
+          "Jàngalekat, fanaanal jàmm",
+          "Jàngalekat, jëlal"
+        ]
+      },
+      {
+        "id": "wo-k3b3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Waxaat ko\" mean?",
+        "questionFr": "Que veut dire « Waxaat ko » ?",
+        "correctAnswer": "Say it again",
+        "options": [
+          "Say it again",
+          "I don't understand",
+          "I have a question",
+          "I don't know"
+        ],
+        "correctAnswerFr": "Répète-le",
+        "optionsFr": [
+          "Répète-le",
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Je ne sais pas"
+        ],
+        "explain": "\"Wax\" = say, \"-aat\" = again.",
+        "explainFr": "« Wax » = dire, « -aat » = encore."
+      },
+      {
+        "id": "wo-k3b3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk\" mean?",
+        "questionFr": "Que veut dire « Ndànk » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I know",
+          "I have a question",
+          "Say it again",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Répète-le",
+          "Doucement"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k3b3-q9",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't understand\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne comprends pas » en wolof ?",
+        "correctAnswer": "Dégguma",
+        "options": [
+          "Am naa laaj",
+          "Ndànk",
+          "Xam naa",
+          "Dégguma"
+        ],
+        "explain": "\"Dégg\" = hear, understand; \"dégguma\" = I do not understand.",
+        "explainFr": "« Dégg » = entendre, comprendre ; « dégguma » = je ne comprends pas."
+      },
+      {
+        "id": "wo-k3b3-q10",
+        "type": "multiple-choice",
+        "question": "The teacher speaks too fast. What do you say?",
+        "questionFr": "L'enseignant parle trop vite. Que dis-tu ?",
+        "correctAnswer": "Su la neexee, waxaat ko ndànk",
+        "options": [
+          "Su la neexee, waxaat ko ndànk",
+          "Xamuma",
+          "Def nga ko bu baax",
+          "Noppileen"
+        ]
+      },
+      {
+        "id": "wo-k3b3-q11",
+        "type": "type-answer",
+        "question": "Type \"I don't understand\" in Wolof",
+        "questionFr": "Écris « Je ne comprends pas » en wolof",
+        "correctAnswer": "Dégguma",
+        "explain": "\"Dégg\" = hear, understand; \"dégguma\" = I do not understand.",
+        "explainFr": "« Dégg » = entendre, comprendre ; « dégguma » = je ne comprends pas."
+      },
+      {
+        "id": "wo-k3b3-q12",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Wolof",
+        "questionFr": "Écris « Je sais » en wolof",
+        "correctAnswer": "Xam naa",
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b3-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Wolof?",
+        "questionFr": "Comment dit-on « Je sais » en wolof ?",
+        "correctAnswer": "Xam naa",
+        "options": [
+          "Am naa laaj",
+          "Xam naa",
+          "Waxaat ko",
+          "Dégguma"
+        ],
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b3-q14",
+        "type": "type-answer",
+        "question": "Tell the teacher you do not understand.",
+        "questionFr": "Dis à l'enseignant que tu ne comprends pas.",
+        "correctAnswer": "Dégguma"
+      },
+      {
+        "id": "wo-k3b3-q15",
+        "type": "type-answer",
+        "question": "Type \"I don't know\" in Wolof",
+        "questionFr": "Écris « Je ne sais pas » en wolof",
+        "correctAnswer": "Xamuma",
+        "explain": "\"Xam naa\" = I know; \"xamuma\" = I do not know (-uma at the end = I ... not).",
+        "explainFr": "« Xam naa » = je sais ; « xamuma » = je ne sais pas (-uma à la fin = je ne ... pas)."
+      },
+      {
+        "id": "wo-k3b3-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai une question » en wolof ?",
+        "correctAnswer": "Am naa laaj",
+        "options": [
+          "Am naa laaj",
+          "Xam naa",
+          "Ndànk",
+          "Waxaat ko"
+        ],
+        "explain": "\"Laaj\" = ask, and a question.",
+        "explainFr": "« Laaj » = demander, et une question."
+      },
+      {
+        "id": "wo-k3b3-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Say it again\" in Wolof?",
+        "questionFr": "Comment dit-on « Répète-le » en wolof ?",
+        "correctAnswer": "Waxaat ko",
+        "options": [
+          "Waxaat ko",
+          "Xamuma",
+          "Am naa laaj",
+          "Xam naa"
+        ],
+        "explain": "\"Wax\" = say, \"-aat\" = again.",
+        "explainFr": "« Wax » = dire, « -aat » = encore."
+      },
+      {
+        "id": "wo-k3b3-q18",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Xam naa",
+        "options": [
+          "Xam naa",
+          "Xamuma",
+          "Dégguma",
+          "Waxaat ko"
+        ]
+      },
+      {
+        "id": "wo-k3b3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en wolof ?",
+        "correctAnswer": "Xamuma",
+        "options": [
+          "Waxaat ko",
+          "Am naa laaj",
+          "Xamuma",
+          "Dégguma"
+        ],
+        "explain": "\"Xam naa\" = I know; \"xamuma\" = I do not know (-uma at the end = I ... not).",
+        "explainFr": "« Xam naa » = je sais ; « xamuma » = je ne sais pas (-uma à la fin = je ne ... pas)."
+      },
+      {
+        "id": "wo-k3b3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk",
+        "options": [
+          "Waxaat ko",
+          "Xam naa",
+          "Am naa laaj",
+          "Ndànk"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-4",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Am nga kereyo? School things",
+    "titleFr": "Am nga kereyo ? Les affaires d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b4-q1",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Am nga kereyo?\" What does he ask?",
+        "questionFr": "Moodu : « Am nga kereyo ? » Que demande-t-il ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "Is this your book?",
+          "Where is the school?",
+          "Are you hungry?"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "C'est ton livre ?",
+          "Où est l'école ?",
+          "As-tu faim ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Am nga kereyo?",
+          "reply": "Waaw, am naa ko!"
+        }
+      },
+      {
+        "id": "wo-k3b4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Am nga kereyo?\" mean?",
+        "questionFr": "Que veut dire « Am nga kereyo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "I don't have (any)",
+          "I have it",
+          "Lend me"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Je n'en ai pas",
+          "Je l'ai",
+          "Prête-moi"
+        ],
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa ko\" mean?",
+        "questionFr": "Que veut dire « Am naa ko » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "I have it",
+          "Do you have a pencil?",
+          "I don't have (any)",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "Je l'ai",
+          "As-tu un crayon ?",
+          "Je n'en ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Am naa ko\" = I have it.",
+        "explainFr": "« Am naa ko » = Je l'ai."
+      },
+      {
+        "id": "wo-k3b4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Amuma\" mean?",
+        "questionFr": "Que veut dire « Amuma » ?",
+        "correctAnswer": "I don't have (any)",
+        "options": [
+          "I have it",
+          "I don't have (any)",
+          "Break time",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je n'en ai pas",
+        "optionsFr": [
+          "Je l'ai",
+          "Je n'en ai pas",
+          "La récréation",
+          "Prête-moi"
+        ],
+        "explain": "\"Amuma\" = I don't have (any).",
+        "explainFr": "« Amuma » = Je n'en ai pas."
+      },
+      {
+        "id": "wo-k3b4-q5",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Déedéet, amuma",
+        "options": [
+          "Déedéet, amuma",
+          "Waaw, am naa ko",
+          "Xam naa",
+          "Def nga ko bu baax"
+        ]
+      },
+      {
+        "id": "wo-k3b4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Abal ma\" mean?",
+        "questionFr": "Que veut dire « Abal ma » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "Lend me",
+          "I don't have (any)",
+          "Break time",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "Prête-moi",
+          "Je n'en ai pas",
+          "La récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"Abal ma\" = Lend me.",
+        "explainFr": "« Abal ma » = Prête-moi."
+      },
+      {
+        "id": "wo-k3b4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Taabal\" mean?",
+        "questionFr": "Que veut dire « Taabal » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Lend me",
+          "Do you have a pencil?",
+          "I have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Prête-moi",
+          "As-tu un crayon ?",
+          "Je l'ai",
+          "Table, bureau"
+        ],
+        "explain": "\"Taabal\" = Table, desk.",
+        "explainFr": "« Taabal » = Table, bureau."
+      },
+      {
+        "id": "wo-k3b4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Waxtu noflaay\" mean?",
+        "questionFr": "Que veut dire « Waxtu noflaay » ?",
+        "correctAnswer": "Break time",
+        "options": [
+          "I have it",
+          "Lend me",
+          "Break time",
+          "Do you have a pencil?"
+        ],
+        "correctAnswerFr": "La récréation",
+        "optionsFr": [
+          "Je l'ai",
+          "Prête-moi",
+          "La récréation",
+          "As-tu un crayon ?"
+        ],
+        "explain": "\"Waxtu\" = time, hour; \"noflaay\" = resting.",
+        "explainFr": "« Waxtu » = moment, heure ; « noflaay » = repos."
+      },
+      {
+        "id": "wo-k3b4-q9",
+        "type": "multiple-choice",
+        "question": "Awa: \"Abal ma sa kereyo.\" What does she want?",
+        "questionFr": "Awa : « Abal ma sa kereyo. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "wo-k3b4-q10",
+        "type": "type-answer",
+        "question": "Type \"I don't have (any)\" in Wolof",
+        "questionFr": "Écris « Je n'en ai pas » en wolof",
+        "correctAnswer": "Amuma",
+        "explain": "\"Amuma\" = I don't have (any).",
+        "explainFr": "« Amuma » = Je n'en ai pas."
+      },
+      {
+        "id": "wo-k3b4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Lend me\" in Wolof?",
+        "questionFr": "Comment dit-on « Prête-moi » en wolof ?",
+        "correctAnswer": "Abal ma",
+        "options": [
+          "Waxtu noflaay",
+          "Amuma",
+          "Abal ma",
+          "Taabal"
+        ],
+        "explain": "\"Abal ma\" = Lend me.",
+        "explainFr": "« Abal ma » = Prête-moi."
+      },
+      {
+        "id": "wo-k3b4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Table, desk\" in Wolof?",
+        "questionFr": "Comment dit-on « Table, bureau » en wolof ?",
+        "correctAnswer": "Taabal",
+        "options": [
+          "Abal ma",
+          "Taabal",
+          "Am nga kereyo?",
+          "Waxtu noflaay"
+        ],
+        "explain": "\"Taabal\" = Table, desk.",
+        "explainFr": "« Taabal » = Table, bureau."
+      },
+      {
+        "id": "wo-k3b4-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Waxtu noflaay! Jëlal sa saku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Waxtu noflaay! Jëlal sa saku. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time has come: take your bag.",
+        "explainFr": "C'est la récréation : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Waxtu noflaay! Jëlal sa saku."
+        }
+      },
+      {
+        "id": "wo-k3b4-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Break time\" in Wolof?",
+        "questionFr": "Comment dit-on « La récréation » en wolof ?",
+        "correctAnswer": "Waxtu noflaay",
+        "options": [
+          "Amuma",
+          "Waxtu noflaay",
+          "Am nga kereyo?",
+          "Am naa ko"
+        ],
+        "explain": "\"Waxtu\" = time, hour; \"noflaay\" = resting.",
+        "explainFr": "« Waxtu » = moment, heure ; « noflaay » = repos."
+      },
+      {
+        "id": "wo-k3b4-q15",
+        "type": "type-answer",
+        "question": "Type \"I have it\" in Wolof",
+        "questionFr": "Écris « Je l'ai » en wolof",
+        "correctAnswer": "Am naa ko",
+        "explain": "\"Am naa ko\" = I have it.",
+        "explainFr": "« Am naa ko » = Je l'ai."
+      },
+      {
+        "id": "wo-k3b4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't have (any)\" in Wolof?",
+        "questionFr": "Comment dit-on « Je n'en ai pas » en wolof ?",
+        "correctAnswer": "Amuma",
+        "options": [
+          "Am nga kereyo?",
+          "Abal ma",
+          "Waxtu noflaay",
+          "Amuma"
+        ],
+        "explain": "\"Amuma\" = I don't have (any).",
+        "explainFr": "« Amuma » = Je n'en ai pas."
+      },
+      {
+        "id": "wo-k3b4-q17",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Su la neexee, fompal tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Su la neexee, fompal tablo bi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Su la neexee, fompal tablo bi."
+        }
+      },
+      {
+        "id": "wo-k3b4-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Wolof?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en wolof ?",
+        "correctAnswer": "Am nga kereyo?",
+        "options": [
+          "Taabal",
+          "Am nga kereyo?",
+          "Am naa ko",
+          "Waxtu noflaay"
+        ],
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b4-q19",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Wolof",
+        "questionFr": "Écris « As-tu un crayon ? » en wolof",
+        "correctAnswer": "Am nga kereyo",
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Wolof?",
+        "questionFr": "Comment dit-on « Je l'ai » en wolof ?",
+        "correctAnswer": "Am naa ko",
+        "options": [
+          "Am naa ko",
+          "Abal ma",
+          "Amuma",
+          "Taabal"
+        ],
+        "explain": "\"Am naa ko\" = I have it.",
+        "explainFr": "« Am naa ko » = Je l'ai."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-5",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the classroom chest",
+    "titleFr": "Révision : le coffre de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b5-q1",
+        "type": "multiple-choice",
+        "question": "You put up your hand to ask something. What do you say?",
+        "questionFr": "Tu lèves la main pour demander quelque chose. Que dis-tu ?",
+        "correctAnswer": "Jàngalekat, am naa laaj",
+        "options": [
+          "Jàngalekat, am naa laaj",
+          "Jàngalekat, ba beneen yoon",
+          "Jàngalekat, fanaanal jàmm",
+          "Jàngalekat, jëlal"
+        ]
+      },
+      {
+        "id": "wo-k3b5-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Dégguma\" mean?",
+        "questionFr": "Que veut dire « Dégguma » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "I have a question",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Répète-le"
+        ],
+        "explain": "\"Dégg\" = hear, understand; \"dégguma\" = I do not understand.",
+        "explainFr": "« Dégg » = entendre, comprendre ; « dégguma » = je ne comprends pas."
+      },
+      {
+        "id": "wo-k3b5-q3",
+        "type": "type-answer",
+        "question": "Type \"Stand up (all of you)\" in Wolof",
+        "questionFr": "Écris « Levez-vous » en wolof",
+        "correctAnswer": "Jógleen",
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      },
+      {
+        "id": "wo-k3b5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"To teach\" in Wolof?",
+        "questionFr": "Comment dit-on « Enseigner » en wolof ?",
+        "correctAnswer": "Jàngal",
+        "options": [
+          "Araf",
+          "Jàng",
+          "Njàng",
+          "Jàngal"
+        ],
+        "explain": "\"Jàngal\" = To teach.",
+        "explainFr": "« Jàngal » = Enseigner."
+      },
+      {
+        "id": "wo-k3b5-q5",
+        "type": "multiple-choice",
+        "question": "Awa: \"Abal ma sa kereyo.\" What does she want?",
+        "questionFr": "Awa : « Abal ma sa kereyo. » Que veut-elle ?",
+        "correctAnswer": "To borrow your pencil",
+        "options": [
+          "To borrow your pencil",
+          "To buy your book",
+          "To sit at your desk",
+          "To go home"
+        ],
+        "correctAnswerFr": "Emprunter ton crayon",
+        "optionsFr": [
+          "Emprunter ton crayon",
+          "Acheter ton livre",
+          "S'asseoir à ton bureau",
+          "Rentrer"
+        ]
+      },
+      {
+        "id": "wo-k3b5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Be quiet (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Taisez-vous » en wolof ?",
+        "correctAnswer": "Noppileen",
+        "options": [
+          "Def nga ko bu baax",
+          "Def ngeen ko bu baax",
+          "Noppileen",
+          "Toogleen"
+        ],
+        "explain": "\"Noppi\" = be silent.",
+        "explainFr": "« Noppi » = se taire."
+      },
+      {
+        "id": "wo-k3b5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Do you have a pencil?\" in Wolof?",
+        "questionFr": "Comment dit-on « As-tu un crayon ? » en wolof ?",
+        "correctAnswer": "Am nga kereyo?",
+        "options": [
+          "Taabal",
+          "Am nga kereyo?",
+          "Am naa ko",
+          "Waxtu noflaay"
+        ],
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b5-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Wolof?",
+        "questionFr": "Comment dit-on « Crayon » en wolof ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Jàngal",
+          "Bind",
+          "Kereyo",
+          "Jàng"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b5-q9",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Jógleen!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Jógleen! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Stand up, everyone.",
+        "explainFr": "Levez-vous, tout le monde.",
+        "act": {
+          "scene": "school",
+          "line": "Jógleen!"
+        }
+      },
+      {
+        "id": "wo-k3b5-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Su la neexee, fompal tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Su la neexee, fompal tablo bi. »",
+        "correctAnswer": "Wipe the board",
+        "options": [
+          "Sit down",
+          "Take your bag",
+          "Wipe the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Efface le tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Prends ton sac",
+          "Efface le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Wipe the board, please.",
+        "explainFr": "Efface le tableau, s'il te plaît.",
+        "act": {
+          "scene": "school",
+          "line": "Su la neexee, fompal tablo bi."
+        }
+      },
+      {
+        "id": "wo-k3b5-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk",
+        "options": [
+          "Waxaat ko",
+          "Xam naa",
+          "Am naa laaj",
+          "Ndànk"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k3b5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"I know\" in Wolof?",
+        "questionFr": "Comment dit-on « Je sais » en wolof ?",
+        "correctAnswer": "Xam naa",
+        "options": [
+          "Am naa laaj",
+          "Xam naa",
+          "Waxaat ko",
+          "Dégguma"
+        ],
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b5-q13",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bindal sa tur.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bindal sa tur. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "\"Bindal sa tur\" = write your name.",
+        "explainFr": "« Bindal sa tur » = écris ton nom.",
+        "act": {
+          "scene": "school",
+          "line": "Bindal sa tur.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "wo-k3b5-q14",
+        "type": "multiple-choice",
+        "question": "Now you know the answer. What do you say?",
+        "questionFr": "Maintenant tu connais la réponse. Que dis-tu ?",
+        "correctAnswer": "Xam naa",
+        "options": [
+          "Xam naa",
+          "Xamuma",
+          "Dégguma",
+          "Waxaat ko"
+        ]
+      },
+      {
+        "id": "wo-k3b5-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Écoutez » en wolof ?",
+        "correctAnswer": "Dégluleen",
+        "options": [
+          "Def ngeen ko bu baax",
+          "Def nga ko bu baax",
+          "Dégluleen",
+          "Jógleen"
+        ],
+        "explain": "\"-leen\" at the end = all of you: déglul = listen, dégluleen = listen, everyone.",
+        "explainFr": "« -leen » à la fin = vous tous : déglul = écoute, dégluleen = écoutez."
+      },
+      {
+        "id": "wo-k3b5-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Letter (of the alphabet)\" in Wolof?",
+        "questionFr": "Comment dit-on « Lettre (de l'alphabet) » en wolof ?",
+        "correctAnswer": "Araf",
+        "options": [
+          "Njàng",
+          "Bind",
+          "Araf",
+          "Jàng"
+        ],
+        "explain": "\"Araf\" = Letter (of the alphabet).",
+        "explainFr": "« Araf » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "wo-k3b5-q17",
+        "type": "type-answer",
+        "question": "Type \"Do you have a pencil?\" in Wolof",
+        "questionFr": "Écris « As-tu un crayon ? » en wolof",
+        "correctAnswer": "Am nga kereyo",
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Study, lesson\" in Wolof?",
+        "questionFr": "Comment dit-on « Étude, leçon » en wolof ?",
+        "correctAnswer": "Njàng",
+        "options": [
+          "Jàngal",
+          "Njàng",
+          "Kereyo",
+          "Araf"
+        ],
+        "explain": "\"Njàng\" = Study, lesson.",
+        "explainFr": "« Njàng » = Étude, leçon."
+      },
+      {
+        "id": "wo-k3b5-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Taabal\" mean?",
+        "questionFr": "Que veut dire « Taabal » ?",
+        "correctAnswer": "Table, desk",
+        "options": [
+          "Lend me",
+          "Do you have a pencil?",
+          "I have it",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Table, bureau",
+        "optionsFr": [
+          "Prête-moi",
+          "As-tu un crayon ?",
+          "Je l'ai",
+          "Table, bureau"
+        ],
+        "explain": "\"Taabal\" = Table, desk.",
+        "explainFr": "« Taabal » = Table, bureau."
+      },
+      {
+        "id": "wo-k3b5-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Def ngeen ko bu baax\" mean?",
+        "questionFr": "Que veut dire « Def ngeen ko bu baax » ?",
+        "correctAnswer": "Well done (all of you)",
+        "options": [
+          "Well done (to one)",
+          "Well done (all of you)",
+          "Stand up (all of you)",
+          "Listen (all of you)"
+        ],
+        "correctAnswerFr": "Bravo (à tous)",
+        "optionsFr": [
+          "Bravo (à un seul)",
+          "Bravo (à tous)",
+          "Levez-vous",
+          "Écoutez"
+        ],
+        "explain": "\"Def ngeen ko bu baax\" = you (all) did it well.",
+        "explainFr": "« Def ngeen ko bu baax » = vous l'avez bien fait."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-6",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "A school day",
+    "titleFr": "Une journée d'école",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b6-q1",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Dégluleen! Jógleen!\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Dégluleen! Jógleen! »",
+        "correctAnswer": "Stand up",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Lève-toi",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Listen: stand up!",
+        "explainFr": "Écoutez : levez-vous !",
+        "act": {
+          "scene": "school",
+          "line": "Dégluleen! Jógleen!"
+        }
+      },
+      {
+        "id": "wo-k3b6-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Xam naa\" mean?",
+        "questionFr": "Que veut dire « Xam naa » ?",
+        "correctAnswer": "I know",
+        "options": [
+          "Slowly",
+          "I don't know",
+          "Say it again",
+          "I know"
+        ],
+        "correctAnswerFr": "Je sais",
+        "optionsFr": [
+          "Doucement",
+          "Je ne sais pas",
+          "Répète-le",
+          "Je sais"
+        ],
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Njàng\" mean?",
+        "questionFr": "Que veut dire « Njàng » ?",
+        "correctAnswer": "Study, lesson",
+        "options": [
+          "To read, to learn",
+          "To teach",
+          "To write",
+          "Study, lesson"
+        ],
+        "correctAnswerFr": "Étude, leçon",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Enseigner",
+          "Écrire",
+          "Étude, leçon"
+        ],
+        "explain": "\"Njàng\" = Study, lesson.",
+        "explainFr": "« Njàng » = Étude, leçon."
+      },
+      {
+        "id": "wo-k3b6-q4",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Toogleen, ubbileen seen téere.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Toogleen, ubbileen seen téere. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Toogleen, ubbileen seen téere."
+        }
+      },
+      {
+        "id": "wo-k3b6-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have a question\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai une question » en wolof ?",
+        "correctAnswer": "Am naa laaj",
+        "options": [
+          "Am naa laaj",
+          "Xam naa",
+          "Ndànk",
+          "Waxaat ko"
+        ],
+        "explain": "\"Laaj\" = ask, and a question.",
+        "explainFr": "« Laaj » = demander, et une question."
+      },
+      {
+        "id": "wo-k3b6-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Kereyo\" mean?",
+        "questionFr": "Que veut dire « Kereyo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To write",
+          "Pencil",
+          "To read, to learn",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b6-q7",
+        "type": "multiple-choice",
+        "question": "Awa has no pencil. What does she ask you?",
+        "questionFr": "Awa n'a pas de crayon. Que te demande-t-elle ?",
+        "correctAnswer": "Abal ma kereyo",
+        "options": [
+          "Abal ma kereyo",
+          "Noppileen",
+          "Def nga ko bu baax",
+          "Xamuma"
+        ]
+      },
+      {
+        "id": "wo-k3b6-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Araf\" mean?",
+        "questionFr": "Que veut dire « Araf » ?",
+        "correctAnswer": "Letter (of the alphabet)",
+        "options": [
+          "To read, to learn",
+          "Letter (of the alphabet)",
+          "To teach",
+          "To write"
+        ],
+        "correctAnswerFr": "Lettre (de l'alphabet)",
+        "optionsFr": [
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)",
+          "Enseigner",
+          "Écrire"
+        ],
+        "explain": "\"Araf\" = Letter (of the alphabet).",
+        "explainFr": "« Araf » = Lettre (de l'alphabet)."
+      },
+      {
+        "id": "wo-k3b6-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk\" mean?",
+        "questionFr": "Que veut dire « Ndànk » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I know",
+          "I have a question",
+          "Say it again",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Répète-le",
+          "Doucement"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k3b6-q10",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Bindal sa tur ci tablo bi.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Bindal sa tur ci tablo bi. »",
+        "correctAnswer": "Write your name on the board",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Wipe the board",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Écris ton nom au tableau",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Efface le tableau",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Write your name on the board.",
+        "explainFr": "Écris ton nom au tableau.",
+        "act": {
+          "scene": "school",
+          "line": "Bindal sa tur ci tablo bi.",
+          "start": {
+            "board": "clean"
+          }
+        }
+      },
+      {
+        "id": "wo-k3b6-q11",
+        "type": "multiple-choice",
+        "question": "What does \"Jógleen\" mean?",
+        "questionFr": "Que veut dire « Jógleen » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (to one)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (à un seul)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      },
+      {
+        "id": "wo-k3b6-q12",
+        "type": "multiple-choice",
+        "question": "The teacher says \"Jàngal téere bi.\" What must you do?",
+        "questionFr": "L'enseignant dit « Jàngal téere bi. » Que dois-tu faire ?",
+        "correctAnswer": "Read the book",
+        "options": [
+          "Read the book",
+          "Close the book",
+          "Write a letter",
+          "Go home"
+        ],
+        "correctAnswerFr": "Lire le livre",
+        "optionsFr": [
+          "Lire le livre",
+          "Fermer le livre",
+          "Écrire une lettre",
+          "Rentrer"
+        ],
+        "explain": "\"Jàngal\" here = read it (jàng + -al). The same word also means teach: listen to who says it.",
+        "explainFr": "« Jàngal » ici = lis-le (jàng + -al). Le même mot veut aussi dire enseigner : écoute qui le dit."
+      },
+      {
+        "id": "wo-k3b6-q13",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Def nga ko bu baax!\" You answer:",
+        "questionFr": "L'enseignant : « Def nga ko bu baax ! » Tu réponds :",
+        "correctAnswer": "Jërëjëf",
+        "options": [
+          "Jërëjëf",
+          "Def nga ko bu baax",
+          "Baal ma",
+          "Déedéet"
+        ]
+      },
+      {
+        "id": "wo-k3b6-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"I have it\" in Wolof?",
+        "questionFr": "Comment dit-on « Je l'ai » en wolof ?",
+        "correctAnswer": "Am naa ko",
+        "options": [
+          "Am naa ko",
+          "Abal ma",
+          "Amuma",
+          "Taabal"
+        ],
+        "explain": "\"Am naa ko\" = I have it.",
+        "explainFr": "« Am naa ko » = Je l'ai."
+      },
+      {
+        "id": "wo-k3b6-q15",
+        "type": "multiple-choice",
+        "question": "The teacher asks a hard question. You have no idea. What do you say?",
+        "questionFr": "L'enseignant pose une question difficile. Tu n'en sais rien. Que dis-tu ?",
+        "correctAnswer": "Xamuma",
+        "options": [
+          "Xamuma",
+          "Xam naa",
+          "Def nga ko bu baax",
+          "Jërëjëf"
+        ]
+      },
+      {
+        "id": "wo-k3b6-q16",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Waxtu noflaay! Jëlal sa saku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Waxtu noflaay! Jëlal sa saku. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Waxtu noflaay! Jëlal sa saku."
+        }
+      },
+      {
+        "id": "wo-k3b6-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Listen (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Écoutez » en wolof ?",
+        "correctAnswer": "Dégluleen",
+        "options": [
+          "Def ngeen ko bu baax",
+          "Def nga ko bu baax",
+          "Dégluleen",
+          "Jógleen"
+        ],
+        "explain": "\"-leen\" at the end = all of you: déglul = listen, dégluleen = listen, everyone.",
+        "explainFr": "« -leen » à la fin = vous tous : déglul = écoute, dégluleen = écoutez."
+      },
+      {
+        "id": "wo-k3b6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Wolof?",
+        "questionFr": "Comment dit-on « Crayon » en wolof ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Jàngal",
+          "Bind",
+          "Kereyo",
+          "Jàng"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b6-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Slowly\" in Wolof?",
+        "questionFr": "Comment dit-on « Doucement » en wolof ?",
+        "correctAnswer": "Ndànk",
+        "options": [
+          "Waxaat ko",
+          "Xam naa",
+          "Am naa laaj",
+          "Ndànk"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k3b6-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"To read, to learn\" in Wolof?",
+        "questionFr": "Comment dit-on « Lire, apprendre » en wolof ?",
+        "correctAnswer": "Jàng",
+        "options": [
+          "Jàngal",
+          "Jàng",
+          "Bind",
+          "Araf"
+        ],
+        "explain": "\"Jàng\" = read, and also learn, study.",
+        "explainFr": "« Jàng » = lire, et aussi apprendre, étudier."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3b-7",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 2,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The classroom test",
+    "titleFr": "L'épreuve de la classe",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3b7-q1",
+        "type": "multiple-choice",
+        "question": "The classroom test. The teacher asks a word you do not know. Best answer?",
+        "questionFr": "L'épreuve de la classe. L'enseignant demande un mot que tu ne connais pas. Meilleure réponse ?",
+        "correctAnswer": "Xamuma, waxaat ko",
+        "options": [
+          "Xamuma, waxaat ko",
+          "Def nga ko bu baax",
+          "Noppileen",
+          "Ba beneen yoon"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Lan mooy golo?"
+        }
+      },
+      {
+        "id": "wo-k3b7-m1",
+        "type": "type-answer",
+        "question": "Type \"I know\" in Wolof",
+        "questionFr": "Écris « Je sais » en wolof",
+        "correctAnswer": "Xam naa",
+        "explain": "\"Xam naa\" = I know.",
+        "explainFr": "« Xam naa » = Je sais."
+      },
+      {
+        "id": "wo-k3b7-m2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sit down (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Asseyez-vous » en wolof ?",
+        "correctAnswer": "Toogleen",
+        "options": [
+          "Toogleen",
+          "Def nga ko bu baax",
+          "Dégluleen",
+          "Noppileen"
+        ],
+        "explain": "\"Toogleen\" = Sit down (all of you).",
+        "explainFr": "« Toogleen » = Asseyez-vous."
+      },
+      {
+        "id": "wo-k3b7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Dégguma\" mean?",
+        "questionFr": "Que veut dire « Dégguma » ?",
+        "correctAnswer": "I don't understand",
+        "options": [
+          "I don't know",
+          "I don't understand",
+          "I have a question",
+          "Say it again"
+        ],
+        "correctAnswerFr": "Je ne comprends pas",
+        "optionsFr": [
+          "Je ne sais pas",
+          "Je ne comprends pas",
+          "J'ai une question",
+          "Répète-le"
+        ],
+        "explain": "\"Dégg\" = hear, understand; \"dégguma\" = I do not understand.",
+        "explainFr": "« Dégg » = entendre, comprendre ; « dégguma » = je ne comprends pas."
+      },
+      {
+        "id": "wo-k3b7-m4",
+        "type": "multiple-choice",
+        "question": "You have no pencil. What do you answer?",
+        "questionFr": "Tu n'as pas de crayon. Que réponds-tu ?",
+        "correctAnswer": "Déedéet, amuma",
+        "options": [
+          "Déedéet, amuma",
+          "Waaw, am naa ko",
+          "Xam naa",
+          "Def nga ko bu baax"
+        ]
+      },
+      {
+        "id": "wo-k3b7-m5",
+        "type": "multiple-choice",
+        "question": "How do you say \"Pencil\" in Wolof?",
+        "questionFr": "Comment dit-on « Crayon » en wolof ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Jàngal",
+          "Bind",
+          "Kereyo",
+          "Jàng"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b7-m6",
+        "type": "multiple-choice",
+        "question": "What does \"Abal ma\" mean?",
+        "questionFr": "Que veut dire « Abal ma » ?",
+        "correctAnswer": "Lend me",
+        "options": [
+          "Lend me",
+          "I don't have (any)",
+          "Break time",
+          "Table, desk"
+        ],
+        "correctAnswerFr": "Prête-moi",
+        "optionsFr": [
+          "Prête-moi",
+          "Je n'en ai pas",
+          "La récréation",
+          "Table, bureau"
+        ],
+        "explain": "\"Abal ma\" = Lend me.",
+        "explainFr": "« Abal ma » = Prête-moi."
+      },
+      {
+        "id": "wo-k3b7-m7",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Waxtu noflaay! Jëlal sa saku.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Waxtu noflaay! Jëlal sa saku. »",
+        "correctAnswer": "Take your bag",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Take your bag",
+          "Write your name on the board"
+        ],
+        "correctAnswerFr": "Prends ton sac",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Prends ton sac",
+          "Écris ton nom au tableau"
+        ],
+        "explain": "Break time: take your bag.",
+        "explainFr": "La récré : prends ton sac.",
+        "act": {
+          "scene": "school",
+          "line": "Waxtu noflaay! Jëlal sa saku."
+        }
+      },
+      {
+        "id": "wo-k3b7-m8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndànk\" mean?",
+        "questionFr": "Que veut dire « Ndànk » ?",
+        "correctAnswer": "Slowly",
+        "options": [
+          "I know",
+          "I have a question",
+          "Say it again",
+          "Slowly"
+        ],
+        "correctAnswerFr": "Doucement",
+        "optionsFr": [
+          "Je sais",
+          "J'ai une question",
+          "Répète-le",
+          "Doucement"
+        ],
+        "explain": "\"Ndànk\" = Slowly.",
+        "explainFr": "« Ndànk » = Doucement."
+      },
+      {
+        "id": "wo-k3b7-m9",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (to one)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo (à un seul) » en wolof ?",
+        "correctAnswer": "Def nga ko bu baax",
+        "options": [
+          "Dégluleen",
+          "Def ngeen ko bu baax",
+          "Toogleen",
+          "Def nga ko bu baax"
+        ],
+        "explain": "\"Def nga ko bu baax\" = Well done (to one).",
+        "explainFr": "« Def nga ko bu baax » = Bravo (à un seul)."
+      },
+      {
+        "id": "wo-k3b7-m10",
+        "type": "multiple-choice",
+        "question": "What does \"Am nga kereyo?\" mean?",
+        "questionFr": "Que veut dire « Am nga kereyo? » ?",
+        "correctAnswer": "Do you have a pencil?",
+        "options": [
+          "Do you have a pencil?",
+          "I don't have (any)",
+          "I have it",
+          "Lend me"
+        ],
+        "correctAnswerFr": "As-tu un crayon ?",
+        "optionsFr": [
+          "As-tu un crayon ?",
+          "Je n'en ai pas",
+          "Je l'ai",
+          "Prête-moi"
+        ],
+        "explain": "\"Am nga\" = you have; the voice going up makes it a question.",
+        "explainFr": "« Am nga » = tu as ; la voix qui monte en fait une question."
+      },
+      {
+        "id": "wo-k3b7-m11",
+        "type": "multiple-choice",
+        "question": "Do what the teacher says: \"Toogleen, ubbileen seen téere.\"",
+        "questionFr": "Fais ce que dit l'enseignant : « Toogleen, ubbileen seen téere. »",
+        "correctAnswer": "Open your book",
+        "options": [
+          "Sit down",
+          "Stand up",
+          "Point at the board",
+          "Open your book"
+        ],
+        "correctAnswerFr": "Ouvre ton livre",
+        "optionsFr": [
+          "Assieds-toi",
+          "Lève-toi",
+          "Montre le tableau",
+          "Ouvre ton livre"
+        ],
+        "explain": "Sit and open your books.",
+        "explainFr": "Asseyez-vous et ouvrez vos livres.",
+        "act": {
+          "scene": "school",
+          "line": "Toogleen, ubbileen seen téere."
+        }
+      },
+      {
+        "id": "wo-k3b7-m12",
+        "type": "multiple-choice",
+        "question": "What does \"Kereyo\" mean?",
+        "questionFr": "Que veut dire « Kereyo » ?",
+        "correctAnswer": "Pencil",
+        "options": [
+          "To write",
+          "Pencil",
+          "To read, to learn",
+          "Letter (of the alphabet)"
+        ],
+        "correctAnswerFr": "Crayon",
+        "optionsFr": [
+          "Écrire",
+          "Crayon",
+          "Lire, apprendre",
+          "Lettre (de l'alphabet)"
+        ],
+        "explain": "\"Kereyo\" = Pencil.",
+        "explainFr": "« Kereyo » = Crayon."
+      },
+      {
+        "id": "wo-k3b7-m13",
+        "type": "multiple-choice",
+        "question": "What does \"Jógleen\" mean?",
+        "questionFr": "Que veut dire « Jógleen » ?",
+        "correctAnswer": "Stand up (all of you)",
+        "options": [
+          "Listen (all of you)",
+          "Stand up (all of you)",
+          "Well done (to one)",
+          "Be quiet (all of you)"
+        ],
+        "correctAnswerFr": "Levez-vous",
+        "optionsFr": [
+          "Écoutez",
+          "Levez-vous",
+          "Bravo (à un seul)",
+          "Taisez-vous"
+        ],
+        "explain": "\"Jógleen\" = Stand up (all of you).",
+        "explainFr": "« Jógleen » = Levez-vous."
+      },
+      {
+        "id": "wo-k3b7-m14",
+        "type": "multiple-choice",
+        "question": "You need something to write with. What do you ask for?",
+        "questionFr": "Il te faut de quoi écrire. Que demandes-tu ?",
+        "correctAnswer": "Kereyo",
+        "options": [
+          "Kereyo",
+          "Bal",
+          "Banaana",
+          "Matt"
+        ]
+      },
+      {
+        "id": "wo-k3b7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa ko\" mean?",
+        "questionFr": "Que veut dire « Am naa ko » ?",
+        "correctAnswer": "I have it",
+        "options": [
+          "I have it",
+          "Do you have a pencil?",
+          "I don't have (any)",
+          "Lend me"
+        ],
+        "correctAnswerFr": "Je l'ai",
+        "optionsFr": [
+          "Je l'ai",
+          "As-tu un crayon ?",
+          "Je n'en ai pas",
+          "Prête-moi"
+        ],
+        "explain": "\"Am naa ko\" = I have it.",
+        "explainFr": "« Am naa ko » = Je l'ai."
+      },
+      {
+        "id": "wo-k3b7-m16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Well done (all of you)\" in Wolof?",
+        "questionFr": "Comment dit-on « Bravo (à tous) » en wolof ?",
+        "correctAnswer": "Def ngeen ko bu baax",
+        "options": [
+          "Def nga ko bu baax",
+          "Noppileen",
+          "Jógleen",
+          "Def ngeen ko bu baax"
+        ],
+        "explain": "\"Def ngeen ko bu baax\" = you (all) did it well.",
+        "explainFr": "« Def ngeen ko bu baax » = vous l'avez bien fait."
+      },
+      {
+        "id": "wo-k3b7-m17",
+        "type": "multiple-choice",
+        "question": "How do you say \"I don't know\" in Wolof?",
+        "questionFr": "Comment dit-on « Je ne sais pas » en wolof ?",
+        "correctAnswer": "Xamuma",
+        "options": [
+          "Waxaat ko",
+          "Am naa laaj",
+          "Xamuma",
+          "Dégguma"
+        ],
+        "explain": "\"Xam naa\" = I know; \"xamuma\" = I do not know (-uma at the end = I ... not).",
+        "explainFr": "« Xam naa » = je sais ; « xamuma » = je ne sais pas (-uma à la fin = je ne ... pas)."
+      },
+      {
+        "id": "wo-k3b7-m18",
+        "type": "multiple-choice",
+        "question": "What does \"Jàngal\" mean?",
+        "questionFr": "Que veut dire « Jàngal » ?",
+        "correctAnswer": "To teach",
+        "options": [
+          "Letter (of the alphabet)",
+          "Pencil",
+          "To write",
+          "To teach"
+        ],
+        "correctAnswerFr": "Enseigner",
+        "optionsFr": [
+          "Lettre (de l'alphabet)",
+          "Crayon",
+          "Écrire",
+          "Enseigner"
+        ],
+        "explain": "\"Jàngal\" = To teach.",
+        "explainFr": "« Jàngal » = Enseigner."
+      },
+      {
+        "id": "wo-k3b7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher smiles: \"Jàng nga bu baax!\" What does he say?",
+        "questionFr": "L'enseignant sourit : « Jàng nga bu baax ! » Que dit-il ?",
+        "correctAnswer": "You learned well!",
+        "options": [
+          "You learned well!",
+          "You are late!",
+          "Go home!",
+          "Be quiet!"
+        ],
+        "correctAnswerFr": "Tu as bien appris !",
+        "optionsFr": [
+          "Tu as bien appris !",
+          "Tu es en retard !",
+          "Rentre !",
+          "Tais-toi !"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Jàng nga bu baax!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-1",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 1,
+    "type": "vocabulary",
+    "title": "Fukk ak benn: numbers 8-15",
+    "titleFr": "Fukk ak benn : les nombres 8-15",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c1-q1",
+        "type": "multiple-choice",
+        "question": "How is \"eleven\" made in Wolof?",
+        "questionFr": "Comment se forme « onze » en wolof ?",
+        "correctAnswer": "Ten and one: fukk ak benn",
+        "options": [
+          "Ten and one: fukk ak benn",
+          "Two fives",
+          "A new word",
+          "Twenty minus nine"
+        ],
+        "correctAnswerFr": "Dix et un : fukk ak benn",
+        "optionsFr": [
+          "Dix et un : fukk ak benn",
+          "Deux cinq",
+          "Un mot nouveau",
+          "Vingt moins neuf"
+        ]
+      },
+      {
+        "id": "wo-k3c1-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak benn\" mean?",
+        "questionFr": "Que veut dire « Fukk ak benn » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Fukk ak benn\" = ten and one: eleven.",
+        "explainFr": "« Fukk ak benn » = dix et un : onze."
+      },
+      {
+        "id": "wo-k3c1-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñaar\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñaar » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Eleven",
+          "Eight",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Onze",
+          "Huit",
+          "Quatorze"
+        ],
+        "explain": "\"Fukk ak ñaar\" = Twelve.",
+        "explainFr": "« Fukk ak ñaar » = Douze."
+      },
+      {
+        "id": "wo-k3c1-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñett\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñett » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Thirteen",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Treize",
+          "Quatorze"
+        ],
+        "explain": "\"Fukk ak ñett\" = Thirteen.",
+        "explainFr": "« Fukk ak ñett » = Treize."
+      },
+      {
+        "id": "wo-k3c1-q5",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma juróom ñetti banaana.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma juróom ñetti banaana. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Juróom ñett\" = five and three: eight.",
+        "explainFr": "« Juróom ñett » = cinq et trois : huit.",
+        "act": {
+          "scene": "food",
+          "line": "May ma juróom ñetti banaana.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3c1-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñeent\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñeent » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Eight",
+          "Thirteen",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Huit",
+          "Treize",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Fukk ak ñeent\" = Fourteen.",
+        "explainFr": "« Fukk ak ñeent » = Quatorze."
+      },
+      {
+        "id": "wo-k3c1-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom » ?",
+        "correctAnswer": "Fifteen",
+        "options": [
+          "Twelve",
+          "Fifteen",
+          "Thirteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quinze",
+        "optionsFr": [
+          "Douze",
+          "Quinze",
+          "Treize",
+          "Onze"
+        ],
+        "explain": "\"Fukk ak juróom\" = Fifteen.",
+        "explainFr": "« Fukk ak juróom » = Quinze."
+      },
+      {
+        "id": "wo-k3c1-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Juróom ñett\" mean?",
+        "questionFr": "Que veut dire « Juróom ñett » ?",
+        "correctAnswer": "Eight",
+        "options": [
+          "Fifteen",
+          "Thirteen",
+          "Eight",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Huit",
+        "optionsFr": [
+          "Quinze",
+          "Treize",
+          "Huit",
+          "Douze"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3c1-q9",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Juróom ñeenti banaana, su la neexee.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Juróom ñeenti banaana, su la neexee. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Juróom ñeent\" = five and four: nine.",
+        "explainFr": "« Juróom ñeent » = cinq et quatre : neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Juróom ñeenti banaana, su la neexee.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3c1-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eleven\" in Wolof?",
+        "questionFr": "Comment dit-on « Onze » en wolof ?",
+        "correctAnswer": "Fukk ak benn",
+        "options": [
+          "Fukk ak ñaar",
+          "Fukk ak ñett",
+          "Fukk ak benn",
+          "Fukk ak juróom"
+        ],
+        "explain": "\"Fukk ak benn\" = ten and one: eleven.",
+        "explainFr": "« Fukk ak benn » = dix et un : onze."
+      },
+      {
+        "id": "wo-k3c1-q11",
+        "type": "type-answer",
+        "question": "Type \"Eleven\" in Wolof",
+        "questionFr": "Écris « Onze » en wolof",
+        "correctAnswer": "Fukk ak benn",
+        "explain": "\"Fukk ak benn\" = ten and one: eleven.",
+        "explainFr": "« Fukk ak benn » = dix et un : onze."
+      },
+      {
+        "id": "wo-k3c1-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fifteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Quinze » en wolof ?",
+        "correctAnswer": "Fukk ak juróom",
+        "options": [
+          "Fukk ak ñaar",
+          "Juróom ñett",
+          "Fukk ak juróom",
+          "Fukk ak ñett"
+        ],
+        "explain": "\"Fukk ak juróom\" = Fifteen.",
+        "explainFr": "« Fukk ak juróom » = Quinze."
+      },
+      {
+        "id": "wo-k3c1-q13",
+        "type": "multiple-choice",
+        "question": "What is \"fukk ak ñaar\"?",
+        "questionFr": "Que vaut « fukk ak ñaar » ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "wo-k3c1-q14",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Wolof",
+        "questionFr": "Écris « Douze » en wolof",
+        "correctAnswer": "Fukk ak ñaar",
+        "explain": "\"Fukk ak ñaar\" = Twelve.",
+        "explainFr": "« Fukk ak ñaar » = Douze."
+      },
+      {
+        "id": "wo-k3c1-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Thirteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Treize » en wolof ?",
+        "correctAnswer": "Fukk ak ñett",
+        "options": [
+          "Fukk ak ñett",
+          "Juróom ñett",
+          "Fukk ak ñaar",
+          "Fukk ak ñeent"
+        ],
+        "explain": "\"Fukk ak ñett\" = Thirteen.",
+        "explainFr": "« Fukk ak ñett » = Treize."
+      },
+      {
+        "id": "wo-k3c1-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Quatorze » en wolof ?",
+        "correctAnswer": "Fukk ak ñeent",
+        "options": [
+          "Juróom ñett",
+          "Fukk ak ñaar",
+          "Fukk ak benn",
+          "Fukk ak ñeent"
+        ],
+        "explain": "\"Fukk ak ñeent\" = Fourteen.",
+        "explainFr": "« Fukk ak ñeent » = Quatorze."
+      },
+      {
+        "id": "wo-k3c1-q17",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma fukki ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma fukki ndab. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates: a big family!",
+        "explainFr": "Dix assiettes : une grande famille !",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma fukki ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k3c1-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eight\" in Wolof?",
+        "questionFr": "Comment dit-on « Huit » en wolof ?",
+        "correctAnswer": "Juróom ñett",
+        "options": [
+          "Juróom ñett",
+          "Fukk ak ñett",
+          "Fukk ak benn",
+          "Fukk ak ñeent"
+        ],
+        "explain": "\"Juróom ñett\" = Eight.",
+        "explainFr": "« Juróom ñett » = Huit."
+      },
+      {
+        "id": "wo-k3c1-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twelve\" in Wolof?",
+        "questionFr": "Comment dit-on « Douze » en wolof ?",
+        "correctAnswer": "Fukk ak ñaar",
+        "options": [
+          "Fukk ak juróom",
+          "Fukk ak ñeent",
+          "Fukk ak ñaar",
+          "Juróom ñett"
+        ],
+        "explain": "\"Fukk ak ñaar\" = Twelve.",
+        "explainFr": "« Fukk ak ñaar » = Douze."
+      },
+      {
+        "id": "wo-k3c1-q20",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Wolof",
+        "questionFr": "Écris « Treize » en wolof",
+        "correctAnswer": "Fukk ak ñett",
+        "explain": "\"Fukk ak ñett\" = Thirteen.",
+        "explainFr": "« Fukk ak ñett » = Treize."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-2",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 2,
+    "type": "vocabulary",
+    "title": "Ñaar fukk: numbers to twenty",
+    "titleFr": "Ñaar fukk : les nombres jusqu'à vingt",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c2-q1",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom benn\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom benn » ?",
+        "correctAnswer": "Sixteen",
+        "options": [
+          "Nineteen",
+          "Eighteen",
+          "Twenty",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Seize",
+        "optionsFr": [
+          "Dix-neuf",
+          "Dix-huit",
+          "Vingt",
+          "Seize"
+        ],
+        "explain": "\"Fukk ak juróom benn\" = Sixteen.",
+        "explainFr": "« Fukk ak juróom benn » = Seize."
+      },
+      {
+        "id": "wo-k3c2-q2",
+        "type": "multiple-choice",
+        "question": "Which number is \"ñaar fukk\"?",
+        "questionFr": "Quel nombre est « ñaar fukk » ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "wo-k3c2-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom ñaar\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom ñaar » ?",
+        "correctAnswer": "Seventeen",
+        "options": [
+          "Twenty",
+          "Nineteen",
+          "Seventeen",
+          "All of us"
+        ],
+        "correctAnswerFr": "Dix-sept",
+        "optionsFr": [
+          "Vingt",
+          "Dix-neuf",
+          "Dix-sept",
+          "Nous tous"
+        ],
+        "explain": "\"Fukk ak juróom ñaar\" = Seventeen.",
+        "explainFr": "« Fukk ak juróom ñaar » = Dix-sept."
+      },
+      {
+        "id": "wo-k3c2-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom ñett\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom ñett » ?",
+        "correctAnswer": "Eighteen",
+        "options": [
+          "Eighteen",
+          "Number",
+          "Nineteen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Dix-huit",
+        "optionsFr": [
+          "Dix-huit",
+          "Nombre",
+          "Dix-neuf",
+          "Vingt"
+        ],
+        "explain": "\"Fukk ak juróom ñett\" = Eighteen.",
+        "explainFr": "« Fukk ak juróom ñett » = Dix-huit."
+      },
+      {
+        "id": "wo-k3c2-q5",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom ñeent\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom ñeent » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Nineteen",
+          "All of us",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-neuf",
+          "Nous tous",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      },
+      {
+        "id": "wo-k3c2-q6",
+        "type": "multiple-choice",
+        "question": "Count on: fukk ak juróom, fukk ak juróom benn, ...?",
+        "questionFr": "Continue : fukk ak juróom, fukk ak juróom benn, ... ?",
+        "correctAnswer": "Fukk ak juróom ñaar",
+        "options": [
+          "Fukk ak juróom ñaar",
+          "Fukk ak ñeent",
+          "Ñaar fukk",
+          "Fukk ak benn"
+        ]
+      },
+      {
+        "id": "wo-k3c2-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaar fukk\" mean?",
+        "questionFr": "Que veut dire « Ñaar fukk » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Nineteen",
+          "Seventeen",
+          "Twenty",
+          "Number"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-neuf",
+          "Dix-sept",
+          "Vingt",
+          "Nombre"
+        ],
+        "explain": "\"Ñaar fukk\" = two tens: twenty.",
+        "explainFr": "« Ñaar fukk » = deux dizaines : vingt."
+      },
+      {
+        "id": "wo-k3c2-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ñun ñépp\" mean?",
+        "questionFr": "Que veut dire « Ñun ñépp » ?",
+        "correctAnswer": "All of us",
+        "options": [
+          "All of us",
+          "Eighteen",
+          "Seventeen",
+          "Twenty"
+        ],
+        "correctAnswerFr": "Nous tous",
+        "optionsFr": [
+          "Nous tous",
+          "Dix-huit",
+          "Dix-sept",
+          "Vingt"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      },
+      {
+        "id": "wo-k3c2-q9",
+        "type": "multiple-choice",
+        "question": "What does \"Limu\" mean?",
+        "questionFr": "Que veut dire « Limu » ?",
+        "correctAnswer": "Number",
+        "options": [
+          "Seventeen",
+          "Number",
+          "Eighteen",
+          "Sixteen"
+        ],
+        "correctAnswerFr": "Nombre",
+        "optionsFr": [
+          "Dix-sept",
+          "Nombre",
+          "Dix-huit",
+          "Seize"
+        ],
+        "explain": "\"Limu\" = Number.",
+        "explainFr": "« Limu » = Nombre."
+      },
+      {
+        "id": "wo-k3c2-q10",
+        "type": "multiple-choice",
+        "question": "Awa has 19 oranges. How does she say 19?",
+        "questionFr": "Awa a 19 oranges. Comment dit-elle 19 ?",
+        "correctAnswer": "Fukk ak juróom ñeent",
+        "options": [
+          "Fukk ak juróom ñeent",
+          "Fukk ak juróom ñett",
+          "Juróom ñeent",
+          "Ñaar fukk"
+        ]
+      },
+      {
+        "id": "wo-k3c2-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Twenty\" in Wolof?",
+        "questionFr": "Comment dit-on « Vingt » en wolof ?",
+        "correctAnswer": "Ñaar fukk",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Fukk ak juróom benn",
+          "Limu",
+          "Ñaar fukk"
+        ],
+        "explain": "\"Ñaar fukk\" = two tens: twenty.",
+        "explainFr": "« Ñaar fukk » = deux dizaines : vingt."
+      },
+      {
+        "id": "wo-k3c2-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-neuf » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñeent",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Limu",
+          "Fukk ak juróom ñeent"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      },
+      {
+        "id": "wo-k3c2-q13",
+        "type": "multiple-choice",
+        "question": "How do you say \"Eighteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-huit » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñett",
+        "options": [
+          "Ñun ñépp",
+          "Fukk ak juróom benn",
+          "Ñaar fukk",
+          "Fukk ak juróom ñett"
+        ],
+        "explain": "\"Fukk ak juróom ñett\" = Eighteen.",
+        "explainFr": "« Fukk ak juróom ñett » = Dix-huit."
+      },
+      {
+        "id": "wo-k3c2-q14",
+        "type": "multiple-choice",
+        "question": "Moodu counts 20 mangoes on the tree. How does he say 20?",
+        "questionFr": "Moodu compte 20 mangues sur l'arbre. Comment dit-il 20 ?",
+        "correctAnswer": "Ñaar fukk",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak ñaar",
+          "Ñaar",
+          "Fukk"
+        ]
+      },
+      {
+        "id": "wo-k3c2-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-sept » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñaar",
+        "options": [
+          "Fukk ak juróom ñaar",
+          "Fukk ak juróom ñett",
+          "Limu",
+          "Fukk ak juróom benn"
+        ],
+        "explain": "\"Fukk ak juróom ñaar\" = Seventeen.",
+        "explainFr": "« Fukk ak juróom ñaar » = Dix-sept."
+      },
+      {
+        "id": "wo-k3c2-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Seize » en wolof ?",
+        "correctAnswer": "Fukk ak juróom benn",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak juróom benn",
+          "Ñun ñépp",
+          "Fukk ak juróom ñett"
+        ],
+        "explain": "\"Fukk ak juróom benn\" = Sixteen.",
+        "explainFr": "« Fukk ak juróom benn » = Seize."
+      },
+      {
+        "id": "wo-k3c2-q17",
+        "type": "multiple-choice",
+        "question": "How do you say \"Number\" in Wolof?",
+        "questionFr": "Comment dit-on « Nombre » en wolof ?",
+        "correctAnswer": "Limu",
+        "options": [
+          "Fukk ak juróom ñaar",
+          "Fukk ak juróom ñeent",
+          "Ñun ñépp",
+          "Limu"
+        ],
+        "explain": "\"Limu\" = Number.",
+        "explainFr": "« Limu » = Nombre."
+      },
+      {
+        "id": "wo-k3c2-q18",
+        "type": "multiple-choice",
+        "question": "\"Ñun ñépp, ñaar fukk lanu.\" How many are you?",
+        "questionFr": "« Ñun ñépp, ñaar fukk lanu. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Ñun ñépp\" = all of us, \"... lanu\" = we are ....",
+        "explainFr": "« Ñun ñépp » = nous tous, « ... lanu » = nous sommes ...."
+      },
+      {
+        "id": "wo-k3c2-q19",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Wolof",
+        "questionFr": "Écris « Vingt » en wolof",
+        "correctAnswer": "Ñaar fukk",
+        "explain": "\"Ñaar fukk\" = two tens: twenty.",
+        "explainFr": "« Ñaar fukk » = deux dizaines : vingt."
+      },
+      {
+        "id": "wo-k3c2-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Wolof?",
+        "questionFr": "Comment dit-on « Nous tous » en wolof ?",
+        "correctAnswer": "Ñun ñépp",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Fukk ak juróom ñeent",
+          "Fukk ak juróom ñaar"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-3",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 3,
+    "type": "vocabulary",
+    "title": "Ñaata at nga am? How old are you?",
+    "titleFr": "Ñaata at nga am ? Quel âge as-tu ?",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c3-q1",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Ñaata at nga am?\" What does he ask?",
+        "questionFr": "Moodu : « Ñaata at nga am ? » Que demande-t-il ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "How old are you?",
+          "What is your name?",
+          "Where do you live?",
+          "How much is it?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Comment tu t'appelles ?",
+          "Où habites-tu ?",
+          "Combien ça coûte ?"
+        ],
+        "talk": {
+          "who": "ugo",
+          "line": "Ñaata at nga am?",
+          "reply": "Am naa fukk ak ñaari at!"
+        }
+      },
+      {
+        "id": "wo-k3c3-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaata at nga am?\" mean?",
+        "questionFr": "Que veut dire « Ñaata at nga am? » ?",
+        "correctAnswer": "How old are you?",
+        "options": [
+          "Young, small",
+          "Year, years",
+          "The older one",
+          "How old are you?"
+        ],
+        "correctAnswerFr": "Quel âge as-tu ?",
+        "optionsFr": [
+          "Jeune, petit",
+          "Année, ans",
+          "L'aîné",
+          "Quel âge as-tu ?"
+        ],
+        "explain": "\"Ñaata at nga am?\" = how many years do you have?",
+        "explainFr": "« Ñaata at nga am ? » = combien d'années as-tu ?"
+      },
+      {
+        "id": "wo-k3c3-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Am naa ... at\" mean?",
+        "questionFr": "Que veut dire « Am naa ... at » ?",
+        "correctAnswer": "I am ... years old",
+        "options": [
+          "How old are you?",
+          "Year, years",
+          "The younger one (sibling)",
+          "I am ... years old"
+        ],
+        "correctAnswerFr": "J'ai ... ans",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Année, ans",
+          "Le cadet",
+          "J'ai ... ans"
+        ],
+        "explain": "\"Am naa fukki at\" = I am ten. The number comes before at: fukk ak ñaari at = 12 years.",
+        "explainFr": "« Am naa fukki at » = j'ai dix ans. Le nombre vient avant at : fukk ak ñaari at = 12 ans."
+      },
+      {
+        "id": "wo-k3c3-q4",
+        "type": "multiple-choice",
+        "question": "What does \"At\" mean?",
+        "questionFr": "Que veut dire « At » ?",
+        "correctAnswer": "Year, years",
+        "options": [
+          "How old are you?",
+          "I am ... years old",
+          "Year, years",
+          "Young, small"
+        ],
+        "correctAnswerFr": "Année, ans",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "J'ai ... ans",
+          "Année, ans",
+          "Jeune, petit"
+        ],
+        "explain": "\"At\" = Year, years.",
+        "explainFr": "« At » = Année, ans."
+      },
+      {
+        "id": "wo-k3c3-q5",
+        "type": "multiple-choice",
+        "question": "Moodu: \"Am naa fukk ak ñaari at.\" How old is he?",
+        "questionFr": "Moodu : « Am naa fukk ak ñaari at. » Quel âge a-t-il ?",
+        "correctAnswer": "12",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "11"
+        ]
+      },
+      {
+        "id": "wo-k3c3-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Mag\" mean?",
+        "questionFr": "Que veut dire « Mag » ?",
+        "correctAnswer": "The older one",
+        "options": [
+          "I am ... years old",
+          "How old are you?",
+          "Year, years",
+          "The older one"
+        ],
+        "correctAnswerFr": "L'aîné",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Quel âge as-tu ?",
+          "Année, ans",
+          "L'aîné"
+        ],
+        "explain": "\"Mag\" = The older one.",
+        "explainFr": "« Mag » = L'aîné."
+      },
+      {
+        "id": "wo-k3c3-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Rakk\" mean?",
+        "questionFr": "Que veut dire « Rakk » ?",
+        "correctAnswer": "The younger one (sibling)",
+        "options": [
+          "The younger one (sibling)",
+          "Year, years",
+          "I am ... years old",
+          "Young, small"
+        ],
+        "correctAnswerFr": "Le cadet",
+        "optionsFr": [
+          "Le cadet",
+          "Année, ans",
+          "J'ai ... ans",
+          "Jeune, petit"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c3-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Ndaw\" mean?",
+        "questionFr": "Que veut dire « Ndaw » ?",
+        "correctAnswer": "Young, small",
+        "options": [
+          "How old are you?",
+          "Year, years",
+          "Young, small",
+          "The older one"
+        ],
+        "correctAnswerFr": "Jeune, petit",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "Année, ans",
+          "Jeune, petit",
+          "L'aîné"
+        ],
+        "explain": "\"Ndaw\" = Young, small.",
+        "explainFr": "« Ndaw » = Jeune, petit."
+      },
+      {
+        "id": "wo-k3c3-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Am naa fukki at"
+      },
+      {
+        "id": "wo-k3c3-q10",
+        "type": "multiple-choice",
+        "question": "How do you say \"Young, small\" in Wolof?",
+        "questionFr": "Comment dit-on « Jeune, petit » en wolof ?",
+        "correctAnswer": "Ndaw",
+        "options": [
+          "Ndaw",
+          "Rakk",
+          "Ñaata at nga am?",
+          "At"
+        ],
+        "explain": "\"Ndaw\" = Young, small.",
+        "explainFr": "« Ndaw » = Jeune, petit."
+      },
+      {
+        "id": "wo-k3c3-q11",
+        "type": "type-answer",
+        "question": "Type \"The older one\" in Wolof",
+        "questionFr": "Écris « L'aîné » en wolof",
+        "correctAnswer": "Mag",
+        "explain": "\"Mag\" = The older one.",
+        "explainFr": "« Mag » = L'aîné."
+      },
+      {
+        "id": "wo-k3c3-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Wolof?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en wolof ?",
+        "correctAnswer": "Ñaata at nga am?",
+        "options": [
+          "Am naa ... at",
+          "Ndaw",
+          "Mag",
+          "Ñaata at nga am?"
+        ],
+        "explain": "\"Ñaata at nga am?\" = how many years do you have?",
+        "explainFr": "« Ñaata at nga am ? » = combien d'années as-tu ?"
+      },
+      {
+        "id": "wo-k3c3-q13",
+        "type": "multiple-choice",
+        "question": "Awa is 14, Moodu 12. Who is the \"mag\"?",
+        "questionFr": "Awa a 14 ans, Moodu 12. Qui est le « mag » ?",
+        "correctAnswer": "Awa",
+        "options": [
+          "Awa",
+          "Moodu",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Awa",
+        "optionsFr": [
+          "Awa",
+          "Moodu",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Mag\" = the older one: Awa. Moodu is her \"rakk\", the younger one.",
+        "explainFr": "« Mag » = l'aînée : Awa. Moodu est son « rakk », le cadet."
+      },
+      {
+        "id": "wo-k3c3-q14",
+        "type": "multiple-choice",
+        "question": "How do you say \"Year, years\" in Wolof?",
+        "questionFr": "Comment dit-on « Année, ans » en wolof ?",
+        "correctAnswer": "At",
+        "options": [
+          "Ñaata at nga am?",
+          "At",
+          "Am naa ... at",
+          "Mag"
+        ],
+        "explain": "\"At\" = Year, years.",
+        "explainFr": "« At » = Année, ans."
+      },
+      {
+        "id": "wo-k3c3-q15",
+        "type": "type-answer",
+        "question": "Type \"The younger one (sibling)\" in Wolof",
+        "questionFr": "Écris « Le cadet » en wolof",
+        "correctAnswer": "Rakk",
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c3-q16",
+        "type": "type-answer",
+        "question": "Type \"Year, years\" in Wolof",
+        "questionFr": "Écris « Année, ans » en wolof",
+        "correctAnswer": "At",
+        "explain": "\"At\" = Year, years.",
+        "explainFr": "« At » = Année, ans."
+      },
+      {
+        "id": "wo-k3c3-q17",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye: \"Am naa juróom ñaar fukki at.\" Is he young?",
+        "questionFr": "Maam Ndiaye : « Am naa juróom ñaar fukki at. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Juróom ñaar fukk\" = (five and two) tens: seventy.",
+        "explainFr": "« Juróom ñaar fukk » = (cinq et deux) dizaines : soixante-dix."
+      },
+      {
+        "id": "wo-k3c3-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"The older one\" in Wolof?",
+        "questionFr": "Comment dit-on « L'aîné » en wolof ?",
+        "correctAnswer": "Mag",
+        "options": [
+          "Ñaata at nga am?",
+          "Am naa ... at",
+          "Mag",
+          "Ndaw"
+        ],
+        "explain": "\"Mag\" = The older one.",
+        "explainFr": "« Mag » = L'aîné."
+      },
+      {
+        "id": "wo-k3c3-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one (sibling)\" in Wolof?",
+        "questionFr": "Comment dit-on « Le cadet » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Ñaata at nga am?",
+          "Ndaw",
+          "Am naa ... at",
+          "Rakk"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c3-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en wolof ?",
+        "correctAnswer": "Am naa ... at",
+        "options": [
+          "Ñaata at nga am?",
+          "Rakk",
+          "Am naa ... at",
+          "Mag"
+        ],
+        "explain": "\"Am naa fukki at\" = I am ten. The number comes before at: fukk ak ñaari at = 12 years.",
+        "explainFr": "« Am naa fukki at » = j'ai dix ans. Le nombre vient avant at : fukk ak ñaari at = 12 ans."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-4",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 4,
+    "type": "vocabulary",
+    "title": "Bésu juddu: birthdays",
+    "titleFr": "Bésu juddu : les anniversaires",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c4-q1",
+        "type": "multiple-choice",
+        "question": "Awa: \"Tey mooy sama bésu juddu!\" What do you say?",
+        "questionFr": "Awa : « Tey mooy sama bésu juddu ! » Que dis-tu ?",
+        "correctAnswer": "Yàlla na nga gudd fan!",
+        "options": [
+          "Yàlla na nga gudd fan!",
+          "Ba beneen yoon!",
+          "Baal ma!",
+          "Noppileen!"
+        ],
+        "talk": {
+          "who": "ada",
+          "line": "Tey mooy sama bésu juddu!",
+          "wave": true,
+          "reply": "Jërëjëf!"
+        }
+      },
+      {
+        "id": "wo-k3c4-q2",
+        "type": "multiple-choice",
+        "question": "What does \"Bésu juddu\" mean?",
+        "questionFr": "Que veut dire « Bésu juddu » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Gift",
+          "May you live long",
+          "Birthday",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Longue vie à toi",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Bés\" = day, \"juddu\" = be born: the day of being born.",
+        "explainFr": "« Bés » = jour, « juddu » = naître : le jour de la naissance."
+      },
+      {
+        "id": "wo-k3c4-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na nga gudd fan\" mean?",
+        "questionFr": "Que veut dire « Yàlla na nga gudd fan » ?",
+        "correctAnswer": "May you live long",
+        "options": [
+          "May you live long",
+          "Today is my birthday",
+          "Joy",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Longue vie à toi",
+        "optionsFr": [
+          "Longue vie à toi",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Gudd fan\" = long days: the blessing for a birthday or a new year.",
+        "explainFr": "« Gudd fan » = de longs jours : la bénédiction pour un anniversaire ou un nouvel an."
+      },
+      {
+        "id": "wo-k3c4-q4",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na la Yàlla barkeel\" mean?",
+        "questionFr": "Que veut dire « Yàlla na la Yàlla barkeel » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "God bless you",
+          "Gift",
+          "Joy",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Cadeau",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Yàlla na la Yàlla barkeel\" = God bless you.",
+        "explainFr": "« Yàlla na la Yàlla barkeel » = Que Dieu te bénisse."
+      },
+      {
+        "id": "wo-k3c4-q5",
+        "type": "multiple-choice",
+        "question": "You give Awa a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Awa. Comment ça se dit ?",
+        "correctAnswer": "Maye",
+        "options": [
+          "Maye",
+          "Mbég",
+          "At",
+          "Limu"
+        ]
+      },
+      {
+        "id": "wo-k3c4-q6",
+        "type": "multiple-choice",
+        "question": "What does \"Maye\" mean?",
+        "questionFr": "Que veut dire « Maye » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Maye\" = a gift: from may = give.",
+        "explainFr": "« Maye » = cadeau : de may = donner."
+      },
+      {
+        "id": "wo-k3c4-q7",
+        "type": "multiple-choice",
+        "question": "What does \"Mbég\" mean?",
+        "questionFr": "Que veut dire « Mbég » ?",
+        "correctAnswer": "Joy",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Joy",
+          "Gift"
+        ],
+        "correctAnswerFr": "Joie",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Joie",
+          "Cadeau"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
+      },
+      {
+        "id": "wo-k3c4-q8",
+        "type": "multiple-choice",
+        "question": "What does \"Tey mooy sama bésu juddu\" mean?",
+        "questionFr": "Que veut dire « Tey mooy sama bésu juddu » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Tey mooy sama bésu juddu\" = Today is my birthday.",
+        "explainFr": "« Tey mooy sama bésu juddu » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "wo-k3c4-q9",
+        "type": "multiple-choice",
+        "question": "Awa is 13 today. How does she say it?",
+        "questionFr": "Awa a 13 ans aujourd'hui. Comment le dit-elle ?",
+        "correctAnswer": "Am naa fukk ak ñetti at",
+        "options": [
+          "Am naa fukk ak ñetti at",
+          "Am naa ñetti at",
+          "Am naa fanweeri at",
+          "Am naa fukki at"
+        ]
+      },
+      {
+        "id": "wo-k3c4-q10",
+        "type": "type-answer",
+        "question": "Type \"Joy\" in Wolof",
+        "questionFr": "Écris « Joie » en wolof",
+        "correctAnswer": "Mbég",
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
+      },
+      {
+        "id": "wo-k3c4-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Wolof?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en wolof ?",
+        "correctAnswer": "Tey mooy sama bésu juddu",
+        "options": [
+          "Tey mooy sama bésu juddu",
+          "Mbég",
+          "Bésu juddu",
+          "Maye"
+        ],
+        "explain": "\"Tey mooy sama bésu juddu\" = Today is my birthday.",
+        "explainFr": "« Tey mooy sama bésu juddu » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "wo-k3c4-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Birthday\" in Wolof?",
+        "questionFr": "Comment dit-on « Anniversaire » en wolof ?",
+        "correctAnswer": "Bésu juddu",
+        "options": [
+          "Yàlla na nga gudd fan",
+          "Tey mooy sama bésu juddu",
+          "Yàlla na la Yàlla barkeel",
+          "Bésu juddu"
+        ],
+        "explain": "\"Bés\" = day, \"juddu\" = be born: the day of being born.",
+        "explainFr": "« Bés » = jour, « juddu » = naître : le jour de la naissance."
+      },
+      {
+        "id": "wo-k3c4-q13",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ñam wi, mbég la!\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ñam wi, mbég la! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"mbég la\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« mbég la » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ñam wi, mbég la!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3c4-q14",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Wolof",
+        "questionFr": "Écris « Anniversaire » en wolof",
+        "correctAnswer": "Bésu juddu",
+        "explain": "\"Bés\" = day, \"juddu\" = be born: the day of being born.",
+        "explainFr": "« Bés » = jour, « juddu » = naître : le jour de la naissance."
+      },
+      {
+        "id": "wo-k3c4-q15",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Wolof?",
+        "questionFr": "Comment dit-on « Que Dieu te bénisse » en wolof ?",
+        "correctAnswer": "Yàlla na la Yàlla barkeel",
+        "options": [
+          "Yàlla na nga gudd fan",
+          "Mbég",
+          "Tey mooy sama bésu juddu",
+          "Yàlla na la Yàlla barkeel"
+        ],
+        "explain": "\"Yàlla na la Yàlla barkeel\" = God bless you.",
+        "explainFr": "« Yàlla na la Yàlla barkeel » = Que Dieu te bénisse."
+      },
+      {
+        "id": "wo-k3c4-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Wolof?",
+        "questionFr": "Comment dit-on « Joie » en wolof ?",
+        "correctAnswer": "Mbég",
+        "options": [
+          "Mbég",
+          "Tey mooy sama bésu juddu",
+          "Bésu juddu",
+          "Yàlla na la Yàlla barkeel"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
+      },
+      {
+        "id": "wo-k3c4-q17",
+        "type": "type-answer",
+        "question": "Wish Awa a long life for her birthday.",
+        "questionFr": "Souhaite longue vie à Awa pour son anniversaire.",
+        "correctAnswer": "Yàlla na nga gudd fan"
+      },
+      {
+        "id": "wo-k3c4-q18",
+        "type": "type-answer",
+        "question": "Type \"Gift\" in Wolof",
+        "questionFr": "Écris « Cadeau » en wolof",
+        "correctAnswer": "Maye",
+        "explain": "\"Maye\" = a gift: from may = give.",
+        "explainFr": "« Maye » = cadeau : de may = donner."
+      },
+      {
+        "id": "wo-k3c4-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Gift\" in Wolof?",
+        "questionFr": "Comment dit-on « Cadeau » en wolof ?",
+        "correctAnswer": "Maye",
+        "options": [
+          "Mbég",
+          "Yàlla na la Yàlla barkeel",
+          "Yàlla na nga gudd fan",
+          "Maye"
+        ],
+        "explain": "\"Maye\" = a gift: from may = give.",
+        "explainFr": "« Maye » = cadeau : de may = donner."
+      },
+      {
+        "id": "wo-k3c4-q20",
+        "type": "multiple-choice",
+        "question": "How do you say \"May you live long\" in Wolof?",
+        "questionFr": "Comment dit-on « Longue vie à toi » en wolof ?",
+        "correctAnswer": "Yàlla na nga gudd fan",
+        "options": [
+          "Maye",
+          "Tey mooy sama bésu juddu",
+          "Yàlla na nga gudd fan",
+          "Mbég"
+        ],
+        "explain": "\"Gudd fan\" = long days: the blessing for a birthday or a new year.",
+        "explainFr": "« Gudd fan » = de longs jours : la bénédiction pour un anniversaire ou un nouvel an."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-5",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 5,
+    "type": "vocabulary",
+    "title": "Revision: the numbers chest",
+    "titleFr": "Révision : le coffre des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c5-q1",
+        "type": "multiple-choice",
+        "question": "How do you say \"How old are you?\" in Wolof?",
+        "questionFr": "Comment dit-on « Quel âge as-tu ? » en wolof ?",
+        "correctAnswer": "Ñaata at nga am?",
+        "options": [
+          "Am naa ... at",
+          "Ndaw",
+          "Mag",
+          "Ñaata at nga am?"
+        ],
+        "explain": "\"Ñaata at nga am?\" = how many years do you have?",
+        "explainFr": "« Ñaata at nga am ? » = combien d'années as-tu ?"
+      },
+      {
+        "id": "wo-k3c5-q2",
+        "type": "multiple-choice",
+        "question": "How do you say \"Today is my birthday\" in Wolof?",
+        "questionFr": "Comment dit-on « Aujourd'hui c'est mon anniversaire » en wolof ?",
+        "correctAnswer": "Tey mooy sama bésu juddu",
+        "options": [
+          "Tey mooy sama bésu juddu",
+          "Mbég",
+          "Bésu juddu",
+          "Maye"
+        ],
+        "explain": "\"Tey mooy sama bésu juddu\" = Today is my birthday.",
+        "explainFr": "« Tey mooy sama bésu juddu » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "wo-k3c5-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñeent\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñeent » ?",
+        "correctAnswer": "Fourteen",
+        "options": [
+          "Eight",
+          "Thirteen",
+          "Fourteen",
+          "Eleven"
+        ],
+        "correctAnswerFr": "Quatorze",
+        "optionsFr": [
+          "Huit",
+          "Treize",
+          "Quatorze",
+          "Onze"
+        ],
+        "explain": "\"Fukk ak ñeent\" = Fourteen.",
+        "explainFr": "« Fukk ak ñeent » = Quatorze."
+      },
+      {
+        "id": "wo-k3c5-q4",
+        "type": "multiple-choice",
+        "question": "How do you say \"God bless you\" in Wolof?",
+        "questionFr": "Comment dit-on « Que Dieu te bénisse » en wolof ?",
+        "correctAnswer": "Yàlla na la Yàlla barkeel",
+        "options": [
+          "Yàlla na nga gudd fan",
+          "Mbég",
+          "Tey mooy sama bésu juddu",
+          "Yàlla na la Yàlla barkeel"
+        ],
+        "explain": "\"Yàlla na la Yàlla barkeel\" = God bless you.",
+        "explainFr": "« Yàlla na la Yàlla barkeel » = Que Dieu te bénisse."
+      },
+      {
+        "id": "wo-k3c5-q5",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one (sibling)\" in Wolof?",
+        "questionFr": "Comment dit-on « Le cadet » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Ñaata at nga am?",
+          "Ndaw",
+          "Am naa ... at",
+          "Rakk"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c5-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"Fourteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Quatorze » en wolof ?",
+        "correctAnswer": "Fukk ak ñeent",
+        "options": [
+          "Juróom ñett",
+          "Fukk ak ñaar",
+          "Fukk ak benn",
+          "Fukk ak ñeent"
+        ],
+        "explain": "\"Fukk ak ñeent\" = Fourteen.",
+        "explainFr": "« Fukk ak ñeent » = Quatorze."
+      },
+      {
+        "id": "wo-k3c5-q7",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-sept » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñaar",
+        "options": [
+          "Fukk ak juróom ñaar",
+          "Fukk ak juróom ñett",
+          "Limu",
+          "Fukk ak juróom benn"
+        ],
+        "explain": "\"Fukk ak juróom ñaar\" = Seventeen.",
+        "explainFr": "« Fukk ak juróom ñaar » = Dix-sept."
+      },
+      {
+        "id": "wo-k3c5-q8",
+        "type": "multiple-choice",
+        "question": "Moodu counts 20 mangoes on the tree. How does he say 20?",
+        "questionFr": "Moodu compte 20 mangues sur l'arbre. Comment dit-il 20 ?",
+        "correctAnswer": "Ñaar fukk",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak ñaar",
+          "Ñaar",
+          "Fukk"
+        ]
+      },
+      {
+        "id": "wo-k3c5-q9",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Am naa fukki at"
+      },
+      {
+        "id": "wo-k3c5-q10",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak benn\" mean?",
+        "questionFr": "Que veut dire « Fukk ak benn » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Fukk ak benn\" = ten and one: eleven.",
+        "explainFr": "« Fukk ak benn » = dix et un : onze."
+      },
+      {
+        "id": "wo-k3c5-q11",
+        "type": "multiple-choice",
+        "question": "Do what Awa asks: \"Indil ñam wi, mbég la!\"",
+        "questionFr": "Fais ce que demande Awa : « Indil ñam wi, mbég la! »",
+        "correctAnswer": "Bring the food",
+        "options": [
+          "Bring the firewood",
+          "Bring the pepper",
+          "Bring the plates",
+          "Bring the food"
+        ],
+        "correctAnswerFr": "Apporte la nourriture",
+        "optionsFr": [
+          "Apporte le bois",
+          "Apporte le piment",
+          "Apporte les assiettes",
+          "Apporte la nourriture"
+        ],
+        "explain": "A birthday meal: bring the food (\"mbég la\" = it is a joy).",
+        "explainFr": "Un repas d'anniversaire : apporte le repas (« mbég la » = c'est la joie).",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ñam wi, mbég la!",
+          "npc": "woman"
+        }
+      },
+      {
+        "id": "wo-k3c5-q12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Seize » en wolof ?",
+        "correctAnswer": "Fukk ak juróom benn",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak juróom benn",
+          "Ñun ñépp",
+          "Fukk ak juróom ñett"
+        ],
+        "explain": "\"Fukk ak juróom benn\" = Sixteen.",
+        "explainFr": "« Fukk ak juróom benn » = Seize."
+      },
+      {
+        "id": "wo-k3c5-q13",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na nga gudd fan\" mean?",
+        "questionFr": "Que veut dire « Yàlla na nga gudd fan » ?",
+        "correctAnswer": "May you live long",
+        "options": [
+          "May you live long",
+          "Today is my birthday",
+          "Joy",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Longue vie à toi",
+        "optionsFr": [
+          "Longue vie à toi",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Gudd fan\" = long days: the blessing for a birthday or a new year.",
+        "explainFr": "« Gudd fan » = de longs jours : la bénédiction pour un anniversaire ou un nouvel an."
+      },
+      {
+        "id": "wo-k3c5-q14",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye asks: \"Juróom ñeenti banaana, su la neexee.\" Give the right number.",
+        "questionFr": "Maam Ndiaye demande : « Juróom ñeenti banaana, su la neexee. » Donne le bon nombre.",
+        "correctAnswer": "9",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "\"Juróom ñeent\" = five and four: nine.",
+        "explainFr": "« Juróom ñeent » = cinq et quatre : neuf.",
+        "act": {
+          "scene": "food",
+          "line": "Juróom ñeenti banaana, su la neexee.",
+          "npc": "elder",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3c5-q15",
+        "type": "type-answer",
+        "question": "Type \"Twenty\" in Wolof",
+        "questionFr": "Écris « Vingt » en wolof",
+        "correctAnswer": "Ñaar fukk",
+        "explain": "\"Ñaar fukk\" = two tens: twenty.",
+        "explainFr": "« Ñaar fukk » = deux dizaines : vingt."
+      },
+      {
+        "id": "wo-k3c5-q16",
+        "type": "type-answer",
+        "question": "Type \"Twelve\" in Wolof",
+        "questionFr": "Écris « Douze » en wolof",
+        "correctAnswer": "Fukk ak ñaar",
+        "explain": "\"Fukk ak ñaar\" = Twelve.",
+        "explainFr": "« Fukk ak ñaar » = Douze."
+      },
+      {
+        "id": "wo-k3c5-q17",
+        "type": "multiple-choice",
+        "question": "What does \"At\" mean?",
+        "questionFr": "Que veut dire « At » ?",
+        "correctAnswer": "Year, years",
+        "options": [
+          "How old are you?",
+          "I am ... years old",
+          "Year, years",
+          "Young, small"
+        ],
+        "correctAnswerFr": "Année, ans",
+        "optionsFr": [
+          "Quel âge as-tu ?",
+          "J'ai ... ans",
+          "Année, ans",
+          "Jeune, petit"
+        ],
+        "explain": "\"At\" = Year, years.",
+        "explainFr": "« At » = Année, ans."
+      },
+      {
+        "id": "wo-k3c5-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-neuf » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñeent",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Limu",
+          "Fukk ak juróom ñeent"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      },
+      {
+        "id": "wo-k3c5-q19",
+        "type": "multiple-choice",
+        "question": "How do you say \"Joy\" in Wolof?",
+        "questionFr": "Comment dit-on « Joie » en wolof ?",
+        "correctAnswer": "Mbég",
+        "options": [
+          "Mbég",
+          "Tey mooy sama bésu juddu",
+          "Bésu juddu",
+          "Yàlla na la Yàlla barkeel"
+        ],
+        "explain": "\"Mbég\" = Joy.",
+        "explainFr": "« Mbég » = Joie."
+      },
+      {
+        "id": "wo-k3c5-q20",
+        "type": "type-answer",
+        "question": "Type \"Year, years\" in Wolof",
+        "questionFr": "Écris « Année, ans » en wolof",
+        "correctAnswer": "At",
+        "explain": "\"At\" = Year, years.",
+        "explainFr": "« At » = Année, ans."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-6",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 6,
+    "type": "vocabulary",
+    "title": "Awa's birthday",
+    "titleFr": "L'anniversaire d'Awa",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c6-q1",
+        "type": "multiple-choice",
+        "question": "Awa's birthday party. Moodu asks her \"Ñaata at nga am?\" She is 13. What does she say?",
+        "questionFr": "La fête d'Awa. Moodu lui demande « Ñaata at nga am ? » Elle a 13 ans. Que dit-elle ?",
+        "correctAnswer": "Am naa fukk ak ñetti at",
+        "options": [
+          "Am naa fukk ak ñetti at",
+          "Am naa fukk ak juróom benni at",
+          "Am naa ñaar fukki at",
+          "Xamuma"
+        ]
+      },
+      {
+        "id": "wo-k3c6-q2",
+        "type": "multiple-choice",
+        "question": "Awa is 14, Moodu 12. Who is the \"mag\"?",
+        "questionFr": "Awa a 14 ans, Moodu 12. Qui est le « mag » ?",
+        "correctAnswer": "Awa",
+        "options": [
+          "Awa",
+          "Moodu",
+          "Both",
+          "Nobody"
+        ],
+        "correctAnswerFr": "Awa",
+        "optionsFr": [
+          "Awa",
+          "Moodu",
+          "Les deux",
+          "Personne"
+        ],
+        "explain": "\"Mag\" = the older one: Awa. Moodu is her \"rakk\", the younger one.",
+        "explainFr": "« Mag » = l'aînée : Awa. Moodu est son « rakk », le cadet."
+      },
+      {
+        "id": "wo-k3c6-q3",
+        "type": "multiple-choice",
+        "question": "What does \"Maye\" mean?",
+        "questionFr": "Que veut dire « Maye » ?",
+        "correctAnswer": "Gift",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Cadeau",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Maye\" = a gift: from may = give.",
+        "explainFr": "« Maye » = cadeau : de may = donner."
+      },
+      {
+        "id": "wo-k3c6-q4",
+        "type": "type-answer",
+        "question": "Say you are ten years old.",
+        "questionFr": "Dis que tu as dix ans.",
+        "correctAnswer": "Am naa fukki at"
+      },
+      {
+        "id": "wo-k3c6-q5",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma fukki ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma fukki ndab. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma fukki ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k3c6-q6",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Wolof?",
+        "questionFr": "Comment dit-on « Nous tous » en wolof ?",
+        "correctAnswer": "Ñun ñépp",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Fukk ak juróom ñeent",
+          "Fukk ak juróom ñaar"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      },
+      {
+        "id": "wo-k3c6-q7",
+        "type": "multiple-choice",
+        "question": "You give Awa a present. What is it called?",
+        "questionFr": "Tu offres un cadeau à Awa. Comment ça se dit ?",
+        "correctAnswer": "Maye",
+        "options": [
+          "Maye",
+          "Mbég",
+          "At",
+          "Limu"
+        ]
+      },
+      {
+        "id": "wo-k3c6-q8",
+        "type": "multiple-choice",
+        "question": "How do you say \"Nineteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-neuf » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñeent",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Limu",
+          "Fukk ak juróom ñeent"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      },
+      {
+        "id": "wo-k3c6-q9",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma juróom ñetti banaana.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma juróom ñetti banaana. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "May ma juróom ñetti banaana.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3c6-q10",
+        "type": "type-answer",
+        "question": "Type \"Birthday\" in Wolof",
+        "questionFr": "Écris « Anniversaire » en wolof",
+        "correctAnswer": "Bésu juddu",
+        "explain": "\"Bés\" = day, \"juddu\" = be born: the day of being born.",
+        "explainFr": "« Bés » = jour, « juddu » = naître : le jour de la naissance."
+      },
+      {
+        "id": "wo-k3c6-q11",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one (sibling)\" in Wolof?",
+        "questionFr": "Comment dit-on « Le cadet » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Ñaata at nga am?",
+          "Ndaw",
+          "Am naa ... at",
+          "Rakk"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c6-q12",
+        "type": "multiple-choice",
+        "question": "What does \"Mag\" mean?",
+        "questionFr": "Que veut dire « Mag » ?",
+        "correctAnswer": "The older one",
+        "options": [
+          "I am ... years old",
+          "How old are you?",
+          "Year, years",
+          "The older one"
+        ],
+        "correctAnswerFr": "L'aîné",
+        "optionsFr": [
+          "J'ai ... ans",
+          "Quel âge as-tu ?",
+          "Année, ans",
+          "L'aîné"
+        ],
+        "explain": "\"Mag\" = The older one.",
+        "explainFr": "« Mag » = L'aîné."
+      },
+      {
+        "id": "wo-k3c6-q13",
+        "type": "multiple-choice",
+        "question": "Everyone blesses Awa. What do they say?",
+        "questionFr": "Tout le monde bénit Awa. Que disent-ils ?",
+        "correctAnswer": "Yàlla na nga gudd fan",
+        "options": [
+          "Yàlla na nga gudd fan",
+          "Ba beneen yoon",
+          "Fanaanal jàmm",
+          "Baal ma"
+        ]
+      },
+      {
+        "id": "wo-k3c6-q14",
+        "type": "multiple-choice",
+        "question": "What does \"Ñaar fukk\" mean?",
+        "questionFr": "Que veut dire « Ñaar fukk » ?",
+        "correctAnswer": "Twenty",
+        "options": [
+          "Nineteen",
+          "Seventeen",
+          "Twenty",
+          "Number"
+        ],
+        "correctAnswerFr": "Vingt",
+        "optionsFr": [
+          "Dix-neuf",
+          "Dix-sept",
+          "Vingt",
+          "Nombre"
+        ],
+        "explain": "\"Ñaar fukk\" = two tens: twenty.",
+        "explainFr": "« Ñaar fukk » = deux dizaines : vingt."
+      },
+      {
+        "id": "wo-k3c6-q15",
+        "type": "type-answer",
+        "question": "Wish Awa a long life for her birthday.",
+        "questionFr": "Souhaite longue vie à Awa pour son anniversaire.",
+        "correctAnswer": "Yàlla na nga gudd fan"
+      },
+      {
+        "id": "wo-k3c6-q16",
+        "type": "multiple-choice",
+        "question": "How do you say \"I am ... years old\" in Wolof?",
+        "questionFr": "Comment dit-on « J'ai ... ans » en wolof ?",
+        "correctAnswer": "Am naa ... at",
+        "options": [
+          "Ñaata at nga am?",
+          "Rakk",
+          "Am naa ... at",
+          "Mag"
+        ],
+        "explain": "\"Am naa fukki at\" = I am ten. The number comes before at: fukk ak ñaari at = 12 years.",
+        "explainFr": "« Am naa fukki at » = j'ai dix ans. Le nombre vient avant at : fukk ak ñaari at = 12 ans."
+      },
+      {
+        "id": "wo-k3c6-q17",
+        "type": "multiple-choice",
+        "question": "20 friends come. How many?",
+        "questionFr": "20 amis viennent. Combien ?",
+        "correctAnswer": "Ñaar fukk",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak ñaar",
+          "Fukk",
+          "Fukk ak juróom"
+        ]
+      },
+      {
+        "id": "wo-k3c6-q18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Sixteen\" in Wolof?",
+        "questionFr": "Comment dit-on « Seize » en wolof ?",
+        "correctAnswer": "Fukk ak juróom benn",
+        "options": [
+          "Ñaar fukk",
+          "Fukk ak juróom benn",
+          "Ñun ñépp",
+          "Fukk ak juróom ñett"
+        ],
+        "explain": "\"Fukk ak juróom benn\" = Sixteen.",
+        "explainFr": "« Fukk ak juróom benn » = Seize."
+      },
+      {
+        "id": "wo-k3c6-q19",
+        "type": "multiple-choice",
+        "question": "What does \"Bésu juddu\" mean?",
+        "questionFr": "Que veut dire « Bésu juddu » ?",
+        "correctAnswer": "Birthday",
+        "options": [
+          "Gift",
+          "May you live long",
+          "Birthday",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Anniversaire",
+        "optionsFr": [
+          "Cadeau",
+          "Longue vie à toi",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Bés\" = day, \"juddu\" = be born: the day of being born.",
+        "explainFr": "« Bés » = jour, « juddu » = naître : le jour de la naissance."
+      },
+      {
+        "id": "wo-k3c6-q20",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom ñeent\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom ñeent » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Nineteen",
+          "All of us",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-neuf",
+          "Nous tous",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      }
+    ]
+  },
+  {
+    "id": "wo-k3c-7",
+    "stageId": "wolof-stage-3",
+    "stage": 3,
+    "section": 3,
+    "lessonNumber": 7,
+    "type": "vocabulary",
+    "title": "The numbers test",
+    "titleFr": "L'épreuve des nombres",
+    "xpReward": 15,
+    "exercises": [
+      {
+        "id": "wo-k3c7-q1",
+        "type": "multiple-choice",
+        "question": "The numbers test. The teacher writes 15. What is it?",
+        "questionFr": "L'épreuve des nombres. L'enseignant écrit 15. Qu'est-ce que c'est ?",
+        "correctAnswer": "Fukk ak juróom",
+        "options": [
+          "Fukk ak juróom",
+          "Fukk ak ñeent",
+          "Juróom",
+          "Ñaar fukk"
+        ],
+        "talk": {
+          "who": "elder",
+          "line": "Limu bii, lan la?"
+        }
+      },
+      {
+        "id": "wo-k3c7-m1",
+        "type": "multiple-choice",
+        "question": "How do you say \"The younger one (sibling)\" in Wolof?",
+        "questionFr": "Comment dit-on « Le cadet » en wolof ?",
+        "correctAnswer": "Rakk",
+        "options": [
+          "Ñaata at nga am?",
+          "Ndaw",
+          "Am naa ... at",
+          "Rakk"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c7-m2",
+        "type": "multiple-choice",
+        "question": "What does \"Rakk\" mean?",
+        "questionFr": "Que veut dire « Rakk » ?",
+        "correctAnswer": "The younger one (sibling)",
+        "options": [
+          "The younger one (sibling)",
+          "Year, years",
+          "I am ... years old",
+          "Young, small"
+        ],
+        "correctAnswerFr": "Le cadet",
+        "optionsFr": [
+          "Le cadet",
+          "Année, ans",
+          "J'ai ... ans",
+          "Jeune, petit"
+        ],
+        "explain": "\"Rakk\" = The younger one (sibling).",
+        "explainFr": "« Rakk » = Le cadet."
+      },
+      {
+        "id": "wo-k3c7-m3",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak juróom ñeent\" mean?",
+        "questionFr": "Que veut dire « Fukk ak juróom ñeent » ?",
+        "correctAnswer": "Nineteen",
+        "options": [
+          "Nineteen",
+          "All of us",
+          "Twenty",
+          "Eighteen"
+        ],
+        "correctAnswerFr": "Dix-neuf",
+        "optionsFr": [
+          "Dix-neuf",
+          "Nous tous",
+          "Vingt",
+          "Dix-huit"
+        ],
+        "explain": "\"Fukk ak juróom ñeent\" = Nineteen.",
+        "explainFr": "« Fukk ak juróom ñeent » = Dix-neuf."
+      },
+      {
+        "id": "wo-k3c7-m4",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"May ma juróom ñetti banaana.\" Give the right number.",
+        "questionFr": "Awa demande : « May ma juróom ñetti banaana. » Donne le bon nombre.",
+        "correctAnswer": "8",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Eight bananas for the party.",
+        "explainFr": "Huit bananes pour la fête.",
+        "act": {
+          "scene": "food",
+          "line": "May ma juróom ñetti banaana.",
+          "npc": "woman",
+          "count": "plantain"
+        }
+      },
+      {
+        "id": "wo-k3c7-m5",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na la Yàlla barkeel\" mean?",
+        "questionFr": "Que veut dire « Yàlla na la Yàlla barkeel » ?",
+        "correctAnswer": "God bless you",
+        "options": [
+          "God bless you",
+          "Gift",
+          "Joy",
+          "Today is my birthday"
+        ],
+        "correctAnswerFr": "Que Dieu te bénisse",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Cadeau",
+          "Joie",
+          "Aujourd'hui c'est mon anniversaire"
+        ],
+        "explain": "\"Yàlla na la Yàlla barkeel\" = God bless you.",
+        "explainFr": "« Yàlla na la Yàlla barkeel » = Que Dieu te bénisse."
+      },
+      {
+        "id": "wo-k3c7-m6",
+        "type": "multiple-choice",
+        "question": "\"Ñun ñépp, ñaar fukk lanu.\" How many are you?",
+        "questionFr": "« Ñun ñépp, ñaar fukk lanu. » Combien êtes-vous ?",
+        "correctAnswer": "20",
+        "options": [
+          "20",
+          "12",
+          "10",
+          "2"
+        ],
+        "explain": "\"Ñun ñépp\" = all of us, \"... lanu\" = we are ....",
+        "explainFr": "« Ñun ñépp » = nous tous, « ... lanu » = nous sommes ...."
+      },
+      {
+        "id": "wo-k3c7-m7",
+        "type": "multiple-choice",
+        "question": "Maam Ndiaye: \"Am naa juróom ñaar fukki at.\" Is he young?",
+        "questionFr": "Maam Ndiaye : « Am naa juróom ñaar fukki at. » Est-il jeune ?",
+        "correctAnswer": "No, he is 70",
+        "options": [
+          "No, he is 70",
+          "Yes, he is 7",
+          "Yes, he is 17",
+          "No, he is 20"
+        ],
+        "correctAnswerFr": "Non, il a 70 ans",
+        "optionsFr": [
+          "Non, il a 70 ans",
+          "Oui, il a 7 ans",
+          "Oui, il a 17 ans",
+          "Non, il a 20 ans"
+        ],
+        "explain": "\"Juróom ñaar fukk\" = (five and two) tens: seventy.",
+        "explainFr": "« Juróom ñaar fukk » = (cinq et deux) dizaines : soixante-dix."
+      },
+      {
+        "id": "wo-k3c7-m8",
+        "type": "multiple-choice",
+        "question": "Awa asks: \"Indil ma fukki ndab.\" Give the right number.",
+        "questionFr": "Awa demande : « Indil ma fukki ndab. » Donne le bon nombre.",
+        "correctAnswer": "10",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "explain": "Ten plates for the party.",
+        "explainFr": "Dix assiettes pour la fête.",
+        "act": {
+          "scene": "kitchen",
+          "line": "Indil ma fukki ndab.",
+          "npc": "woman",
+          "count": "plate"
+        }
+      },
+      {
+        "id": "wo-k3c7-m9",
+        "type": "multiple-choice",
+        "question": "What does \"Yàlla na nga gudd fan\" mean?",
+        "questionFr": "Que veut dire « Yàlla na nga gudd fan » ?",
+        "correctAnswer": "May you live long",
+        "options": [
+          "May you live long",
+          "Today is my birthday",
+          "Joy",
+          "God bless you"
+        ],
+        "correctAnswerFr": "Longue vie à toi",
+        "optionsFr": [
+          "Longue vie à toi",
+          "Aujourd'hui c'est mon anniversaire",
+          "Joie",
+          "Que Dieu te bénisse"
+        ],
+        "explain": "\"Gudd fan\" = long days: the blessing for a birthday or a new year.",
+        "explainFr": "« Gudd fan » = de longs jours : la bénédiction pour un anniversaire ou un nouvel an."
+      },
+      {
+        "id": "wo-k3c7-m10",
+        "type": "multiple-choice",
+        "question": "How do you say \"May you live long\" in Wolof?",
+        "questionFr": "Comment dit-on « Longue vie à toi » en wolof ?",
+        "correctAnswer": "Yàlla na nga gudd fan",
+        "options": [
+          "Maye",
+          "Tey mooy sama bésu juddu",
+          "Yàlla na nga gudd fan",
+          "Mbég"
+        ],
+        "explain": "\"Gudd fan\" = long days: the blessing for a birthday or a new year.",
+        "explainFr": "« Gudd fan » = de longs jours : la bénédiction pour un anniversaire ou un nouvel an."
+      },
+      {
+        "id": "wo-k3c7-m11",
+        "type": "type-answer",
+        "question": "Type \"Thirteen\" in Wolof",
+        "questionFr": "Écris « Treize » en wolof",
+        "correctAnswer": "Fukk ak ñett",
+        "explain": "\"Fukk ak ñett\" = Thirteen.",
+        "explainFr": "« Fukk ak ñett » = Treize."
+      },
+      {
+        "id": "wo-k3c7-m12",
+        "type": "multiple-choice",
+        "question": "How do you say \"Seventeen\" in Wolof?",
+        "questionFr": "Comment dit-on « Dix-sept » en wolof ?",
+        "correctAnswer": "Fukk ak juróom ñaar",
+        "options": [
+          "Fukk ak juróom ñaar",
+          "Fukk ak juróom ñett",
+          "Limu",
+          "Fukk ak juróom benn"
+        ],
+        "explain": "\"Fukk ak juróom ñaar\" = Seventeen.",
+        "explainFr": "« Fukk ak juróom ñaar » = Dix-sept."
+      },
+      {
+        "id": "wo-k3c7-m13",
+        "type": "multiple-choice",
+        "question": "How do you say \"All of us\" in Wolof?",
+        "questionFr": "Comment dit-on « Nous tous » en wolof ?",
+        "correctAnswer": "Ñun ñépp",
+        "options": [
+          "Fukk ak juróom ñett",
+          "Ñun ñépp",
+          "Fukk ak juróom ñeent",
+          "Fukk ak juróom ñaar"
+        ],
+        "explain": "\"Ñun ñépp\" = All of us.",
+        "explainFr": "« Ñun ñépp » = Nous tous."
+      },
+      {
+        "id": "wo-k3c7-m14",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñaar\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñaar » ?",
+        "correctAnswer": "Twelve",
+        "options": [
+          "Twelve",
+          "Eleven",
+          "Eight",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Douze",
+        "optionsFr": [
+          "Douze",
+          "Onze",
+          "Huit",
+          "Quatorze"
+        ],
+        "explain": "\"Fukk ak ñaar\" = Twelve.",
+        "explainFr": "« Fukk ak ñaar » = Douze."
+      },
+      {
+        "id": "wo-k3c7-m15",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak benn\" mean?",
+        "questionFr": "Que veut dire « Fukk ak benn » ?",
+        "correctAnswer": "Eleven",
+        "options": [
+          "Eleven",
+          "Thirteen",
+          "Fifteen",
+          "Twelve"
+        ],
+        "correctAnswerFr": "Onze",
+        "optionsFr": [
+          "Onze",
+          "Treize",
+          "Quinze",
+          "Douze"
+        ],
+        "explain": "\"Fukk ak benn\" = ten and one: eleven.",
+        "explainFr": "« Fukk ak benn » = dix et un : onze."
+      },
+      {
+        "id": "wo-k3c7-m16",
+        "type": "multiple-choice",
+        "question": "What does \"Tey mooy sama bésu juddu\" mean?",
+        "questionFr": "Que veut dire « Tey mooy sama bésu juddu » ?",
+        "correctAnswer": "Today is my birthday",
+        "options": [
+          "God bless you",
+          "Birthday",
+          "Today is my birthday",
+          "Gift"
+        ],
+        "correctAnswerFr": "Aujourd'hui c'est mon anniversaire",
+        "optionsFr": [
+          "Que Dieu te bénisse",
+          "Anniversaire",
+          "Aujourd'hui c'est mon anniversaire",
+          "Cadeau"
+        ],
+        "explain": "\"Tey mooy sama bésu juddu\" = Today is my birthday.",
+        "explainFr": "« Tey mooy sama bésu juddu » = Aujourd'hui c'est mon anniversaire."
+      },
+      {
+        "id": "wo-k3c7-m17",
+        "type": "multiple-choice",
+        "question": "What does \"Fukk ak ñett\" mean?",
+        "questionFr": "Que veut dire « Fukk ak ñett » ?",
+        "correctAnswer": "Thirteen",
+        "options": [
+          "Fifteen",
+          "Eleven",
+          "Thirteen",
+          "Fourteen"
+        ],
+        "correctAnswerFr": "Treize",
+        "optionsFr": [
+          "Quinze",
+          "Onze",
+          "Treize",
+          "Quatorze"
+        ],
+        "explain": "\"Fukk ak ñett\" = Thirteen.",
+        "explainFr": "« Fukk ak ñett » = Treize."
+      },
+      {
+        "id": "wo-k3c7-m18",
+        "type": "multiple-choice",
+        "question": "How do you say \"Young, small\" in Wolof?",
+        "questionFr": "Comment dit-on « Jeune, petit » en wolof ?",
+        "correctAnswer": "Ndaw",
+        "options": [
+          "Ndaw",
+          "Rakk",
+          "Ñaata at nga am?",
+          "At"
+        ],
+        "explain": "\"Ndaw\" = Young, small.",
+        "explainFr": "« Ndaw » = Jeune, petit."
+      },
+      {
+        "id": "wo-k3c7-q20",
+        "type": "multiple-choice",
+        "question": "The teacher: \"Xam nga waññ!\" What does he say?",
+        "questionFr": "L'enseignant : « Xam nga waññ ! » Que dit-il ?",
+        "correctAnswer": "You know how to count!",
+        "options": [
+          "You know how to count!",
+          "You are hungry!",
+          "Go home!",
+          "Close the book!"
+        ],
+        "correctAnswerFr": "Tu sais compter !",
+        "optionsFr": [
+          "Tu sais compter !",
+          "Tu as faim !",
+          "Rentre !",
+          "Ferme le livre !"
+        ],
+        "explain": "\"Xam nga\" = you know, \"waññ\" = count.",
+        "explainFr": "« Xam nga » = tu sais, « waññ » = compter.",
+        "talk": {
+          "who": "elder",
+          "line": "Xam nga waññ!",
+          "wave": true
+        }
+      }
+    ]
+  },
+  // <<< stage-3
   // <<< new course end
   // Stage 1, Mission 1: Basic Greetings
   {
