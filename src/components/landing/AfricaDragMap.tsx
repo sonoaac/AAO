@@ -458,26 +458,25 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   );
 }
 
-/** "Click a flag to learn", typed letter by letter in chunky white / red / black 3D letters. */
+/** "Click a flag to learn", typed letter by letter in chunky 3D letters, one bright colour per word (black outline + depth). */
+const CUE_COLS = ['#ffd21f', '#ffffff', '#ff2d55', '#2ee06b', '#ff5fb8'];
 function TypeCue({ words }: { words: string }) {
   const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
-  const before = `${touch ? 'Tap' : 'Click'} a `, after = ' to learn';
-  const full = before + words + after;
+  const full = `${touch ? 'Tap' : 'Click'} a ${words} to learn`;
   const [n, setN] = useState(0);
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setN(full.length); return; }
     const id = window.setInterval(() => setN(k => (k >= full.length ? (window.clearInterval(id), k) : k + 1)), 75);
     return () => window.clearInterval(id);
   }, [full]);
-  const a = before.length, b = a + words.length;
+  let w = 0;
+  const chars = [...full.slice(0, n)].map((ch, i) => {
+    if (ch === ' ') { w++; return ' '; }
+    return <span key={i} style={{ color: CUE_COLS[w % CUE_COLS.length] }}>{ch}</span>;
+  });
   return (
     <div className="adm-cue" role="status" aria-label={full}>
-      <span aria-hidden="true">
-        {full.slice(0, Math.min(n, a))}
-        {n > a && <em>{full.slice(a, Math.min(n, b))}</em>}
-        {n > b && full.slice(b, n)}
-        <i className="adm-cue-caret" />
-      </span>
+      <span aria-hidden="true">{chars}<i className="adm-cue-caret" /></span>
     </div>
   );
 }

@@ -350,9 +350,8 @@
   position: absolute; left: 50%; top: 70px; transform: translateX(-50%); z-index: 2; pointer-events: none;
   white-space: nowrap; font-size: clamp(24px, 3.1vw, 42px); font-weight: 900; letter-spacing: 0.02em; line-height: 1.1;
   color: #ffffff; -webkit-text-stroke: 2px #141414; paint-order: stroke fill;
-  text-shadow: 1px 1px 0 #b00020, 2px 2px 0 #b00020, 3px 3px 0 #b00020, 4px 4px 0 #141414, 5px 5px 0 #141414, 6px 8px 10px rgba(20, 20, 20, 0.35);
+  text-shadow: 1px 1px 0 #141414, 2px 2px 0 #141414, 3px 3px 0 #141414, 4px 4px 0 #141414, 5px 5px 0 #141414, 6px 8px 10px rgba(20, 20, 20, 0.35);
 }
-.adm-cue em { font-style: normal; color: #e0102f; }
 .adm-cue-caret {
   display: inline-block; width: 0.09em; height: 0.95em; margin-left: 0.08em; vertical-align: -0.1em;
   background: #141414; animation: adm-caret 0.9s steps(1) infinite;
