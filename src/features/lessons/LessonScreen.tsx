@@ -25,6 +25,7 @@ import { taughtLiveWords, LIVE_WORDS, cookFor } from '../live/liveWords';
 import { LiveCook } from '../live/LiveCook';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
+import { recapTaps, placeRecaps } from './lessonRecap';
 import './LessonPremium.css';
 import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
@@ -139,7 +140,10 @@ export function LessonScreen({
   const [exerciseQueue, setExerciseQueue] = useState<EnrichedExercise[]>(() => {
     if (lesson.exercises.length === 0) return [];
     const q = enrichedQueue.map(ex => ({ ...ex }));
-    const story = q.some(ex => ex.talk || ex.scene || ex.place || ex.act);
+    const story = q.some(ex => (ex.talk && !ex.dressed) || ex.scene || ex.place || ex.act);
+    // 12/17: bring back earlier tap steps until the lesson is 30 %+ tap-it-in-the-scene (lessonRecap.ts)
+    const course = getStagesForLanguage(languageId as Parameters<typeof getStagesForLanguage>[0]).flatMap(st => st.lessons);
+    placeRecaps(q, recapTaps(languageId, lesson.id, course, q, liveSteps.length, lessonSeed), lessonSeed);
     // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
     [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {
       const from = Math.min(q.length, after + 1);
@@ -163,6 +167,9 @@ export function LessonScreen({
   const [userAnswer,        setUserAnswer]        = useState('');
   const [showFeedback,      setShowFeedback]      = useState(false);
   const [isCorrect,         setIsCorrect]         = useState(false);
+  // 12/17 user: words they build or type get ONE more try before the answer shows (a wrong tap shows it at once)
+  const [tries,             setTries]             = useState(0);
+  const [typeShake,         setTypeShake]         = useState(false);
   const [mistakes,          setMistakes]          = useState(0);
   // Game layer (notes/game-design.md): combo, combo XP, words collected this lesson
   const [combo,             setCombo]             = useState(0);
@@ -201,6 +208,7 @@ export function LessonScreen({
   useEffect(() => {
     setUserAnswer('');
     setShowFeedback(false);
+    setTries(0);
   }, [currentExercise?.id]);
 
   // Shuffle options deterministically per exercise
@@ -255,6 +263,10 @@ export function LessonScreen({
       : picked
       ? answer === correctAnswer
       : checkAnswer(answer, correctAnswer, isEnglish || !currentExercise?.correctAnswerFr ? currentExercise?.acceptedAnswers : []);
+    if (!correct && !picked && tries === 0 && typeof override !== 'string') {   // typed: one more try
+      setTries(1); setTypeShake(true); window.setTimeout(() => setTypeShake(false), 600);
+      return;
+    }
     setIsCorrect(correct);
     setShowFeedback(true);
     afterAnswer(correct, currentExercise, getCorrectAnswer());
@@ -285,6 +297,7 @@ export function LessonScreen({
       setCurrentExercise(newQueue[0]);
       setUserAnswer('');
       setShowFeedback(false);
+      setTries(0);
     } else {
       const xpPerCorrect = Math.floor(lesson.xpReward / Math.max(totalQuestions, 1));
       const baseXp       = Math.max(correctAnswers * xpPerCorrect, 5);
@@ -296,9 +309,11 @@ export function LessonScreen({
   const handleNext = () => advanceQueue();
 
   // ── Word-order answer ─────────────────────────────────────────────────────
-  const handleWordOrderAnswer = (assembled: string) => {
+  const handleWordOrderAnswer = (assembled: string): boolean => {
     const correctAnswer = getCorrectAnswer();
-    const correct = checkAnswer(assembled, correctAnswer);
+    const flat = (t: string) => normalizeAnswer(t.replace(/\(.*?\)/g, ' '));
+    const correct = currentExercise?.meaningTiles ? flat(assembled) === flat(correctAnswer) : checkAnswer(assembled, correctAnswer);
+    if (!correct && tries === 0) { setTries(1); return false; }   // one more try
     setUserAnswer(assembled);
     setIsCorrect(correct);
     setShowFeedback(true);
@@ -315,6 +330,7 @@ export function LessonScreen({
         return q;
       });
     }
+    return true;
   };
 
   // ══════════════════════════════════════════════════════════════════════════
@@ -597,16 +613,14 @@ export function LessonScreen({
             userAnswer={userAnswer}
             showFeedback={showFeedback}
             isCorrect={isCorrect}
-            onSelect={(opt) => setUserAnswer(opt)}
+            onSelect={(opt) => { if (showFeedback) return; setUserAnswer(opt); handleSubmit(opt); }}
           />
           {showFeedback && (
             <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={undefined} />
           )}
         </div>
         <div className="ls-bottom"><div className="ls-bottom-inner">
-          {!showFeedback ? (
-            <button onClick={handleSubmit} disabled={!userAnswer} className="ls-btn-check">{isEnglish ? '✓ CHECK' : '✓ VÉRIFIER'}</button>
-          ) : (
+          {showFeedback && (
             <button onClick={handleNext} className="ls-btn-next">{exerciseQueue.length > 1 ? (isEnglish ? 'NEXT →' : 'SUIVANT →') : (isEnglish ? 'FINISH' : 'TERMINER')}</button>
           )}
         </div></div>
@@ -631,16 +645,14 @@ export function LessonScreen({
             userAnswer={userAnswer}
             showFeedback={showFeedback}
             isCorrect={isCorrect}
-            onSelect={(opt) => setUserAnswer(opt)}
+            onSelect={(opt) => { if (showFeedback) return; setUserAnswer(opt); handleSubmit(opt); }}
           />
           {showFeedback && (
             <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
           )}
         </div>
         <div className="ls-bottom"><div className="ls-bottom-inner">
-          {!showFeedback ? (
-            <button onClick={handleSubmit} disabled={!userAnswer} className="ls-btn-check">{isEnglish ? '✓ CHECK' : '✓ VÉRIFIER'}</button>
-          ) : (
+          {showFeedback && (
             <button onClick={handleNext} className="ls-btn-next">{exerciseQueue.length > 1 ? (isEnglish ? 'NEXT →' : 'SUIVANT →') : (isEnglish ? 'FINISH' : 'TERMINER')}</button>
           )}
         </div></div>
@@ -655,7 +667,7 @@ export function LessonScreen({
         {renderHeader()}
         <div className="ls-body">
           <div className="ls-meta-row">
-            <div className="ls-type-badge"><span>🧩</span><span>{isEnglish ? 'Word Order' : 'Ordre des Mots'}</span></div>
+            <div className="ls-type-badge"><span>🧩</span><span>{currentExercise.meaningTiles ? (isEnglish ? 'What it means' : 'Le sens') : (isEnglish ? 'Word Order' : 'Ordre des Mots')}</span></div>
             {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'SECOND TRY' : 'DEUXIÈME ESSAI'}</div>}
           </div>
           <div className="ls-question-box ls-question-box--guide">
@@ -663,10 +675,13 @@ export function LessonScreen({
             <p className="ls-question-text">{isEnglish ? currentExercise.question : currentExercise.questionFr}</p>
           </div>
           <WordOrderExercise
+            key={currentExercise.id + (currentExercise.wasWrong ? ':again' : '')}
             exercise={currentExercise}
             interfaceLanguage={interfaceLanguage}
             showFeedback={showFeedback}
             isCorrect={isCorrect}
+            answer={getCorrectAnswer()}
+            options={isEnglish ? currentExercise.options : (currentExercise.optionsFr ?? currentExercise.options)}
             onAnswer={handleWordOrderAnswer}
           />
           {showFeedback && (
@@ -740,7 +755,7 @@ export function LessonScreen({
               return (
                 <button
                   key={i}
-                  onClick={() => setUserAnswer(option)}
+                  onClick={() => { if (showFeedback) return; setUserAnswer(option); handleSubmit(option); }}   // 12/17 user: a tap answers, no Check
                   disabled={showFeedback}
                   className={`ls-option-btn${showCorr ? ' ls-option-btn--correct' : showInco ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
                 >
@@ -764,9 +779,12 @@ export function LessonScreen({
             onKeyDown={e => { if (e.key === 'Enter' && userAnswer && !showFeedback) handleSubmit(); }}
             disabled={showFeedback}
             placeholder={isEnglish ? 'Type your answer…' : 'Tapez votre réponse…'}
-            className={`ls-type-input${showFeedback ? (isCorrect ? ' ls-type-input--correct' : ' ls-type-input--wrong') : ''}`}
+            className={`ls-type-input${showFeedback ? (isCorrect ? ' ls-type-input--correct' : ' ls-type-input--wrong') : typeShake ? ' ls-type-input--shake' : ''}`}
             autoFocus
           />
+        )}
+        {tries > 0 && !showFeedback && currentExercise.type !== 'multiple-choice' && (
+          <p className="ls-retry-note">{isEnglish ? 'Not quite. One more try!' : 'Presque. Encore un essai !'}</p>
         )}
 
         {/* Hint */}
@@ -788,6 +806,8 @@ export function LessonScreen({
         <div className="ls-bottom-inner">
           {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act) ? (
             <p className="ls-scene-tip">{isEnglish ? '👆 Tap it in the picture' : '👆 Touchez-le dans l’image'}</p>
+          ) : !showFeedback && currentExercise.type === 'multiple-choice' ? (
+            <p className="ls-scene-tip">{isEnglish ? '👆 Tap your answer' : '👆 Touchez votre réponse'}</p>
           ) : !showFeedback ? (
             <button onClick={handleSubmit} disabled={!userAnswer} className="ls-btn-check">
               {isEnglish ? '✓ CHECK' : '✓ VÉRIFIER'}

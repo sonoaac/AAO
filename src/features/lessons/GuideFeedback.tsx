@@ -1,7 +1,7 @@
 // The region's character reacts to every answer: cheers (arms up) when right, thinks (hand to chin)
 // when wrong, and says a line that mixes the interface language with the language being learnt.
 // Pictures: /world/characters/guide_<region>[_cheer|_oops].webp (a few KB each, Blender renders).
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
 import { guideLine } from './praise';
 import { speakIgbo } from '../../utils/igboVoice';
@@ -28,14 +28,24 @@ function seedOf(s: string) {
 export function GuideFeedback({ guideBase, languageId, exercise, correct, answer, english, note, picked, noFigure }: Props) {
   const line = guideLine(languageId, exercise, correct, answer, english, seedOf(exercise.id), picked);
   const ref = useRef<HTMLDivElement>(null);
-  // the bubble can be taller than the space above the bottom bar on phones: bring it into view
+  // 12/17 user: "after answer I have to scroll": no scrolling. If the bubble doesn't fit above the bottom bar (scenes,
+  // talking characters, short phones), it docks just above the Next button, over the lower part of the step, which has
+  // already shown the result.
+  const [dock, setDock] = useState<number | null>(null);
   useEffect(() => {
-    const t = window.setTimeout(() => ref.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), exercise.talk || exercise.place ? 1400 : 120);   // talking characters: let the learner see them react first
+    setDock(null);
+    const t = window.setTimeout(() => {             // after the speaker has stepped back (TalkCard.css transition)
+      const el = ref.current, bar = document.querySelector('.ls-bottom');
+      if (!el || !bar) return;
+      const top = bar.getBoundingClientRect().top;
+      if (el.getBoundingClientRect().bottom > top - 2) setDock(window.innerHeight - top + 6);
+    }, 380);
     return () => window.clearTimeout(t);
   }, [exercise.id]);
   const words = line.words?.filter(w => w.word.toLowerCase() !== w.mean.toLowerCase());
   return (
-    <div ref={ref} className={`ls-gfb ${correct ? 'ls-gfb--yes' : 'ls-gfb--no'}${noFigure ? ' ls-gfb--solo' : ''}`} role="status">
+    <div ref={ref} className={`ls-gfb ${correct ? 'ls-gfb--yes' : 'ls-gfb--no'}${noFigure ? ' ls-gfb--solo' : ''}${dock !== null ? ' ls-gfb--dock' : ''}`}
+      style={dock !== null ? { bottom: dock } : undefined} role="status">
       {!noFigure && <div className="ls-gfb-figure">
         <img className="ls-gfb-guide" src={`${guideBase}_${correct ? 'cheer' : 'oops'}.webp`} alt="" draggable={false} />
         {correct && (<><i className="ls-gfb-spark" /><i className="ls-gfb-spark" /><i className="ls-gfb-spark" /></>)}

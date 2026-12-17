@@ -901,3 +901,67 @@
   100% { opacity: 0; transform: translate(-50%, -16px); }
 }
 @media (prefers-reduced-motion: reduce) { .ls-combo, .ls-combo-pop { animation: none; } }
+
+/* 12/17: word tiles answer by themselves; a wrong first try shakes, wrong words grey out, one more try */
+.ls-word-slot { display: inline-block; min-width: 46px; height: 34px; border-bottom: 2px dashed rgba(74,18,51,0.3); margin: 0 3px; }
+.ls-word-tile--used { visibility: hidden; }
+.ls-word-tile--grey { opacity: 0.3 !important; filter: grayscale(1); text-decoration: line-through; }
+.ls-word-tile--locked { border-color: #2e9e4f !important; background: rgba(46,158,79,0.12) !important; }
+.ls-word-order-assembled--shake, .ls-type-input--shake { animation: ls-shake 0.5s ease; border-color: #e53935 !important; }
+@keyframes ls-shake { 0%,100% { translate: 0 0; } 20% { translate: -9px 0; } 40% { translate: 8px 0; } 60% { translate: -6px 0; } 80% { translate: 4px 0; } }
+.ls-retry-note { margin: 6px 0 0; text-align: center; font-weight: 800; color: #b00020; font-size: 0.9rem; }
+@media (prefers-reduced-motion: reduce) { .ls-word-order-assembled--shake, .ls-type-input--shake { animation: none; } }
+.ls-word-order-hint { margin: 0 0 6px; text-align: center; font-size: 0.85rem; opacity: 0.75; }
+
+/* ── 12/17 user: "after answer or before I have to scroll": the lesson is ONE screen, nothing removed ──
+   The page is exactly the screen tall, the body takes what is left above the bottom bar, the word cards
+   in the feedback sit on one swipeable row, and short phones get tighter spacing. */
+.ls-root { height: 100svh; min-height: 0; overflow: hidden; }
+.ls-body { min-height: 0; padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+.ls-gfb-words { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.ls-gfb-words::-webkit-scrollbar { display: none; }
+.ls-gfb-word { flex: none; }
+.ls-gfb-bubble { margin-bottom: 6px; }
+@media (max-height: 760px) {
+  .ls-body { padding-top: 10px; }
+  .ls-meta-row { margin-bottom: 8px; }
+  .ls-question-box { margin-bottom: 10px; }
+  .ls-question-box--guide .ls-question-text { padding: 8px 0 10px; font-size: 1.02rem; }
+  .ls-guide { width: clamp(64px, 18vw, 96px); }
+  .ls-options-grid { gap: 8px; margin-bottom: 8px; }
+  .ls-option-btn { min-height: 52px; padding: 10px 12px; }
+  .ls-gfb { margin-top: 8px; }
+  .ls-gfb-figure { width: 60px; }
+  .ls-gfb-bubble { padding: 8px 12px; }
+  .ls-word-order-wrap { gap: 8px; }
+  .ls-word-order-assembled { min-height: 52px; padding: 8px 10px; }
+  .ls-word-tile-bank { padding: 8px; gap: 6px; }
+  .ls-word-tile { padding: 8px 12px; min-height: 44px; }
+}
+/* short phones (360 x 640 and the like) after an answer: everything stays, just tighter */
+@media (max-height: 700px) {
+  .ls-body:has(.ls-gfb) .ls-meta-row { margin-bottom: 4px; }
+  .ls-body:has(.ls-gfb) .ls-question-box { margin-bottom: 6px; }
+  .ls-body:has(.ls-gfb) .ls-question-box--guide .ls-question-text { font-size: 0.9rem; padding: 6px 0; }
+  .ls-body:has(.ls-gfb) .ls-option-btn { min-height: 40px; padding: 6px 10px; font-size: 0.85rem; }
+  .ls-body:has(.ls-gfb) .ls-options-grid { gap: 6px; margin-bottom: 4px; }
+  .ls-gfb { margin-top: 4px; gap: 6px; }
+  .ls-gfb-figure { width: 46px; }
+  .ls-gfb-bubble { padding: 7px 10px; border-radius: 14px; }
+  .ls-gfb-shout { margin: 0; font-size: 0.98rem; }
+  .ls-gfb-picked, .ls-gfb-body { margin: 2px 0; font-size: 0.82rem; line-height: 1.25; }
+  .ls-gfb-words { margin-top: 4px; gap: 4px; }
+  .ls-gfb-word { padding: 3px 7px; min-height: 40px; }
+  .ls-gfb-word b { font-size: 0.85rem; }
+  .ls-gfb-word-mean, .ls-gfb-word-say { font-size: 0.68rem; }
+  .ls-gfb-lit, .ls-gfb-note { margin: 2px 0 0; font-size: 0.72rem; line-height: 1.2; }
+}
+/* docked feedback (GuideFeedback): above the Next button, over the lower part of the step; never a scroll */
+.ls-gfb--dock {
+  position: fixed; left: 50%; translate: -50% 0; z-index: 19; margin: 0;
+  width: min(680px, calc(100% - 16px)); max-height: 62svh; overflow-y: auto;
+  animation: lsGfbDock 0.28s cubic-bezier(0.3, 1.3, 0.5, 1) both;
+}
+.ls-gfb--dock .ls-gfb-bubble { box-shadow: 0 6px 22px rgba(74, 18, 51, 0.22), 0 3px 0 rgba(74, 18, 51, 0.12); }
+@keyframes lsGfbDock { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ls-gfb--dock { animation: none; } }

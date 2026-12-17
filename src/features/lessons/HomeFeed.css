@@ -293,6 +293,9 @@
 }
 
 @media (min-width: 768px) { .lp-main { padding-bottom: 40px; } }
+/* 12/17: the village map fills the whole area under the top bar (no pink page around it) */
+.lp-main--world { padding: 0; align-items: stretch; overflow: hidden; }
+.lp-shell--world .lp-center { margin-right: 0; }      /* the right column is never drawn: no empty pink strip beside the map */
 
 .lp-path-col {
   width: 100%;
@@ -971,27 +974,6 @@
 .lp-right::-webkit-scrollbar-track { background: transparent; }
 .lp-right::-webkit-scrollbar-thumb { background: var(--lp-border); border-radius: 2px; }
 
-/* World / Path switch */
-.lp-view-toggle {
-  display: flex;
-  border: 2px solid #3b2416;
-  border-radius: 999px;
-  overflow: hidden;
-  background: #fff4e2;
-  flex-shrink: 0;
-}
-.lp-view-toggle button {
-  padding: 6px 12px;
-  min-height: 36px;
-  border: none;
-  background: transparent;
-  color: #3b2416;
-  font-size: 0.85rem;
-  font-weight: bold;
-  cursor: pointer;
-}
-.lp-view-toggle button.is-on { background: #b8322a; color: #fff4e2; }
-@media (max-width: 480px) { .lp-view-toggle button { padding: 6px 9px; font-size: 0.78rem; } }
 
 
 /* a stage's sections (Village Square → 1 Greetings & Introductions, 2 Greetings through the day, …) */

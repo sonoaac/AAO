@@ -74,9 +74,11 @@ export function WorldScene({ world, stages, isEnglish, isLessonCompleted, isLess
 
   const centreOn = useCallback((x: number, smooth: boolean) => {
     const el = scrollRef.current;
-    if (!el || el.scrollWidth <= el.clientWidth) return;
-    const left = (x / 1000) * el.scrollWidth - el.clientWidth / 2;
-    el.scrollTo({ left, behavior: smooth ? 'smooth' : 'auto' });
+    if (!el) return;
+    // the map covers the screen, so it can be bigger both ways: centre on the spot across, and in the middle top-down
+    const left = el.scrollWidth > el.clientWidth ? (x / 1000) * el.scrollWidth - el.clientWidth / 2 : 0;
+    const top = el.scrollHeight > el.clientHeight ? (el.scrollHeight - el.clientHeight) / 2 : 0;
+    el.scrollTo({ left, top, behavior: smooth ? 'smooth' : 'auto' });
   }, []);
 
   useEffect(() => {
@@ -183,7 +185,8 @@ export function WorldScene({ world, stages, isEnglish, isLessonCompleted, isLess
       {toast && <div className="ws-toast" role="status">{toast}</div>}
 
       {ownView && openPlace && (
-        <div className="ws-stage-view" role="dialog" aria-label={openPlace.localName}>
+        <div className="ws-stage-view" role="dialog" aria-label={openPlace.localName}
+          style={{ backgroundImage: `linear-gradient(rgba(40, 20, 10, 0.18), rgba(40, 20, 10, 0.18)), url('/world/${world.languageId}/ground.webp')` }}>
           <div className="ws-stage-head">
             <button className="ws-stage-back" onClick={() => setOpenPlace(null)}>← {isEnglish ? 'Village map' : 'Carte du village'}</button>
             <b>{openPlace.localName}</b>

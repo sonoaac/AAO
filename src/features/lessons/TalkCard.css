@@ -34,3 +34,16 @@
 /* lesson styles colour plain <p> text lighter: keep the speech and the task in full plum */
 .tc .tc-line, .tc .tc-ask { color: #4a1233; opacity: 1; }
 .tc .tc-sub { color: #8a4466; }
+
+/* 12/17: one screen, no scrolling: the speaker steps back (smaller) once the answer and feedback show; on short phones
+   they start smaller too */
+.tc-row, .tc-who { transition: min-height 0.3s ease, height 0.3s ease; }
+.ls-body:has(.ls-gfb) .tc-row { min-height: clamp(96px, 15vh, 132px); }
+.ls-body:has(.ls-gfb) .tc-who { height: clamp(96px, 15vh, 132px); }
+.ls-body:has(.ls-gfb) .tc { gap: 6px; }
+@media (max-height: 700px) {
+  .tc-row { min-height: clamp(120px, 24vh, 170px); }
+  .tc-who { height: clamp(120px, 24vh, 170px); }
+  .ls-body:has(.ls-gfb) .tc-row { min-height: 84px; }
+  .ls-body:has(.ls-gfb) .tc-who { height: 84px; }
+}

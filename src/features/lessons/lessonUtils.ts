@@ -19,6 +19,12 @@ export interface EnrichedExercise extends Exercise {
   hasRetried?: boolean;
   isEnriched?: boolean; // true = not counted toward quiz score/total
   live?: import('../live/LiveStep').LiveTask | import('../live/liveWords').DoTask | import('../live/liveWords').CookTask; // type 'live-task'
+  /** word-order built from the MEANING: the phrase is shown, the learner taps ~7 tiles to build what it means (12/17) */
+  meaningTiles?: { phrase: string };
+  /** a plain "What does X mean?" shown as a villager saying X (12/17: more of every lesson is visual); not a story step */
+  dressed?: boolean;
+  /** an act / room / road step brought back from an earlier lesson as a recap (12/17: 30 %+ tap-it-in-the-scene) */
+  recap?: boolean;
 }
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -275,5 +281,77 @@ export function buildEnrichedQueue(
     }
   });
 
-  return queue;
+  return withTalkDress(withMeaningTiles(queue, lessonSeed), lessonSeed, languageId);
 }
+
+
+// ── Meaning tiles (12/17 user) ───────────────────────────────────────────────
+// "Kedu ka ị mere?" + about 7 tiles ("why how is are you it on"): tap the tiles to build what it means. Only in the
+// SECOND half of a lesson, and only for a phrase the lesson already showed earlier, so it is never the first time.
+const MEANS_RE = /^What does ["“](.+?)["”] mean\??$/;
+function withMeaningTiles(queue: EnrichedExercise[], seed: number): EnrichedExercise[] {
+  const half = Math.floor(queue.length / 2);
+  const seenBefore = (phrase: string, upTo: number) => {
+    const p = phrase.toLowerCase();
+    for (let i = 0; i < upTo; i++) {
+      const e = queue[i];
+      const text = [e.question, e.correctAnswer, ...(e.options ?? []), e.talk ? JSON.stringify(e.talk) : '', e.act?.line ?? '', e.scene ? JSON.stringify(e.scene) : '']
+        .join(' ').toLowerCase();
+      if (text.includes(p)) return true;
+    }
+    return false;
+  };
+  let made = 0;
+  const out: EnrichedExercise[] = queue.map((e, i): EnrichedExercise => {
+    if (made >= 3 || i < half || e.type !== 'multiple-choice' || e.isEnriched || e.talk || e.scene || e.act || e.place) return e;
+    const m = MEANS_RE.exec(e.question ?? '');
+    const words = (e.correctAnswer ?? '').replace(/\(.*?\)/g, '').replace(/[?!.,]/g, ' ').trim().split(/\s+/).filter(Boolean);
+    if (!m || words.length < 2 || words.length > 6 || !(e.options?.length) || !seenBefore(m[1], i)) return e;
+    if (((seed + i) % 2) === 1 && made > 0) return e;   // not every one: keep some plain picks
+    made++;
+    return { ...e, type: 'word-order' as const, meaningTiles: { phrase: m[1] } };
+  });
+  // Too few? A phrase whose meaning was asked in the FIRST half comes back in the second half as tiles (a recap, unscored)
+  const firstHalf = out.slice(0, half).filter(e => e.type === 'multiple-choice' && !e.talk && !e.scene && !e.act && !e.place && !e.isEnriched
+    && MEANS_RE.test(e.question ?? '') && (e.options?.length ?? 0) > 1);
+  const wordy = (e: EnrichedExercise) => { const n = (e.correctAnswer ?? '').replace(/\(.*?\)/g, '').trim().split(/\s+/).length; return n >= 2 && n <= 6; };
+  const picks = firstHalf.filter(wordy).sort((a, b) => ((seed * 31 + a.id.length) % 7) - ((seed * 31 + b.id.length) % 7));
+  for (const e of picks) {
+    if (made >= 2) break;
+    const at = half + 1 + ((seed + made * 5) % Math.max(1, out.length - half - 1));
+    out.splice(Math.min(at, out.length), 0, { ...e, id: `tiles-${e.id}`, type: 'word-order', isEnriched: true, meaningTiles: { phrase: MEANS_RE.exec(e.question)![1] } });
+    made++;
+  }
+  return out;
+}
+
+// ── Talk dressing (12/17 user: "make it 50 % visual") ────────────────────────
+// A plain "What does X mean?" becomes a villager saying X to you in the village (TalkCard), the same question below.
+// Nothing new is written: the line is X itself. Only for languages with a pack of talking characters.
+const TALK_LANGS = new Set(['igbo', 'yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali']);
+function withTalkDress(queue: EnrichedExercise[], seed: number, languageId: string): EnrichedExercise[] {
+  if (!VISUAL_LANGS.has(languageId)) return queue;
+  const who = ['ada', 'ugo', 'elder'] as const;
+  const plain = (e: EnrichedExercise) => e.type === 'multiple-choice' && !e.talk && !e.scene && !e.act && !e.place && !e.meaningTiles;
+  const out = queue.map((e, i): EnrichedExercise => {
+    if (!plain(e)) return e;
+    const m = MEANS_RE.exec(e.question ?? '');
+    if (!m || /\d/.test(m[1])) return e;
+    return { ...e, dressed: true, talk: { who: who[(seed + i) % who.length], line: m[1] } };
+  });
+  // still under 55 % visual? "How do you say "thank you"?" becomes a villager asking you that, until it is
+  const steps = out.filter(e => e.type !== 'cultural-card');
+  const visual = () => steps.filter(e => e.talk || e.scene || e.act || e.place).length / Math.max(1, steps.length);
+  for (let i = 0; i < out.length && visual() < 0.55; i++) {
+    const e = out[i];
+    const m = SAY_RE.exec(e.question ?? '');
+    if (!plain(e) || !m) continue;
+    out[i] = { ...e, dressed: true, talk: { who: who[(seed + i) % who.length], line: `“${m[1]}”?` } };
+    steps[steps.indexOf(e)] = out[i];
+  }
+  return out;
+}
+const SAY_RE = /^How do you say ["“](.+?)["”]/;
+export const talkLangs = TALK_LANGS;
+/** 12/17 user: Igbo first, then every language (add each one here once it is checked) */
+export const VISUAL_LANGS = new Set(['igbo']);

@@ -1,21 +1,27 @@
 /* ── Neighbourhood scene ─────────────────────────────────────────────────── */
+/* 12/17 user: the neighbourhood covers the whole screen under the top bar: no frame, no pink page round it.
+   The map is scaled to COVER the area (container query units) and scrolls sideways / up-down where it is bigger. */
 .ws-root {
   position: relative;
   width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 12px 12px 24px;
+  height: calc(100svh - 56px);
   box-sizing: border-box;
   color: #3b2416;
 }
+@media (max-width: 599px) { .ws-root { height: calc(100svh - 56px - 64px - env(safe-area-inset-bottom, 0px)); } }
 
+/* the line about where to go floats over the top of the map */
 .ws-hint {
+  position: absolute;
+  left: 10px; right: 10px; top: 10px;
+  z-index: 5;
+  max-width: 640px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  margin: 0 0 10px;
-  padding: 10px 14px;
+  padding: 8px 12px;
   background: #fff4e2;
   border: 3px solid #3b2416;
   border-radius: 16px;
@@ -36,23 +42,18 @@
 
 /* Scrolls sideways on phones; the scene keeps a usable height. */
 .ws-scroll {
-  width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  border: 3px solid #3b2416;
-  border-radius: 20px;
-  box-shadow: 0 6px 0 #3b2416;
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  container-type: size;
   background: #c97a46;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
 }
 .ws-stage {
   position: relative;
-  width: 100%;
+  width: max(100cqw, 156.25cqh);          /* cover: as wide as the screen or as tall as it, whichever is bigger */
   aspect-ratio: 1000 / 640;
-}
-@media (max-width: 700px) {
-  .ws-stage { width: max(100%, calc(min(62vh, 520px) * 1.5625)); }
 }
 .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; }
 .ws-grain {
@@ -194,7 +195,6 @@
 
 /* Phones: the panel becomes a bottom sheet above the tab bar */
 @media (max-width: 700px) {
-  .ws-root { padding: 8px 8px 90px; }
   .ws-hint { font-size: 0.82rem; padding: 8px 10px; }
   .ws-lessons { gap: 6px; flex-wrap: nowrap; }
   .ws-lesson { width: 38px; height: 38px; font-size: 0.95rem; }
@@ -214,9 +214,13 @@
 
 /* a stage's own interactive view (Igbo stage 1 village path), full screen over the map */
 .ws-stage-view {
-  position: fixed; inset: 56px 0 0 0; z-index: 70; overflow-y: auto; padding: 8px 12px 96px;   /* below the 56 px top bar (World / Path switch) */
-  background: linear-gradient(160deg, #fde4f1 0%, #fbd3ea 55%, #f8c4e2 100%);
+  position: fixed; inset: 56px 0 0 0; z-index: 70; overflow-y: auto; padding: 8px 12px 96px;   /* below the 56 px top bar */
+  /* 12/17 user: no pink: the language's own village ground behind the stage's path (set in WorldScene) */
+  background-color: #c97a46; background-size: cover; background-position: center; background-attachment: fixed;
 }
+/* beside the side menu on tablets / PCs (it never covers the menu) */
+@media (min-width: 600px) and (max-width: 1023px) { .ws-stage-view { left: 72px; } }
+@media (min-width: 1024px) { .ws-stage-view { left: var(--sidebar-w, 240px); } }
 .ws-stage-head { display: flex; align-items: center; justify-content: space-between; max-width: 560px; margin: 0 auto 10px; color: #4a1233; }
 .ws-stage-head b { font-size: 1.2rem; }
 .ws-stage-back {

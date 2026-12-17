@@ -51,11 +51,9 @@ export function LearningPath({
 
   // Illustrated neighbourhood (where a language has one) or the classic path.
   const world = getWorld(currentLanguageId);
-  const [view, setView] = useState<'world' | 'path'>(
-    () => (localStorage.getItem('afroslang_view') === 'path' ? 'path' : 'world'),
-  );
-  const chooseView = (v: 'world' | 'path') => { setView(v); localStorage.setItem('afroslang_view', v); };
-  const showWorld = !!world && view === 'world';
+  // 12/17 user: no World / Path switch. A language with a world always opens on its village map, full screen; the
+  // only way into a stage's path (sections -> lessons) is tapping that place on the map.
+  const showWorld = !!world;
 
   // Scroll to top on mount
   useEffect(() => {
@@ -273,7 +271,7 @@ export function LearningPath({
   }
 
   return (
-    <div className="lp-shell">
+    <div className={`lp-shell${showWorld ? ' lp-shell--world' : ''}`}>
 
       {/* ═══════════════════════════════════
           LEFT SIDEBAR
@@ -345,16 +343,6 @@ export function LearningPath({
             </div>
           </div>
 
-          {world && (
-            <div className="lp-view-toggle" role="tablist">
-              <button role="tab" aria-selected={view === 'world'} className={view === 'world' ? 'is-on' : ''} onClick={() => chooseView('world')}>
-                🏘️ {isEnglish ? 'World' : 'Monde'}
-              </button>
-              <button role="tab" aria-selected={view === 'path'} className={view === 'path' ? 'is-on' : ''} onClick={() => chooseView('path')}>
-                ☰ {isEnglish ? 'Path' : 'Parcours'}
-              </button>
-            </div>
-          )}
 
 
           {/* Stats */}
@@ -372,7 +360,7 @@ export function LearningPath({
         </header>
 
         {/* Lesson path */}
-        <main className="lp-main" ref={mainRef}>
+        <main className={`lp-main${showWorld ? ' lp-main--world' : ''}`} ref={mainRef}>
           {showWorld && world ? (
             <WorldScene
               world={world}
