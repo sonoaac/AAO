@@ -1,0 +1,64 @@
+/* Find it / What time is it? (FindScene.tsx) */
+.fs { width: 100%; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.fs-say {
+  display: flex; flex-direction: column; gap: 1px; padding: 6px 12px; border-radius: 14px; background: #fff;
+  border: 2px solid #4a1233; box-shadow: 0 2px 0 #4a1233; color: #4a1233; max-width: 60%;
+}
+.fs-say b { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: #b8326f; }
+.fs-say span { font-size: 1.15rem; font-weight: 800; }
+.fs-tag {
+  position: absolute; left: 50%; bottom: 4px; translate: -50% 0; white-space: nowrap; padding: 2px 8px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94); color: #4a1233; font-size: 0.72rem; font-weight: 800; border: 1.5px solid #4a1233;
+}
+.fs-pick--right { outline: 4px solid #2e9e4f; outline-offset: -2px; }
+.fs-pick--wrong { outline: 4px solid #e53935; outline-offset: -2px; animation: ls-shake 0.45s ease; }
+.fs-pick--other { opacity: 0.8; }
+
+/* find: the yard / stall picture with four big things along the bottom and the villager on the right */
+.fs-stage {
+  position: relative; width: 100%; aspect-ratio: 16 / 10; border-radius: 18px; overflow: hidden;
+  background-size: cover; background-position: center 30%; border: 3px solid #4a1233; box-shadow: 0 4px 0 #4a1233;
+}
+.fs-who { position: absolute; right: 0; bottom: 0; height: 70%; pointer-events: none; user-select: none; }
+.fs-stage .fs-say { position: absolute; right: 22%; top: 6%; }
+.fs-things { position: absolute; left: 2%; right: 15%; bottom: 3%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2%; }
+.fs-thing {
+  position: relative; aspect-ratio: 1; padding: 8% 8% 18%; border-radius: 14px; cursor: pointer;
+  background: rgba(255, 247, 235, 0.82); border: 2px solid rgba(74, 18, 51, 0.35); box-shadow: 0 3px 0 rgba(74, 18, 51, 0.3);
+  display: flex; align-items: center; justify-content: center; transition: transform 0.12s ease;
+}
+.fs-thing:not(:disabled):active { transform: scale(0.95); }
+.fs-thing img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.25)); }
+.fs-tag--in { left: 4%; right: 4%; translate: none; white-space: normal; text-align: center; line-height: 1.1; padding: 2px 3px; font-size: 0.62rem; bottom: 4%; }
+
+/* time: the villager's greeting on top, the village at four times of day in a 2 x 2 grid */
+.fs-who-row { display: flex; align-items: flex-end; gap: 8px; }
+.fs-who-head { height: 92px; width: auto; user-select: none; }
+.fs-times { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.fs-time {
+  position: relative; aspect-ratio: 16 / 10; padding: 0; border-radius: 14px; overflow: hidden; cursor: pointer;
+  border: 3px solid #4a1233; box-shadow: 0 3px 0 #4a1233; background: #222;
+}
+.fs-time img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fs-time:not(:disabled):active { transform: scale(0.97); }
+@media (max-height: 700px) { .fs-who-head { height: 70px; } .fs-say span { font-size: 1rem; } }
+.fs-ask { margin: 0; text-align: center; font-weight: 800; color: #4a1233; font-size: 0.95rem; }
+@media (max-height: 700px) { .fs-ask { font-size: 0.85rem; } }
+
+/* who: three people standing in a place; the heard line floats at the top */
+.fs--who .fs-stage { aspect-ratio: 4 / 3; }
+.fs-stage--room { background-size: 190%; background-position: 58% 62%; }
+.fs-stage--class, .fs-stage--yard { background-size: auto 100%; }
+.fs-heard {
+  position: absolute; left: 50%; top: 5%; translate: -50% 0; max-width: 90%; display: flex; gap: 6px; align-items: center;
+  padding: 6px 12px; border-radius: 14px; background: #fff; border: 2px solid #4a1233; box-shadow: 0 2px 0 #4a1233;
+  color: #4a1233; font-weight: 800; font-size: 1.05rem; white-space: nowrap;
+}
+.fs-people { position: absolute; left: 3%; right: 3%; bottom: 2%; height: 80%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3%; grid-template-rows: 100%; }
+.fs-person {
+  position: relative; padding: 0 0 2px; border: 0; border-radius: 14px; cursor: pointer; background: rgba(255, 247, 235, 0.35);
+  display: flex; align-items: flex-end; justify-content: center; transition: transform 0.12s ease; height: 100%; min-width: 0;
+}
+.fs-person:not(:disabled):active { transform: scale(0.96); }
+.fs-person img { height: 100%; width: auto; max-width: none; pointer-events: none; object-position: bottom; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.3)); user-select: none; }
+@media (max-height: 700px) { .fs-heard { font-size: 0.92rem; } .fs--who .fs-stage { aspect-ratio: 16 / 12; } }

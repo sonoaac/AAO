@@ -137,7 +137,7 @@ function LearnView({
     setSubScreen('lesson');
   };
 
-  const handleLessonComplete = (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[] }) => {
+  const handleLessonComplete = (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[]; accuracy?: number }) => {
     if (!language || !activeLesson) return;
     setLastCompletedXP(xpEarned);
 
@@ -148,7 +148,7 @@ function LearnView({
     const secLessons = sec >= 0 ? stages[si].sections![sec].lessons : si >= 0 ? stages[si].lessons : [];
     const slot = secLessons.findIndex(l => l.id === activeLesson.id);
     const host = si >= 0 ? hostOf(language, si, Math.max(0, sec), slot) : undefined;
-    const res = recordLesson(language, activeLesson.id, mistakes, extra?.bestCombo ?? 0, host?.friend, host?.title ?? lessonTitle(language, activeLesson.id));
+    const res = recordLesson(language, activeLesson.id, mistakes, extra?.bestCombo ?? 0, host?.friend, host?.title ?? lessonTitle(language, activeLesson.id), extra?.accuracy);
     // ego (in-game money for the character, notes/avatar-creator.md): only from learning
     const firstTime = !(getCurrentProgress().completedLessons || []).includes(activeLesson.id);
     const ego = earnEgo((firstTime ? EGO.lesson : EGO.replay) + (mistakes === 0 ? EGO.perfect : 0) + (res.title ? EGO.title : 0), 'lesson');

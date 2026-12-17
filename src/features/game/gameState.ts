@@ -6,7 +6,7 @@ import { earnEgo, EGO } from '../avatar/avatarState';
 // Everything is local (localStorage `afroslang_game_<lang>`), no money, no hearts, no accounts.
 //   words      the word album: every Igbo word answered right becomes a card (stars by how often it was right)
 //   quests     3 daily quests, re-rolled each day, each with an XP chest
-//   friends    villager friendship (0-3 hearts), raised by finishing their lesson
+//   friends    villager friendship (0-3 hearts): +1 for finishing their lesson, all 3 at once for 90 %+ right first time
 //   encounters the little things lying around the village (3 a day)
 //   titles     Ọbịa → Nwa Obodo (after the village head's test)
 // UI listens for `afro-game` window events to refresh.
@@ -131,13 +131,14 @@ export function recordListen(lang: string) { updateGame(lang, g => bump(g, 'list
 
 export interface LessonResult { newWords: string[]; bestCombo: number; mistakes: number; friend?: string; hearts?: number; title?: string }
 
-export function recordLesson(lang: string, lessonId: string, mistakes: number, bestCombo: number, friend?: string, title?: string): Partial<LessonResult> {
+export function recordLesson(lang: string, lessonId: string, mistakes: number, bestCombo: number, friend?: string, title?: string, accuracy = 0): Partial<LessonResult> {
   const out: Partial<LessonResult> = {};
   updateGame(lang, g => {
     bump(g, 'lessons');
     if (mistakes === 0) bump(g, 'perfect');
     bump(g, 'combo', bestCombo, true);
-    if (friend) { g.friends[friend] = Math.min(3, (g.friends[friend] ?? 0) + 1); out.friend = friend; out.hearts = g.friends[friend]; }
+    // 12/17 user: 90 %+ right the first time = all three hearts at once; otherwise one more heart (max 3)
+    if (friend) { g.friends[friend] = accuracy >= 0.9 ? 3 : Math.min(3, (g.friends[friend] ?? 0) + 1); out.friend = friend; out.hearts = g.friends[friend]; }
     if (title && !g.titles.includes(title)) { g.titles.push(title); out.title = title; }
   });
   void lessonId;

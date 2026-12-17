@@ -26,6 +26,9 @@ import { LiveCook } from '../live/LiveCook';
 import { getStagesForLanguage } from '../../data/lessons';
 import { TalkCard, nameFrom } from './TalkCard';
 import { recapTaps, placeRecaps } from './lessonRecap';
+import { placeOwnScenes } from './lessonOwnScenes';
+import { FindScene } from './FindScene';
+import { stepMode, VISUAL_LANGS } from './lessonUtils';
 import './LessonPremium.css';
 import { recordAnswer, setLearnerName } from '../game/gameState';
 import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
@@ -45,7 +48,7 @@ interface LessonScreenProps {
   languageName: string;
   languageId: string;
   userName?: string;
-  onComplete: (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[] }) => void;
+  onComplete: (xpEarned: number, mistakes: number, extra?: { bestCombo: number; newWords: string[]; accuracy?: number }) => void;
   onExit: () => void;
   onBackToLanguageSelect: () => void;
 }
@@ -69,6 +72,21 @@ export function LessonScreen({
   const guideBase = languageId === 'igbo' ? `/world/characters/guide_${guideRegion}` : `/world/characters/guide_${guideRegion}`;
   const guideSrc = `${guideBase}.webp`;
   // standing guide beside the question; it steps away while it talks in the feedback below
+  // 12/17 user: "so they know I'm replying or I'm translating": one clear chip per step, its own colour
+  const langName = getLanguageById(languageId)?.name ?? 'the language';
+  const renderMode = () => {
+    const m = currentExercise ? stepMode(currentExercise, languageId) : null;
+    if (!m) return null;
+    const ui = isEnglish ? 'English' : 'français';
+    const t = {
+      reply: ['💬', isEnglish ? `Reply in ${langName}` : `Réponds en ${langName}`],
+      meaning: ['🔤', isEnglish ? 'Translate' : 'Traduis', `${langName} → ${ui}`],
+      say: ['🔤', isEnglish ? 'Translate' : 'Traduis', `${ui} → ${langName}`],
+      do: ['👆', isEnglish ? 'Do it in the scene' : 'Fais-le dans la scène'],
+    }[m];
+    return <div className={`ls-mode ls-mode--${m}`}><span aria-hidden>{t[0]}</span><b>{t[1]}</b>{t[2] && <small>{t[2]}</small>}</div>;
+  };
+  const modeClass = () => { const m = currentExercise ? stepMode(currentExercise, languageId) : null; return m ? ` ls-body--${m}` : ''; };
   const renderGuide = () => <img className={`ls-guide${showFeedback ? ' ls-guide--away' : ''}`} src={guideSrc} alt="" draggable={false} />;
 
   // ── Lesson phase ───────────────────────────────────────────────────────────
@@ -143,6 +161,7 @@ export function LessonScreen({
     const story = q.some(ex => (ex.talk && !ex.dressed) || ex.scene || ex.place || ex.act);
     // 12/17: bring back earlier tap steps until the lesson is 30 %+ tap-it-in-the-scene (lessonRecap.ts)
     const course = getStagesForLanguage(languageId as Parameters<typeof getStagesForLanguage>[0]).flatMap(st => st.lessons);
+    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id);
     placeRecaps(q, recapTaps(languageId, lesson.id, course, q, liveSteps.length, lessonSeed), lessonSeed);
     // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
     [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {
@@ -302,7 +321,8 @@ export function LessonScreen({
       const xpPerCorrect = Math.floor(lesson.xpReward / Math.max(totalQuestions, 1));
       const baseXp       = Math.max(correctAnswers * xpPerCorrect, 5);
       const perfectBonus = mistakes === 0 ? 5 : 0;
-      onComplete(baseXp + perfectBonus + comboXp + liveXp.current, mistakes, { bestCombo, newWords: newWordsRef.current });
+      const accuracy = Math.max(0, Math.min(1, (totalQuestions - mistakes) / Math.max(totalQuestions, 1)));   // right the first time
+      onComplete(baseXp + perfectBonus + comboXp + liveXp.current, mistakes, { bestCombo, newWords: newWordsRef.current, accuracy });
     }
   };
 
@@ -665,9 +685,9 @@ export function LessonScreen({
     return (
       <div className="ls-root">
         {renderHeader()}
-        <div className="ls-body">
+        <div className={`ls-body${modeClass()}`}>
           <div className="ls-meta-row">
-            <div className="ls-type-badge"><span>🧩</span><span>{currentExercise.meaningTiles ? (isEnglish ? 'What it means' : 'Le sens') : (isEnglish ? 'Word Order' : 'Ordre des Mots')}</span></div>
+            {renderMode()}
             {isRedemption && !showFeedback && <div className="ls-redemption-badge"><RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />{isEnglish ? 'SECOND TRY' : 'DEUXIÈME ESSAI'}</div>}
           </div>
           <div className="ls-question-box ls-question-box--guide">
@@ -704,13 +724,15 @@ export function LessonScreen({
     <div className="ls-root">
       {renderHeader()}
 
-      <div className="ls-body">
+      <div className={`ls-body${modeClass()}`}>
 
         <div className="ls-meta-row">
+          {renderMode() ?? (
           <div className="ls-type-badge">
             <span>{getLessonIcon()}</span>
             <span style={{ textTransform: 'capitalize' }}>{lesson.type}</span>
           </div>
+          )}
           {isRedemption && !showFeedback && (
             <div className="ls-redemption-badge">
               <RotateCcw style={{ width: 12, height: 12, display: 'inline', marginRight: 4 }} />
@@ -719,7 +741,10 @@ export function LessonScreen({
           )}
         </div>
 
-        {currentExercise.scene ? (
+        {currentExercise.find ? (
+          <FindScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
+            onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
+        ) : currentExercise.scene ? (
           <RoomScene exercise={currentExercise} english={isEnglish} answered={showFeedback} correct={isCorrect}
             onPick={action => { setUserAnswer(action); handleSubmit(action); }} />
         ) : currentExercise.place ? (
@@ -797,14 +822,14 @@ export function LessonScreen({
 
         {/* Feedback */}
         {showFeedback && (
-          <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} noFigure={!!(currentExercise.scene || currentExercise.talk || currentExercise.place || currentExercise.act)} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
+          <GuideFeedback guideBase={guideBase} languageId={languageId} exercise={currentExercise} correct={isCorrect} answer={getCorrectAnswer()} english={isEnglish} picked={userAnswer} noFigure={!!(currentExercise.scene || currentExercise.talk || currentExercise.place || currentExercise.act || currentExercise.find)} note={!isCorrect && !isRedemption ? (isEnglish ? "You'll get another try later." : 'Vous aurez un autre essai plus tard.') : undefined} />
         )}
       </div>
 
       {/* Bottom bar */}
       <div className="ls-bottom">
         <div className="ls-bottom-inner">
-          {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act) ? (
+          {!showFeedback && (currentExercise.scene || currentExercise.place || currentExercise.act || currentExercise.find) ? (
             <p className="ls-scene-tip">{isEnglish ? '👆 Tap it in the picture' : '👆 Touchez-le dans l’image'}</p>
           ) : !showFeedback && currentExercise.type === 'multiple-choice' ? (
             <p className="ls-scene-tip">{isEnglish ? '👆 Tap your answer' : '👆 Touchez votre réponse'}</p>

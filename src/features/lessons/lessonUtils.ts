@@ -25,6 +25,8 @@ export interface EnrichedExercise extends Exercise {
   dressed?: boolean;
   /** an act / room / road step brought back from an earlier lesson as a recap (12/17: 30 %+ tap-it-in-the-scene) */
   recap?: boolean;
+  /** a "find it" / "what time is it?" scene (FindScene, sceneFind.ts) */
+  find?: import('./sceneFind').FindStep;
 }
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -281,7 +283,10 @@ export function buildEnrichedQueue(
     }
   });
 
-  return withTalkDress(withMeaningTiles(queue, lessonSeed), lessonSeed, languageId);
+  // 12/17 user: group the questions so they know "I'm replying" or "I'm translating" (story lessons keep their order)
+  // (talking characters and the road walk are a story told in order: they keep their places; the rest groups around them)
+  const grouped = groupByMode(queue, languageId);
+  return withTalkDress(withMeaningTiles(grouped, lessonSeed), lessonSeed, languageId);
 }
 
 
@@ -355,3 +360,45 @@ const SAY_RE = /^How do you say ["“](.+?)["”]/;
 export const talkLangs = TALK_LANGS;
 /** 12/17 user: Igbo first, then every language (add each one here once it is checked) */
 export const VISUAL_LANGS = new Set(['igbo']);
+
+// ── Step modes (12/17 user: "grouping questions so they know I'm replying or I'm translating") ────────────────
+// reply   = someone talks to you and you answer them in the language
+// meaning = translate the language into English / French ("What does X mean?", meaning tiles, flash cards)
+// say     = translate English / French into the language ("How do you say …?", type it, build the sentence)
+// do      = tap it in the scene (act / room / road / live bonus)
+export type StepMode = 'reply' | 'meaning' | 'say' | 'do';
+const REPLY_RE = /\b(answer|reply|respond|say (it )?back|greet .{0,20}back|say goodbye back|tell (him|her|them)|what do you (say|answer)|how do you answer)\b/i;
+const MODE_ORDER: StepMode[] = ['meaning', 'say', 'reply', 'do'];
+
+export function stepMode(e: EnrichedExercise, languageId: string): StepMode | null {
+  if (e.act || e.scene || e.place || e.find || e.type === 'live-task') return 'do';
+  if (e.type === 'conversation') return 'reply';
+  if (e.type === 'flashcard' || e.meaningTiles) return 'meaning';
+  if (e.type === 'word-order') return 'say';
+  if (e.type === 'cultural-card' || e.type === 'story' || e.type === 'tone-trainer') return null;
+  if (e.acceptPrefix) return 'reply';
+  const q = e.question ?? '';
+  // a talking character's step is a REPLY only when it asks you to answer them; otherwise you are working out what they said
+  if (e.talk && !e.dressed && REPLY_RE.test(q)) return 'reply';
+  if (e.talk && !e.dressed && !SAY_RE.test(q)) return 'meaning';
+  if (MEANS_RE.test(q) || /what does .+ mean|in english|what is .+ (asking|saying|telling)/i.test(q)) return 'meaning';
+  const W = wordsOf(languageId);
+  const inLanguage = W ? !!W.breakdown(e.correctAnswer ?? '', true) : /in (igbo|the language)/i.test(q);
+  if (!inLanguage) return 'meaning';
+  const talking = !!e.talk && !e.dressed;
+  return talking && !SAY_RE.test(q) ? 'reply' : 'say';
+}
+
+/** Within each half of a plain lesson, the questions run in blocks: meaning, then say, then reply, then do. Steps with
+ *  no mode (cards, tones) keep their place; the order inside a block stays as written. */
+function groupByMode(queue: EnrichedExercise[], languageId: string): EnrichedExercise[] {
+  const out = [...queue];
+  const half = Math.floor(out.length / 2);
+  for (const [from, to] of [[0, half], [half, out.length]] as const) {
+    const slots: number[] = []; const items: EnrichedExercise[] = [];
+    for (let i = from; i < to; i++) if (stepMode(out[i], languageId) && !out[i].talk && !out[i].place) { slots.push(i); items.push(out[i]); }
+    const rank = (e: EnrichedExercise) => MODE_ORDER.indexOf(stepMode(e, languageId)!);
+    items.map((e, k) => ({ e, k })).sort((a, b) => rank(a.e) - rank(b.e) || a.k - b.k).forEach(({ e }, j) => { out[slots[j]] = e; });
+  }
+  return out;
+}
