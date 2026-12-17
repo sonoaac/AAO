@@ -17,7 +17,6 @@ const T = {
     title: 'Buy me a bissap',
     what: 'Bissap (zobo in Nigeria) is a cold hibiscus drink loved all over West Africa.',
     why: '54ling is free. A bissap helps keep it free and the new lessons coming.',
-    amount: `You choose the amount on the next page (up to $${DONATE_MAX.toLocaleString('en-US')}).`,
     pay: 'Buy a bissap',
     soon: 'Donations open soon',
     close: 'Close',
@@ -28,7 +27,6 @@ const T = {
     title: 'Offre-moi un bissap',
     what: "Le bissap (zobo au Nigeria) est une boisson fraîche d'hibiscus aimée dans toute l'Afrique de l'Ouest.",
     why: '54ling est gratuit. Un bissap aide à le garder gratuit et à ajouter de nouvelles leçons.',
-    amount: `Tu choisis le montant sur la page suivante (jusqu'à ${DONATE_MAX} $).`,
     pay: 'Offrir un bissap',
     soon: 'Les dons ouvrent bientôt',
     close: 'Fermer',
@@ -56,7 +54,6 @@ function DrinkSheet({ fr, onClose }: { fr: boolean; onClose: () => void }) {
         <h2 className="dd-title">{t.title}</h2>
         <p className="dd-text">{t.what}</p>
         <p className="dd-text">{t.why}</p>
-        <p className="dd-note">{t.amount}</p>
         <button className="dd-pay" onClick={pay} disabled={!DONATE_URL}>
           {DONATE_URL ? t.pay : t.soon}
         </button>

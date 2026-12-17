@@ -85,22 +85,6 @@
 
 /* Title over the sea, top left */
 
-.adm-hint {
-  position: absolute;
-  left: 50%;
-  bottom: 18px;
-  transform: translateX(-50%);
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  color: #9c105c;
-  font-weight: 700;
-  font-size: 14px;
-  white-space: nowrap;
-  pointer-events: none;
-  animation: adm-bob 1.6s ease-in-out infinite;
-  z-index: 2;
-}
 @keyframes adm-bob { 50% { transform: translate(-50%, -5px); } }
 
 /* Language card */
@@ -153,48 +137,11 @@
   .adm-card { left: 12px; right: 12px; bottom: 12px; width: auto; }
 }
 
-/* ── Zoom (12/07): opens zoomed out; + / − buttons, wheel and pinch ── */
-.adm-zoom {
-  position: absolute;
-  right: 16px;
-  top: 16px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #fff;
-  box-shadow: 0 4px 0 #e0218a, 0 8px 18px rgba(80, 10, 50, 0.2);
-}
-.adm-zoom button {
-  width: 48px;
-  height: 48px;
-  border: 0;
-  background: #fff;
-  color: #d0187f;
-  font-family: inherit;
-  font-size: 28px;
-  font-weight: 700;
-  line-height: 1;
-  cursor: pointer;
-}
-.adm-zoom button + button { border-top: 2px solid #fbd3ea; }
-.adm-zoom button:hover:not(:disabled) { background: #fde4f1; }
-.adm-zoom button:disabled { color: #e9b8d3; cursor: default; }
 
 /* Zoomed out: smaller tags so neighbouring villages stay readable */
 .adm--far .adm-pin-tag { font-size: 12px; padding: 4px 9px; gap: 4px; }
 .adm--far .adm-pin-stem { height: 10px; }
 .adm--far .adm-pin-done { min-width: 16px; height: 16px; line-height: 16px; font-size: 10px; }
-
-/* Title sits over the open Atlantic (bottom left) on wide screens, clear of the continent */
-@media (min-width: 701px) {
-}
-
-/* Phones: zoom buttons bottom right, clear of the title */
-@media (max-width: 700px) {
-  .adm-zoom { top: auto; bottom: 64px; right: 12px; }
-}
 
 /* Soften the picture's edges into the background (no seam when zoomed out) */
 .adm-img {
@@ -205,10 +152,6 @@
               linear-gradient(180deg, transparent 0, #000 4%, #000 96%, transparent 100%);
   mask-composite: intersect;
 }
-/* Phones: once you start moving the map, the title steps aside */
-@media (max-width: 700px) {
-}
-
 /* ── Countries view (zoomed out) → languages view (zoomed in), 12/07 ── */
 .adm-countries {
   position: absolute;
@@ -236,8 +179,10 @@
   font-weight: 700;
   color: #fff;
   text-shadow: 0 0 3px #5a1238, 0 1px 2px #5a1238, 1px 0 2px #5a1238, -1px 0 2px #5a1238;
-  animation: adm-fade 0.25s ease-out;
+  opacity: 0;
+  transition: opacity 0.4s ease;     /* 12/17: names fade in on a touch, out after 3 s */
 }
+.adm-cname--on { opacity: 1; }
 @keyframes adm-fade { from { opacity: 0; } }
 
 /* Village tags only in the languages view */
@@ -290,34 +235,10 @@
   animation: adm-fade 0.25s ease-out;
 }
 
-/* Phones: a card covers the bottom, so the zoom buttons step aside while it is open */
-@media (max-width: 700px) {
-  .adm--card .adm-zoom { opacity: 0; pointer-events: none; }
-  .adm-zoom { transition: opacity 0.2s ease; }
-}
-
 /* ── Names / Flags switch (12/15): flags painted inside each country in the countries view ── */
 .adm-flags { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; transition: opacity 0.3s ease; }
 .adm-flags--off { opacity: 0; }
 .adm-flag-edge { fill: none; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: round; }
-.adm-flip {
-  position: absolute; left: 50%; top: 14px; transform: translateX(-50%); z-index: 3;
-  display: flex; padding: 4px; gap: 4px; border-radius: 999px; background: #fff;
-  box-shadow: 0 4px 0 #e0218a, 0 8px 18px rgba(80, 10, 50, 0.2);
-}
-.adm-flip button {
-  min-width: 76px; min-height: 40px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent;
-  color: #d0187f; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
-}
-.adm-flip button.on { background: #e0218a; color: #fff; }
-.adm--card .adm-flip { opacity: 0; pointer-events: none; }
-.adm-flip { transition: opacity 0.2s ease; }
-/* Phones: the switch sits bottom left, level with the zoom buttons, clear of the title */
-@media (max-width: 700px) {
-  .adm-flip { left: 12px; top: auto; bottom: 64px; transform: none; }
-  .adm-flip button { min-width: 64px; min-height: 44px; padding: 0 12px; font-size: 14px; }
-}
-
 /* ── "Click a flag to learn" typewriter cue (12/15): white face, black outline, red then black 3D depth ── */
 .adm-cue {
   position: absolute; left: 50%; top: 70px; transform: translateX(-50%); z-index: 2; pointer-events: none;
@@ -336,5 +257,4 @@
 /* PC: the cue takes the top centre, right above the continent; the Names / Flags switch moves beside the zoom buttons */
 @media (min-width: 701px) {
   .adm-cue { top: 12px; }
-  .adm-flip { left: auto; right: 84px; top: 16px; transform: none; }
 }
