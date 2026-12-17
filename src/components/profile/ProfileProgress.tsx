@@ -101,7 +101,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
           )}
           <div className="pp-level">
             <span className="pp-lv">{en ? 'Lv' : 'Niv'} {level}</span>
-            <div className="pp-bar pp-bar--xp" aria-label={`${xp % 100} / 100 XP`}><i style={{ width: `${xp % 100}%` }} /></div>
+            <div className="pp-bar pp-bar--xp" aria-label={`${xp % 100} / 100 XP`}><i style={{ transform: `scaleX(${(xp % 100) / 100})` }} /></div>
             <small>{xp % 100}/100</small>
           </div>
         </div>
@@ -147,7 +147,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
               <b>{shown + 1}. {en ? st.title : (st.titleFr || st.title)}</b>
               <small>{stDone}/{st.lessons.length}</small>
             </div>
-            <div className="pp-bar"><i style={{ width: `${(stDone / st.lessons.length) * 100}%` }} /></div>
+            <div className="pp-bar"><i style={{ transform: `scaleX(${((stDone / st.lessons.length) * 100) / 100})` }} /></div>
             <small className="pp-stage-note">
               {stateOf(shown) === 'done' ? (en ? 'Finished! 🎉' : 'Terminé ! 🎉')
                 : stateOf(shown) === 'locked' ? (en ? 'Finish the stages before to open it.' : 'Termine les étapes d\'avant pour l\'ouvrir.')
@@ -169,7 +169,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
               <b>{collected} / {allWords.length} {en ? 'words' : 'mots'}</b>
               <small className="pp-open">{en ? 'Open ›' : 'Ouvrir ›'}</small>
             </div>
-            <div className="pp-bar pp-bar--gold"><i style={{ width: `${allWords.length ? (collected / allWords.length) * 100 : 0}%` }} /></div>
+            <div className="pp-bar pp-bar--gold"><i style={{ transform: `scaleX(${(allWords.length ? (collected / allWords.length) * 100 : 0) / 100})` }} /></div>
             <div className="pp-stars">
               <span>★ {starCount[0]}</span><span>★★ {starCount[1]}</span><span>★★★ {starCount[2]}</span>
             </div>

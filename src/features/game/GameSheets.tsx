@@ -44,7 +44,7 @@ export function QuestsSheet({ languageId, en, streak, onClose, onBonusXp }: {
             <div key={q.id} className={`gs-quest${q.claimed ? ' is-claimed' : done ? ' is-done' : ''}`}>
               <div className="gs-quest-main">
                 <b>{text}</b>
-                <div className="gs-bar"><i style={{ width: `${(q.progress / q.target) * 100}%` }} /></div>
+                <div className="gs-bar"><i style={{ transform: `scaleX(${((q.progress / q.target) * 100) / 100})` }} /></div>
                 <small>{q.progress}/{q.target}</small>
               </div>
               {q.claimed ? <span className="gs-claimed">✓</span> : (
@@ -73,7 +73,7 @@ export function AlbumSheet({ languageId, en, onClose }: { languageId: string; en
   return (
     <Sheet title={ALBUM_NAME[languageId] ?? 'Akwụkwọ Okwu'} onClose={onClose} en={en}>
       <p className="gs-sub">{en ? 'Your word album' : 'Ton album de mots'} · {got.length} / {all.length} {en ? 'words collected' : 'mots collectés'} · ★ {en ? 'right once' : 'juste 1 fois'} · ★★ 3× · ★★★ 7×</p>
-      <div className="gs-bar gs-bar--big"><i style={{ width: `${(got.length / all.length) * 100}%` }} /></div>
+      <div className="gs-bar gs-bar--big"><i style={{ transform: `scaleX(${((got.length / all.length) * 100) / 100})` }} /></div>
       {got.length === 0 && <p className="gs-empty">{en ? 'Answer questions right to collect word cards.' : 'Réponds juste pour collectionner des cartes.'}</p>}
       <div className="gs-cards">
         {got.map(w => {

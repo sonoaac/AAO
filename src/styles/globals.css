@@ -96,6 +96,12 @@ button {
   transition: all 0.2s ease;
 }
 
+/* 12/17 motion pass (web-motion-learning-ui): keyboard users see where they are; mouse and touch never do */
+button:focus-visible, a:focus-visible, [role="button"]:focus-visible, [tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 3px solid #4a1233;
+  outline-offset: 2px;
+}
+
 input, textarea {
   font-family: inherit;
   font-size: 1rem;
@@ -253,3 +259,14 @@ input, textarea {
 /* AAO (Africa as One) tab icon: a cut-out of Africa from the Blender map, coloured like the text (12/11) */
 .icon-africa { display: inline-block; width: 1.25rem; height: 1.25rem; background: currentColor;
   -webkit-mask: url('/icons/africa.png') center / contain no-repeat; mask: url('/icons/africa.png') center / contain no-repeat; }
+
+/* 12/17 motion pass: "reduce motion" in the OS = no movement anywhere, every state still changes.
+   JS-driven motion (map glide, logo scroll) checks matchMedia itself. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

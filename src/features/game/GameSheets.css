@@ -12,7 +12,7 @@
 .gs-quest-main b { display: block; font-size: 0.98rem; }
 .gs-quest-main small { color: #8a4466; }
 .gs-bar { height: 12px; border-radius: 999px; background: #f3e1ea; border: 2px solid #4a1233; overflow: hidden; margin: 6px 0 2px; }
-.gs-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffb703, #e0218a); transition: width 0.4s; }
+.gs-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffb703, #e0218a); width: 100%; transform-origin: left center; transform: scaleX(0); transition: transform 0.4s; }
 .gs-bar--big { height: 16px; margin-bottom: 14px; }
 .gs-chest {
   display: flex; flex-direction: column; align-items: center; border: 0; background: none; cursor: pointer; padding: 0; color: #4a1233; font-weight: 700;

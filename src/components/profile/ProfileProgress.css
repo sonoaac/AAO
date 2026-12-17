@@ -87,7 +87,7 @@
 .pp-stage--now { background: #fff8e1; border-color: #ffd65c; }
 .pp-stage-note { display: block; margin-top: 6px; color: #8a4466; font-weight: 700; }
 .pp-bar { height: 10px; border-radius: 999px; background: #f3e1ea; border: 2px solid #4a1233; overflow: hidden; margin-top: 6px; }
-.pp-bar i { display: block; height: 100%; background: linear-gradient(90deg, #2bb673, #5bc8ff); border-radius: 999px; transition: width 0.5s; }
+.pp-bar i { display: block; height: 100%; background: linear-gradient(90deg, #2bb673, #5bc8ff); border-radius: 999px; width: 100%; transform-origin: left center; transform: scaleX(0); transition: transform 0.5s; }
 .pp-bar--gold i { background: linear-gradient(90deg, #ffb703, #e0218a); }
 .pp-bar--xp { background: rgba(255,255,255,0.7); }
 .pp-bar--xp i { background: linear-gradient(90deg, #e0218a, #ff7ab8); }

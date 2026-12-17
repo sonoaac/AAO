@@ -444,7 +444,7 @@ export function LessonScreen({
             <X style={{ width: 18, height: 18 }} strokeWidth={2.5} />
           </button>
           <div className="ls-progress-track">
-            <div className="ls-progress-fill" style={{ width: `${progress}%` }} />
+            <div className="ls-progress-fill" style={{ transform: `scaleX(${(progress) / 100})` }} />
           </div>
           {combo >= 2 && <div className="ls-combo" key={combo} title={isEnglish ? 'Right in a row' : 'À la suite'}><Ico name="flame" /> {combo}</div>}
           <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
@@ -470,7 +470,7 @@ export function LessonScreen({
         <div className="ls-header">
           <div className="ls-header-inner">
             <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
-            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
+            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ transform: `scaleX(${(progress) / 100})` }} /></div>
             <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
             <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
           </div>
@@ -493,7 +493,7 @@ export function LessonScreen({
         <div className="ls-header">
           <div className="ls-header-inner">
             <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
-            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
+            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ transform: `scaleX(${(progress) / 100})` }} /></div>
             <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
             <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
           </div>
@@ -536,7 +536,7 @@ export function LessonScreen({
         <div className="ls-header">
           <div className="ls-header-inner">
             <button onClick={onExit} className="ls-exit-btn"><X style={{ width: 18, height: 18 }} strokeWidth={2.5} /></button>
-            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ width: `${progress}%` }} /></div>
+            <div className="ls-progress-track"><div className="ls-progress-fill" style={{ transform: `scaleX(${(progress) / 100})` }} /></div>
             <div className="ls-counter">{correctAnswers}/{totalQuestions}</div>
             <button onClick={onBackToLanguageSelect} className="ls-home-btn"><Home style={{ width: 18, height: 18 }} /></button>
           </div>
