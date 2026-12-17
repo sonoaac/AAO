@@ -27,8 +27,21 @@
     <meta property="twitter:description" content="Learn African languages with gamified lessons. Master Swahili, Hausa, Yoruba, Zulu and more." />
     <meta property="twitter:image" content="/Afroslang.png" />
 
+    <style>
+      /* Loading screen (12/16): the glass carton pours bissap into "ling" (art/blender/logo_carton_anim.py). Removed by main.tsx. */
+      #boot-loader { position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center;
+        background: #ffdbf6; transition: opacity .35s ease; }
+      #boot-loader img { width: min(62vw, 260px); height: auto; }
+      #boot-loader.is-done { opacity: 0; pointer-events: none; }
+    </style>
   </head>
   <body style="background:#0a0602;margin:0">
+    <div id="boot-loader" role="img" aria-label="54ling is loading">
+      <picture>
+        <source srcset="/logo_loader_still.webp" media="(prefers-reduced-motion: reduce)" />
+        <img src="/logo_loader.webp" alt="" width="384" height="384" />
+      </picture>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

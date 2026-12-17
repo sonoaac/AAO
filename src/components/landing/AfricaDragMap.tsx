@@ -56,6 +56,9 @@ function minWidth(vw: number, vh: number) {
   return Math.min(vw, vh / ASPECT);
 }
 
+/** A phone or tablet: one finger scrolls the page, two fingers move the map. */
+const COARSE = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
+
 export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props) {
   const viewRef = useRef<HTMLDivElement>(null);
   const layerRef = useRef<HTMLDivElement>(null);
@@ -74,7 +77,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
   const tapTimer = useRef(0);
   const drag = useRef<{ id: number; sx: number; sy: number; px: number; py: number; t: number; moved: boolean } | null>(null);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
-  const pinch = useRef<{ d: number; w: number } | null>(null);
+  const pinch = useRef<{ d: number; w: number; mx: number; my: number } | null>(null);
   const glide = useRef(0);
   const wasDrag = useRef(false);
 
@@ -193,6 +196,9 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     const v = viewRef.current;
     if (!v) return;
     const onWheel = (e: WheelEvent) => {
+      // the landing page scrolls (12/16): a plain wheel scrolls the page; ctrl + wheel (and a trackpad pinch,
+      // which the browser sends as ctrl + wheel) zooms the map
+      if (!e.ctrlKey) return;
       e.preventDefault();
       stopGlide();
       const r = v.getBoundingClientRect();
@@ -217,7 +223,8 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.current.size === 2) {
       // second finger: switch from dragging to pinching
-      pinch.current = { d: pinchInfo().d, w: wRef.current };
+      const pi = pinchInfo();
+      pinch.current = { d: pi.d, w: wRef.current, mx: pi.mx, my: pi.my };
       wasDrag.current = true;
       drag.current = null;
       viewRef.current?.setPointerCapture(e.pointerId);
@@ -234,6 +241,9 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     if (pinch.current && pointers.current.size >= 2) {
       const { d, mx, my } = pinchInfo();
       zoomTo(pinch.current.w * (d / Math.max(1, pinch.current.d)), mx, my);
+      // two fingers also MOVE the map (one finger scrolls the page on phones, 12/16)
+      moveTo(pos.current.x + mx - pinch.current.mx, pos.current.y + my - pinch.current.my);
+      pinch.current.mx = mx; pinch.current.my = my;
       return;
     }
     const d = drag.current;
@@ -243,10 +253,11 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     // a country was taken for a drag and swallowed, so phones needed a second tap (12/15)
     if (!d.moved && Math.hypot(dx, dy) > (e.pointerType === 'mouse' ? 6 : 16)) {
       d.moved = true;
-      viewRef.current?.setPointerCapture(e.pointerId);
+      if (e.pointerType === 'mouse') viewRef.current?.setPointerCapture(e.pointerId);
+      if (e.pointerType !== 'mouse') return;     // a finger: the page scrolls (touch-action pan-y), the map stays
       setHint(false);
     }
-    if (!d.moved) return;
+    if (!d.moved || e.pointerType !== 'mouse') return;
     const now = performance.now(), dt = Math.max(1, now - d.t);
     const prev = pos.current;
     moveTo(d.px + dx, d.py + dy);
@@ -262,6 +273,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
     const d = drag.current;
     if (!d || d.id !== e.pointerId) return;
     drag.current = null;
+    if (d.moved && e.pointerType !== 'mouse') return;   // a one-finger swipe scrolled the page: no tap, no glide
     if (!d.moved) {
       // A finger tap that wobbled past the browser's own tap slop gets no click event: give it one ourselves,
       // on what was under the finger at touch-down, unless the browser's click arrives first (onClickCapture).
@@ -284,6 +296,12 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
       glide.current = Math.hypot(vel.current.x, vel.current.y) > 0.02 ? requestAnimationFrame(step) : 0;
     };
     glide.current = requestAnimationFrame(step);
+  };
+  // The browser took the touch to scroll the page: forget it (it is not a tap, 12/16).
+  const onPointerCancel = (e: React.PointerEvent) => {
+    pointers.current.delete(e.pointerId);
+    if (pointers.current.size < 2) pinch.current = null;
+    if (drag.current?.id === e.pointerId) drag.current = null;
   };
   useEffect(() => stopGlide, []);
 
@@ -329,7 +347,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         onPointerMove={onPointerMove}
         onPointerUpCapture={onPointerUpCapture}
         onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
+        onPointerCancel={onPointerCancel}
         onClickCapture={onClickCapture}
       >
         <div ref={layerRef} className="adm-layer" style={{ width: mapW, height: mapH }}>
@@ -397,10 +415,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         </div>
       </div>
 
-      <div className={`adm-title${hint ? '' : ' adm-title--away'}`}>
-        <h1>Explore · Learn · Speak <b>Africa!</b></h1>
-        <p>One continent. Many voices.</p>
-      </div>
+      {/* 12/16 user: the tagline moved under the logo animation (LandingPage), as plain text */}
 
       {!far && (
         <button className="adm-back" onClick={showAll}>← All of Africa</button>
@@ -416,7 +431,7 @@ export function AfricaDragMap({ onSelectLanguage, userProgressMap = {} }: Props)
         <button onClick={() => zoomBy(1 / 1.5)} disabled={atMin} aria-label="Zoom out">−</button>
       </div>
 
-      {hint && <div className="adm-hint">{far ? 'Tap a country · drag the map' : 'Drag the map · tap a village'}</div>}
+      {hint && <div className="adm-hint">{COARSE ? (far ? 'Tap a country · two fingers move the map' : 'Two fingers move the map · tap a village') : (far ? 'Tap a country · drag the map' : 'Drag the map · tap a village')}</div>}
 
       {country && !lang && (
         <div className="adm-card" role="dialog" aria-label={countryName(country)}>

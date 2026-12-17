@@ -95,3 +95,10 @@
 }
 
 .lp-header-right { display: flex; align-items: center; gap: 8px; }
+
+/* The tagline under the logo animation (12/16): plain text on the page pink, no box. */
+.lp-tagline { background: #ffdbf6; text-align: center; padding: 8svh 20px 14svh; }
+.lp-tagline h1 { margin: 0; font-size: clamp(26px, 5vw, 44px); color: #d0187f; }
+.lp-tagline h1 b { color: #9c105c; }
+.lp-tagline p { margin: 8px 0 0; font-size: clamp(16px, 2.4vw, 22px); color: #9c105c; }
+.lp-nowrap { white-space: nowrap; }

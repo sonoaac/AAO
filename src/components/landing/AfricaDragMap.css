@@ -13,7 +13,7 @@
   inset: 0;
   overflow: hidden;
   cursor: grab;
-  touch-action: none;
+  touch-action: pan-y;          /* one finger scrolls the page (12/16); two fingers + mouse move the map in JS */
   user-select: none;
   -webkit-user-select: none;
 }
@@ -84,29 +84,6 @@
 }
 
 /* Title over the sea, top left */
-.adm-title {
-  position: absolute;
-  left: 18px;
-  top: 16px;
-  pointer-events: none;
-  z-index: 2;
-  padding: 10px 18px 12px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.88);
-  box-shadow: 0 4px 0 #e0218a;
-}
-.adm-title h1 {
-  margin: 0;
-  font-size: clamp(20px, 3.2vw, 34px);
-  color: #d0187f;
-}
-.adm-title h1 b { color: #9c105c; }
-.adm-title p {
-  margin: 2px 0 0;
-  font-size: clamp(14px, 1.6vw, 18px);
-  color: #9c105c;
-  text-shadow: 0 1px 0 #fff;
-}
 
 .adm-hint {
   position: absolute;
@@ -173,7 +150,6 @@
 
 @media (max-width: 700px) {
   .adm-pin-tag { font-size: 13px; padding: 5px 10px; }
-  .adm-title { left: 10px; top: 10px; padding: 6px 12px 8px; }
   .adm-card { left: 12px; right: 12px; bottom: 12px; width: auto; }
 }
 
@@ -213,7 +189,6 @@
 
 /* Title sits over the open Atlantic (bottom left) on wide screens, clear of the continent */
 @media (min-width: 701px) {
-  .adm-title { top: auto; bottom: 18px; left: 18px; }
 }
 
 /* Phones: zoom buttons bottom right, clear of the title */
@@ -230,10 +205,8 @@
               linear-gradient(180deg, transparent 0, #000 4%, #000 96%, transparent 100%);
   mask-composite: intersect;
 }
-.adm-title { transition: opacity 0.3s ease, transform 0.3s ease; }
 /* Phones: once you start moving the map, the title steps aside */
 @media (max-width: 700px) {
-  .adm-title--away { opacity: 0; transform: translateY(-12px); }
 }
 
 /* ── Countries view (zoomed out) → languages view (zoomed in), 12/07 ── */
