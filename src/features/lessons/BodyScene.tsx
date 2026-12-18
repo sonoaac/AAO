@@ -8,6 +8,7 @@ import type { Exercise } from '../../types';
 import { layers } from '../avatar/avatarCatalog';
 import { useAvatar } from '../avatar/avatarState';
 import './ActScene.css';
+import { gz } from '@/components/ui/Geez';
 
 type Zone = { u0: number; v0: number; u1: number; v1: number };   // fractions of the 133×160 avatar picture
 export const BODY_PARTS: Record<string, { label: [string, string]; igbo: string; face: boolean; zones: Zone[] }> = {
@@ -65,14 +66,14 @@ export function BodyScene({ exercise, english, answered, correct, onPick }: Prop
     <div className="as">
       <p className="as-ask">{english ? exercise.question : exercise.questionFr}</p>
       <div className={`bs-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`}>
-        <div className="bs-bubble"><small>{who}:</small> <b>{act.line}</b></div>
+        <div className="bs-bubble"><small>{who}:</small> <b>{gz(act.line)}</b></div>
         <div className="bs-panels">
           {panel(FACE, true)}
           {panel(BODY, false)}
         </div>
       </div>
       {answered && (
-        <p className="as-overview"><b>{act.line}</b> = {L(goal)} (<b>{pack.body[goal] ?? BODY_PARTS[goal].igbo}</b>)</p>
+        <p className="as-overview"><b>{gz(act.line)}</b> = {L(goal)} (<b>{pack.body[goal] ?? BODY_PARTS[goal].igbo}</b>)</p>
       )}
     </div>
   );

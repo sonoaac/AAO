@@ -18,7 +18,7 @@
   background: transparent;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-  border-bottom: 1px solid rgba(106,24,70,0.06);
+  border-bottom: none;          /* 12/17 user: headers show no lines */
   padding: 10px 14px;
   position: sticky;
   top: 0;

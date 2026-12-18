@@ -12,6 +12,7 @@ import './TalkCard.css';
 import { useLangPack } from '../langpack/langPack';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
+import { gz } from '@/components/ui/Geez';
 
 const FILE = { ugo: 'ugo', ada: 'woman', elder: 'elder', obinna: '../backdrop/dancer' } as const;
 // talk.who -> the pack's role (names + sprite folder come from the language pack)
@@ -26,7 +27,8 @@ export function nameFrom(answer: string, prefix?: string): string {
   const last = prefix.trim().split(/\s+/).pop() ?? '';
   const join = /^(ngu|ndi)$/i.exec(last);
   if (join && words.length === n && new RegExp(`^${join[1]}-?.`, 'i').test(words[n - 1])) return words[n - 1].replace(new RegExp(`^${join[1]}-?`, 'i'), '').replace(/[.!?]+$/, '');
-  return words.slice(n).join(' ').replace(/[.!?]+$/, '');
+  // Amharic "ስሜ Mark ነው" / typed "sime Mark new": the name sits before ነው (is)
+  return words.slice(n).join(' ').replace(/[.!?።]+$/, '').replace(/\s+(ነው|new|newu)$/i, '');
 }
 
 interface Props {
@@ -74,7 +76,7 @@ export function TalkCard({ exercise, english, answered, correct, answer }: Props
         <div className="tc-bubble" key={line}>
           <span className="tc-name">{pack.cast[ROLE[talk.who]]}</span>
           <p className="tc-line">
-            {line}
+            {gz(line)}
             {VOICE_ON && !answered && (
               <button type="button" className="tc-hear" onClick={() => speakIgbo(talk.line)} aria-label={english ? 'Hear it' : 'Écouter'}>🔊</button>
             )}

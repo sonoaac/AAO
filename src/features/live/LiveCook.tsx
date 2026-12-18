@@ -10,6 +10,7 @@ import { useAvatar } from '../avatar/avatarState';
 import { sfxRight, sfxWrong, sfxPop } from '../game/sfx';
 import { dishById, ingredientsOf, iconOf as iconIn, cookKit, type PotLook } from './dishes';
 import './LiveRoom.css';
+import { gz } from '@/components/ui/Geez';
 
 interface RoomJson extends RoomBase {
   doorY: number; items: Record<string, { at: V; box: Box; y: number }>; npc: V;
@@ -146,7 +147,7 @@ export function LiveCook({ dishId, lang = 'igbo', en, onDone }: { dishId: string
       <p className="lst-gloss">{!started ? T(dish) : cur ? `${s.step + 1} / ${steps.length} · ${cur.goal === 'cooked' ? (en ? 'Wait…' : 'Attends…') : (en ? 'Tap the thing, then where it goes.' : 'Touche la chose, puis où elle va.')}`
         : `${T(dish)} · ${en ? 'served' : 'servi'} ${T(dish.served)}`}</p>
       {lastTip && started && (
-        <p className="lck-tip"><b>{lastTip.line}</b> = {lastTip.t}{lastTip.tip && <><br /><span>👩🏾‍🍳 {lastTip.tip}</span></>}</p>
+        <p className="lck-tip"><b>{gz(lastTip.line)}</b> = {lastTip.t}{lastTip.tip && <><br /><span>👩🏾‍🍳 {lastTip.tip}</span></>}</p>
       )}
       <div ref={stage} className="lr-stage lst-stage">
         <div ref={world} className="lr-world" style={{ width: `${zoomFor(cam.current.w) * 100}%`, aspectRatio: `${J.w} / ${J.h}` }}>

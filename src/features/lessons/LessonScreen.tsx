@@ -35,6 +35,8 @@ import { sfxCombo, sfxRight, sfxWrong } from '../game/sfx';
 import { languageSide } from './praise';
 import { wordsOf } from '../../data/langWords';
 import { Ico } from '@/components/ui/Ico';
+import { gz } from '@/components/ui/Geez';
+import { hasEthiopic, toLatin } from '@/utils/ethiopic';
 
 // ── Phase type ────────────────────────────────────────────────────────────────
 
@@ -161,7 +163,7 @@ export function LessonScreen({
     const story = q.some(ex => (ex.talk && !ex.dressed) || ex.scene || ex.place || ex.act);
     // 12/17: bring back earlier tap steps until the lesson is 30 %+ tap-it-in-the-scene (lessonRecap.ts)
     const course = getStagesForLanguage(languageId as Parameters<typeof getStagesForLanguage>[0]).flatMap(st => st.lessons);
-    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id);
+    if (VISUAL_LANGS.has(languageId)) placeOwnScenes(q, lesson.id, (packOf(languageId) ?? IGBO_PACK).cast);
     placeRecaps(q, recapTaps(languageId, lesson.id, course, q, liveSteps.length, lessonSeed), lessonSeed);
     // insert from the back so earlier positions stay right; each goes somewhere after its word (dev: after = -1 = first)
     [...liveSteps].sort((a, b) => b.after - a.after).forEach(({ ex, after }) => {
@@ -275,8 +277,11 @@ export function LessonScreen({
     // (accents, case, punctuation) against the answer and its accepted variants.
     const picked = (currentExercise?.options?.length ?? 0) > 0;
     const prefix = currentExercise?.acceptPrefix ? normalizeAnswer(currentExercise.acceptPrefix) : '';
+    // Amharic (12/17): the prefix is Ge'ez (ስሜ), the learner types Latin (sime Mark new)
+    const latinPrefix = prefix && hasEthiopic(prefix) ? normalizeAnswer(toLatin(prefix)) : '';
     const correct = prefix                                   // "Aha m bụ" + the learner's own name
       ? (normalizeAnswer(answer).startsWith(prefix + ' ') && normalizeAnswer(answer).length > prefix.length + 1)
+        || (!!latinPrefix && normalizeAnswer(answer).startsWith(latinPrefix + ' ') && normalizeAnswer(answer).length > latinPrefix.length + 1)
         // Zulu / Shona write the name joined on: Igama lami nguSipho, Zita rangu ndiRufaro (also with a space or a hyphen)
         || (/(ngu|ndi)$/.test(prefix) && normalizeAnswer(answer).replace(/-/g, '').startsWith(prefix) && normalizeAnswer(answer).replace(/-/g, '').length > prefix.length + 1)
       : picked
@@ -692,7 +697,7 @@ export function LessonScreen({
           </div>
           <div className="ls-question-box ls-question-box--guide">
           {renderGuide()}
-            <p className="ls-question-text">{isEnglish ? currentExercise.question : currentExercise.questionFr}</p>
+            <p className="ls-question-text">{gz(isEnglish ? currentExercise.question : currentExercise.questionFr)}</p>
           </div>
           <WordOrderExercise
             key={currentExercise.id + (currentExercise.wasWrong ? ':again' : '')}
@@ -764,7 +769,7 @@ export function LessonScreen({
         <div className="ls-question-box ls-question-box--guide">
           {renderGuide()}
           <p className="ls-question-text">
-            {isEnglish ? currentExercise.question : currentExercise.questionFr}
+            {gz(isEnglish ? currentExercise.question : currentExercise.questionFr)}
           </p>
         </div>
         )}
@@ -784,7 +789,7 @@ export function LessonScreen({
                   disabled={showFeedback}
                   className={`ls-option-btn${showCorr ? ' ls-option-btn--correct' : showInco ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
                 >
-                  <span>{option}</span>
+                  <span>{gz(option)}</span>
                   {showCorr && <CheckCircle2 style={{ width: 18, height: 18, flexShrink: 0 }} />}
                   {showInco && <XCircle      style={{ width: 18, height: 18, flexShrink: 0 }} />}
                 </button>

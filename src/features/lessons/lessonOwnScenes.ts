@@ -13,7 +13,7 @@ interface Own { after: RegExp; step: Partial<EnrichedExercise> }
 const who = (id: string, find: FindStep, en: string, q: string, qFr: string, explain: string, explainFr: string): Partial<EnrichedExercise> =>
   ({ id: `own-${id}`, type: 'multiple-choice', question: q, questionFr: qFr, correctAnswer: en, correctAnswerFr: en, explain, explainFr, find });
 const act = (id: string, a: NonNullable<EnrichedExercise['act']>, en: string, fr: string, explain: string, explainFr: string): Partial<EnrichedExercise> =>
-  ({ id: `own-${id}`, type: 'multiple-choice', question: 'Do what you hear.', questionFr: 'Fais ce que tu entends.', correctAnswer: en, correctAnswerFr: fr, explain, explainFr, act: a });
+  ({ id: `own-${id}`, type: 'multiple-choice', question: 'Read what they say, then do it.', questionFr: 'Lis ce qu’on te dit, puis fais-le.', correctAnswer: en, correctAnswerFr: fr, explain, explainFr, act: a });
 
 const OWN: Record<string, Own[]> = {
   'ig-lesson-1': [
@@ -43,11 +43,52 @@ const OWN: Record<string, Own[]> = {
   ],
 };
 
-/** Put a lesson's own scenes right after the step that teaches their words (last match wins, so the answer step). */
-export function placeOwnScenes(q: EnrichedExercise[], lessonId: string) {
-  for (const o of OWN[lessonId] ?? []) {
+/** Every other language's lesson 1 (12/17 user: "same scenes for all languages") follows the same kit (hello, how are
+ *  you, what's your name, my name is …), so its scenes are DERIVED from its own lesson 1 lines; nothing new is written
+ *  in the language. The only joined text is "<the lesson's own 'my name is' prefix> <a cast name>", the very pattern
+ *  the lesson teaches (Zulu joins ngu + name, as its lessons write it). */
+function derived(q: EnrichedExercise[], cast: Record<string, string>): Own[] {
+  const out: Own[] = [];
+  const esc = (t: string) => new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const hello = q.find(e => e.talk && /^hello/i.test(e.correctAnswer ?? ''));
+  const ask = q.find(e => e.acceptPrefix && e.talk);
+  const prefix = ask?.acceptPrefix;
+  const nameOf = (n: string) => (prefix && /ngu$/.test(prefix) ? `${prefix}${n}` : `${prefix} ${n}`);
+  const herName = q.find(e => e.talk?.who === 'ada' && prefix && e.talk.line.startsWith(prefix));
+  const welcome = q.find(e => !e.talk && /^welcome/i.test(e.correctAnswer ?? '') && /mean\??$/.test(e.question ?? ''));
+  const welcomeLine = welcome?.question?.match(/["“](.+?)["”]/)?.[1];
+  if (hello?.talk) out.push({ after: esc(hello.question ?? ''), step: act('stand', { scene: 'school', line: hello.talk.line, start: { seated: true } }, 'Stand up', 'Lève-toi',
+    `The teacher greets the class: "${hello.talk.line}" (hello). Children stand up to greet the teacher or an elder.`,
+    `La maîtresse salue la classe : « ${hello.talk.line} » (bonjour). Les enfants se lèvent pour saluer la maîtresse ou un aîné.`) });
+  if (ask?.talk) out.push({ after: esc(ask.question ?? ''), step: act('write', { scene: 'school', line: ask.talk.line, start: { seated: false, board: 'clean' } }, 'Write your name on the board', 'Écris ton nom au tableau',
+    `"${ask.talk.line}" = what is your name? On the first day of school you write it on the chalkboard.`,
+    `« ${ask.talk.line} » = comment tu t'appelles ? Le premier jour d'école, on l'écrit au tableau.`) });
+  if (welcome && welcomeLine) out.push({ after: esc(welcome.question ?? ''), step: act('sit', { scene: 'obi', line: `${welcomeLine}!`, npc: 'ugo' }, 'Sit down', 'Assieds-toi',
+    `"${welcomeLine}" = welcome! A welcomed guest is offered a seat first, so you sit down.`,
+    `« ${welcomeLine} » = bienvenue ! On offre d'abord un siège à l'invité, alors tu t'assieds.`) });
+  if (herName?.talk && prefix) {
+    const after = esc(herName.question ?? '');
+    out.push({ after, step: who('class', { kind: 'who', mode: 'said', line: herName.talk.line, who: 'woman', choices: ['elder', 'woman', 'ugo'], bg: 'class' }, cast.woman,
+      'In class, someone says this. Who is it?', 'En classe, quelqu\'un le dit. Qui est-ce ?',
+      `"${herName.talk.line}" = my name is ${cast.woman}.`, `« ${herName.talk.line} » = je m'appelle ${cast.woman}.`) });
+    out.push({ after: /^In class, someone says this/, step: who('room', { kind: 'who', mode: 'said', line: `${nameOf(cast.ugo)}.`, who: 'ugo', choices: ['woman', 'ugo', 'elder'], bg: 'room' }, cast.ugo,
+      `Friends are in ${cast.woman}'s room. Who says this?`, `Des amis sont dans la chambre de ${cast.woman}. Qui dit cela ?`,
+      `"${nameOf(cast.ugo)}" = my name is ${cast.ugo}.`, `« ${nameOf(cast.ugo)} » = je m'appelle ${cast.ugo}.`) });
+    out.push({ after: /^Friends are in/, step: who('new', { kind: 'who', mode: 'said', line: `${nameOf(cast.elder)}.`, who: 'elder', choices: ['ugo', 'elder', 'woman'], bg: 'yard' }, cast.elder,
+      'Someone you have not met says this. Who is it?', 'Quelqu\'un que tu ne connais pas encore le dit. Qui est-ce ?',
+      `You know ${cast.ugo} and ${cast.woman}, so "${nameOf(cast.elder)}" (my name is ${cast.elder}) is the elder.`,
+      `Tu connais ${cast.ugo} et ${cast.woman}, donc « ${nameOf(cast.elder)} » (je m'appelle ${cast.elder}) est l'aîné.`) });
+  }
+  return out;
+}
+
+/** Put a lesson's own scenes right after the step that teaches their words (last match wins, so the answer step).
+ *  Own steps can anchor on an own step placed before them (the derived room / elder scenes follow her name). */
+export function placeOwnScenes(q: EnrichedExercise[], lessonId: string, cast?: Record<string, string>) {
+  const list = OWN[lessonId] ?? (/-lesson-1$/.test(lessonId) && cast ? derived(q, cast) : []);
+  for (const o of list) {
     let at = -1;
-    q.forEach((e, i) => { if (o.after.test(`${e.question ?? ''} ${e.talk?.line ?? ''}`) && !e.isEnriched) at = i; });
+    q.forEach((e, i) => { if (o.after.test(`${e.question ?? ''} ${e.talk?.line ?? ''}`) && (!e.isEnriched || String(e.id).startsWith('own-'))) at = i; });
     if (at < 0) continue;
     q.splice(at + 1, 0, { ...o.step, isEnriched: true } as EnrichedExercise);
   }

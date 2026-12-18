@@ -3,6 +3,7 @@ import { InterfaceLanguage } from '../../types';
 import { EnrichedExercise } from './lessonUtils';
 import { CheckCircle2, XCircle, Volume2 } from 'lucide-react';
 import { playRecordedOr } from '../../utils/igboVoice';
+import { gz } from '@/components/ui/Geez';
 
 // ── Shared callback type ──────────────────────────────────────────────────────
 
@@ -38,12 +39,12 @@ export function FlashcardExercise({ exercise, interfaceLanguage, callbacks }: Fl
       <div className={`ls-flashcard${flipped ? ' ls-flashcard--flipped' : ''}`} onClick={() => setFlipped(f => !f)}>
         <div className="ls-flashcard-front">
           <span className="ls-flashcard-face-label">{isEn ? 'Native word' : 'Mot natif'}</span>
-          <p className="ls-flashcard-word">{front}</p>
+          <p className="ls-flashcard-word">{gz(front)}</p>
           <span className="ls-flashcard-tap-hint">{isEn ? 'Tap to flip' : 'Appuyez pour retourner'}</span>
         </div>
         <div className="ls-flashcard-back">
           <span className="ls-flashcard-face-label">{isEn ? 'Meaning' : 'Signification'}</span>
-          <p className="ls-flashcard-meaning">{back}</p>
+          <p className="ls-flashcard-meaning">{gz(back)}</p>
           <span className="ls-flashcard-tap-hint">{isEn ? 'Tap to flip back' : 'Appuyez pour retourner'}</span>
         </div>
       </div>
@@ -145,7 +146,7 @@ export function AudioMatchExercise({
               onClick={() => onSelect(option)}
               className={`ls-option-btn${showCorrect ? ' ls-option-btn--correct' : showIncorrect ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
             >
-              <span>{option}</span>
+              <span>{gz(option)}</span>
               {showCorrect   && <CheckCircle2 style={{ width: 18, height: 18, flexShrink: 0 }} />}
               {showIncorrect && <XCircle      style={{ width: 18, height: 18, flexShrink: 0 }} />}
             </button>
@@ -260,14 +261,14 @@ export function WordOrderExercise({
       )}
       <div className={`ls-word-order-assembled${rowClass}`}>
         {picked.map((id, pos) => (
-          <button key={id} className={`ls-word-tile ls-word-tile--selected${pos < locked ? ' ls-word-tile--locked' : ''}`} onClick={() => remove(pos)}>{tiles[id].w}</button>
+          <button key={id} className={`ls-word-tile ls-word-tile--selected${pos < locked ? ' ls-word-tile--locked' : ''}`} onClick={() => remove(pos)}>{gz(tiles[id].w)}</button>
         ))}
         {!showFeedback && Array.from({ length: Math.max(0, need - picked.length) }, (_, k) => <span key={'s' + k} className="ls-word-slot" />)}
       </div>
       <div className="ls-word-tile-bank">
         {tiles.map(({ w, i }) => (
           <button key={i} className={`ls-word-tile${picked.includes(i) ? ' ls-word-tile--used' : ''}${grey.has(i) ? ' ls-word-tile--grey' : ''}`}
-            onClick={() => add(i)} disabled={showFeedback || picked.includes(i) || grey.has(i)}>{w}</button>
+            onClick={() => add(i)} disabled={showFeedback || picked.includes(i) || grey.has(i)}>{gz(w)}</button>
         ))}
       </div>
       {tried && !showFeedback && (

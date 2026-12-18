@@ -20,6 +20,8 @@ import shonaArt from './art/shona.json';
 import chichewaArt from './art/chichewa.json';
 import wolofArt from './art/wolof.json';
 import somaliArt from './art/somali.json';
+import mooreArt from './art/moore.json';
+import amharicArt from './art/amharic.json';
 
 export type PlaceKind = 'square' | 'obi' | 'compound' | 'shop' | 'market' | 'kitchen' | 'festival';
 
@@ -298,6 +300,38 @@ const STAGE_PLANS: Record<string, StagePlace[]> = {
     { stageIndex: 6, localName: 'Xuska Xorriyadda', name: 'Independence Day', nameFr: "La fête de l'indépendance",
       sections: [S('The flag, dhaanto and wishes', 'Le drapeau, la dhaanto et les vœux'), S('Somali names', 'Les prénoms somaliens'), S('Sheeko: folk tales', 'Sheeko : les contes')] },
   ],
+  amharic: [
+    { stageIndex: 0, localName: 'አደባባይ', name: 'The Town Square', nameFr: 'La place de la ville',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'የጋሽ ተስፋዬ ቤት', name: "Gash Tesfaye's House", nameFr: 'La maison de Gash Tesfaye',
+      sections: [S('Welcome and the coffee ceremony', 'Bienvenue et la cérémonie du café'), S('Questions and answers', 'Questions et réponses'), S('Proverbs', 'Les proverbes')] },
+    { stageIndex: 2, localName: 'ትምህርት ቤት', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'ሱቅ', name: "Weyzero Almaz's Shop", nameFr: 'La boutique de Weyzero Almaz',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'መርካቶ', name: 'Merkato Market', nameFr: 'Le marché de Merkato',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'ማድቤት', name: "Emama's Kitchen", nameFr: "La cuisine d'Emama",
+      sections: [S('Cooking and Ethiopian food', 'Cuisine et plats éthiopiens'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'መስቀል', name: 'The Meskel Feast', nameFr: 'La fête de Meskel',
+      sections: [S('Demera, kebero and wishes', 'Demera, kebero et vœux'), S('Ethiopian names', 'Les prénoms éthiopiens'), S('ተረት: folk tales', 'ተረት : les contes')] },
+  ],
+  moore: [
+    { stageIndex: 0, localName: 'Tẽn-sʋka', name: 'The Middle of Town', nameFr: 'Le centre de la ville',
+      sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
+    { stageIndex: 1, localName: 'Na-yiri', name: "The Chief's Courtyard", nameFr: 'La cour du chef',
+      sections: [S("At the chief's courtyard", 'À la cour du chef'), S('Questions and answers', 'Questions et réponses'), S('Proverbs', 'Les proverbes')] },
+    { stageIndex: 2, localName: 'Lekolle ne raaga', name: 'School and Food Stall', nameFr: 'École et étal de nourriture',
+      sections: [S('School, food and counting', 'École, nourriture et nombres'), S('In the classroom', 'En classe'), S('Numbers 11-20 and age', "Les nombres de 11 à 20 et l'âge")] },
+    { stageIndex: 3, localName: 'Salif bitga', name: "Salif's Shop", nameFr: 'La boutique de Salif',
+      sections: [S('Buying, colours and prices', 'Acheter, couleurs et prix'), S('I want, I have', "Je veux, j'ai"), S('Describing things', 'Décrire les choses')] },
+    { stageIndex: 4, localName: 'Raag-kãsenga', name: 'The Big Market', nameFr: 'Le grand marché',
+      sections: [S('Cloth, days of the week and the body', 'Tissus, jours de la semaine et le corps'), S('Health', 'La santé'), S('Getting around', 'Se déplacer')] },
+    { stageIndex: 5, localName: 'Ma sɛgl roogo', name: "Ma's Kitchen", nameFr: 'La cuisine de Ma',
+      sections: [S('Cooking and Mossi food', 'Cuisine et plats mossi'), S('Daily routine', 'La routine'), S('Around the house', 'Dans la maison')] },
+    { stageIndex: 6, localName: 'Kibsa', name: 'The Harvest Feast', nameFr: 'La fête des récoltes',
+      sections: [S('Bendre, warba and wishes', 'Bendre, warba et vœux'), S('Mossi names', 'Les prénoms mossi'), S('Soalma: folk tales', 'Soalma : les contes')] },
+  ],
   wolof: [
     { stageIndex: 0, localName: 'Sunu gox', name: 'Our Neighbourhood', nameFr: 'Notre quartier',
       sections: [S('Greetings & Introductions', 'Salutations et présentations'), S('Greetings through the day', 'Les salutations de la journée'), S('Formal and everyday', 'Formel et familier')] },
@@ -555,3 +589,49 @@ WORLDS.somali = withArt({
   road: IGBO_WORLD.road,
   places: STAGE_PLANS.somali.map((st, i) => ({ ...st, ...SO_HOSTS[i], roadIndex: 0 })),
 }, somaliArt as WorldArt);
+
+/** The Mooré town map (12/17, art/blender/moore_village.py): a Mossi town near Ouagadougou, one place per stage. Lines need native review. */
+const MO_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'mo-tensuka', kind: 'square', host: 'Rasmata, under the baobab', hostFr: 'Rasmata, sous le baobab',
+    line: 'Ne y yibeoogo! Laafɩ bee?', lineEn: 'Good morning! How are you?', lineFr: 'Bonjour ! Ça va ?' },
+  { id: 'mo-nayiri', kind: 'obi', host: "Yaaba Kulga at the chief's courtyard", hostFr: 'Yaaba Kulga à la cour du chef',
+    line: 'Ne y waoongo!', lineEn: 'Welcome!', lineFr: 'Bienvenue !' },
+  { id: 'mo-lekolle', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'Wa tɩ d rɩ!', lineEn: "Let's eat!", lineFr: 'Mangeons !' },
+  { id: 'mo-bitga', kind: 'shop', host: 'Salif, at his shop', hostFr: 'Salif, à sa boutique',
+    line: 'Fo data bõe?', lineEn: 'What do you want?', lineFr: 'Que veux-tu ?' },
+  { id: 'mo-raaga', kind: 'market', host: 'The sellers at the big market', hostFr: 'Les vendeuses du grand marché',
+    line: 'Yaa wãna?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'mo-segl', kind: 'kitchen', host: 'Ma, cooking sagbo', hostFr: 'Ma, qui prépare le sagbo',
+    line: 'Fo rɩɩme?', lineEn: 'Have you eaten?', lineFr: 'As-tu mangé ?' },
+  { id: 'mo-kibsa', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'Wẽnd na kõ-d vẽer ne laafɩ!', lineEn: 'May God bring us to next year in health!', lineFr: "Que Dieu nous mène à l'an prochain en bonne santé !" },
+];
+WORLDS.moore = withArt({
+  languageId: 'moore', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.moore.map((st, i) => ({ ...st, ...MO_HOSTS[i], roadIndex: 0 })),
+}, mooreArt as WorldArt);
+
+/** The Amharic town map (12/18, art/blender/amharic_village.py): an Ethiopian highland town, one place per stage. Lines need native review. */
+const AM_HOSTS: Array<Pick<PlaceDef, 'id' | 'kind' | 'host' | 'hostFr' | 'line' | 'lineEn' | 'lineFr'>> = [
+  { id: 'am-adebabay', kind: 'square', host: 'Meron, under the warka tree', hostFr: 'Meron, sous le warka',
+    line: 'እንደምን አደሩ?', lineEn: 'Good morning! (How did you spend the night?)', lineFr: 'Bonjour ! (Comment avez-vous passé la nuit ?)' },
+  { id: 'am-gash', kind: 'obi', host: "Gash Tesfaye at his house", hostFr: 'Gash Tesfaye chez lui',
+    line: 'እንኳን ደህና መጡ!', lineEn: 'Welcome!', lineFr: 'Bienvenue !' },
+  { id: 'am-school', kind: 'compound', host: 'The school, the food stall, then the kitchen', hostFr: "L'école, l'étal, puis la cuisine",
+    line: 'እንብላ!', lineEn: "Let's eat!", lineFr: 'Mangeons !' },
+  { id: 'am-suk', kind: 'shop', host: 'Weyzero Almaz, at her shop', hostFr: 'Weyzero Almaz, à sa boutique',
+    line: 'ምን ይፈልጋሉ?', lineEn: 'What do you want?', lineFr: 'Que voulez-vous ?' },
+  { id: 'am-merkato', kind: 'market', host: 'The sellers at Merkato', hostFr: 'Les vendeurs de Merkato',
+    line: 'ስንት ነው?', lineEn: 'How much is it?', lineFr: 'Combien ça coûte ?' },
+  { id: 'am-madbet', kind: 'kitchen', host: 'Emama, making injera', hostFr: "Emama, qui fait de l'injera",
+    line: 'በላህ?', lineEn: 'Have you eaten?', lineFr: 'As-tu mangé ?' },
+  { id: 'am-meskel', kind: 'festival', host: 'The whole town', hostFr: 'Toute la ville',
+    line: 'እንኳን አደረሳችሁ!', lineEn: 'Happy holiday!', lineFr: 'Bonne fête !' },
+];
+WORLDS.amharic = withArt({
+  languageId: 'amharic', title: 'Your town', titleFr: 'Ta ville',
+  road: IGBO_WORLD.road,
+  places: STAGE_PLANS.amharic.map((st, i) => ({ ...st, ...AM_HOSTS[i], roadIndex: 0 })),
+}, amharicArt as WorldArt);

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { InterfaceLanguage } from '../../types';
 import { EnrichedExercise } from './lessonUtils';
 import { CheckCircle2, XCircle } from 'lucide-react';
+import { gz } from '@/components/ui/Geez';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ConversationExercise
@@ -124,7 +125,7 @@ export function ConversationExercise({ exercise, interfaceLanguage, onComplete, 
               onClick={() => handlePick(i)}
               className={`ls-option-btn${showCorr ? ' ls-option-btn--correct' : showInco ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
             >
-              <span>{opt}</span>
+              <span>{gz(opt)}</span>
               {showCorr && <CheckCircle2 style={{ width: 16, height: 16, flexShrink: 0 }} />}
               {showInco && <XCircle      style={{ width: 16, height: 16, flexShrink: 0 }} />}
             </button>
@@ -258,7 +259,7 @@ export function StoryExercise({
                   onClick={() => onSelect(opt)}
                   className={`ls-option-btn${showCorr ? ' ls-option-btn--correct' : showInco ? ' ls-option-btn--wrong' : isSelected ? ' ls-option-btn--selected' : ''}`}
                 >
-                  <span>{opt}</span>
+                  <span>{gz(opt)}</span>
                   {showCorr && <CheckCircle2 style={{ width: 16, height: 16, flexShrink: 0 }} />}
                   {showInco && <XCircle      style={{ width: 16, height: 16, flexShrink: 0 }} />}
                 </button>

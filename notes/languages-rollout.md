@@ -29,6 +29,7 @@ user's decisions: ask when we get there.
 
 ## Decisions (user 12/13)
 - Arabic = **Egyptian Arabic**, set in a Cairo neighbourhood; Arabic script + Latin say-it guide.
+- Amharic = **Ge'ez script + Latin under it** (user 12/17): ሰላም with 'selam' below; 'type it' steps accept Latin letters (or tiles), no Amharic keyboard needed.
 - Berber = **Latin letters** (Kabyle / Amazigh Latin spelling with ɛ ɣ ḥ ṛ ...).
 - User 12/13: "i need you not stopping until all languages are at igbo stage" -> go language to language, commit each stage locally.
 
@@ -42,3 +43,8 @@ Hausa / Yoruba = Nigeria (correct as is). Check every reused render for other co
 ## Progress
 - 12/14: Hausa, Swahili, Zulu, Twi, Lingala and Shona are at full Igbo depth (147 lessons, town map with the right flag,
   backdrops, 4 dishes in stage 6, titles). Next: Chichewa (Malawi flag).
+
+## User notes 12/17 (keep)
+- **No "hear" while voices are off:** a scene step said "Do what you hear." but there is no audio (`VOICE_ON = false`). Fixed in `lessonOwnScenes.ts` ("Read what they say, then do it."). Rule: while voices are off, no prompt may say hear / listen / Écoute; the line is always shown as text.
+- **"Point at the board" (done 12/17):** like the door / lamp it now changes the room and stays: a wooden pointer stick grows from your left hand to the writing (chalk tip), the words get a chalk circle and lift (`ActScene.tsx` `.as-stick` / `.as-circle`). The 👆 emoji and the yellow ring are gone.
+- **Headers (12/17):** on the village map the top bar, bottom menu and side menu are invisible (no background, blur, border or shadow), only their buttons show; the top bar floats over the map so the picture runs to the top edge in one piece; light text halo for reading. Page colour is pink (no black when scrolling past the edge).

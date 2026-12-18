@@ -4,8 +4,9 @@
 import { useEffect, useState } from 'react';
 import type { EnrichedExercise } from './lessonUtils';
 import { useLangPack } from '../langpack/langPack';
-import { TIMES, findLabel } from './sceneFind';
+import { findLabel } from './sceneFind';
 import './FindScene.css';
+import { gz } from '@/components/ui/Geez';
 
 interface Props { exercise: EnrichedExercise; english: boolean; answered: boolean; correct: boolean; onPick: (label: string) => void }
 
@@ -20,7 +21,7 @@ export function FindScene({ exercise, english, answered, correct, onPick }: Prop
   const pose = answered ? (correct ? '_cheer' : '_oops') : '';
   const tap = (k: string) => { if (answered) return; setTapped(k); onPick(findLabel(f.kind, k, english, cast)); };
   const state = (k: string) => !answered ? '' : k === goal ? ' fs-pick--right' : k === tapped ? ' fs-pick--wrong' : ' fs-pick--other';
-  const say = <div className="fs-say"><b>{name}</b><span>{answered && correct ? `${f.line}! 😊` : `${f.line}!`}</span></div>;
+  const say = <div className="fs-say"><b>{name}</b><span>{gz(answered && correct ? `${f.line}! 😊` : `${f.line}!`)}</span></div>;
   const ask = <p className="fs-ask">{f.kind === 'time'
     ? (english ? `${name} greets you. What time of day is it?` : `${name} te salue. Quel moment de la journée ?`)
     : (english ? `${name} names a thing. Tap it.` : `${name} nomme une chose. Touche-la.`)}</p>;
@@ -36,7 +37,7 @@ export function FindScene({ exercise, english, answered, correct, onPick }: Prop
       <div className="fs fs--who">
         <p className="fs-ask">{askWho}</p>
         <div className={`fs-stage fs-stage--${f.bg ?? 'yard'}`} style={{ backgroundImage: `url('${where}')` }}>
-          <div className="fs-heard"><span>🗣</span>{f.line}</div>
+          <div className="fs-heard"><span>🗣</span>{gz(f.line)}</div>
           <div className="fs-people">
             {f.choices.map(k => {
               const me = answered && k === goal;
@@ -66,7 +67,7 @@ export function FindScene({ exercise, english, answered, correct, onPick }: Prop
             <button key={k} type="button" className={`fs-time${state(k)}`} onClick={() => tap(k)} disabled={answered}
               aria-label={answered ? findLabel('time', k, english) : (english ? 'a time of day' : 'un moment de la journée')}>
               <img src={`${pack.art}/time/${k}.webp`} alt="" draggable={false} />
-              {answered && <span className="fs-tag">{findLabel('time', k, english)} · {TIMES[k].word}</span>}
+              {answered && <span className="fs-tag">{findLabel('time', k, english)}{f.words?.[k] ? ` · ${f.words[k]}` : ''}</span>}
             </button>
           ))}
         </div>

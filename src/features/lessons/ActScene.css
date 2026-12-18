@@ -19,8 +19,17 @@
 }
 .as-chalk--name { font-size: clamp(0.9rem, 4.4vw, 1.7rem); animation: asWrite 0.9s steps(12) both; clip-path: inset(0 0 0 0); }
 @keyframes asWrite { from { clip-path: inset(0 100% 0 0); } }
-.as-ring { position: absolute; left: 50%; top: 50%; width: 34%; aspect-ratio: 1; border: 3px solid #f6c21c; border-radius: 50%; transform: translate(-50%, -50%); animation: asRing 0.9s ease-out infinite; }
-@keyframes asRing { from { opacity: 1; transform: translate(-50%, -50%) scale(0.4); } to { opacity: 0; transform: translate(-50%, -50%) scale(1.1); } }
+/* pointing at the board (12/17): chalk circle around the words + the words lift, and a pointer stick from your hand */
+.as-circle { position: absolute; inset: -4% -3%; width: 106%; height: 108%; overflow: visible; }
+.as-circle ellipse { fill: none; stroke: rgba(255, 252, 240, 0.95); stroke-width: 3px; vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1; stroke-dashoffset: 1; animation: asDraw 0.6s 0.45s ease-out forwards; stroke-linecap: round; }
+.as-board.is-pointed .as-chalk { transform: scale(1.12); color: #fffdf2; text-shadow: 0 0 6px rgba(255, 255, 255, 0.55); transition: transform 0.3s 0.4s, color 0.3s 0.4s; }
+.as-stick { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 6; pointer-events: none; overflow: visible; }
+.as-stick-grow { transform-box: view-box; animation: asGrow 0.45s ease-out both; }
+.as-stick-wood { stroke: #6b3d17; stroke-width: 6px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.as-stick-tip { stroke: #fff8e8; stroke-width: 6px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+@keyframes asGrow { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes asDraw { to { stroke-dashoffset: 0; } }
 
 .as-teacher { position: absolute; z-index: 2; pointer-events: none; }
 
@@ -32,8 +41,6 @@
 .as-me.is-hop img { animation: asHop 0.3s ease-out 1; }
 @keyframes asBob { 0% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-3%) rotate(2deg); } }
 @keyframes asHop { 50% { transform: translateY(-8%); } }
-.as-point { position: absolute; right: -6%; top: 22%; font-size: clamp(0.9rem, 4vw, 1.5rem); transform: rotate(-20deg); animation: asPoint 0.45s ease-in-out infinite alternate; }
-@keyframes asPoint { to { transform: rotate(-20deg) translateY(-14%); } }
 
 .as-bubble {
   position: absolute; z-index: 9; max-width: 52%; padding: 6px 10px; border-radius: 14px; background: #fff; border: 2px solid #4a1233;
@@ -58,7 +65,7 @@
   display: grid; place-items: center; width: clamp(34px, 9vw, 48px); height: clamp(34px, 9vw, 48px); border-radius: 50%; background: #fff;
   border: 3px solid #4a1233; box-shadow: 0 3px 0 #4a1233; color: #4a1233; font-size: clamp(1rem, 4.5vw, 1.4rem); font-weight: 900;
 }
-@media (prefers-reduced-motion: reduce) { .as-me, .as-prop { transition-duration: 0ms !important; } .as-me img, .as-ring, .as-point, .as-bubble, .as-goal, .as-notes { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .as-me, .as-prop { transition-duration: 0ms !important; } .as-me img, .as-circle ellipse, .as-stick-grow, .as-board.is-pointed .as-chalk, .as-bubble, .as-goal, .as-notes { animation: none !important; } }
 
 /* counting steps (12/09): the number in Igbo pops over the host, Give / undo under the stage */
 .as-count { position: absolute; transform: translateX(-100%); background: #fff; color: #4a1233; border: 2px solid #4a1233; border-radius: 999px;

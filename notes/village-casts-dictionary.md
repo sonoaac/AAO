@@ -72,3 +72,9 @@ Checked with the course's own Somali checker (`sodict.py`: Larajasse 1897, Kirk,
 
 - not found, each already explained in `somali-dictionary-check.md`: assalaamu / calaykum (Arabic greeting), bismillaah (Arabic), canjeero (dish name), bakayle (Larajasse "bakatla"), qaybi (Larajasse "haibi"), isbitaal (texts have isbitaalka); inflected forms of found roots: dhaawacmay, dhalashadayda, gaajaysanahay, xanuunaya, ugaarsi; proverb words dhaqdo, qodaxi.
 - found in old spelling only: akhri, baray, degayaa, dhaayo, dhawoow, dhim, durbaan, isniin, karis, maahmaah, reerku, sheekadii, socde, tagayaa, toddoba, xaabo, xorriyad.
+
+## Mooré (12/17, checked with Downloads/Afroslang_tests/moore_dict/modict.py, the SIL Mooré dictionary + FSI course)
+- 156 / 165 cast words found (143 headwords, 13 in examples).
+- Not found as written: the names Rasmata, Noaga, Tibo, Talato (Talato = talaato "Tuesday"), and forms built from
+  headwords: kʋlengã (kʋlenga + -ã), solemdã (solemde + -ã), solm-m (solme + m "me"), tar-m (tare + m), noag-nemdo
+  (noaga + nemdo). All listed in notes/moore-dictionary-check.md; native review.

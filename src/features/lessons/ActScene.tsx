@@ -162,6 +162,10 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   const meLayers = useMemo(() => layers(look), [look]);
   const W = SCHOOL.writing;
   const myName = name || (english ? 'My name' : 'Mon nom');
+  // the stick points at the left part of the writing, so it angles out from your hand and is easy to see
+  // (you stand almost under the middle of the board, so it points LEFT from your left hand: a clear diagonal)
+  const tipAt = { x: W.x0 + (W.x1 - W.x0) * 0.2, y: W.y0 + (W.y1 - W.y0) * 0.3 };
+  const lHand = { x: me.left + me.width * 0.32, y: hand.y };
 
   return (
     <div className="as">
@@ -170,10 +174,14 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
         <img className="as-layer" src={`${BASE}/school.webp`} alt={english ? 'A classroom' : 'Une salle de classe'} draggable={false} />
 
         {/* chalk on the board */}
-        <div className={`as-board as-board--${board}`} style={{ left: `${W.x0}%`, top: `${W.y0}%`, width: `${W.x1 - W.x0}%`, height: `${W.y1 - W.y0}%` }} aria-hidden="true">
+        <div className={`as-board as-board--${board}${pointing ? ' is-pointed' : ''}`} style={{ left: `${W.x0}%`, top: `${W.y0}%`, width: `${W.x1 - W.x0}%`, height: `${W.y1 - W.y0}%` }} aria-hidden="true">
           {board === 'name' ? <span className="as-chalk as-chalk--name">{myName}</span>
             : board !== 'clean' && <span className="as-chalk" style={board === 'wiping' ? { clipPath: `inset(0 0 0 ${wipeX ? 55 : 20}%)` } : undefined}>{pack.chalk[0]}<br />{pack.chalk[1]}</span>}
-          {pointing && <span className="as-ring" />}
+          {pointing && board !== 'name' && board !== 'clean' && (
+            <svg className="as-circle" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+              <ellipse cx="50" cy="30" rx="46" ry="26" pathLength={1} />
+            </svg>
+          )}
         </div>
 
         {/* the back-row desks: in front of the teacher, and in front of you when you are behind them */}
@@ -193,8 +201,18 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
           style={{ left: `${me.left}%`, top: `${me.top + drop}%`, height: `${me.height}%`, width: `${me.width}%`, transitionDuration: walking ? `${walkMs}ms` : '320ms',
             clipPath: seated ? `inset(0 0 ${((1 - AV.bottom) + SCHOOL.seatDrop * AV.span) * 100}% 0)` : undefined }}>
           {meLayers.map(src => <img key={src} src={src} alt="" draggable={false} />)}
-          {pointing && <span className="as-point" aria-hidden="true">👆</span>}
         </div>
+
+        {/* pointing (12/17 user: "make it clearer, like the lamp or the door"): a wooden pointer stick reaches from your
+            hand to the words, which get a chalk circle and lift; it stays that way, like an opened door */}
+        {pointing && (
+          <svg className="as-stick" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <g className="as-stick-grow" style={{ transformOrigin: `${lHand.x}px ${lHand.y}px` }}>
+              <line x1={lHand.x} y1={lHand.y} x2={tipAt.x} y2={tipAt.y} className="as-stick-wood" />
+              <line x1={lHand.x + (tipAt.x - lHand.x) * 0.88} y1={lHand.y + (tipAt.y - lHand.y) * 0.88} x2={tipAt.x} y2={tipAt.y} className="as-stick-tip" />
+            </g>
+          </svg>
+        )}
 
         {/* your desk in front of you, then your book on it */}
         <img className="as-layer as-front" src={`${BASE}/school_desk.webp`} alt="" draggable={false} />

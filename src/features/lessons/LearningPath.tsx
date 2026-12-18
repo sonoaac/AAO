@@ -271,7 +271,8 @@ export function LearningPath({
   }
 
   return (
-    <div className={`lp-shell${showWorld ? ' lp-shell--world' : ''}`}>
+    <div className={`lp-shell${showWorld ? ' lp-shell--world' : ''}`}
+      style={showWorld ? { '--ground': `url(/world/${currentLanguageId}/ground.webp)` } as React.CSSProperties : undefined}>
 
       {/* ═══════════════════════════════════
           LEFT SIDEBAR

@@ -273,8 +273,9 @@ export function buildEnrichedQueue(
         type: 'flashcard',
         question: ex.correctAnswer,        // native word shown on front
         questionFr: ex.correctAnswerFr ?? ex.correctAnswer,
-        correctAnswer: ex.question,         // English context on back
-        correctAnswerFr: ex.questionFr ?? ex.question,
+        // back = the meaning: "How do you say "Meat" in …?" -> Meat (12/17: the back showed the whole question)
+        correctAnswer: ex.question.match(/^How do you say ["“](.+?)["”] in /)?.[1] ?? ex.question,
+        correctAnswerFr: (ex.questionFr ?? ex.question).match(/^Comment dit-on « (.+?) » en /)?.[1] ?? ex.questionFr ?? ex.question,
         isEnriched: true,
       });
       queue.push({ ...ex });
@@ -333,7 +334,7 @@ function withMeaningTiles(queue: EnrichedExercise[], seed: number): EnrichedExer
 // ── Talk dressing (12/17 user: "make it 50 % visual") ────────────────────────
 // A plain "What does X mean?" becomes a villager saying X to you in the village (TalkCard), the same question below.
 // Nothing new is written: the line is X itself. Only for languages with a pack of talking characters.
-const TALK_LANGS = new Set(['igbo', 'yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali']);
+const TALK_LANGS = new Set(['igbo', 'yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali', 'moore', 'amharic']);
 function withTalkDress(queue: EnrichedExercise[], seed: number, languageId: string): EnrichedExercise[] {
   if (!VISUAL_LANGS.has(languageId)) return queue;
   const who = ['ada', 'ugo', 'elder'] as const;
@@ -358,8 +359,9 @@ function withTalkDress(queue: EnrichedExercise[], seed: number, languageId: stri
 }
 const SAY_RE = /^How do you say ["“](.+?)["”]/;
 export const talkLangs = TALK_LANGS;
-/** 12/17 user: Igbo first, then every language (add each one here once it is checked) */
-export const VISUAL_LANGS = new Set(['igbo']);
+/** 12/17 user: Igbo first, then "same scenes for all languages": every language with a world + pack (talk dressing,
+ *  recap taps, find / time / who scenes, lesson 1's own scenes). Mooré, Amharic, Arabic, Berber have no world yet. */
+export const VISUAL_LANGS = TALK_LANGS;
 
 // ── Step modes (12/17 user: "grouping questions so they know I'm replying or I'm translating") ────────────────
 // reply   = someone talks to you and you answer them in the language

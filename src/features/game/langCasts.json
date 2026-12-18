@@ -25008,5 +25008,5007 @@
     ]
    }
   ]
+ },
+ "moore": {
+  "0-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ne y yibeoogo!",
+    "gloss": [
+     "Good morning",
+     "Bonjour (le matin)"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kʋɩlenga",
+    "gloss": [
+     "Door",
+     "Porte"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yaa sõama",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Raaga",
+    "gloss": [
+     "Market",
+     "Marché"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Fo yʋʋr la bõe?",
+    "gloss": [
+     "What is your name?",
+     "Comment tu t'appelles ?"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ne y wĩndga!",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yaa sõama wʋsgo!",
+    "gloss": [
+     "Very good",
+     "Très bien"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "0-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yibeoogo",
+    "gloss": [
+     "Morning",
+     "Le matin"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Wĩndga",
+    "gloss": [
+     "Sun, midday",
+     "Soleil, midi"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Mam yaame.",
+    "gloss": [
+     "I am tired",
+     "Je suis fatigué"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Rũndã",
+    "gloss": [
+     "Today",
+     "Aujourd'hui"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Beoogo",
+    "gloss": [
+     "Tomorrow",
+     "Demain"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ne y wĩndga!",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yibeoogo",
+    "gloss": [
+     "Morning",
+     "Le matin"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "0-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Laafɩ bee?",
+    "gloss": [
+     "How are you?",
+     "Ça va ?"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ba",
+    "gloss": [
+     "Father",
+     "Père"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Y kabr tɩ m looge.",
+    "gloss": [
+     "Excuse me, I must go",
+     "Excusez-moi, je dois partir"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Zak rãmbã laafɩ?",
+    "gloss": [
+     "Is the family well?",
+     "La famille va bien ?"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Pʋʋs fo ma",
+    "gloss": [
+     "Greet your mother for me",
+     "Salue ta mère pour moi"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ne y waoongo!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Fo ma",
+    "gloss": [
+     "Your mother",
+     "Ta mère"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "1-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Na-yiri",
+    "gloss": [
+     "The chief's house, the palace",
+     "La cour du chef, le palais"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Barka wʋsgo!",
+    "gloss": [
+     "Thank you very much",
+     "Merci beaucoup"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Da maan yɩɩre.",
+    "gloss": [
+     "Do not worry",
+     "Ne t'inquiète pas"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Tibo",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Bendre",
+    "gloss": [
+     "Calabash drum",
+     "Tambour-calebasse"
+    ],
+    "help": [
+     "Tibo needs your help",
+     "Tibo a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Zĩnd ka",
+    "gloss": [
+     "Sit here",
+     "Assieds-toi ici"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "A lʋɩɩme",
+    "gloss": [
+     "It fell",
+     "Ça est tombé"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ne y waoongo!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "1-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ãnd n wa?",
+    "gloss": [
+     "Who came?",
+     "Qui est venu ?"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Fo kẽnda yɛ?",
+    "gloss": [
+     "Where are you going?",
+     "Où vas-tu ?"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Wãna?",
+    "gloss": [
+     "How many? How much?",
+     "Combien ?"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kom n tar-m!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Mam kẽnda zakẽ",
+    "gloss": [
+     "I am going home",
+     "Je rentre à la maison"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ãnd n wa?",
+    "gloss": [
+     "Who came?",
+     "Qui est venu ?"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yɛ?",
+    "gloss": [
+     "Where?",
+     "Où ?"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "1-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yel-bũndi",
+    "gloss": [
+     "A proverb, saying",
+     "Un proverbe"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sõng-taabã yĩng yɩt tɩ vɩɩmã yaa noogo.",
+    "gloss": [
+     "Helping each other makes life pleasant",
+     "L'entraide rend la vie agréable"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yik pĩnd são kẽn-fãoodem.",
+    "gloss": [
+     "Rising early beats rushing",
+     "Se lever tôt vaut mieux que se précipiter"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Gãm rũndã são gãm beoogo.",
+    "gloss": [
+     "A hold today beats a hold tomorrow",
+     "Le tiens d'aujourd'hui vaut mieux que le tiens de demain"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Sore",
+    "gloss": [
+     "Road, way",
+     "Route, chemin"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kelg.",
+    "gloss": [
+     "Listen",
+     "Écoute"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "São",
+    "gloss": [
+     "Is better than",
+     "Vaut mieux que"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "2-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Karen-saamba",
+    "gloss": [
+     "Teacher",
+     "Enseignant(e)"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yaa wãna?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Raado",
+    "gloss": [
+     "Firewood",
+     "Bois de chauffe"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yoobe",
+    "gloss": [
+     "Six",
+     "Six"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Yaa wãna?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Kamaana",
+    "gloss": [
+     "Corn, maize",
+     "Maïs"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Rɩɩbã bɩɩme",
+    "gloss": [
+     "The food is cooked",
+     "Le repas est cuit"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "2-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Karme",
+    "gloss": [
+     "Read, study",
+     "Lire, étudier"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yaa sõama!",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Tibo",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "M ka wʋm ye",
+    "gloss": [
+     "I don't understand",
+     "Je ne comprends pas"
+    ],
+    "help": [
+     "Tibo needs your help",
+     "Tibo a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Fo tara gʋls-moogo?",
+    "gloss": [
+     "Do you have a pen?",
+     "As-tu un stylo ?"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "M bãngame",
+    "gloss": [
+     "I know (it)",
+     "Je sais"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "M ka wʋm ye",
+    "gloss": [
+     "I don't understand",
+     "Je ne comprends pas"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "N-ye, m tara",
+    "gloss": [
+     "Yes, I have (one)",
+     "Oui, j'en ai"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "2-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Piig la a ye",
+    "gloss": [
+     "Eleven",
+     "Onze"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Piig la a yoobe",
+    "gloss": [
+     "Sixteen",
+     "Seize"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Fo tara yʋʋm a wãna?",
+    "gloss": [
+     "How old are you?",
+     "Quel âge as-tu ?"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Rũndã yaa m daar tẽegre!",
+    "gloss": [
+     "Today is my birthday",
+     "Aujourd'hui c'est mon anniversaire"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Kũuni",
+    "gloss": [
+     "Gift",
+     "Cadeau"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Daar tẽegre",
+    "gloss": [
+     "Birthday, anniversary",
+     "Anniversaire"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Rũndã yaa m daar tẽegre",
+    "gloss": [
+     "Today is my birthday",
+     "Aujourd'hui c'est mon anniversaire"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "3-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Safãnde",
+    "gloss": [
+     "Soap",
+     "Savon"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Miuugu",
+    "gloss": [
+     "Red",
+     "Rouge"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Pisi",
+    "gloss": [
+     "100 francs (twenty pieces of 5)",
+     "100 francs (vingt pièces de 5)"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Ning",
+    "gloss": [
+     "Put",
+     "Mets"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Ning",
+    "gloss": [
+     "Put",
+     "Mets"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Goeele",
+    "gloss": [
+     "Bench, chair",
+     "Banc, chaise"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Ne y yibeoogo…",
+    "gloss": [
+     "Good morning",
+     "Bonjour (le matin)"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "3-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Fo data bõe?",
+    "gloss": [
+     "What do you want?",
+     "Que veux-tu ?"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "M ka tar ligd ye…",
+    "gloss": [
+     "I don't have money",
+     "Je n'ai pas d'argent"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "A be",
+    "gloss": [
+     "There is (some)",
+     "Il y en a"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Woto yaa ãnda rẽnda?",
+    "gloss": [
+     "Whose is this?",
+     "C'est à qui ?"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "M korgo",
+    "gloss": [
+     "My bag",
+     "Mon sac"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Lebg n wa beoogo",
+    "gloss": [
+     "Come back tomorrow",
+     "Reviens demain"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Woto",
+    "gloss": [
+     "This, like this",
+     "Ceci, comme ça"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "3-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Bedre",
+    "gloss": [
+     "Big",
+     "Grand"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Paalga",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yaa tʋʋlga!",
+    "gloss": [
+     "It is hot",
+     "Il fait chaud"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "A ka zug ye!",
+    "gloss": [
+     "It is expensive",
+     "C'est cher"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Paalga",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "A bee zugu",
+    "gloss": [
+     "It is cheap",
+     "C'est bon marché"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Paalga",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "4-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Raaga",
+    "gloss": [
+     "Market",
+     "Marché"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Talaato",
+    "gloss": [
+     "Tuesday",
+     "Mardi"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Barse",
+    "gloss": [
+     "Bargain",
+     "Marchander"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Zugu",
+    "gloss": [
+     "Head",
+     "Tête"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "M pa tõe ye",
+    "gloss": [
+     "I cannot",
+     "Je ne peux pas"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Noore",
+    "gloss": [
+     "Mouth",
+     "Bouche"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Pis-nu!",
+    "gloss": [
+     "250 francs",
+     "250 francs"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "4-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "M bẽedame…",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "M zugã zabdame",
+    "gloss": [
+     "My head hurts",
+     "J'ai mal à la tête"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Logtor yiri",
+    "gloss": [
+     "Hospital, clinic",
+     "Hôpital, dispensaire"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "M bẽedame…",
+    "gloss": [
+     "I am sick",
+     "Je suis malade"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "A zabdame",
+    "gloss": [
+     "It hurts",
+     "Ça fait mal"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "M pʋgã zabdame",
+    "gloss": [
+     "My belly hurts",
+     "J'ai mal au ventre"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Bõe n zabda fo?",
+    "gloss": [
+     "What hurts you?",
+     "Qu'est-ce qui te fait mal ?"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "4-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kaare",
+    "gloss": [
+     "Bus, coach",
+     "Car, autocar"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Pẽ",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Yaas ka",
+    "gloss": [
+     "Stop here",
+     "Arrête-toi ici"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Ne y waoongo!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Kẽng ne naoore",
+    "gloss": [
+     "Walk, go on foot",
+     "Va à pied"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Waogdgo",
+    "gloss": [
+     "Ouagadougou",
+     "Ouagadougou"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Gũ",
+    "gloss": [
+     "Wait",
+     "Attendre"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "5-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Dʋge",
+    "gloss": [
+     "Cook",
+     "Cuisiner"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Kom n tar-m!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Sagbo",
+    "gloss": [
+     "To, millet paste",
+     "Tô, pâte de mil"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "No-soaka",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Rʋko",
+    "gloss": [
+     "Cooking pot",
+     "Marmite"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Tɩge",
+    "gloss": [
+     "Be full",
+     "Être rassasié"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Rɩ",
+    "gloss": [
+     "Eat",
+     "Manger"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "5-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Neke",
+    "gloss": [
+     "Wake up",
+     "Réveille-toi"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "So koom",
+    "gloss": [
+     "Bathe, wash",
+     "Se laver"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Fo rɩɩme?",
+    "gloss": [
+     "Have you eaten?",
+     "As-tu mangé ?"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "M na n gũs.",
+    "gloss": [
+     "I am going to sleep",
+     "Je vais dormir"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Kiis fɩtlã",
+    "gloss": [
+     "Put out the lamp",
+     "Éteins la lampe"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Pag kʋlengã",
+    "gloss": [
+     "Close the door",
+     "Ferme la porte"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Pak kʋlengã",
+    "gloss": [
+     "Open the door",
+     "Ouvre la porte"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "5-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Zaka",
+    "gloss": [
+     "Compound, home",
+     "Concession, maison"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Goeele",
+    "gloss": [
+     "Chair, stool, bench",
+     "Chaise, tabouret, banc"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Tibo",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Naafo",
+    "gloss": [
+     "Cow, ox",
+     "Vache, bœuf"
+    ],
+    "help": [
+     "Tibo needs your help",
+     "Tibo a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "A bee yɛ?",
+    "gloss": [
+     "Where is it?",
+     "Où est-ce ?"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Bʋʋga",
+    "gloss": [
+     "Goat",
+     "Chèvre"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Gũndgu",
+    "gloss": [
+     "Basket",
+     "Panier"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Pilga",
+    "gloss": [
+     "Small mat",
+     "Petite natte"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "6-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kibsa",
+    "gloss": [
+     "Feast, celebration",
+     "Fête"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Tibo",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "Bendre",
+    "gloss": [
+     "Calabash drum",
+     "Tambour-calebasse"
+    ],
+    "help": [
+     "Tibo needs your help",
+     "Tibo a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Wẽnd na kõ-d vẽer ne laafɩ!",
+    "gloss": [
+     "May God bring us to next year in health",
+     "Que Dieu nous mène à l'an prochain en bonne santé"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Noag-nemdo",
+    "gloss": [
+     "Chicken meat",
+     "Viande de poulet"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Mam pẽgda Wẽnnaam",
+    "gloss": [
+     "I praise God",
+     "Je loue Dieu"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Wẽnd na kõ-d vẽer ne laafɩ!",
+    "gloss": [
+     "May God bring us to next year in health",
+     "Que Dieu nous mène à l'an prochain en bonne santé"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Kibsa",
+    "gloss": [
+     "Feast, celebration",
+     "Fête"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "6-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Noaga",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "Talato",
+    "gloss": [
+     "Name: born on a Tuesday",
+     "Prénom : né un mardi"
+    ],
+    "help": [
+     "Noaga needs your help",
+     "Noaga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Buudu",
+    "gloss": [
+     "Family, clan",
+     "Famille, lignage"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Zu-lukri",
+    "gloss": [
+     "Naming ceremony",
+     "Baptême (le nom)"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Moore",
+    "gloss": [
+     "The Moore language",
+     "La langue mooré"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Buudu",
+    "gloss": [
+     "Family, clan",
+     "Famille, lignage"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Rasmata",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "Yao",
+    "gloss": [
+     "Younger sibling",
+     "Cadet"
+    ],
+    "help": [
+     "Rasmata needs your help",
+     "Rasmata a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Fo yʋʋr la bõe?",
+    "gloss": [
+     "What is your name?",
+     "Comment tu t'appelles ?"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ],
+  "6-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Solemde",
+    "gloss": [
+     "Folk tale, riddle",
+     "Conte, devinette"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Mam data zugu!",
+    "gloss": [
+     "I want the top",
+     "Je veux le dessus"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yã-beed soaba",
+    "gloss": [
+     "Greedy person, glutton",
+     "Glouton"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Solemdã saame!",
+    "gloss": [
+     "The tale is finished",
+     "Le conte est fini"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "Boata",
+    "sprite": "items/akpati",
+    "line": "Solm-m solemde",
+    "gloss": [
+     "Tell me a tale",
+     "Raconte-moi un conte"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Solemdã saame",
+    "gloss": [
+     "The tale is finished",
+     "Le conte est fini"
+    ],
+    "help": [
+     "Yaaba Kulga needs your help",
+     "Yaaba Kulga a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Yaaba Kulga",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "Yẽgende",
+    "gloss": [
+     "Root",
+     "Racine"
+    ],
+    "help": [
+     "Pass Yaaba Kulga's test",
+     "Réussis l'épreuve de Yaaba Kulga"
+    ]
+   }
+  ]
+ },
+ "amharic": {
+  "0-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ሰላም!",
+    "gloss": [
+     "Hello",
+     "Bonjour"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "በጣም አመሰግናለሁ!",
+    "gloss": [
+     "Thank you very much",
+     "Merci beaucoup"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ጥሩ ነው",
+    "gloss": [
+     "It is good",
+     "C'est bien"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ገበያው የት ነው?",
+    "gloss": [
+     "Where is the market?",
+     "Où est le marché ?"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "እግዚአብሔር ይመስገን",
+    "gloss": [
+     "Thank God (I am fine)",
+     "Dieu merci (ça va)"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንደምን ዋሉ?",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ቀኝ",
+    "gloss": [
+     "Right",
+     "Droite"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "0-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ቡና?",
+    "gloss": [
+     "Coffee",
+     "Café"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቀን",
+    "gloss": [
+     "Day, daytime",
+     "Jour, journée"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ደክሞኛል።",
+    "gloss": [
+     "I am tired",
+     "Je suis fatigué"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ነገ እመጣለሁ!",
+    "gloss": [
+     "I will come tomorrow",
+     "Je viendrai demain"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ወደዚህ ይምጡ",
+    "gloss": [
+     "Come here (polite)",
+     "Venez ici"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንደምን ዋሉ?",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንደምን አደሩ?",
+    "gloss": [
+     "Good morning",
+     "Bonjour (le matin)"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "0-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ሰላም ነው?",
+    "gloss": [
+     "How are you?",
+     "Ça va ?"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "አባት",
+    "gloss": [
+     "Father",
+     "Père"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "መጣሁ!",
+    "gloss": [
+     "I have come, I am here",
+     "Je suis venu, me voici"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ቤተሰብ ደህና ነው?",
+    "gloss": [
+     "Is the family well?",
+     "La famille va bien ?"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ሰላምታ",
+    "gloss": [
+     "Greetings, regards",
+     "Salutations"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንኳን ደህና መጡ!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ቡና ይውሰዱ።",
+    "gloss": [
+     "Take some coffee",
+     "Prenez du café"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "1-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንግዳ",
+    "gloss": [
+     "Guest, stranger",
+     "Invité, étranger"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "በጣም አመሰግናለሁ!",
+    "gloss": [
+     "Thank you very much",
+     "Merci beaucoup"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ችግር የለም።",
+    "gloss": [
+     "No problem",
+     "Pas de problème"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Yonas",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "ከበሮ",
+    "gloss": [
+     "Kebero (drum)",
+     "Kebero (tambour)"
+    ],
+    "help": [
+     "Yonas needs your help",
+     "Yonas a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ይጨፍሩ",
+    "gloss": [
+     "Dance (polite)",
+     "Dansez"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ወደቀ",
+    "gloss": [
+     "It fell",
+     "Il est tombé"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንኳን ደህና መጡ!",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "1-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ማን መጣ?",
+    "gloss": [
+     "Who came?",
+     "Qui est venu ?"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ወዴት ይሄዳሉ?",
+    "gloss": [
+     "Where are you going?",
+     "Où allez-vous ?"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ስንት?",
+    "gloss": [
+     "How many? How much?",
+     "Combien ?"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ርቦኛል!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ሩቅ",
+    "gloss": [
+     "Far",
+     "Loin"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ማን መጣ?",
+    "gloss": [
+     "Who came?",
+     "Qui est venu ?"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ርቦኛል",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "1-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ምሳሌ",
+    "gloss": [
+     "A proverb, saying",
+     "Un proverbe"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አንድ እጅ እድፍ አያወጣም።",
+    "gloss": [
+     "One hand cannot wash out dirt",
+     "Une seule main ne lave pas la saleté"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል።",
+    "gloss": [
+     "Slowly, slowly, the egg walks on its own legs",
+     "Petit à petit, l'œuf marche sur ses pattes"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "የአባይ ልጅ ውሃ ጠማው።",
+    "gloss": [
+     "The Nile's child is thirsty",
+     "L'enfant du Nil a soif"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ይርዱኝ",
+    "gloss": [
+     "Help me (polite)",
+     "Aidez-moi"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ያዳምጡ።",
+    "gloss": [
+     "Listen (polite)",
+     "Écoutez"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ሽማግሌ",
+    "gloss": [
+     "Elder, old man",
+     "Ancien, vieillard"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "2-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "መምህር",
+    "gloss": [
+     "Teacher",
+     "Enseignant"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዋጋው ስንት ነው?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንጨት",
+    "gloss": [
+     "Firewood, wood",
+     "Bois"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ስድስት",
+    "gloss": [
+     "Six",
+     "Six"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "መምህር",
+    "gloss": [
+     "Teacher",
+     "Enseignant"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዋጋው ስንት ነው?",
+    "gloss": [
+     "How much is it?",
+     "Combien ça coûte ?"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "በቆሎ",
+    "gloss": [
+     "Corn, maize",
+     "Maïs"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "2-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ማንበብ",
+    "gloss": [
+     "To read",
+     "Lire"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "አዳምጡ",
+    "gloss": [
+     "Listen (all of you)",
+     "Écoutez"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Yonas",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "ገባኝ",
+    "gloss": [
+     "I understand, I get it",
+     "J'ai compris"
+    ],
+    "help": [
+     "Yonas needs your help",
+     "Yonas a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "እርሳስ አለዎት?",
+    "gloss": [
+     "Do you have a pencil? (polite)",
+     "Avez-vous un crayon ?"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ገባኝ",
+    "gloss": [
+     "I understand, I get it",
+     "J'ai compris"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ጠረጴዛ",
+    "gloss": [
+     "Table, desk",
+     "Table, bureau"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እርሳስ አለዎት?",
+    "gloss": [
+     "Do you have a pencil? (polite)",
+     "Avez-vous un crayon ?"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "2-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አስራ አንድ",
+    "gloss": [
+     "Eleven",
+     "Onze"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቁጥር",
+    "gloss": [
+     "Number",
+     "Nombre"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ዕድሜዎ ስንት ነው?",
+    "gloss": [
+     "How old are you? (polite)",
+     "Quel âge avez-vous ?"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዛሬ ልደቴ ነው!",
+    "gloss": [
+     "Today is my birthday",
+     "Aujourd'hui c'est mon anniversaire"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ልደት",
+    "gloss": [
+     "Birthday, birth",
+     "Anniversaire, naissance"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አስራ አራት",
+    "gloss": [
+     "Fourteen",
+     "Quatorze"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ዓመት",
+    "gloss": [
+     "Year",
+     "Année"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "3-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ሳሙና",
+    "gloss": [
+     "Soap",
+     "Savon"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቀይ",
+    "gloss": [
+     "Red",
+     "Rouge"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ብር",
+    "gloss": [
+     "Birr (money)",
+     "Birr (argent)"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ያስቀምጡ",
+    "gloss": [
+     "Put (polite)",
+     "Posez"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ሩዝ",
+    "gloss": [
+     "Rice",
+     "Riz"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ሰላሳ",
+    "gloss": [
+     "Thirty",
+     "Trente"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንደምን ዋሉ…",
+    "gloss": [
+     "Good afternoon",
+     "Bon après-midi"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "3-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ምን ይፈልጋሉ?",
+    "gloss": [
+     "What do you want? (polite)",
+     "Que voulez-vous ?"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ገንዘብ የለኝም…",
+    "gloss": [
+     "I don't have money",
+     "Je n'ai pas d'argent"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "አለ",
+    "gloss": [
+     "There is (some)",
+     "Il y en a"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ይህ የማን ነው?",
+    "gloss": [
+     "Whose is this?",
+     "C'est à qui ?"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "የእርስዎ",
+    "gloss": [
+     "Yours (polite)",
+     "À vous"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ትንሽ",
+    "gloss": [
+     "A little",
+     "Un peu"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "መሸጥ ያውቃሉ!",
+    "gloss": [
+     "You know how to sell",
+     "Vous savez vendre"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "3-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ትልቅ",
+    "gloss": [
+     "Big",
+     "Grand"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አዲስ",
+    "gloss": [
+     "New",
+     "Neuf"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ትኩስ",
+    "gloss": [
+     "Hot (food), fresh",
+     "Chaud (plat), frais"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ውድ ነው!",
+    "gloss": [
+     "It is expensive",
+     "C'est cher"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ቆንጆ ነው",
+    "gloss": [
+     "It is beautiful",
+     "C'est beau"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ሥጋ",
+    "gloss": [
+     "Meat",
+     "Viande"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ዋጋ",
+    "gloss": [
+     "Price",
+     "Prix"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "4-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ገበያ",
+    "gloss": [
+     "Market",
+     "Marché"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ሐሙስ",
+    "gloss": [
+     "Thursday",
+     "Jeudi"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዋጋው ውድ ነው",
+    "gloss": [
+     "The price is high",
+     "Le prix est élevé"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ራስ",
+    "gloss": [
+     "Head",
+     "Tête"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ዓይን",
+    "gloss": [
+     "Eye",
+     "Œil"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዓይን",
+    "gloss": [
+     "Eye",
+     "Œil"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "የገበያ ልጅ ነዎት!",
+    "gloss": [
+     "You are a child of the market",
+     "Vous êtes un enfant du marché"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "4-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "አሞኛል…",
+    "gloss": [
+     "I am ill",
+     "Je suis malade"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ራሴን ያመኛል",
+    "gloss": [
+     "My head hurts",
+     "J'ai mal à la tête"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ሆስፒታል",
+    "gloss": [
+     "Hospital",
+     "Hôpital"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "አሞኛል…",
+    "gloss": [
+     "I am ill",
+     "Je suis malade"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ደህና ነኝ",
+    "gloss": [
+     "I am well",
+     "Je vais bien"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ደህና ነኝ",
+    "gloss": [
+     "I am well",
+     "Je vais bien"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ምን ያምዎታል?",
+    "gloss": [
+     "What hurts you? (polite)",
+     "Qu'est-ce qui vous fait mal ?"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "4-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "አውቶቡስ",
+    "gloss": [
+     "Bus",
+     "Bus"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቅርብ",
+    "gloss": [
+     "Near",
+     "Près"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ወራጅ አለ",
+    "gloss": [
+     "Someone is getting off! (stop)",
+     "Quelqu'un descend ! (arrêtez)"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "መልካም ጉዞ",
+    "gloss": [
+     "Safe journey",
+     "Bon voyage"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "እንኳን ደህና መጡ",
+    "gloss": [
+     "Welcome",
+     "Bienvenue"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ሹፌር",
+    "gloss": [
+     "Driver",
+     "Chauffeur"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "መንገዱን ያውቃሉ!",
+    "gloss": [
+     "You know the way",
+     "Vous connaissez le chemin"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "5-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ማብሰል",
+    "gloss": [
+     "To cook",
+     "Cuisiner"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ርቦኛል!",
+    "gloss": [
+     "I am hungry",
+     "J'ai faim"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንጀራ",
+    "gloss": [
+     "Injera",
+     "Injera"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቁርስ",
+    "gloss": [
+     "Breakfast",
+     "Petit-déjeuner"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ምግብ",
+    "gloss": [
+     "Food",
+     "Nourriture"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ምግብ",
+    "gloss": [
+     "Food",
+     "Nourriture"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ማብሰል ያውቃሉ!",
+    "gloss": [
+     "You know how to cook",
+     "Vous savez cuisiner"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "5-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ተነሺ",
+    "gloss": [
+     "Get up (to a girl)",
+     "Lève-toi (à une fille)"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ይታጠቡ",
+    "gloss": [
+     "Wash (polite)",
+     "Lavez-vous"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "በላህ?",
+    "gloss": [
+     "Have you eaten? (to a boy)",
+     "As-tu mangé ? (à un garçon)"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እተኛለሁ።",
+    "gloss": [
+     "I am going to sleep",
+     "Je vais dormir"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "በላሁ",
+    "gloss": [
+     "I have eaten",
+     "J'ai mangé"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ሥራ",
+    "gloss": [
+     "Work, chore",
+     "Travail, corvée"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "በር",
+    "gloss": [
+     "Door",
+     "Porte"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "5-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ግቢ",
+    "gloss": [
+     "Compound, yard",
+     "Concession, cour"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ወንበር",
+    "gloss": [
+     "Chair, bench",
+     "Chaise, banc"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Yonas",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "ጥንቸል",
+    "gloss": [
+     "Rabbit, hare",
+     "Lapin, lièvre"
+    ],
+    "help": [
+     "Yonas needs your help",
+     "Yonas a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "የት ነው?",
+    "gloss": [
+     "Where is it?",
+     "Où est-ce ?"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ምንጣፍ",
+    "gloss": [
+     "Mat, carpet",
+     "Natte, tapis"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ቤት ውስጥ",
+    "gloss": [
+     "Inside the house",
+     "Dans la maison"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ክፍል",
+    "gloss": [
+     "Room",
+     "Pièce, chambre"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "6-0": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "መስቀል",
+    "gloss": [
+     "Meskel (the Cross)",
+     "Meskel (la Croix)"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "obinna",
+    "name": "Yonas",
+    "sprite": "backdrop/dancer_a",
+    "poses": false,
+    "line": "ከበሮ",
+    "gloss": [
+     "Kebero (drum)",
+     "Kebero (tambour)"
+    ],
+    "help": [
+     "Yonas needs your help",
+     "Yonas a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንኳን አደረሳችሁ!",
+    "gloss": [
+     "Happy holiday (to many)",
+     "Bonne fête (à plusieurs)"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ዶሮ ወጥ",
+    "gloss": [
+     "Chicken wat",
+     "Wat de poulet"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "እንኳን አብሮ አደረሰን",
+    "gloss": [
+     "And to us all together",
+     "À nous tous ensemble"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እንኳን አደረሳችሁ!",
+    "gloss": [
+     "Happy holiday (to many)",
+     "Bonne fête (à plusieurs)"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እግዚአብሔር ይመስገን",
+    "gloss": [
+     "Thank God",
+     "Dieu merci"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "6-1": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "ugo",
+    "name": "Dawit",
+    "sprite": "talk/ugo",
+    "poses": true,
+    "line": "ፍቅር",
+    "gloss": [
+     "Love (also a name)",
+     "Amour (aussi un prénom)"
+    ],
+    "help": [
+     "Dawit needs your help",
+     "Dawit a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አባቴ",
+    "gloss": [
+     "My father",
+     "Mon père"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "ክርስትና",
+    "gloss": [
+     "Christening",
+     "Baptême"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "እናቴ",
+    "gloss": [
+     "My mother",
+     "Ma mère"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "እንግዳ",
+    "gloss": [
+     "Guest",
+     "Invité"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "woman",
+    "name": "Meron",
+    "sprite": "talk/woman",
+    "poses": true,
+    "line": "አባቴ",
+    "gloss": [
+     "My father",
+     "Mon père"
+    ],
+    "help": [
+     "Meron needs your help",
+     "Meron a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እንግዳ",
+    "gloss": [
+     "Guest",
+     "Invité"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ],
+  "6-2": [
+   {
+    "slot": 0,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ተረት ተረት!",
+    "gloss": [
+     "Tale, tale! (the call)",
+     "Conte, conte ! (l'appel)"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 1,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እርሻ",
+    "gloss": [
+     "Field, farm",
+     "Champ, ferme"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 2,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ሆዳም",
+    "gloss": [
+     "Greedy, glutton",
+     "Glouton"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 3,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "ተረቴን መልሱ",
+    "gloss": [
+     "Give back my tale",
+     "Rendez-moi mon conte"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 4,
+    "kind": "chest",
+    "name": "ሳጥን",
+    "sprite": "items/akpati",
+    "line": "ተረት ይንገሩኝ",
+    "gloss": [
+     "Tell me a tale",
+     "Racontez-moi un conte"
+    ],
+    "help": [
+     "Revise this section to open the chest",
+     "Révise cette section pour ouvrir le coffre"
+    ]
+   },
+   {
+    "slot": 5,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "አፌን በዳቦ አብሱ",
+    "gloss": [
+     "Wipe my mouth with bread",
+     "Essuyez ma bouche avec du pain"
+    ],
+    "help": [
+     "Gash Tesfaye needs your help",
+     "Gash Tesfaye a besoin de ton aide"
+    ]
+   },
+   {
+    "slot": 6,
+    "kind": "villager",
+    "friend": "elder",
+    "name": "Gash Tesfaye",
+    "sprite": "talk/elder",
+    "poses": true,
+    "line": "እርሻ",
+    "gloss": [
+     "Field, farm",
+     "Champ, ferme"
+    ],
+    "help": [
+     "Pass Gash Tesfaye's test",
+     "Réussis l'épreuve de Gash Tesfaye"
+    ]
+   }
+  ]
  }
 }

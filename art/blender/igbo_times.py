@@ -4,7 +4,7 @@
 # Each picture shows the time plainly: the sun low on the left (morning), high and white (afternoon),
 # low and orange on the right under a purple sky (evening), the moon and stars (night).
 #
-#   blender -b -P art/blender/igbo_times.py -- <repo>/public/world/igbo/time [percent]
+#   blender -b -P art/blender/igbo_times.py -- <repo>/public/world/<lang>/time [percent] [lang]
 #   -> morning.webp, afternoon.webp, evening.webp, night.webp (1600 x 700 at 100 %)
 import os, sys, math
 
@@ -12,10 +12,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 OUT = os.path.abspath(argv[0] if argv else 'times_out')
 PERCENT = argv[1] if len(argv) > 1 else '60'
+LANG = argv[2] if len(argv) > 2 else 'igbo'          # any language with an <lang>_backdrops.py: its own village, same four times
 os.makedirs(OUT, exist_ok=True)
 
 # build the backdrop scene, stop before it renders anything
-src = open(os.path.join(HERE, 'igbo_backdrops.py'), encoding='utf-8').read().split("show({'Far'}, False)")[0]
+if LANG == 'igbo':
+    full = open(os.path.join(HERE, 'igbo_backdrops.py'), encoding='utf-8').read()
+else:                                                 # <lang>_backdrops.py patches igbo_backdrops.py then execs it: take the patched source
+    lp = os.path.join(HERE, f'{LANG}_backdrops.py')
+    ltxt = open(lp, encoding='utf-8').read()
+    cut = ltxt.rindex('exec(compile(src')
+    NS = {'__name__': 'patch_only', '__file__': lp}
+    exec(compile(ltxt[:cut], lp, 'exec'), NS)
+    full = NS['src']
+src = full.split("show({'Far'}, False)")[0]
 sys.argv = ['blender', '--', OUT, PERCENT]
 G = {'__name__': 'igbo_backdrops_helpers', '__file__': os.path.join(HERE, 'igbo_backdrops.py')}
 exec(src, G)

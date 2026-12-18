@@ -6,6 +6,8 @@ import { SWAHILI_WORDS, SWAHILI_PHRASES, SWAHILI_ALSO, swahiliBreakdown, swahili
 import { ZULU_WORDS, ZULU_PHRASES, ZULU_ALSO, zuluBreakdown, zuluPhrase, zuluFor, zuluKey } from './zuluWords';
 import { TWI_WORDS, TWI_PHRASES, TWI_ALSO, twiBreakdown, twiPhrase, twiFor, twiKey } from './twiWords';
 import { WOLOF_WORDS, WOLOF_PHRASES, WOLOF_ALSO, wolofBreakdown, wolofPhrase, wolofFor, wolofKey } from './wolofWords';
+import { AMHARIC_WORDS, AMHARIC_PHRASES, AMHARIC_ALSO, amharicBreakdown, amharicPhrase, amharicFor, amharicKey } from './amharicWords';
+import { MOORE_WORDS, MOORE_PHRASES, MOORE_ALSO, mooreBreakdown, moorePhrase, mooreFor, mooreKey } from './mooreWords';
 import { SOMALI_WORDS, SOMALI_PHRASES, SOMALI_ALSO, somaliBreakdown, somaliPhrase, somaliFor, somaliKey } from './somaliWords';
 import { CHICHEWA_WORDS, CHICHEWA_PHRASES, CHICHEWA_ALSO, chichewaBreakdown, chichewaPhrase, chichewaFor, chichewaKey } from './chichewaWords';
 import { SHONA_WORDS, SHONA_PHRASES, SHONA_ALSO, shonaBreakdown, shonaPhrase, shonaFor, shonaKey } from './shonaWords';
@@ -61,6 +63,12 @@ const LISTS: Record<string, LangWords> = {
   // Somali (1972 Latin spelling): no letters of its own, only the word list marks text as Somali
   somali: { id: 'somali', name: 'Somali', words: SOMALI_WORDS, phrases: SOMALI_PHRASES, also: SOMALI_ALSO, breakdown: somaliBreakdown,
             phrase: somaliPhrase, forEnglish: somaliFor, key: somaliKey, letters: /(?!)/ },
+  // Mooré (official Latin spelling): ɛ ɩ ʋ and the nasal vowels mark Mooré text
+  moore: { id: 'moore', name: 'Mooré', words: MOORE_WORDS, phrases: MOORE_PHRASES, also: MOORE_ALSO, breakdown: mooreBreakdown,
+           phrase: moorePhrase, forEnglish: mooreFor, key: mooreKey, letters: /[ɛɩʋãẽĩõũ]/i },
+  // Amharic (Ge'ez script, Latin shown under it): any Ethiopic letter marks Amharic text
+  amharic: { id: 'amharic', name: 'Amharic', words: AMHARIC_WORDS, phrases: AMHARIC_PHRASES, also: AMHARIC_ALSO, breakdown: amharicBreakdown,
+             phrase: amharicPhrase, forEnglish: amharicFor, key: amharicKey, letters: /[\u1200-\u137F]/ },
 };
 
 export const wordsOf = (lang?: string | null): LangWords | null => (lang ? LISTS[lang] ?? null : null);

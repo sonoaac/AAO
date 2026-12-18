@@ -9,6 +9,8 @@
 //   - trailing "..." in sentence frames like "My name is..."
 // It never accepts a different word, unlike the old Igbo lookup table.
 
+import { hasEthiopic, latinSkeleton, toLatin } from './ethiopic';
+
 const SPECIAL_LETTERS: Record<string, string> = {
   'ɛ': 'e', 'ɔ': 'o', 'ƙ': 'k', 'ɗ': 'd', 'ɓ': 'b', 'ʋ': 'u', 'ŋ': 'ng', 'ƴ': 'y',
   'ı': 'i', 'ø': 'o', 'æ': 'ae', 'ß': 'ss',
@@ -22,7 +24,7 @@ export function normalizeAnswer(text: string): string {
     .replace(/[ɛɔƙɗɓʋŋƴıøæß]/g, ch => SPECIAL_LETTERS[ch] ?? ch)
     .replace(/[‘’ʼ'`´]/g, '')                     // apostrophes / glottal marks
     .replace(/[-–—_/]/g, ' ')                      // hyphens and slashes → space
-    .replace(/[.,!?¿¡;:"“”«»…()[\]]/g, ' ')       // punctuation
+    .replace(/[.,!?¿¡;:"“”«»…()[\]።፣፤፧፡]/g, ' ') // punctuation (also Ge'ez ። ፣ ፤ ፧ ፡)
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -37,6 +39,14 @@ export function checkAnswer(
   const squash = (t: string) => t.replace(/ /g, '');   // "ma a salama" = "Ma'a salama"
   return [correctAnswer, ...acceptedAnswers].some(ans => {
     const a = normalizeAnswer(ans);
-    return a === user || squash(a) === squash(user);
+    if (a === user || squash(a) === squash(user)) return true;
+    // Amharic (12/17): the answer is Ge'ez, the learner may type Latin (selam, amesegnalehu): compare the consonants
+    // of both in Latin, so spelling variants of the vowels (ameseginalehu, amesegenalew) count too
+    if (hasEthiopic(ans)) {
+      const sk = (t: string) => latinSkeleton(toLatin(t));
+      const target = sk(ans);
+      return target.length > 0 && sk(userAnswer) === target;
+    }
+    return false;
   });
 }

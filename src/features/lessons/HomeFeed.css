@@ -1000,3 +1000,27 @@
 .lp-nav-item .ico3d { transition: transform 0.18s, opacity 0.18s, filter 0.18s; }
 .lp-nav-item:not(.lp-nav-item--active) .ico3d { opacity: 0.78; filter: saturate(0.75); }
 .lp-nav-item--active .ico3d { transform: scale(1.12) translateY(-1px); }
+
+/* 12/17 user: "I want the headers to match the bg" + "blur off, not visible: no lines or visuals". On the village map
+   the page behind the bars is the language's own ground picture, and the top bar, bottom menu and side menu have NO
+   background, blur, border or shadow: only their buttons show, straight on the picture. */
+.lp-shell--world { background: #e9cfa0 var(--ground) center / cover no-repeat; }
+.lp-shell--world .lp-topbar,
+.lp-shell--world .lp-bottom-nav,
+.lp-shell--world ~ .lp-bottom-nav,
+.lp-shell--world .lp-sidebar {
+  background: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  border: none !important; box-shadow: none !important;
+}
+.lp-shell--world .lp-logo-wrap { border-bottom: none; }
+.lp-shell--world .lp-nav-item--active { background: rgba(176, 0, 32, 0.12); border-color: rgba(176, 0, 32, 0.35); color: #7a1030 !important; }
+/* the top bar floats over the map, so the village picture runs up to the top edge in one piece (no second crop of the
+   ground showing behind the bar); its text gets a light halo so it reads on any part of the picture */
+.lp-shell--world .lp-center { position: relative; }
+.lp-shell--world .lp-topbar { position: absolute; top: 0; left: 0; right: 0; }
+.lp-shell--world .ws-root { height: 100svh; }
+.lp-shell--world .ws-hint { top: 62px; }
+.lp-shell--world .ws-stage-view { top: 0; padding-top: 64px; }
+.lp-shell--world .lp-topbar-langname, .lp-shell--world .lp-topbar-stats, .lp-shell--world .lp-bnav-btn {
+  text-shadow: 0 0 3px #fff8ea, 0 0 6px #fff8ea, 0 0 10px rgba(255, 248, 234, 0.9);
+}

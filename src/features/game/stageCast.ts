@@ -280,7 +280,7 @@ export const ENCOUNTERS = [
 
 /** Each language's greetings for morning / afternoon / evening / night: the ones its stage 1 section 2 teaches
  *  (YO_TIMES in art/lessons/<lang>_kit.py). Their meanings come from the language's word list. */
-const TIMES: Record<string, [string, string, string, string]> = {
+export const TIMES: Record<string, [string, string, string, string]> = {
   yoruba: ['Ẹ káàárọ̀', 'Ẹ káàsán', 'Ẹ kúùrọ̀lẹ́', 'Ó dàárọ̀'],
   hausa: ['Ina kwana', 'Ina wuni', 'Barka da yamma', 'Sai da safe'],
   swahili: ['Habari za asubuhi', 'Habari za mchana', 'Habari za jioni', 'Usiku mwema'],
@@ -291,6 +291,8 @@ const TIMES: Record<string, [string, string, string, string]> = {
   chichewa: ['Mwadzuka bwanji', 'Mwaswera bwanji', 'Madzulo abwino', 'Gonani bwino'],
   wolof: ['Jàmm nga fanaane', 'Jàmm nga yendoo', 'Naka ngoon si', 'Fanaanal jàmm'],
   somali: ['Subax wanaagsan', 'Galab wanaagsan', 'Fiid wanaagsan', 'Habeen wanaagsan'],
+  amharic: ['እንደምን አደሩ', 'እንደምን ዋሉ', 'እንደምን አመሹ', 'ደህና እደሩ'],
+  moore: ['Ne y yibeoogo', 'Ne y wĩndga', 'Ne y zaabre', 'Wẽnd na kõ-d yʋ-sõngo'],
 };
 
 /** The greeting for the real time of day in a language (Igbo when it has none). */

@@ -17,6 +17,7 @@ import { layers } from '../avatar/avatarCatalog';
 import { useAvatar } from '../avatar/avatarState';
 import { BodyScene } from './BodyScene';
 import './ActScene.css';
+import { gz } from '@/components/ui/Geez';
 
 type Foot = { x: number; y: number; h: number };
 type Box = { x0: number; y0: number; x1: number; y1: number };
@@ -378,7 +379,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         <img className="as-layer" src={`${def.base}/${def.file}_${def.front}.webp`} alt="" draggable={false} style={{ zIndex: Math.round(J.depth[def.front] * 10) }} />
 
         <div className="as-bubble" key={bubble} style={{ right: `${Math.max(2, 100 - npc.x - 8)}%`, bottom: `${100 - (npc.y - npc.h) + 2}%`, zIndex: 2000 }}>
-          <b>{bubble}</b>{gloss && <span> {gloss}</span>}
+          <b>{gz(bubble)}</b>{gloss && <span> {gloss}</span>}
         </div>
 
         {/* tap targets */}
@@ -428,7 +429,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         </div>
       )}
       {answered && (
-        <p className="as-overview"><b>{act.line}</b> = {act.count
+        <p className="as-overview"><b>{gz(act.line)}</b> = {act.count
           ? `${act.unit ? (pack.cur ?? '₦') : ''}${exercise.correctAnswer} (${pack.number(Number(exercise.correctAnswer))})`
           : def.actions[goal].label[english ? 0 : 1]}</p>
       )}

@@ -6,6 +6,7 @@ import type { Exercise } from '../../types';
 import { guideLine } from './praise';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
+import { gz } from '@/components/ui/Geez';
 
 interface Props {
   guideBase: string;              // e.g. /world/characters/guide_west
@@ -52,11 +53,11 @@ export function GuideFeedback({ guideBase, languageId, exercise, correct, answer
       </div>}
       <div className="ls-gfb-bubble">
         <p className="ls-gfb-shout">
-          {line.shout}
+          {gz(line.shout)}
           {line.gloss && <span className="ls-gfb-gloss"> {line.gloss}</span>}
         </p>
-        {line.picked && <p className="ls-gfb-picked">{line.picked}</p>}
-        <p className="ls-gfb-body">{line.body}</p>
+        {line.picked && <p className="ls-gfb-picked">{gz(line.picked)}</p>}
+        <p className="ls-gfb-body">{gz(line.body)}</p>
         {words && words.length > 0 && (
           <div className="ls-gfb-words" aria-label={english ? 'Word by word' : 'Mot à mot'}>
             {words.map((w, i) => (

@@ -10,7 +10,7 @@
 import type { Exercise, Lesson } from '../../types';
 import type { EnrichedExercise } from './lessonUtils';
 import { VISUAL_LANGS } from './lessonUtils';
-import { FIND_THINGS, TIMES, findLabel, type FindStep } from './sceneFind';
+import { FIND_THINGS, TIMES, findLabel, thingWords, timeWords, type FindStep } from './sceneFind';
 
 export const isTap = (e: EnrichedExercise) => !!(e.act || e.scene || e.place || e.find || e.type === 'live-task');
 const TARGET = 0.3;
@@ -24,11 +24,13 @@ const WHO: FindStep['who'][] = ['woman', 'ugo', 'elder'];
 const has = (text: string, word: string) =>
   new RegExp(`(^|[^\\p{L}\\p{M}])${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}\\p{M}])`, 'iu').test(text);
 
-function findSteps(taught: string, seed: number): EnrichedExercise[] {
+function findSteps(lang: string, taught: string, seed: number): EnrichedExercise[] {
   const out: EnrichedExercise[] = [];
-  const known = Object.entries(FIND_THINGS).filter(([, t]) => has(taught, t.word));
+  const words = thingWords(lang);
+  const known = Object.entries(FIND_THINGS).filter(([k]) => words[k] && has(taught, words[k])).map(([k, t]) => [k, { ...t, word: words[k] }] as const);
   known.forEach(([key, t], n) => {
-    const group = Object.keys(FIND_THINGS).filter(k => k !== key && FIND_THINGS[k].group === t.group);
+    const group = Object.keys(FIND_THINGS).filter(k => k !== key && words[k] && FIND_THINGS[k].group === t.group);
+    if (group.length < 3) group.push(...Object.keys(words).filter(k => k !== key && !group.includes(k)));
     const others = group.sort((a, b) => ((seed + a.length * 7 + n) % 5) - ((seed + b.length * 7 + n) % 5)).slice(0, 3);
     const choices = [key, ...others].sort((a, b) => ((seed + a.charCodeAt(0) * 3) % 11) - ((seed + b.charCodeAt(0) * 3) % 11));
     out.push(mk(`find-${key}`, { kind: 'find', line: cap(t.word), who: WHO[(seed + n) % 3], choices, bg: t.group }, findLabel('find', key, true), findLabel('find', key, false),
@@ -37,11 +39,12 @@ function findSteps(taught: string, seed: number): EnrichedExercise[] {
   return out;
 }
 
-function timeSteps(taught: string, seed: number): EnrichedExercise[] {
-  return Object.entries(TIMES).filter(([, t]) => has(taught, t.word)).map(([key, t], n) =>
-    mk(`time-${key}`, { kind: 'time', line: t.word, who: WHO[(seed + n + 1) % 3], choices: ['morning', 'afternoon', 'evening', 'night'] },
+function timeSteps(lang: string, taught: string, seed: number): EnrichedExercise[] {
+  const words = timeWords(lang);
+  return Object.entries(TIMES).filter(([key]) => words[key] && has(taught, words[key])).map(([key, t], n) =>
+    mk(`time-${key}`, { kind: 'time', line: words[key], who: WHO[(seed + n + 1) % 3], choices: ['morning', 'afternoon', 'evening', 'night'], words },
       t.en, t.fr, 'Someone greets you. What time of day is it? Tap it.', 'On te salue. Quel moment de la journée ? Touche-le.',
-      `"${t.word}" is said in the ${t.en.toLowerCase()}.`, `« ${t.word} » se dit le ${t.fr.toLowerCase()}.`));
+      `"${words[key]}" is said in the ${t.en.toLowerCase()}.`, `« ${words[key]} » se dit le ${t.fr.toLowerCase()}.`));
 }
 
 const cap = (w: string) => w[0].toUpperCase() + w.slice(1);
@@ -78,7 +81,7 @@ export function recapTaps(languageId: string, lessonId: string, allLessons: Less
   }
   const taught = [...allLessons.slice(0, at).flatMap(l => l.exercises), ...steps.slice(0, Math.floor(steps.length / 2))]
     .map(e => [e.question, e.correctAnswer, ...(e.options ?? []), e.talk?.line, e.act?.line, e.scene?.line, e.place?.line].join(' ')).join('\n');
-  [...findSteps(taught, seed), ...timeSteps(taught, seed)].forEach(add);
+  [...findSteps(languageId, taught, seed), ...timeSteps(languageId, taught, seed)].forEach(add);
 
   // pick round-robin: the kind with the fewest steps in this lesson first (new kinds before the ones it already has)
   const out: EnrichedExercise[] = [];

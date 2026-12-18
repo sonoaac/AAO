@@ -74,6 +74,18 @@ import SO_FOOD from './art/so_act_food.json';
 import SO_KITCHEN from './art/so_act_kitchen.json';
 import SO_SHOP from './art/so_act_shop.json';
 import SO_CLOTH from './art/so_act_cloth.json';
+import MO_OBI from './art/mo_act_obi.json';
+import MO_SCHOOL from './art/mo_act_school.json';
+import MO_FOOD from './art/mo_act_food.json';
+import MO_KITCHEN from './art/mo_act_kitchen.json';
+import MO_SHOP from './art/mo_act_shop.json';
+import MO_CLOTH from './art/mo_act_cloth.json';
+import AM_OBI from './art/am_act_obi.json';
+import AM_SCHOOL from './art/am_act_school.json';
+import AM_FOOD from './art/am_act_food.json';
+import AM_KITCHEN from './art/am_act_kitchen.json';
+import AM_SHOP from './art/am_act_shop.json';
+import AM_CLOTH from './art/am_act_cloth.json';
 
 export type Role = 'woman' | 'ugo' | 'elder' | 'obinna';
 export type SceneKey = 'obi' | 'food' | 'kitchen' | 'cloth' | 'shop' | 'school' | 'road' | 'ball';
@@ -448,7 +460,67 @@ export const SOMALI_PACK: LangPack = {
   no: 'Maya!', good: 'Waa fiican!', thanks: 'Mahadsanid!', yesGood: 'Haa! Waa fiican!', myName: 'Magacaygu waa', cur: 'Sh. ',
 };
 
-const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK, chichewa: CHICHEWA_PACK, wolof: WOLOF_PACK, somali: SOMALI_PACK };
+const MO_NUM = ['yembre', 'yiibu', 'tãabo', 'naase', 'nu', 'yoobe', 'yopoe', 'nii', 'wae', 'piiga'];
+const MO_MONEY: Record<number, string> = { 50: 'piiga', 100: 'pisi', 150: 'pis-tã', 200: 'pis-naase', 250: 'pis-nu' };
+/** Mooré counting words: yembre, yiibu ...; 11-19 = piig la a + the unit; 20 pisi. Money is counted in 5-franc pieces,
+ *  so 50 F = piiga (ten pieces), 100 F = pisi, 150 F = pis-tã ... (SIL dictionary; native review) */
+export function mooreNumber(n: number): string {
+  if (n >= 1 && n <= 10) return MO_NUM[n - 1];
+  if (n > 10 && n < 20) return `piig la a ${MO_NUM[n - 11]}`;
+  if (n === 20) return 'pisi';
+  return MO_MONEY[n] ?? String(n);
+}
+
+export const MOORE_PACK: LangPack = {
+  id: 'moore', name: 'Mooré', art: '/world/moore',
+  cast: { woman: 'Rasmata', ugo: 'Noaga', elder: 'Yaaba Kulga', obinna: 'Tibo' },
+  noPoses: ['obinna'],
+  number: mooreNumber,
+  // every scene is a Mossi-town render of the Igbo layout (art/blender/moore_scene.py); Yaaba Kulga's courtyard plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: MO_OBI, school: MO_SCHOOL, food: MO_FOOD, kitchen: MO_KITCHEN, shop: MO_SHOP, cloth: MO_CLOTH },
+  alt: {
+    obi: ["Yaaba Kulga's courtyard", 'La cour de Yaaba Kulga'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Ma's kitchen with the fire", 'La cuisine de Ma avec le feu'],
+    cloth: ['A cloth stall at the big market', 'Un étal de tissus au grand marché'],
+    shop: ["Salif's shop", 'La boutique de Salif'],
+  },
+  body: { head: 'zugu', eye: 'nifu', nose: 'yõore', mouth: 'noore', ear: 'tʋbre', hand: 'nugu', belly: 'pʋga', leg: 'naoore' },
+  roadTags: { ahead: ['Raaga', 'market', 'marché'], left: ['Yiri', 'home', 'maison'], right: ['Lekolle', 'school', 'école'] },
+  chalk: ['a e ɛ i ɩ o u ʋ', 'Ne y yibeoogo!'],
+  no: 'Ayo!', good: 'Yaa sõama!', thanks: 'Barka!', yesGood: 'N-ye! Yaa sõama!', myName: 'Mam yʋʋr la a', cur: 'CFA ',
+};
+
+const AM_NUM = ['አንድ', 'ሁለት', 'ሦስት', 'አራት', 'አምስት', 'ስድስት', 'ሰባት', 'ስምንት', 'ዘጠኝ', 'አስር'];
+const AM_TENS: Record<number, string> = { 20: 'ሃያ', 30: 'ሰላሳ', 40: 'አርባ', 50: 'ሃምሳ' };
+/** Amharic counting words: አንድ, ሁለት ...; 11-19 = አስራ + the unit; 20 ሃያ, 30 ሰላሳ ... (prices in birr by tens; native review) */
+export function amharicNumber(n: number): string {
+  if (n >= 1 && n <= 10) return AM_NUM[n - 1];
+  if (n > 10 && n < 20) return `አስራ ${AM_NUM[n - 11]}`;
+  return AM_TENS[n] ?? String(n);
+}
+
+export const AMHARIC_PACK: LangPack = {
+  id: 'amharic', name: 'Amharic', art: '/world/amharic',
+  cast: { woman: 'Meron', ugo: 'Dawit', elder: 'Gash Tesfaye', obinna: 'Yonas' },
+  noPoses: ['obinna'],
+  number: amharicNumber,
+  // every scene is an Ethiopian highland-town render of the Igbo layout (art/blender/amharic_scene.py); Gash Tesfaye's compound plays the Obi
+  scenes: { ...IGBO_PACK.scenes, obi: AM_OBI, school: AM_SCHOOL, food: AM_FOOD, kitchen: AM_KITCHEN, shop: AM_SHOP, cloth: AM_CLOTH },
+  alt: {
+    obi: ["Gash Tesfaye's compound", 'La cour de Gash Tesfaye'],
+    food: ['A food stall after school', "Un étal de nourriture après l'école"],
+    kitchen: ["Emama's kitchen with the fire", "La cuisine d'Emama avec le feu"],
+    cloth: ['A cloth stall at Merkato', 'Un étal de tissus à Merkato'],
+    shop: ["Weyzero Almaz's shop", 'La boutique de Weyzero Almaz'],
+  },
+  body: { head: 'ራስ', eye: 'ዓይን', nose: 'አፍንጫ', mouth: 'አፍ', ear: 'ጆሮ', hand: 'እጅ', belly: 'ሆድ', leg: 'እግር' },
+  roadTags: { ahead: ['ገበያ', 'market', 'marché'], left: ['ቤት', 'home', 'maison'], right: ['ትምህርት ቤት', 'school', 'école'] },
+  chalk: ['ሀ ለ ሐ መ ሠ ረ ሰ', 'እንደምን አደሩ!'],
+  no: 'አይ!', good: 'ጎበዝ!', thanks: 'አመሰግናለሁ!', yesGood: 'አዎ! ጎበዝ!', myName: 'ስሜ', cur: 'ብር ',
+};
+
+const PACKS: Record<string, LangPack> = { igbo: IGBO_PACK, yoruba: YORUBA_PACK, hausa: HAUSA_PACK, swahili: SWAHILI_PACK, zulu: ZULU_PACK, twi: TWI_PACK, lingala: LINGALA_PACK, shona: SHONA_PACK, chichewa: CHICHEWA_PACK, wolof: WOLOF_PACK, somali: SOMALI_PACK, moore: MOORE_PACK, amharic: AMHARIC_PACK };
 
 /** the pack of a language, or null when it has no world yet (plain lessons only) */
 export const packOf = (lang?: string | null): LangPack | null => (lang ? PACKS[lang] ?? null : null);

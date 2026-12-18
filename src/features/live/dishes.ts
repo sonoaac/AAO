@@ -17,6 +17,8 @@ import { SN_DISHES, SN_INGREDIENTS } from './dishes_sn';
 import { NY_DISHES, NY_INGREDIENTS } from './dishes_ny';
 import { WO_DISHES, WO_INGREDIENTS } from './dishes_wo';
 import { SO_DISHES, SO_INGREDIENTS } from './dishes_so';
+import { MO_DISHES, MO_INGREDIENTS } from './dishes_mo';
+import { AM_DISHES, AM_INGREDIENTS } from './dishes_am';
 
 export type Stall = 'veg' | 'grain' | 'oil';
 export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | 'cocoyam' | 'onugbu'
@@ -29,7 +31,8 @@ export type PotLook = 'broth' | 'oil' | 'egusi' | 'green' | 'red' | 'jollof' | '
   | 'sadza' | 'dovi' | 'dovirice'                             // Shona (shona_kitchen_live.py)
   | 'nsima' | 'nsinjiro'                                      // Chichewa (chichewa_kitchen_live.py)
   | 'yassa' | 'maafe' | 'ceere'                               // Wolof (wolof_kitchen_live.py)
-  | 'batter' | 'iskukaris' | 'sambuusi' | 'hilib';           // Somali (somali_kitchen_live.py; 'fryoil' as Hausa)
+  | 'batter' | 'iskukaris' | 'sambuusi' | 'hilib'            // Somali (somali_kitchen_live.py; 'fryoil' as Hausa)
+  | 'shiro' | 'misir' | 'firfir' | 'dorowat';                // Amharic (amharic_kitchen_live.py)
 type T = { en: string; fr: string };
 
 export interface Ingredient { id: string; ig: string; en: string; fr: string; stall: Stall; price: number; words: string[] }
@@ -194,8 +197,8 @@ export const DISHES: Dish[] = [
   },
 ];
 
-const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES, hausa: HA_DISHES, swahili: SW_DISHES, zulu: ZU_DISHES, twi: TW_DISHES, lingala: LN_DISHES, shona: SN_DISHES, chichewa: NY_DISHES, wolof: WO_DISHES, somali: SO_DISHES };
-const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS, hausa: HA_INGREDIENTS, swahili: SW_INGREDIENTS, zulu: ZU_INGREDIENTS, twi: TW_INGREDIENTS, lingala: LN_INGREDIENTS, shona: SN_INGREDIENTS, chichewa: NY_INGREDIENTS, wolof: WO_INGREDIENTS, somali: SO_INGREDIENTS };
+const DISHES_OF: Record<string, Dish[]> = { igbo: DISHES, yoruba: YO_DISHES, hausa: HA_DISHES, swahili: SW_DISHES, zulu: ZU_DISHES, twi: TW_DISHES, lingala: LN_DISHES, shona: SN_DISHES, chichewa: NY_DISHES, wolof: WO_DISHES, somali: SO_DISHES, moore: MO_DISHES, amharic: AM_DISHES };
+const INGREDIENTS_OF: Record<string, Record<string, Ingredient>> = { igbo: INGREDIENTS, yoruba: YO_INGREDIENTS, hausa: HA_INGREDIENTS, swahili: SW_INGREDIENTS, zulu: ZU_INGREDIENTS, twi: TW_INGREDIENTS, lingala: LN_INGREDIENTS, shona: SN_INGREDIENTS, chichewa: NY_INGREDIENTS, wolof: WO_INGREDIENTS, somali: SO_INGREDIENTS, moore: MO_INGREDIENTS, amharic: AM_INGREDIENTS };
 export const dishById = (id: string, lang = 'igbo') => { const l = DISHES_OF[lang] ?? DISHES; return l.find(d => d.id === id) ?? l[0]; };
 export const ingredientsOf = (lang = 'igbo') => INGREDIENTS_OF[lang] ?? INGREDIENTS;
 export const iconOf = (id: string, lang = 'igbo') => `/world/${DISHES_OF[lang] ? lang : 'igbo'}/food/${id}.webp`;
@@ -225,4 +228,8 @@ COOK_KIT.wolof = { base: '/world/wolof/live', cook: '/world/wolof/talk/mama', wh
   names: { yam: 'pombiteer', wood: 'matt', salt: 'xorom', pepper: 'kaani', plate: 'ndab', pot: 'cin', fire: 'safara', table: 'taabal', nne: 'Yaay' } };
 COOK_KIT.somali = { base: '/world/somali/live', cook: '/world/somali/talk/mama', who: 'Hooyo', no: 'Maya!', go: 'Aan karinno!', thanks: 'Mahadsanid!',
   names: { yam: 'baradho', wood: 'xaabo', salt: 'cusbo', pepper: 'basbaas', plate: 'saxan', pot: 'dheri', fire: 'dab', table: 'miis', nne: 'Hooyo' } };
+COOK_KIT.moore = { base: '/world/moore/live', cook: '/world/moore/talk/mama', who: 'Ma', no: 'Ayo!', go: 'Wa tɩ d dʋg!', thanks: 'Barka!',
+  names: { yam: 'ku', wood: 'raado', salt: 'yamsem', pepper: 'kipare', plate: 'laase', pot: 'rʋko', fire: 'bugum', table: 'taable', nne: 'Ma' } };
+COOK_KIT.amharic = { base: '/world/amharic/live', cook: '/world/amharic/talk/mama', who: 'Emama', no: 'አይ!', go: 'እናብስል!', thanks: 'አመሰግናለሁ!',
+  names: { yam: 'ድንች', wood: 'እንጨት', salt: 'ጨው', pepper: 'በርበሬ', plate: 'ሳህን', pot: 'ድስት', fire: 'እሳት', table: 'ጠረጴዛ', nne: 'እማማ' } };
 export const cookKit = (lang = 'igbo') => COOK_KIT[lang] ?? COOK_KIT.igbo;

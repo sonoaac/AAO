@@ -9,7 +9,8 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   touch-action: pan-x pan-y;
-  background: #0a0602;
+  overscroll-behavior-y: none;   /* 12/17 user: no black (or any) gap when you scroll past the edge */
+  background: #fde4f1;
 }
 
 @tailwind base;
@@ -49,13 +50,13 @@ html {
 
 body {
   font-family: inherit;
-  background: #0a0602;
+  background: #fde4f1;
   color: var(--text-primary);
   line-height: 1.6;
 }
 
 #root {
-  background: #0a0602;
+  background: #fde4f1;
   min-height: 100dvh;
 }
 
@@ -270,3 +271,7 @@ input, textarea {
     scroll-behavior: auto !important;
   }
 }
+
+/* Ge'ez with its Latin under it (Amharic, src/components/ui/Geez.tsx) */
+ruby.gz { ruby-position: under; ruby-align: center; }
+ruby.gz rt { font-size: 0.58em; font-weight: 600; opacity: 0.72; letter-spacing: 0.01em; line-height: 1.1; }
