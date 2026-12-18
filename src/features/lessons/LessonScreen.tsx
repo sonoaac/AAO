@@ -171,6 +171,12 @@ export function LessonScreen({
       const pos = after < 0 ? 0 : story ? q.length : from + Math.floor(Math.random() * (q.length - from + 1));
       q.splice(pos, 0, ex);
     });
+    // dev / tap-accuracy bot: localStorage afroslang_dev_step = a step id (from any lesson of this language) opens first
+    const devStep = localStorage.getItem('afroslang_dev_step');
+    if (devStep) {
+      const hit = q.find(ex => ex.id === devStep) ?? course.flatMap(l => l.exercises).find(ex => ex.id === devStep);
+      if (hit) q.unshift({ ...hit, id: `dev-${hit.id}` });
+    }
     return q;
   });
 

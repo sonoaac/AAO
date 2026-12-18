@@ -10,6 +10,7 @@
 // the basket / under the bench; 'shelf' is the low table). The answer is the put action's label ("Put the soap on the shelf").
 // COUNTING (12/09, numbers lesson): `act.count = <prop>` turns a step into "give me N": every tap on that prop hands
 // one more copy to the host (the counter says the number in Igbo), then "Give" answers with the count ("3").
+import { fingerBoxes, grow, useClearBubble } from './tapBoxes';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise } from '../../types';
 import { useLangPack, igboNumber, type LangPack, type SceneKey } from '../langpack/langPack';
@@ -210,7 +211,14 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
   const [walking, setWalking] = useState(false);
   const [walkMs, setWalkMs] = useState(0);
   const [carry, setCarry] = useState<string | null>(null);
-  const [given, setGiven] = useState<string[]>(start.held ?? []);
+  const goal = Object.keys(def.actions).find(k => def.actions[k].label[0] === exercise.correctAnswer) ?? Object.keys(def.actions)[0];
+  // 12/18 tap audit: 111 / 119 "Take the food and sit" steps started with the food NOT in the cook's hands, so there was
+  // nothing to tap. The asked action is always possible now: its thing starts in the host's hands / at home as needed.
+  const startHeld = () => {
+    const w = def.actions[goal]?.when, h = (start.held ?? []).filter(x => !(w && w[1] === 'home' && x === w[0]));
+    return w && w[1] === 'held' && !h.includes(w[0]) ? [...h, w[0]] : h;
+  };
+  const [given, setGiven] = useState<string[]>(startHeld);
   const [dancing, setDancing] = useState(false);
   const [busy, setBusy] = useState(false);
   const [did, setDid] = useState<string | null>(null);
@@ -218,12 +226,27 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
   const [placed, setPlaced] = useState<Record<string, string>>({});   // put-away things: prop -> place            // counting steps: how many you have handed over
   const run = useRef(0);
 
-  const goal = Object.keys(def.actions).find(k => def.actions[k].label[0] === exercise.correctAnswer) ?? Object.keys(def.actions)[0];
+  // 12/18 tap audit: the four colour cups in the shop are drawn ~5 % wide side by side (18 px on a phone). At home
+  // they are shown 1.5x bigger, grown up from their base, and spread apart, so each is a clear finger-sized cup.
+  const homeFit = useMemo(() => {
+    const cups = Object.keys(J.props).filter(p => p.startsWith('cup_')).sort((a, b) => J.props[a].x0 - J.props[b].x0);
+    if (cups.length < 2) return {} as Record<string, { s: number; dx: number; ox: number; oy: number }>;
+    const S = 1.5, w = Math.max(...cups.map(c => J.props[c].x1 - J.props[c].x0)) * S, gap = w * 1.3;
+    const mean = cups.reduce((t, c) => t + (J.props[c].x0 + J.props[c].x1) / 2, 0) / cups.length;
+    return Object.fromEntries(cups.map((c, i) => {
+      const b = J.props[c], cx = (b.x0 + b.x1) / 2;
+      return [c, { s: S, dx: mean + (i - (cups.length - 1) / 2) * gap - cx, ox: cx, oy: b.y1 }];
+    }));
+  }, [J]);
+  const fitBox = (k: string, b: Box): Box => {
+    const f = homeFit[k]; if (!f) return b;
+    return { x0: f.ox + (b.x0 - f.ox) * f.s + f.dx, x1: f.ox + (b.x1 - f.ox) * f.s + f.dx, y0: f.oy + (b.y0 - f.oy) * f.s, y1: f.oy + (b.y1 - f.oy) * f.s };
+  };
   const offered = useMemo(() => new Set(Object.keys(def.actions).filter(k => exercise.options?.includes(def.actions[k].label[0]))), [exercise, def]);
 
   useEffect(() => {                                       // new exercise: reset the scene
     run.current++;
-    setPos(J.stand[startAt]); setSeated(!!start.seated); setWalking(false); setCarry(null); setGiven(start.held ?? []);
+    setPos(J.stand[startAt]); setSeated(!!start.seated); setWalking(false); setCarry(null); setGiven(startHeld());
     setDancing(false); setBusy(false); setDid(null); setCount(0); setPlaced({});
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [exercise.id]);
@@ -313,6 +336,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
 
   const propStyle = (p: string) => {
     const home = J.props[p];
+    const fit = homeFit[p];
     const c = { x: (home.x0 + home.x1) / 2, y: (home.y0 + home.y1) / 2 };
     const place = placed[p] && J.places?.[placed[p]];
     const at = carry === p ? hand : given.includes(p) ? npcHand : place ? { x: place.x, y: place.y - (home.y1 - home.y0) / 2 } : null;
@@ -324,7 +348,8 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
       : onFront ? frontZ + 1 : Math.round(J.depth[p] * 10);
     return {
       zIndex: z,
-      transform: at ? `translate(${at.x - c.x}%, ${at.y - c.y}%)` : undefined,
+      transform: at ? `translate(${at.x - c.x}%, ${at.y - c.y}%)` : fit ? `translate(${fit.dx}%, 0) scale(${fit.s})` : undefined,
+      transformOrigin: !at && fit ? `${fit.ox}% ${fit.oy}%` : undefined,
       transitionDuration: `${carry === p && walking ? walkMs : 320}ms`,
     };
   };
@@ -332,21 +357,36 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
   const gloss = !answered ? '' : correct ? (english ? 'well done' : 'bravo') : (english ? 'no' : 'non');
   const meLayers = useMemo(() => layers(look), [look]);
   const goalSpot = def.actions[goal].spot;
+  // finger-sized tap areas (12/18, tapBoxes.ts) over the spots shown right now: small things grow, neighbours split
+  const shown = act.count ? [act.count]
+    : act.put ? (carry ? Object.keys(J.places ?? {}) : [...new Set(Object.keys(def.actions).filter(k => k.startsWith('put:')).map(k => k.split(':')[1]))].filter(p => !placed[p]))
+    : Object.entries(def.actions).filter(([k, a]) => !k.startsWith('put:') && !(a.when && (a.when[1] === 'held') !== given.includes(a.when[0]))
+      && !(def.arrows.includes(a.spot) && !offered.has(k)) && !given.includes(a.spot)).map(([, a]) => a.spot);
+  const shownKey = shown.filter(k => J.spots[k]).sort().join(',');
+  const taps = useMemo(() => fingerBoxes(Object.fromEntries(shownKey.split(',').filter(Boolean).map(k => [k, fitBox(k, J.spots[k])])) as Record<string, Box>, J.w / J.h),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [J, shownKey]);
+  // the speech bubble moves to a corner when it would hide a thing to tap (useClearBubble)
+  const stageRef = useRef<HTMLDivElement>(null), bubbleRef = useRef<HTMLDivElement>(null);
+  const bubbleAt = useClearBubble(stageRef, bubbleRef,
+    { right: `${Math.max(2, 100 - npc.x - 8)}%`, bottom: `${100 - (npc.y - npc.h) + 2}%` },
+    Object.values(taps) as Box[], `${exercise.id}|${shownKey}|${answered}`);
   const spotBox = (spot: string): Box | null =>
     spot === 'me' ? { x0: me.left + me.width * 0.2, y0: me.top + drop, x1: me.left + me.width * 0.8, y1: me.top + drop + me.height * 0.55 }
       : spot === 'npc' ? { x0: npc.x - nW * 0.3, y0: npc.y - npc.h, x1: npc.x + nW * 0.3, y1: npc.y }
       : given.includes(spot) && J.props[spot] ? (() => {               // a prop in the host's hands: tap it there
-        const p = J.props[spot]; const w = Math.max(8, p.x1 - p.x0), h = Math.max(8, p.y1 - p.y0);
-        return { x0: npcHand.x - w / 2, y0: npcHand.y - h / 2, x1: npcHand.x + w / 2, y1: npcHand.y + h / 2 };
+        const p = J.props[spot]; const w = p.x1 - p.x0, h = p.y1 - p.y0;
+        return grow({ x0: npcHand.x - w / 2, y0: npcHand.y - h / 2, x1: npcHand.x + w / 2, y1: npcHand.y + h / 2 }, J.w / J.h);
       })()
-      : J.spots[spot] ?? null;
+      : taps[spot] ?? (J.spots[spot] ? fitBox(spot, J.spots[spot]) : null);
   const goalBox = answered && !correct ? spotBox(goalSpot) : null;
   const pct = (b: Box) => ({ left: `${b.x0}%`, top: `${b.y0}%`, width: `${b.x1 - b.x0}%`, height: `${b.y1 - b.y0}%` });
 
   return (
     <div className="as">
       <p className="as-ask">{english ? exercise.question : exercise.questionFr}</p>
-      <div className={`as-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`} style={{ aspectRatio: `${J.w} / ${J.h}` }}>
+      <div ref={stageRef} className={`as-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`} style={{ aspectRatio: `${J.w} / ${J.h}` }}
+        data-goal={act.count ? `count:${act.unit ?? 1}` : goal}>
         <img className="as-layer" src={`${def.base}/${def.file}.webp`} alt={def.alt[english ? 0 : 1]} draggable={false} />
 
         {/* the host */}
@@ -378,13 +418,13 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         {/* the table in front of you (your low table / the stall table) */}
         <img className="as-layer" src={`${def.base}/${def.file}_${def.front}.webp`} alt="" draggable={false} style={{ zIndex: Math.round(J.depth[def.front] * 10) }} />
 
-        <div className="as-bubble" key={bubble} style={{ right: `${Math.max(2, 100 - npc.x - 8)}%`, bottom: `${100 - (npc.y - npc.h) + 2}%`, zIndex: 2000 }}>
+        <div className="as-bubble" key={bubble} ref={bubbleRef} style={{ ...bubbleAt, zIndex: 2000 }}>
           <b>{gz(bubble)}</b>{gloss && <span> {gloss}</span>}
         </div>
 
         {/* tap targets */}
         {act.count && (() => {
-          const b = J.spots[act.count!] ?? J.props[act.count!];
+          const b = taps[act.count!] ?? grow(J.props[act.count!], J.w / J.h);
           return (
             <button type="button" className="as-spot" disabled={answered || count >= 10} onClick={countOne} style={{ ...pct(b), zIndex: 2100 }}
               aria-label={english ? 'Give one more' : 'Donne-en un de plus'} />
@@ -398,11 +438,11 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
         {act.put && !carry && [...new Set(Object.keys(def.actions).filter(k => k.startsWith('put:')).map(k => k.split(':')[1]))]
           .filter(p => !placed[p] && J.spots[p]).map(p => (
             <button key={p} type="button" className="as-spot" disabled={busy || answered} onClick={() => fetchProp(p)}
-              style={{ ...pct(J.spots[p]), zIndex: 2100 }} aria-label={english ? `Pick up: ${p}` : `Prends : ${p}`} />
+              style={{ ...pct(taps[p]!), zIndex: 2100 }} aria-label={english ? `Pick up: ${p}` : `Prends : ${p}`} />
           ))}
         {act.put && carry && Object.keys(J.places ?? {}).filter(pl => J.spots[pl]).map(pl => (
           <button key={pl} type="button" className="as-spot as-spot--place" disabled={busy || answered} onClick={() => putAt(pl)}
-            style={{ ...pct(J.spots[pl]), zIndex: 2100 }} aria-label={pl} />
+            style={{ ...pct(taps[pl]!), zIndex: 2100 }} aria-label={pl} />
         ))}
         {!act.count && !act.put && Object.entries(def.actions).map(([k, a]) => {
           if (k.startsWith('put:')) return null;
@@ -413,7 +453,7 @@ function ActStageInner({ exercise, english, answered, correct, onPick }: Props) 
           const arrow = def.arrows.includes(a.spot);
           return (
             <button key={k} type="button" className={`as-spot${arrow ? ' as-spot--arrow' : ''}`} disabled={busy || answered} onClick={() => perform(k)}
-              style={{ ...pct(b), zIndex: 2100 }} aria-label={a.label[english ? 0 : 1]}>
+              style={{ ...pct(b), zIndex: a.spot === 'me' || a.spot === 'npc' ? 2080 : 2100 }} aria-label={a.label[english ? 0 : 1]}>
               {arrow && <span aria-hidden="true">{a.spot === 'left' ? '⬅' : '➡'}</span>}
             </button>
           );

@@ -2,8 +2,10 @@
 // bag; animate the user's char walking to the bag"). The PLAYER'S OWN CHARACTER (the one made in /character)
 // stands in a Blender room and does what the teacher says, when the learner taps the right thing:
 //   bench → walk to your desk and sit · you (while seated) → stand up · bag → walk over and pick it up
-//   board → walk up and point · duster → fetch it from the table, wipe the board · chalk → fetch it, write your name
-//   book → sit down and open it
+//   duster → fetch it from the table, wipe the board · chalk → fetch it, write your name · book → sit down and open it
+// 12/18 (user: "remove point at board, not clear enough ... I click the board but always got it wrong"): pointing is
+// gone, and the BOARD itself is a tap target too: "wipe the board" / "write your name on the board" are right when
+// you tap the board (or the duster / chalk). Small things get finger-sized tap areas (tapBoxes.ts).
 // Wrong taps still play (you see what you did), then the teacher says "Mba!" and the goal glows.
 // Art: art/blender/igbo_school.py (room / desk / prop layers + act_school.json).
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -16,6 +18,7 @@ import { useAvatar } from '../avatar/avatarState';
 import { useGame } from '../game/gameState';
 import { speakIgbo } from '../../utils/igboVoice';
 import { VOICE_ON } from '../../utils/voiceSwitch';
+import { fingerBoxes, useClearBubble } from './tapBoxes';
 import './ActScene.css';
 
 type Foot = { x: number; y: number; h: number };
@@ -26,15 +29,16 @@ export const SCHOOL_ACTIONS = {
   sit: ['Sit down', 'Assieds-toi'],
   stand: ['Stand up', 'Lève-toi'],
   bag: ['Take your bag', 'Prends ton sac'],
-  point: ['Point at the board', 'Montre le tableau'],
   erase: ['Wipe the board', 'Efface le tableau'],
   write: ['Write your name on the board', 'Écris ton nom au tableau'],
   book: ['Open your book', 'Ouvre ton livre'],
 } as const;
 type Act = keyof typeof SCHOOL_ACTIONS;
 const SPOT_OF: Record<Exclude<Act, 'stand'>, keyof SchoolJson['spots']> = {
-  sit: 'bench', bag: 'bag', point: 'board', erase: 'duster', write: 'chalk', book: 'book',
+  sit: 'bench', bag: 'bag', erase: 'duster', write: 'chalk', book: 'book',
 };
+/** the board's own tap target (it does the board action the teacher asked for) */
+export const BOARD_LABEL: [string, string] = ['The board', 'Le tableau'];
 
 // the avatar sprite (133 x 160): feet at 91 % of its height, the body spans 74 %
 const AV = { bottom: 0.9125, span: 0.744, aspect: 133 / 160 };
@@ -68,7 +72,6 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   const [carry, setCarry] = useState<Carry>(null);
   const [board, setBoard] = useState<'writing' | 'wiping' | 'clean' | 'name'>(start.board ?? 'writing');
   const [book, setBook] = useState<'open' | 'closed'>(start.book ?? 'closed');
-  const [pointing, setPointing] = useState(false);
   const [busy, setBusy] = useState(false);
   const [did, setDid] = useState<Act | null>(null);
   const [wipeX, setWipeX] = useState(0);
@@ -79,7 +82,7 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   useEffect(() => {                                       // new exercise: reset the room
     run.current++;
     setPos(S.seat); setAt('seat');
-    setSeated(start.seated !== false); setWalking(false); setCarry(null); setPointing(false);
+    setSeated(start.seated !== false); setWalking(false); setCarry(null);
     setBoard(start.board ?? 'writing'); setBook(start.book ?? 'closed'); setBusy(false); setDid(null); setWipeX(0);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [exercise.id]);
@@ -121,9 +124,6 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
       if (a === 'bag') {
         if (!(await go('bag'))) return;
         setCarry('bag'); await sleep(450, token);
-      } else if (a === 'point') {
-        if (!(await go('board'))) return;
-        setPointing(true); await sleep(900, token);
       } else {
         if (!(await go('table'))) return;
         setCarry(a === 'erase' ? 'duster' : 'chalk'); if (!(await sleep(300, token))) return;
@@ -160,28 +160,25 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
   const gloss = !answered ? '' : correct ? (english ? 'well done' : 'bravo') : (english ? 'no' : 'non');
   const goalBox: Box | null = answered && !correct ? (goal === 'stand' ? null : SCHOOL.spots[SPOT_OF[goal]]) : null;
   const meLayers = useMemo(() => layers(look), [look]);
+  const taps = useMemo(() => fingerBoxes(SCHOOL.spots as Record<string, Box>, SCHOOL.w / SCHOOL.h), [SCHOOL]);
+  // the teacher's bubble moves to a corner when it would hide a thing to tap (the board is big: only its words count)
+  const stageRef = useRef<HTMLDivElement>(null), bubbleRef = useRef<HTMLDivElement>(null);
+  const bubbleAt = useClearBubble(stageRef, bubbleRef,
+    { left: `${Math.max(2, teacher.x - 4)}%`, top: `${Math.max(2, teacher.y - tH * 0.958 - 15)}%` },
+    [...(Object.entries(taps).filter(([k]) => k !== 'board').map(([, b]) => b) as Box[]), SCHOOL.writing as Box], `${exercise.id}|${answered}`);
   const W = SCHOOL.writing;
   const myName = name || (english ? 'My name' : 'Mon nom');
-  // the stick points at the left part of the writing, so it angles out from your hand and is easy to see
-  // (you stand almost under the middle of the board, so it points LEFT from your left hand: a clear diagonal)
-  const tipAt = { x: W.x0 + (W.x1 - W.x0) * 0.2, y: W.y0 + (W.y1 - W.y0) * 0.3 };
-  const lHand = { x: me.left + me.width * 0.32, y: hand.y };
 
   return (
     <div className="as">
       <p className="as-ask">{english ? exercise.question : exercise.questionFr}</p>
-      <div className={`as-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`}>
+      <div ref={stageRef} className={`as-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`} data-goal={goal}>
         <img className="as-layer" src={`${BASE}/school.webp`} alt={english ? 'A classroom' : 'Une salle de classe'} draggable={false} />
 
         {/* chalk on the board */}
-        <div className={`as-board as-board--${board}${pointing ? ' is-pointed' : ''}`} style={{ left: `${W.x0}%`, top: `${W.y0}%`, width: `${W.x1 - W.x0}%`, height: `${W.y1 - W.y0}%` }} aria-hidden="true">
+        <div className={`as-board as-board--${board}`} style={{ left: `${W.x0}%`, top: `${W.y0}%`, width: `${W.x1 - W.x0}%`, height: `${W.y1 - W.y0}%` }} aria-hidden="true">
           {board === 'name' ? <span className="as-chalk as-chalk--name">{myName}</span>
             : board !== 'clean' && <span className="as-chalk" style={board === 'wiping' ? { clipPath: `inset(0 0 0 ${wipeX ? 55 : 20}%)` } : undefined}>{pack.chalk[0]}<br />{pack.chalk[1]}</span>}
-          {pointing && board !== 'name' && board !== 'clean' && (
-            <svg className="as-circle" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
-              <ellipse cx="50" cy="30" rx="46" ry="26" pathLength={1} />
-            </svg>
-          )}
         </div>
 
         {/* the back-row desks: in front of the teacher, and in front of you when you are behind them */}
@@ -203,29 +200,26 @@ export function ActScene({ exercise, english, answered, correct, onPick }: Props
           {meLayers.map(src => <img key={src} src={src} alt="" draggable={false} />)}
         </div>
 
-        {/* pointing (12/17 user: "make it clearer, like the lamp or the door"): a wooden pointer stick reaches from your
-            hand to the words, which get a chalk circle and lift; it stays that way, like an opened door */}
-        {pointing && (
-          <svg className="as-stick" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <g className="as-stick-grow" style={{ transformOrigin: `${lHand.x}px ${lHand.y}px` }}>
-              <line x1={lHand.x} y1={lHand.y} x2={tipAt.x} y2={tipAt.y} className="as-stick-wood" />
-              <line x1={lHand.x + (tipAt.x - lHand.x) * 0.88} y1={lHand.y + (tipAt.y - lHand.y) * 0.88} x2={tipAt.x} y2={tipAt.y} className="as-stick-tip" />
-            </g>
-          </svg>
-        )}
 
         {/* your desk in front of you, then your book on it */}
         <img className="as-layer as-front" src={`${BASE}/school_desk.webp`} alt="" draggable={false} />
         <img className="as-layer as-front" src={`${BASE}/school_${book === 'open' ? 'booko' : 'bookc'}.webp`} alt="" draggable={false} />
 
-        <div className="as-bubble" key={bubble} style={{ left: `${Math.max(2, teacher.x - 4)}%`, top: `${Math.max(2, teacher.y - tH * 0.958 - 15)}%` }}>
+        <div className="as-bubble" key={bubble} ref={bubbleRef} style={bubbleAt}>
           <b>{bubble}</b>{gloss && <span> {gloss}</span>}
           {VOICE_ON && !answered && <button type="button" className="as-hear" onClick={() => speakIgbo(act.line)} aria-label={english ? 'Hear it' : 'Écouter'}>🔊</button>}
         </div>
 
         {/* tap targets */}
+        {(() => {                                        // the board: does the board thing the teacher asked for
+          const b = taps.board!;
+          const a: Act = goal === 'write' ? 'write' : 'erase';
+          return <button type="button" className="as-spot" disabled={busy || answered} onClick={() => perform(a)}
+            style={{ left: `${b.x0}%`, top: `${b.y0}%`, width: `${b.x1 - b.x0}%`, height: `${b.y1 - b.y0}%` }}
+            aria-label={english ? BOARD_LABEL[0] : BOARD_LABEL[1]} />;
+        })()}
         {(Object.entries(SPOT_OF) as [Exclude<Act, 'stand'>, keyof typeof SCHOOL.spots][]).map(([a, spot]) => {
-          const b = SCHOOL.spots[spot];
+          const b = taps[spot]!;
           return (
             <button key={a} type="button" className="as-spot" disabled={busy || answered} onClick={() => perform(a)}
               style={{ left: `${b.x0}%`, top: `${b.y0}%`, width: `${b.x1 - b.x0}%`, height: `${b.y1 - b.y0}%` }}

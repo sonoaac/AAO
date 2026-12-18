@@ -13,16 +13,18 @@ import { gz } from '@/components/ui/Geez';
 type Zone = { u0: number; v0: number; u1: number; v1: number };   // fractions of the 133×160 avatar picture
 export const BODY_PARTS: Record<string, { label: [string, string]; igbo: string; face: boolean; zones: Zone[] }> = {
   head: { label: ['Head', 'Tête'], igbo: 'isi', face: true, zones: [{ u0: 0.4, v0: 0.15, u1: 0.6, v1: 0.226 }] },
-  eye: { label: ['Eyes', 'Yeux'], igbo: 'anya', face: true, zones: [{ u0: 0.41, v0: 0.228, u1: 0.59, v1: 0.268 }] },
-  nose: { label: ['Nose', 'Nez'], igbo: 'imi', face: true, zones: [{ u0: 0.455, v0: 0.268, u1: 0.545, v1: 0.292 }] },
-  mouth: { label: ['Mouth', 'Bouche'], igbo: 'ọnụ', face: true, zones: [{ u0: 0.43, v0: 0.292, u1: 0.57, v1: 0.336 }] },
+  // 12/18 tap audit: the nose was a 14 px strip. Eyes / nose / mouth are now three equal bands across the face
+  // (from the brow to the chin), so each is as tall as the face allows
+  eye: { label: ['Eyes', 'Yeux'], igbo: 'anya', face: true, zones: [{ u0: 0.415, v0: 0.226, u1: 0.585, v1: 0.262 }] },
+  nose: { label: ['Nose', 'Nez'], igbo: 'imi', face: true, zones: [{ u0: 0.415, v0: 0.262, u1: 0.585, v1: 0.298 }] },
+  mouth: { label: ['Mouth', 'Bouche'], igbo: 'ọnụ', face: true, zones: [{ u0: 0.415, v0: 0.298, u1: 0.585, v1: 0.338 }] },
   ear: { label: ['Ear', 'Oreille'], igbo: 'ntị', face: true, zones: [{ u0: 0.35, v0: 0.232, u1: 0.415, v1: 0.31 }, { u0: 0.585, v0: 0.232, u1: 0.65, v1: 0.31 }] },
   hand: { label: ['Hand', 'Main'], igbo: 'aka', face: false, zones: [{ u0: 0.3, v0: 0.5, u1: 0.42, v1: 0.64 }, { u0: 0.58, v0: 0.5, u1: 0.7, v1: 0.64 }] },
   belly: { label: ['Belly', 'Ventre'], igbo: 'afọ', face: false, zones: [{ u0: 0.42, v0: 0.43, u1: 0.58, v1: 0.58 }] },
   leg: { label: ['Leg and foot', 'Jambe et pied'], igbo: 'ụkwụ', face: false, zones: [{ u0: 0.39, v0: 0.64, u1: 0.61, v1: 0.94 }] },
 };
 
-const FACE = { u0: 0.33, u1: 0.67, v0: 0.13, v1: 0.37 };          // the close-up crop
+const FACE = { u0: 0.335, u1: 0.665, v0: 0.135, v1: 0.35 };       // the close-up crop (12/18: tighter, so the face is bigger)
 const BODY = { u0: 0.22, u1: 0.78, v0: 0.12, v1: 0.96 };          // the whole-body crop
 const PIC = 133 / 160;                                              // avatar picture aspect (w / h)
 
@@ -65,7 +67,7 @@ export function BodyScene({ exercise, english, answered, correct, onPick }: Prop
   return (
     <div className="as">
       <p className="as-ask">{english ? exercise.question : exercise.questionFr}</p>
-      <div className={`bs-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`}>
+      <div className={`bs-stage${answered ? (correct ? ' as-stage--yes' : ' as-stage--no') : ''}`} data-goal={goal}>
         <div className="bs-bubble"><small>{who}:</small> <b>{gz(act.line)}</b></div>
         <div className="bs-panels">
           {panel(FACE, true)}

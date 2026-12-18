@@ -82,8 +82,20 @@ function shuffled<T>(items: T[], seed: string): T[] {
   return out;
 }
 
+// 12/18 (user: "remove point at board, not clear enough"): the classroom no longer has a "point" action, so every
+// step whose answer is "Point at the board" goes (the act step and its "What does … mean?" questions), and the
+// phrase is taken out of other steps' options (with the French option at the same place).
+const DROPPED_ANSWERS = new Set(['Point at the board']);
+function withoutDropped(list: Exercise[]): Exercise[] {
+  return list.filter(e => !DROPPED_ANSWERS.has(e.correctAnswer)).map(e => {
+    const at = e.options?.findIndex(o => DROPPED_ANSWERS.has(o)) ?? -1;
+    if (at < 0) return e;
+    return { ...e, options: e.options!.filter((_, i) => i !== at), ...(e.optionsFr ? { optionsFr: e.optionsFr.filter((_, i) => i !== at) } : {}) };
+  });
+}
+
 function normalizeToTwenty(exercises: Exercise[] | undefined, seed: string): Exercise[] {
-  const source = (Array.isArray(exercises) ? exercises : []).filter(e => !e?.about);
+  const source = withoutDropped((Array.isArray(exercises) ? exercises : []).filter(e => !e?.about));
 
   const fallback: Exercise = {
     id: `${seed}-fallback-1`,
