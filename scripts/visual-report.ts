@@ -1,6 +1,7 @@
-import { getStagesForLanguage } from '../src/data/lessons/index';
+import { getStagesForLanguage, loadAllLanguages } from '../src/data/lessons/index';
 import { buildEnrichedQueue } from '../src/features/lessons/lessonUtils';
 import { recapTaps, placeRecaps, isTap } from '../src/features/lessons/lessonRecap';
+await loadAllLanguages();                 // lessons load per language since 12/18
 const course = getStagesForLanguage('igbo' as any).flatMap(s => s.lessons);
 const rows: string[] = []; let L30 = 0, L50 = 0, sT = 0, sV = 0, sN = 0, grew = 0; const low: string[] = [];
 for (const l of course as any[]) {

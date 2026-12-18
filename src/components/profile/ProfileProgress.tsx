@@ -6,6 +6,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import type { AfricanLanguage, UserProgress } from '../../types';
 import { getStagesForLanguage } from '../../data/lessons';
+import { useLessons } from '../../data/lessons/useLessons';
 import { IGBO_WORDS } from '../../data/igboWords';
 import { TITLES, currentTitle, titleLadder, setLearnerName, stars, useGame } from '../../features/game/gameState';
 import { castFor, type CastStop } from '../../features/game/stageCast';
@@ -34,6 +35,7 @@ export function ProfileProgress({ languageId, languageName, progress, en, onCont
   const [draft, setDraft] = useState('');
   const [album, setAlbum] = useState(false);
 
+  useLessons(languageId);                  // 12/18: lessons load per language; re-renders when they are in
   const done = new Set(progress?.completedLessons ?? []);
   const stages = getStagesForLanguage(languageId).filter(s => (s.lessons?.length ?? 0) > 0);
   const firstOpen = stages.findIndex(s => s.lessons.some(l => !done.has(l.id)));

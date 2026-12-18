@@ -1,18 +1,49 @@
-import { swahiliLessons } from './swahili';
-import { igboLessons } from './igbo';
-import { hausaLessons } from './hausa';
-import { yorubaLessons } from './yoruba';
-import { zuluLessons } from './zulu';
-import { mooreLessons } from './moore';
-import { lingalaLessons } from './lingala';
-import { somaliLessons } from './somali';
-import { arabicLessons } from './arabic';
-import { berberLessons } from './berber';
-import { shonaLessons } from './shona';
-import { chichewaLessons } from './chichewa';
-import { wolofLessons } from './wolof';
-import { twiLessons } from './twi';
-import { amharicLessons } from './amharic';
+// 12/18 (user: "why is the tab so big"): every language's lessons used to be in the first download (25 MB of
+// lesson data, 89 MB on the dev server). Now each language's file is fetched only when it is opened:
+// loadLanguage(lang) (or the useLessons(lang) hook) first, then getStagesForLanguage(lang) as before; until it is
+// loaded that returns []. Node scripts: `await loadAllLanguages()` first.
+const LOADERS: Record<AfricanLanguage, () => Promise<any[]>> = {
+  swahili: () => import('./swahili').then(m => m.swahiliLessons as any[]),
+  igbo: () => import('./igbo').then(m => m.igboLessons as any[]),
+  hausa: () => import('./hausa').then(m => m.hausaLessons as any[]),
+  yoruba: () => import('./yoruba').then(m => m.yorubaLessons as any[]),
+  zulu: () => import('./zulu').then(m => m.zuluLessons as any[]),
+  moore: () => import('./moore').then(m => m.mooreLessons as any[]),
+  lingala: () => import('./lingala').then(m => m.lingalaLessons as any[]),
+  somali: () => import('./somali').then(m => m.somaliLessons as any[]),
+  arabic: () => import('./arabic').then(m => m.arabicLessons as any[]),
+  berber: () => import('./berber').then(m => m.berberLessons as any[]),
+  shona: () => import('./shona').then(m => m.shonaLessons as any[]),
+  chichewa: () => import('./chichewa').then(m => m.chichewaLessons as any[]),
+  wolof: () => import('./wolof').then(m => m.wolofLessons as any[]),
+  twi: () => import('./twi').then(m => m.twiLessons as any[]),
+  amharic: () => import('./amharic').then(m => m.amharicLessons as any[]),
+};
+const RAW = new Map<AfricanLanguage, any[]>();
+const LOADING = new Map<AfricanLanguage, Promise<void>>();
+export const LESSONS_EVENT = 'afro-lessons';
+
+export function isLanguageLoaded(languageId: AfricanLanguage): boolean {
+  return RAW.has(languageId) || !LOADERS[languageId];
+}
+
+export function loadLanguage(languageId: AfricanLanguage): Promise<void> {
+  if (isLanguageLoaded(languageId)) return Promise.resolve();
+  let p = LOADING.get(languageId);
+  if (!p) {
+    p = LOADERS[languageId]().then(raw => {
+      RAW.set(languageId, raw);
+      if (typeof window !== 'undefined') window.dispatchEvent(new Event(LESSONS_EVENT));
+    }, err => { LOADING.delete(languageId); throw err; });
+    LOADING.set(languageId, p);
+  }
+  return p;
+}
+
+export function loadAllLanguages(): Promise<void> {
+  return Promise.all((Object.keys(LOADERS) as AfricanLanguage[]).map(loadLanguage)).then(() => undefined);
+}
+
 import { stagePlace } from '../../features/world/worlds';
 import type { AfricanLanguage, Exercise, Lesson, Section, Stage } from '../../types';
 
@@ -170,40 +201,7 @@ function createReviewLesson(languageId: AfricanLanguage, stageId: string, stageI
 }
 
 function rawLessonsForLanguage(languageId: AfricanLanguage): any[] {
-  switch (languageId) {
-    case 'swahili':
-      return swahiliLessons as any[];
-    case 'hausa':
-      return hausaLessons as any[];
-    case 'yoruba':
-      return yorubaLessons as any[];
-    case 'zulu':
-      return zuluLessons as any[];
-    case 'amharic':
-      return amharicLessons as any[];
-    case 'igbo':
-      return igboLessons as any[];
-    case 'arabic':
-      return arabicLessons as any[];
-    case 'shona':
-      return shonaLessons as any[];
-    case 'somali':
-      return somaliLessons as any[];
-    case 'berber':
-      return berberLessons as any[];
-    case 'moore':
-      return mooreLessons as any[];
-    case 'lingala':
-      return lingalaLessons as any[];
-    case 'twi':
-      return twiLessons as any[];
-    case 'chichewa':
-      return chichewaLessons as any[];
-    case 'wolof':
-      return wolofLessons as any[];
-    default:
-      return [];
-  }
+  return RAW.get(languageId) ?? [];
 }
 
 // The same English phrase is sometimes taught with two valid spellings/variants
@@ -307,26 +305,16 @@ function createSevenStageCurriculum(languageId: AfricanLanguage): Stage[] {
   return stages;
 }
 
-export const allStages: Record<AfricanLanguage, Stage[]> = {
-  swahili: createSevenStageCurriculum('swahili'),
-  hausa: createSevenStageCurriculum('hausa'),
-  yoruba: createSevenStageCurriculum('yoruba'),
-  zulu: createSevenStageCurriculum('zulu'),
-  amharic: createSevenStageCurriculum('amharic'),
-  igbo: createSevenStageCurriculum('igbo'),
-  arabic: createSevenStageCurriculum('arabic'),
-  shona: createSevenStageCurriculum('shona'),
-  somali: createSevenStageCurriculum('somali'),
-  berber: createSevenStageCurriculum('berber'),
-  moore: createSevenStageCurriculum('moore'),
-  lingala: createSevenStageCurriculum('lingala'),
-  twi: createSevenStageCurriculum('twi'),
-  chichewa: createSevenStageCurriculum('chichewa'),
-  wolof: createSevenStageCurriculum('wolof'),
-};
+const BUILT = new Map<AfricanLanguage, Stage[]>();
 
 export function getStagesForLanguage(languageId: AfricanLanguage): Stage[] {
-  return allStages[languageId] || [];
+  let st = BUILT.get(languageId);
+  if (!st) {
+    if (!RAW.has(languageId)) return [];               // not loaded yet: loadLanguage / useLessons first
+    st = createSevenStageCurriculum(languageId);
+    BUILT.set(languageId, st);
+  }
+  return st;
 }
 
 export function getLessonById(languageId: AfricanLanguage, lessonId: string): Lesson | undefined {

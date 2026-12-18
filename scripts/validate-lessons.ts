@@ -1,6 +1,7 @@
 import { languages } from '../src/data/languages';
-import { getStagesForLanguage } from '../src/data/lessons';
+import { getStagesForLanguage, loadAllLanguages } from '../src/data/lessons';
 import type { AfricanLanguage, Exercise, Lesson, Stage } from '../src/types';
+await loadAllLanguages();                 // lessons load per language since 12/18
 
 type ValidationIssue = {
   languageId: AfricanLanguage;

@@ -11,9 +11,10 @@
 // Names come from the language pack, the chest word from the language's lesson kit. The lines and names are then
 // looked up in a dictionary: scripts/check-casts-dictionary.py.
 import { writeFileSync, readFileSync } from 'node:fs';
-import { getStagesForLanguage } from '../src/data/lessons';
+import { getStagesForLanguage, loadAllLanguages } from '../src/data/lessons';
 import { wordsOf } from '../src/data/langWords';
 import { packOf } from '../src/features/langpack/langPack';
+await loadAllLanguages();                 // lessons load per language since 12/18
 
 const LANGS = ['yoruba', 'hausa', 'swahili', 'zulu', 'twi', 'lingala', 'shona', 'chichewa', 'wolof', 'somali', 'moore', 'amharic'];
 type Role = 'woman' | 'ugo' | 'elder' | 'obinna';

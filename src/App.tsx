@@ -13,7 +13,8 @@ import { ProfileScreen } from './components/profile/ProfileScreen';
 import { PrivacyPage } from './components/legal/PrivacyPage';
 
 import { getLanguageById } from './data/languages';
-import { getStagesForLanguage } from './data/lessons';
+import { getStagesForLanguage, loadLanguage } from './data/lessons';
+import { useLessons } from './data/lessons/useLessons';
 import type { LessonRecap } from './features/lessons/LessonComplete';
 import { recordLesson, lessonTitle } from './features/game/gameState';
 import { hostOf } from './features/game/stageCast';
@@ -91,12 +92,22 @@ function stageStatesOf(lang: AfricanLanguage, map: Record<string, UserProgress>)
   });
 }
 
+/** while a language's lessons are on their way (only the first time it is opened) */
+function LessonsLoading() {
+  return (
+    <div style={{ minHeight: '100dvh', display: 'grid', placeItems: 'center' }} role="status" aria-live="polite">
+      <img src="/logo_loader_still.webp" alt="Loading" style={{ width: 'min(46vw, 220px)', height: 'auto', animation: 'pulse 1.2s ease-in-out infinite' }} />
+    </div>
+  );
+}
+
 function LearnView({
   interfaceLanguage, userProgressMap, setUserProgressMap,
   onBackToLanding, onNavigate, onSetCurrentLanguage,
 }: LearnViewProps) {
   const { lang } = useParams<{ country: string; lang: string }>();
   const language = lang as AfricanLanguage;
+  const ready = useLessons(language);       // 12/18: this language's lessons are fetched when it is opened
 
   const [subScreen, setSubScreen] = useState<'path' | 'lesson' | 'complete'>('path');
   const [activeLesson, setActiveLesson]   = useState<Lesson | null>(null);
@@ -122,11 +133,15 @@ function LearnView({
     );
     // the first-visit cooking intro was removed 12/10 (user): a language always opens on its lessons
     setSubScreen('path');
+  }, [language]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!ready) return;
     // dev / test bots: localStorage afroslang_dev_lesson = a lesson id opens that lesson straight away
     const devId = localStorage.getItem('afroslang_dev_lesson');
     const dev = devId ? getStagesForLanguage(language).flatMap(st => st.lessons).find(l => l.id === devId) : undefined;
     if (dev) handleStartLesson({ ...dev, exercises: ensureExerciseCount(dev.exercises || [], 20, dev.id) });
-  }, [language]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [language, ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const getCurrentProgress = (): UserProgress =>
     userProgressMap[language] ?? createDefaultProgress(language);
@@ -210,6 +225,8 @@ function LearnView({
   };
 
   const afterLesson = () => setSubScreen('path');
+
+  if (!ready) return <LessonsLoading />;
 
   if (subScreen === 'lesson' && activeLesson) {
     return (
@@ -295,6 +312,9 @@ function App() {
   // ── Placement score: pre-unlock lessons based on test result ──────────────
   const handleSetPlacementScore = (languageId: string, scoreFrac: number) => {
     if (scoreFrac < 0.70) return; // below 70% → start from the beginning
+    loadLanguage(languageId as AfricanLanguage).then(() => placeAfterLoad(languageId, scoreFrac));
+  };
+  const placeAfterLoad = (languageId: string, scoreFrac: number) => {
     const lang   = languageId as AfricanLanguage;
     const stages = getStagesForLanguage(lang);
     // Determine how many whole stages to skip (1 stage per 10% above 70%, max 4)
@@ -324,6 +344,7 @@ function App() {
   const goToLanding = () => navigate('/');
   /** the language the World is about (your area): jobs test it and pay XP to it */
   const worldLang = (localStorage.getItem('afroslang_area') ?? currentLanguage) as string | null;
+  useLessons(worldLang);                    // the AAO jobs ask questions from that language's lessons
   const worldXp = (xp: number) => {
     if (!xp || !worldLang) return;
     const l = worldLang as AfricanLanguage;
